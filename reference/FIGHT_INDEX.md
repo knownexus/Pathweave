@@ -879,8 +879,10 @@ Tags: #nevermore-floor #party #siege #loophole
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0080 — Vex vs. Jake — workshop stealth hunt
-Start: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Stealth War — "Jake went first, deliberately, as the greatest detection threat"
-End:   chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Stealth War — "nearly succeeded twice before a third arrow caught him"
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0027 — "*jake was first. He was too much of a threat*  ---"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0028 — "Jake was the obvious first target.  Too perceptive.  Too dangerous.  T"
+Chapter: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Stealth War — "Jake went first, deliberately, as the greatest detection threat"
+     to: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Stealth War — "nearly succeeded twice before a third arrow caught him"
 Kind: spar · Who: Phill (as Vex, fox form), Jake Thayne · Watching: Artemis (independent), Mira, Blue, Billy, Morenaga
 Location: Nevermore, House of the Architect workshop
 Outcome: Vex lands blunted arrows on Jake; Jake nearly catches him twice before a third arrow hits.
@@ -888,8 +890,10 @@ Tags: #vex #jake #fox-archery #stealth
 Source: compressed chapter. The stealth war is condensed ('high compression on the repeated prank-war beats').
 
 ## FIGHT-ASC-0081 — Vex vs. Artemis — stealth war (head-step, afterimage, lasso, brush)
-Start: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Stealth War — "deliberately targeted while distracted laughing at Jake"
-End:   chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Stealth War — "That was good. Still catching you."
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0029 — "*Artemis next* *and because it was funny, I aimed for her breasts*  --"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0048 — "The dried meat was tempting.  Very tempting.  But the brush was funnie"
+Chapter: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Stealth War — "deliberately targeted while distracted laughing at Jake"
+     to: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Stealth War — "That was good. Still catching you."
 Kind: spar · Who: Phill (as Vex, fox form), Artemis (independent), Mira (shielding Vex in the two-on-one stretch) · Watching: Jake Thayne, Blue, Billy, Morenaga
 Location: Nevermore, House of the Architect workshop
 Outcome: Running prank war: Vex keeps escaping; it ends with Vex grooming Artemis with the brush and her vowing "Still catching you."
@@ -897,8 +901,10 @@ Tags: #vex #artemis #fox #prank-war
 Source: compressed chapter. One escalating bout kept as one entry; includes the Mira-shields-Vex two-on-one standoff (judgement call: could be split).
 
 ## FIGHT-ASC-0082 — Fox Artemis vs. Vex — wrestling match
-Start: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § A Fox Friend — "she promptly turned the training session into a race"
-End:   chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § A Fox Friend — "ending in a mutual pin-and-lick exchange neither party won cleanly"
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0055 — "*i chased her. Correcting little things she messed up with movement ea"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0058 — "You dropped into the bow.  Front legs low.  Tail high.  Eyes locked on"
+Chapter: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § A Fox Friend — "she promptly turned the training session into a race"
+     to: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § A Fox Friend — "ending in a mutual pin-and-lick exchange neither party won cleanly"
 Kind: spar · Who: Artemis (independent, fox form), Phill (as Vex)
 Location: Nevermore, House of the Architect workshop
 Outcome: No clean winner: a mutual pin-and-lick exchange.
@@ -906,8 +912,10 @@ Tags: #vex #artemis #fox #wrestling
 Source: compressed chapter. The race in the same sentence is excluded (races are out of scope); the entry covers the wrestling match that follows.
 
 ## FIGHT-ASC-0083 — Vex vs. fox Artemis — training bout broken off (instinct cascade)
-Start: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § Getting Her Footing Back — "The genuine crisis arrived without warning during a subsequent training bout"
-End:   chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § Getting Her Footing Back — "he hopped off her immediately and began bouncing around the workshop"
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0073 — "*i successfully pinned her on her back, and stood proudly over her wit"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0076 — "It worked.  Not instantly, and not cleanly—but it worked.  The moment"
+Chapter: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § Getting Her Footing Back — "The genuine crisis arrived without warning during a subsequent training bout"
+     to: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § Getting Her Footing Back — "he hopped off her immediately and began bouncing around the workshop"
 Kind: spar · Who: Phill (as Vex), Artemis (independent, fox form) · Watching: Mira, Blue, Jake Thayne, Billy, Morenaga
 Location: Nevermore, House of the Architect workshop
 Outcome: Phill pins her and the pin triggers an instinct cascade; he breaks off at once. No winner is called.

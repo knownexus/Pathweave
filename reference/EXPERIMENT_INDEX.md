@@ -249,6 +249,8 @@ Result: A full rust-red fox in under three seconds, eyes still his; Vex is born.
 Tags: #vex #collar #transformation #blue
 
 ## EXP-ASC-0024 — Fox-form Embodiment Depth incident (the heat)
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0061 — "*absolutely I could* *but something seperate was happening, I hadn't r"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0072 — "You stood, stretched once, and gave Artemis a light boop directly on t"
 Chapter: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Heat — "Then, mid-run, something changed that had nothing to do with archery."
      to: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § Getting Her Footing Back — "When she stood to resume archery, the improvement held: sleep had appa"
 Kind: experiment · Status: completed · Who: Artemis, Phill, Blue
@@ -3287,3 +3289,25 @@ Location: Nevermore city floor (the sixteenth)
 Question: Does an offer of a Primordial's Chosen status survive Phill's conditions (no servitude, a pause to consult friends, an honest account of the risk) and an arbitrary-decision stress test?
 Result: Aeon accepts all three conditions, states the risks to Phill's Path, and answers the stress test by saying he would oppose Phill, physically if needed, and offers freedom from subordination, not from opposition; the decision goes to Phill's friends.
 Tags: #aeon #chosen #consent #peer-review
+
+## EXP-ASC-0341 — Adaptive Vulpine Archery (fox-form bow methodology)
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0017 — "*i definitely wanted to try the tiny quiver*  ---"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0024 — "The first mana thread slipped out almost casually.  Young Artemis noti"
+Chapter: chapters/Chapter_28b_Becoming_Vex.md § The Quiver
+     to: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § Learning to Fox
+Kind: experiment · Status: completed · Who: Phill (as Vex); Young Artemis, party watching
+Location: Nevermore, House of the Architect workshop
+Question: Can a fox-form body use a tiny bow effectively by adapting human archery rather than copying it?
+Result: Yes. After awkward first attempts, ingrained-intent arrows within about 35 minutes, drawing while moving within an hour, and mana-thread nocking; the System logs Adaptive Vulpine Archery as a validated creative methodology with potential generalization.
+Tags: #vex #fox-archery #mana-thread #methodology
+
+## EXP-ASC-0342 — VEX-β Companion Morphology trial (consensual fox transformation of Young Artemis)
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0049 — "*i decided to find where blue had been hiding. If she made this collar"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0060 — "The little bow spun off its mount in one smooth motion.  Artemis’ head"
+Chapter: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § A Fox Friend
+     to: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § A Fox Friend
+Kind: experiment · Status: completed · Who: Phill (as Vex), Young Artemis; Blue (prototype maker)
+Location: Nevermore, House of the Architect workshop
+Question: Does Blue's prototype VEX-β collar let a second person take an adaptive vulpine morphology with consent?
+Result: Young Artemis consents (YES/NO prompt) and transforms; the System logs initial status. The prototype's instinct controls prove an afterthought, leading to the instinct episode (see EXP-ASC-0024). Source is condensed reading.
+Tags: #collar #vex-beta #artemis #consent
