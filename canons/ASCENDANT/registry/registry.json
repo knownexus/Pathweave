@@ -2,8 +2,8 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261201-081",
-    "location_id": "LOC-valhal-restaurant",
+    "checkpoint": "ALT-CP-20261201-082",
+    "location_id": "LOC-order-entrance-examination",
     "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
@@ -11,13 +11,9 @@
       "CHR-jake",
       "CHR-villy",
       "CHR-valdemar",
-      "CHR-gudrun",
-      "CHR-mira",
-      "CHR-art",
-      "CHR-artemis",
-      "CHR-eve"
+      "CHR-gudrun"
     ],
-    "endpoint": "TX-ASC-20261201-020#0044"
+    "endpoint": "TX-ASC-20261201-030#0066"
   },
   "locations": [
     {
@@ -940,6 +936,21 @@
       "path": "the Pantheon of Life"
     },
     {
+      "id": "LOC-order-entrance-examination",
+      "name": "the Order's entrance examination",
+      "aliases": [
+        "the entrance examination",
+        "the Order's entrance exam",
+        "the D-grade entrance dungeon",
+        "the Order entrance test"
+      ],
+      "parent": "LOC-order-of-the-malefic-viper",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261201-030",
+      "path": "the Order of the Malefic Viper > the Order's entrance examination"
+    },
+    {
       "id": "LOC-order-of-the-malefic-viper",
       "name": "the Order of the Malefic Viper",
       "aliases": [
@@ -1524,19 +1535,15 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-valhal-restaurant",
+      "location": "LOC-order-entrance-examination",
       "mode": "focus",
-      "last_message": "TX-ASC-20261201-020 0044",
+      "last_message": "TX-ASC-20261201-030 0066",
       "with": [
         "CHR-umbra",
         "CHR-jake",
         "CHR-villy",
         "CHR-valdemar",
-        "CHR-gudrun",
-        "CHR-mira",
-        "CHR-art",
-        "CHR-artemis",
-        "CHR-eve"
+        "CHR-gudrun"
       ]
     },
     {

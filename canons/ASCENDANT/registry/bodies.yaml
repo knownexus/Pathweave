@@ -110,11 +110,11 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-valhal-restaurant
+    location: LOC-order-entrance-examination
     mode: focus
-    last_message: TX-ASC-20261201-020 0044
-    with: [CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun, CHR-mira, CHR-art, CHR-artemis, CHR-eve]
-    present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun, CHR-mira, CHR-art, CHR-artemis, CHR-eve]
+    last_message: TX-ASC-20261201-030 0066
+    with: [CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
+    present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
       - {cp: ALT-CP-20261127-075, location: LOC-hearth-between-worlds, note: "the lounge after the engagement reception was interrupted"}
@@ -123,6 +123,7 @@ bodies:
       - {cp: ALT-CP-20261130-079, location: LOC-valhal-restaurant, note: "after buying the Raiment (185bn MC), the workshops of Edric, Kael and the cooperative, and the Verdant Crucible: the tavern with Valdemar and the two off-duty guards; Artemis, Aven and the rest of the family were out exploring Valhal (owner, 30 Nov)"}
       - {cp: ALT-CP-20261130-080, location: LOC-valhal-restaurant, note: "Bill's team arrived and performed; Phill played violin and flute with them (a separate craftsman to them); settled beside Umbra"}
       - {cp: ALT-CP-20261201-081, location: LOC-valhal-restaurant, note: "after the tavern: the Temporary Shadowbound Domain, the duel with Valdemar, the martial grounds class and lunch; Mira, Art, Artemis and Eve were at the domain and are at the restaurant too (owner, 1 Dec)"}
+      - {cp: ALT-CP-20261201-082, location: LOC-order-entrance-examination, note: "after the inverse alchemy contest, the student-budget contest, the cooperative lesson and the bakery, the six arrive at the Order as Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk and Plan Plan; Phill is mid alchemy assessment (Mira, Art, Artemis and Eve stayed in Valhal)"}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048

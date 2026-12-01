@@ -44,3 +44,6 @@ At an introduction, he may be impatient or curious depending on what Villy says 
 
 ## 26 November — ALT-SYNC-20261126-165
 - Meets Phill after the Divine elixir: sets three experiments, partners on modular alchemy; Phill leaves a 2,048-thread body with him. Callback 327.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- Reached an Inferior mana potion in his inverse-alchemy challenge, observed Valdemar's accidents and will write the formal research dossier. Callbacks 381–382.

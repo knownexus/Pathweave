@@ -71,3 +71,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 1 December — ALT-SYNC-20261201-172
 - Lost a full-strength death match to Phill (restored); wears a badge; "Bonk Bonk". Callbacks 371–379.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- As "Bonk Bonk": accidentally produced twelve alchemical products (including pure water by transmutation and Rare to Epic medical elixirs) and the Legendary Slumbering Elixir of Restoration; "Professor Bonk Bonk"; wears a Common hat; must pass only barely in martial skills. Callbacks 380–385.

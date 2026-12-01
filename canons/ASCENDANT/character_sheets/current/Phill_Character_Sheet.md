@@ -316,3 +316,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 1 December — ALT-SYNC-20261201-172
 - Never used stat elixirs; allowance 75,714 base points (Record-based, about twice the conventional); made fox gummies for the remaining 75,713 and ate several (unreconciled); built a Temporary Shadowbound Domain; killed Valdemar in a duel; [Desolate Arcana] → [Sovereign Arcana of Desolation]; inducted a liquorice snake into the System; holds 20% of Reginald & Associates. Callbacks 371–379.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- As "Make Make" (level 161, a D-grade cover with a D-grade avatar): tested his craft rarity (Rare; the avatar Uncommon), taught the writing-instructions method to Villy, Duskleaf and Jake, proposed personalised goods to the cooperative, made an Uncommon little-moon coin pouch, taught a baker his hometown pasty, and began the Order's alchemy entrance exam. Callbacks 380–385.

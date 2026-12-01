@@ -959,6 +959,12 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Hardest fights (his ranking):** Villy's C-grade manifestation fistfight, the serious spar with Jake, then Valdemar.
 - Levels unchanged; attributes reconciled (Reconciliation 6).
 
+### 1.28 1 December evening additions (sources `TX-ASC-20261201-021`–`-030`, callbacks 380–385)
+- **Persona:** at the Order he is **Make Make, level 161** (an average mid-D-grade, crafting held to a passing standard); a **D-grade avatar** supports the cover. No change to his real levels or attributes.
+- **Craft rarity:** his ordinary craft is Rare; the avatar's is Uncommon; Common needs deliberate sabotage (`EXP-ASC-0333`; `07b`).
+- **Alchemy:** about 250 recipes and variants from the 400 bodies that learned alchemy; the Slumbering Elixir of the Guardian prototype (`EXP-ASC-0336`).
+- **Fights:** none. Levels, attributes and equipment unchanged (Reconciliation 6).
+
 ## SECTION 2 — History
 
 All dated addenda formerly here (the CP024 correction, index discoveries and the older "currentization" notes), the superseded attribute tables and the old §1.13 currentization text were **moved verbatim** to `reference/phill/Phill_Stat_Sheet_History.md` (13 Nov). Their current content is folded into Section 1 (§1.14, §1.15) and Part A. References to "Section 2 item N" mean the numbered entries in that file.

@@ -3193,3 +3193,93 @@ Question: What does careful temporal magic do to a fork and a blink?
 Result: Valdemar's fork at 10% speed (he pushes harder and it works); Jake's eyelids at a third speed, then disorientation after release.
 Tags: #phill #temporal #valdemar #jake
 Source: callback 379.
+
+## EXP-ASC-0333 — Phill's ordinary craft at D-grade and the rarity floor
+Start: TX-ASC-20261201-021 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-021/shard-001_messages-0001-0070.md msg 0025 — "Okay i want to see what rarity just 'me making"
+End:   TX-ASC-20261201-021 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-021/shard-001_messages-0001-0070.md msg 0034 — "Your avatar makes another hat. The stitching is"
+Kind: ability-test · Status: completed · Who: Phill · Watching: Umbra, Villy, Jake, Gudrun, Valdemar
+Location: Valhal restaurant
+Question: Is "Make" able to make Common gear, and how much do Phill's Records raise his work?
+Result: Phill's quick cloth hat is Rare; a D-grade avatar's identical hat is Uncommon (the reduced grade lessens the Records' contribution but his proficiency remains); only a deliberately botched hat takes three tries to reach Common.
+Tags: #crafting #rarity #avatar #records #phill
+Source: callback 380.
+
+## EXP-ASC-0334 — Inverse alchemy: the worst recognised potion
+Start: TX-ASC-20261201-021 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-021/shard-001_messages-0001-0070.md msg 0041 — "Imagine everything you cringe at when you see a"
+End:   TX-ASC-20261201-022 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-022/shard-001_messages-0001-0061.md msg 0013 — "Jake finishes first, holding his potion up to the"
+Kind: experiment · Status: completed · Who: Villy, Duskleaf, Jake · Adjudicator: Phill · Watching: Valdemar, Umbra, Gudrun
+Location: Duskleaf's laboratory
+Question: Can experts brew a potion the System still recognises as poor, without sabotage?
+Result: Villy makes Inferior stamina and mana potions; Duskleaf reaches an Inferior mana potion on his second try; in the formal rematch Jake gets Common, Villy and Duskleaf Inferior. Their professional instincts correct mistakes without their noticing.
+Tags: #alchemy #inferior #villy #duskleaf #jake
+Source: callback 381.
+
+## EXP-ASC-0335 — Valdemar's twelve accidental products
+Start: TX-ASC-20261201-022 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-022/shard-001_messages-0001-0061.md msg 0014 — "Off you go valdemar. Instructions are there"
+End:   TX-ASC-20261201-023 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-023/shard-001_messages-0001-0050.md msg 0048 — "Valdemar diligently completes the exercise under"
+Kind: research · Status: ongoing · Who: Valdemar · Observed by: Phill, Villy, Duskleaf, Jake, Gudrun
+Location: Duskleaf's laboratory
+Question: What happens when an expert in mana control follows beginner recipes without alchemical understanding?
+Result: Twelve unintended products, including Purified Water by transmutation, three medical elixirs (Rare, Epic) and a metastable affinity-conversion reagent; Phill records each from the causal states. Independent reproduction of the water and the elixirs is still to do.
+Tags: #alchemy #valdemar #transmutation #medical #vex
+Source: callback 381.
+
+## EXP-ASC-0336 — The Slumbering Elixirs
+Start: TX-ASC-20261201-024 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-024/shard-001_messages-0001-0043.md msg 0003 — "What about a sleeping night toxin?"
+End:   TX-ASC-20261201-024 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-024/shard-001_messages-0001-0043.md msg 0024 — "Valdemar accepts the instructions and reads"
+Kind: experiment · Status: partial · Who: Valdemar, Phill, Jake · Watching: Villy, Duskleaf
+Location: Duskleaf's laboratory
+Question: Can a dormant restorative be made reproducible from Jake's Sleeping Night recipe?
+Result: Valdemar makes a Legendary dormant restorative; Phill's improved Guardian elixir has two independent reserves (25,000 physical, 12,000 ethereal), 30 days; Valdemar following Phill's version produces a shared-reserve variant. Commercial viability, limits and a non-Phill reproduction remain untested.
+Tags: #alchemy #legendary #jake #vex #restorative
+Source: callback 382.
+
+## EXP-ASC-0337 — Rewriting recipes: instructions versus talent
+Start: TX-ASC-20261201-024 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-024/shard-001_messages-0001-0043.md msg 0029 — "Okay, I have an idea"
+End:   TX-ASC-20261201-024 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-024/shard-001_messages-0001-0043.md msg 0030 — "Valdemar accepts the rewritten recipe and spends"
+Kind: experiment · Status: completed · Who: Phill, Valdemar · Watching: Villy, Duskleaf, Jake
+Location: Duskleaf's laboratory
+Question: Is Valdemar bad at alchemy, or badly taught?
+Result: Phill's rewritten D-grade stamina recipe (explicit intermediate states, plain terms, completion criteria) gives Valdemar a Rare Stamina Restoration Potion on the first try; the originals produced Inferior and unrelated products. Followed by Phill's remedial lesson on writing instructions.
+Tags: #teaching #instructions #alchemy #valdemar
+Source: callback 382.
+
+## EXP-ASC-0338 — Alchemy products, handbooks and Vex certification
+Start: TX-ASC-20261201-025 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-025/shard-001_messages-0001-0049.md msg 0002 — "Villy draws up a chair beside the workbench."
+End:   TX-ASC-20261201-025 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-025/shard-001_messages-0001-0049.md msg 0020 — "Eve nods, visibly interested."
+Kind: proposal · Status: proposed · Who: Phill, Villy, Duskleaf, Eve, Gudrun, Jake, Valdemar
+Location: Duskleaf's laboratory
+Question: How should the day's discoveries and Phill's instruction method be owned, published and certified?
+Result: Vex Inc commercial, the Order non-commercial; attribution and royalties; a handbook, progressive volumes and recipe packs; independent Vex certifications (including leadership) assessed apart from course sales. A formal dossier is to be written by Duskleaf; nothing is signed.
+Tags: #vex #certification #alchemy #publishing #order
+Source: callback 382.
+
+## EXP-ASC-0339 — Personalised leather goods for adventuring teams
+Start: TX-ASC-20261201-028 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-028/shard-001_messages-0001-0061.md msg 0038 — "I'll outsource the production and charge more"
+End:   TX-ASC-20261201-028 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-028/shard-001_messages-0001-0061.md msg 0053 — "Taren: Absolutely. Heated stamps can leave a"
+Kind: proposal · Status: proposed · Who: Phill (as Make) · Watching: Taren, Lysa, Orin, Umbra, Art
+Location: The cooperative hall
+Question: Can the cooperative add value to ordinary leather goods?
+Result: Exclusive resale at +20% and a 10-credit stamping service (10% extra on armour) for team names; matching sets kept on record; Orin will raise it at the next cooperative meeting. Not agreed.
+Tags: #cooperative #leather #personalisation #business
+Source: callback 384.
+
+## EXP-ASC-0340 — The little-moon coin pouch appraised
+Start: TX-ASC-20261201-029 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-029/shard-001_messages-0001-0057.md msg 0001 — "*i do it the same way again*"
+End:   TX-ASC-20261201-029 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-029/shard-001_messages-0001-0057.md msg 0006 — "Taren: Good? Lad, most beginners are pleased if"
+Kind: assessment · Status: completed · Who: Phill's D-grade avatar · Watching: Taren, Lysa, Orin, Umbra, Art
+Location: The cooperative hall
+Question: What rarity does a first, un-minimised crafted piece have?
+Result: [Leather Coin Pouch of the Little Moon] is Uncommon (D): minor enhanced durability and wear resistance, no enchantment; Taren would price it at about 60–70 credits.
+Tags: #crafting #rarity #cooperative #avatar
+Source: callback 384.
+
+## EXP-ASC-0341 — The Order of the Malefic Viper D-grade entrance examination: alchemy
+Start: TX-ASC-20261201-030 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-030/shard-001_messages-0001-0066.md msg 0038 — "((look up primal hunter lore for the order of the"
+End:   TX-ASC-20261201-030 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-030/shard-001_messages-0001-0066.md msg 0066 — "Examiner: Ah, that explains the discrepancy. You"
+Kind: assessment · Status: ongoing · Who: Phill ("Make Make", level 161), the examiner
+Location: The Order of the Malefic Viper
+Question: How does Phill's restricted persona fare in the canonical examination?
+Result: Partial ingredient recognition, a Common D-grade health potion and three basic transmutations done easily; the examiner finds his practical grounding better than his recognition suggested and asks him to imbue a crystal with a persistent affinity. The result is not yet known.
+Tags: #order #examination #alchemy #persona #phill
+Source: callback 385.

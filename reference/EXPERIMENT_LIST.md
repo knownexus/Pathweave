@@ -338,5 +338,14 @@
 | EXP-ASC-0330 | Affinityless mana lesson with the students | demonstration | completed | Phill, Jake | TX-ASC-20261201-017 #0013 |
 | EXP-ASC-0331 | Pulling Villy back through the Mark | demonstration | completed | Phill, Villy | TX-ASC-20261201-019 #0009 |
 | EXP-ASC-0332 | Temporal magic on a fork and eyelids | demonstration | completed | Phill | TX-ASC-20261201-020 #0009 |
+| EXP-ASC-0333 | Phill's ordinary craft at D-grade and the rarity floor | ability-test | completed | Phill | TX-ASC-20261201-021 #0025 |
+| EXP-ASC-0334 | Inverse alchemy: the worst recognised potion | experiment | completed | Villy, Duskleaf, Jake | TX-ASC-20261201-021 #0041 |
+| EXP-ASC-0335 | Valdemar's twelve accidental products | research | ongoing | Valdemar | TX-ASC-20261201-022 #0014 |
+| EXP-ASC-0336 | The Slumbering Elixirs | experiment | partial | Valdemar, Phill, Jake | TX-ASC-20261201-024 #0003 |
+| EXP-ASC-0337 | Rewriting recipes: instructions versus talent | experiment | completed | Phill, Valdemar | TX-ASC-20261201-024 #0029 |
+| EXP-ASC-0338 | Alchemy products, handbooks and Vex certification | proposal | proposed | Phill, Villy, Duskleaf, Eve, Gudrun, Jake, Valdemar | TX-ASC-20261201-025 #0002 |
+| EXP-ASC-0339 | Personalised leather goods for adventuring teams | proposal | proposed | Phill (as Make) | TX-ASC-20261201-028 #0038 |
+| EXP-ASC-0340 | The little-moon coin pouch appraised | assessment | completed | Phill's D-grade avatar | TX-ASC-20261201-029 #0001 |
+| EXP-ASC-0341 | The Order of the Malefic Viper D-grade entrance examination: alchemy | assessment | ongoing | Phill ("Make Make", level 161), the examiner | TX-ASC-20261201-030 #0038 |
 
-332 entries.
+341 entries.
