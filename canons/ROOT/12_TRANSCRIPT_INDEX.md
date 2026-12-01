@@ -17,7 +17,7 @@
 | 007 | `TX-ROOT-20261130-001` | 2026-11-30 | Branch Branch Roleplay as Mira (messages 1485-1732 of 1732) | 248 retained messages in 3 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 008 | `TX-ROOT-20261201-001` | 2026-12-01 | Flirt eve (messages 267-797 of 797) | 531 retained messages in 6 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ROOT-20261010-001`; semantic index pending (`[[sync]]`) |
 | 009 | `TX-ROOT-20261201-002` | 2026-12-01 | Foxes and butterflies (messages 1159-1166 of 1166) | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 010 | `TX-ROOT-20261201-003` | 2026-12-01 | New Canon (messages 1-448 of 1414) | 448 retained messages in 5 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ROOT-20261010-001`; semantic index pending (`[[sync]]`) |
+| 010 | `TX-ROOT-20261201-003` | 2026-12-01 | New Canon (messages 1-448 of 1414) | 448 retained messages in 5 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ROOT-20261010-001`; semantic index done (callback chunks 000p–000t; messages 0121–0400 read in condensed form) |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The manifest is the source-of-truth for normalized payload filenames, original/legacy paths, ordering, byte sizes and integrity metadata.
 

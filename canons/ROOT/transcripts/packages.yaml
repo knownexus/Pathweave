@@ -50,8 +50,7 @@ packages:
     id: TX-ROOT-20261201-003
     date: 2026-12-01
     manifest: transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/manifest.yaml
-    semantic_index: pending
-    indexed_through: 0400
+    semantic_index: done
 active_spool:
   id: TX-ROOT-LIVE-001
   path: canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT.md

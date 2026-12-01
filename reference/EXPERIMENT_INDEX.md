@@ -298,6 +298,8 @@ Result: The first attempt failed (it inherited his framework); stripped back, it
 Tags: #hat-of-the-silly-silly-snake #villy #desolation #crafting
 
 ## EXP-ASC-0029 — Bangle of the Sylphian Hawk (proposed)
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0425 — "If Sylphie would let me observe her transformation in a workshop setting,"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0426 — "Jake’s expression changes."
 Chapter: chapters/Chapter_43_The_Offer.md § The Bangle — "The next idea arrived almost as a joke and refused to stay one. 'If Sy"
      to: chapters/Chapter_43_The_Offer.md § The Bangle — "The next idea arrived almost as a joke and refused to stay one. 'If Sy"
 Kind: proposal · Status: proposed · Who: Phill, Sylphie, Jake
@@ -3244,3 +3246,44 @@ Question: Could harmless cosmetic changes (tattoos, hair, eyes) be offered as a 
 Result: Discussed only: duration would affect pricing, Blue asks for founder privileges and a pink-hair veto; no service starts.
 Tags: #cosmetic #vex-inc #proposal
 
+## EXP-ASC-0337 — Contextual understanding through a minutes-old bond
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0405 — "*i look at the bond between me and sylphie, surprisingly strong after such a"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0406 — "The connection is already there."
+Chapter: chapters/Chapter_42b_Sylphie.md § Understanding, Not Translation
+Kind: ability-test · Status: completed · Who: Phill; Sylphie; Jake, Blue, Mira, Billy
+Location: Nevermore camp
+Question: Can Phill give a young bond enough understanding to follow Sylphie's intent without translating her speech or reading her thoughts?
+Result: Yes: he follows emotion, purpose and broad meaning (not words); Jake still understands her better when she speaks aloud.
+Tags: #sylphie #bond #consent #understanding
+
+## EXP-ASC-0338 — Hair that turns green only while Sylphie sits on Jake's head
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0409 — "*i send a message to Sylphie, "if you want, I can use the power I used to make"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0410 — "The intent slips gently across your new little connection."
+Chapter: chapters/Chapter_42b_Sylphie.md § Green
+Kind: ability-test · Status: completed · Who: Phill; Sylphie; Jake
+Location: Nevermore camp
+Question: Can a cosmetic change be tied to a condition (Sylphie landing on Jake) with Sylphie's agreement?
+Result: Jake's hair is Sylphie green while she perches on his head and returns to pink when she leaves.
+Tags: #sylphie #intent #cosmetic #conditional
+
+## EXP-ASC-0339 — The Vest of the Verdant Companion: gift, soulbinding and awakening
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0417 — "Hey Sylphie, I made something for you. Jake asked me not to give it to you"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0424 — "Jake waits until Sylphie has finished doing another victory lap."
+Chapter: chapters/Chapter_42b_Sylphie.md § The Vest
+     to: chapters/Chapter_43_The_Offer.md § Soulbound
+Kind: demonstration · Status: completed · Who: Phill, Sylphie; Jake (identifying); Mira, Blue, Billy, Morenaga
+Location: Nevermore camp
+Question: Can equipment built before meeting its bearer stay hers to refuse, yield to her Path, and still awaken when she chooses to soulbind it?
+Result: Sylphie accepts and soulbinds the vest; it awakens with +5,000 attributes and Windborne Continuity (it converts with her into wind form); the maker's restraint clause keeps authority with her.
+Tags: #sylphie #vest #soulbinding #path-equipment
+
+## EXP-ASC-0340 — Aeon's Chosen offer and Phill's three conditions
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0443 — "Okay. Point 1) sell me on it. Why should I be your chosen and risk my own"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-005_messages-0401-0448.md msg 0446 — "Aeon stops walking."
+Chapter: chapters/Chapter_43_The_Offer.md § The Case
+     to: chapters/Chapter_43_The_Offer.md § The Hardest Question, and the Party's Turn
+Kind: assessment · Status: completed · Who: Phill, Aeon
+Location: Nevermore city floor (the sixteenth)
+Question: Does an offer of a Primordial's Chosen status survive Phill's conditions (no servitude, a pause to consult friends, an honest account of the risk) and an arbitrary-decision stress test?
+Result: Aeon accepts all three conditions, states the risks to Phill's Path, and answers the stress test by saying he would oppose Phill, physically if needed, and offers freedom from subordination, not from opposition; the decision goes to Phill's friends.
+Tags: #aeon #chosen #consent #peer-review
