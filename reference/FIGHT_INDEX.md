@@ -1052,14 +1052,15 @@ Source: compressed chapter; a chase/flight-training exercise, kind other.
 
 ## FIGHT-ASC-0099 — Phill vs. Jake, tattoo wager finale
 Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-003_messages-0201-0300.md msg 0263 — "*i know jake is behind me, and i know my redirect to town did nit make"
-Start: chapters/Chapter_42a_Sylphie.md § Seventy-Five Percent — "Jake had adapted. That was the problem."
-End:   chapters/Chapter_42a_Sylphie.md § Seventy-Five Percent — "Billy delivered the number without ceremony:"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-004_messages-0301-0400.md msg 0306 — "Your expression changes. Not the gleeful menace from before."
+Chapter: chapters/Chapter_42a_Sylphie.md § Seventy-Five Percent — "Jake had adapted. That was the problem."
+     to: chapters/Chapter_42a_Sylphie.md § Seventy-Five Percent — "Billy delivered the number without ceremony:"
 Kind: other · Who: Phill, Jake · Watching: Mira, Blue, Billy, Morenaga, Young Artemis, Villy, Minaga, Valdemar, Goddess Artemis, the Wyrmgod, Aeon Clok
 Location: Nevermore City, Floor 75
 Recorded by: Nevermore screening-room feed, watched live
 Outcome: Phill wins the tattoo wager: his sincere final piece takes Jake's coverage to about 81%, past the 75% mark.
 Tags: #jake #tattoo-wager #pink #chibi-tattoos #bffs
-Source: compressed chapter; a tattoo wager contest, kind other. The start is now mapped to TX-ROOT-20261201-003 (shard 003); the end and the outcome are in shard 004, not yet indexed, so End stays chapter-based.
+Source: compressed chapter; a tattoo wager contest, kind other. Start and End are now mapped to TX-ROOT-20261201-003 (shard 003 msg 0263; shard 004 msg 0306).
 
 ## FIGHT-ASC-0100 — Vex vs. wolf-Artemis, restaurant chase-and-tackle
 Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0119 — "*i chase after her, taking advantage of my comfort in the form"

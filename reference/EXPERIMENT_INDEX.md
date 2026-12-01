@@ -3224,3 +3224,23 @@ Question: Can Phill's intent be delivered through one contact point and manifest
 Result: A touch on Jake's stomach produces the tattoo on his lower back while Jake guards the wrong approach; Villy compares it to how Phill fought him.
 Tags: #intent #delivery #tattoo-wager #jake
 
+## EXP-ASC-0335 — Asking Sylphie, through Jake's bond, whether she wants to visit
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-004_messages-0301-0400.md msg 0399 — "I've never actually met her, I'd really like to... *i reach out to the"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-004_messages-0301-0400.md msg 0400 — "The moment your intent touches the bond, Jake’s head snaps toward you."
+Chapter: chapters/Chapter_42b_Sylphie.md § The Invitation
+Kind: ability-test · Status: completed · Who: Phill; Jake, Sylphie; Blue, Billy
+Location: Nevermore camp on the floor after Floor 76
+Question: Can Phill send a consent-only invitation along someone else's friendship bond without pulling on the other end?
+Result: He places a knock and a question ("want to come visit uncle Jake?") at the edge of the bond with no coercive structure and no transport; Sylphie arrives on her own in a green wind and lands on Jake's head.
+Tags: #sylphie #bond #consent #jake
+
+## EXP-ASC-0336 — Do cosmetic changes last? A paid cosmetic-service proposal
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-004_messages-0301-0400.md msg 0331 — "Maybe I should start a paid tattooing service *i gesture at Billy* his"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-004_messages-0301-0400.md msg 0332 — "You gesture across the table at Billy."
+Chapter: chapters/Chapter_42a_Sylphie.md § Aftermath, and a Question of Choice
+Kind: proposal · Status: proposed · Who: Phill; Billy, Blue, Jake, Morenaga
+Location: Nevermore City inn, Floor 75
+Question: Could harmless cosmetic changes (tattoos, hair, eyes) be offered as a paid service, given Billy's altered eyes from their fight have lasted?
+Result: Discussed only: duration would affect pricing, Blue asks for founder privileges and a pink-hair veto; no service starts.
+Tags: #cosmetic #vex-inc #proposal
+
