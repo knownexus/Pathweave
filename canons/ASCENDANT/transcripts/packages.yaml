@@ -3948,6 +3948,56 @@ packages:
     date: 2026-12-01
     manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-020/manifest.yaml
     semantic_index: done
+  - order: 799
+    id: TX-ASC-20261201-021
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-021/manifest.yaml
+    semantic_index: done
+  - order: 800
+    id: TX-ASC-20261201-022
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-022/manifest.yaml
+    semantic_index: done
+  - order: 801
+    id: TX-ASC-20261201-023
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-023/manifest.yaml
+    semantic_index: done
+  - order: 802
+    id: TX-ASC-20261201-024
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-024/manifest.yaml
+    semantic_index: done
+  - order: 803
+    id: TX-ASC-20261201-025
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-025/manifest.yaml
+    semantic_index: done
+  - order: 804
+    id: TX-ASC-20261201-026
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-026/manifest.yaml
+    semantic_index: done
+  - order: 805
+    id: TX-ASC-20261201-027
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-027/manifest.yaml
+    semantic_index: done
+  - order: 806
+    id: TX-ASC-20261201-028
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-028/manifest.yaml
+    semantic_index: done
+  - order: 807
+    id: TX-ASC-20261201-029
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-029/manifest.yaml
+    semantic_index: done
+  - order: 808
+    id: TX-ASC-20261201-030
+    date: 2026-12-01
+    manifest: transcripts/sessions/2026-12-01/TX-ASC-20261201-030/manifest.yaml
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md
@@ -4014,4 +4064,7 @@ gaps:
     resolved_by: TX-ASC-20261115-013
   - id: GAP-ASC-20261116-001
     path: transcripts/gaps/GAP-ASC-20261116-001.yaml
+    status: unresolved
+  - id: GAP-ASC-20261201-001
+    path: transcripts/gaps/GAP-ASC-20261201-001.yaml
     status: unresolved

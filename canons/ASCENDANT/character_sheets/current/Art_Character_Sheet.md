@@ -114,3 +114,6 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 
 ## 1 December — ALT-SYNC-20261201-172
 - Received blueberry owl gummies (animated: Winston, Reginald and others) and watched the snake nation form; at the restaurant afterwards. Callbacks 375–379.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- Took part in the shopping contest and the cooperative lesson (silver crescent pouch), used the alias "Aria" at the bakery, and remains a student at the Court of Shadows (not in the Order plan). Callbacks 383–385.

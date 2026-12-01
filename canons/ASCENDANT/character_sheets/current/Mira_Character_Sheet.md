@@ -94,3 +94,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 1 December — ALT-SYNC-20261201-172
 - Watched the domain's death trials and the duel; received raspberry fox gummies (animated); at the restaurant afterwards. Callbacks 375–379.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- Forgot her bow in the student-budget contest and bought a replacement at the cooperative (2,250 MC). Callbacks 383.

@@ -132,3 +132,9 @@ Phill established a future personal choice conversation with the conscious Syste
 ## Vex–Valhal partnership and Production (25 Nov 2026)
 - Exploratory institutional partnership with Valhal on knowledge accessibility (no political endorsement; independent institutions); Eve (Commercial and Partnerships Executive) to contact Gudrun (`TX-ASC-20261125-008`).
 - Brynja (Valhal's Master of Production) considering the Head of Production and Manufacturing role; Art to arrange an introduction (`-011`). The position is vacant; Phill fills it himself. Nothing signed.
+
+## Alchemy education, certification and a dormant restorative (1 Dec 2026, evening)
+- Proposed Vex products: an alchemy handbook, progressive volumes and recipe packs from Phill's roughly 250 recipes and variants, with free updates for buyers (`EXP-ASC-0338`, `TX-ASC-20261201-025`). Nothing signed.
+- Eve's proposal for the board: independent **Vex certifications** based on demonstrated competence across academic areas and leadership, assessed apart from course sales; instructor certification included. Not yet put to the board.
+- Research arrangement agreed in principle with the Order of the Malefic Viper: Vex Inc commercial development, manufacture and distribution; the Order non-commercial research and education rights; negotiated royalties and attribution (Valdemar as original discoverer; Phill, Jake, Duskleaf). Duskleaf is to prepare the research dossier.
+- Candidate product: the [Slumbering Elixir of the Guardian] (Legendary D-grade dormant restorative); reproduction by a non-Phill brewer, costs and volumes untested (`EXP-ASC-0336`).

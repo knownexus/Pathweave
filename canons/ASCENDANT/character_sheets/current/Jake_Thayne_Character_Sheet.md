@@ -189,3 +189,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 1 December — ALT-SYNC-20261201-172
 - Capped his C-grade elixir allowance (599 Perception) with Phill's gummy; accepted a relational condition for the Order (random restoratives); the snakes snub him by contract; "Pew Pew". Callbacks 373–379.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- As "Pew Pew": his Sleeping Night Toxin recipe was the base of the Slumbering Elixirs; he made a Common mana potion in the contest and bought archery kit (a 15-minute demonstration); he must pass only barely in archery. Callbacks 380–385.

@@ -97,3 +97,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## 1 December — ALT-SYNC-20261201-172
 - Watched the duel and the domain trials; at the restaurant afterwards. Callbacks 375–379.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- Took part in the student-budget contest only (16,880 MC); not in the Order plan. Callbacks 383.

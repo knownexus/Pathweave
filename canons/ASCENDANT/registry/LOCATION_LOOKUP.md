@@ -14,7 +14,7 @@
 | `BODY-minaga-impersonator` | Phill – Minaga | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
 | `BODY-caleb` | Phill – Caleb | `LOC-training-hall` | Phill's private facility > the training hall | automated |
 | `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | automated |
-| `BODY-umbra` | Phill – Umbra | `LOC-valhal-restaurant` | Valhal > the Valhal restaurant | focus |
+| `BODY-umbra` | Phill – Umbra | `LOC-order-entrance-examination` | the Order of the Malefic Viper > the Order's entrance examination | focus |
 | `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | automated |
 | `BODY-library` | Phill – Library | `LOC-phill-library` | Phill's private facility > the Library | automated |
 | `BODY-tonken-wardens` | Phill – Tonken and Wardens | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
@@ -50,6 +50,7 @@
 | `LOC-wayhouse` | The Wayhouse | the transit house | The Hearth Between Worlds > The Wayhouse | building | established | — | TX-ASC-20261124-026 |
 | `LOC-holy-church` | the Holy Church | Holy Church | the Holy Church | realm | established | — | canon |
 | `LOC-order-of-the-malefic-viper` | the Order of the Malefic Viper | the Order; Order of the Malefic Viper | the Order of the Malefic Viper | realm | established | — | canon |
+| `LOC-order-entrance-examination` | the Order's entrance examination | the entrance examination; the Order's entrance exam; the D-grade entrance dungeon; the Order entrance test | the Order of the Malefic Viper > the Order's entrance examination | area | established | Phill – Umbra | TX-ASC-20261201-030 |
 | `LOC-viridias-office` | Viridia's office | — | the Order of the Malefic Viper > Viridia's office | room | established | — | TX-ASC-20261126-019 |
 | `LOC-pantheon-of-life` | the Pantheon of Life | Pantheon of Life | the Pantheon of Life | realm | established | — | TX-ASC-20261124-029..030 |
 | `LOC-valhal` | Valhal | Valhal city; the capital of Valhal | Valhal | city | established | — | valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.. |
@@ -94,7 +95,7 @@
 | `LOC-academy-reinforced-arena` | the reinforced arena | the arena at the Academy | Valhal > the Valhal Academy > the reinforced arena | area | established | — | TX-ASC-20261125-024..025 |
 | `LOC-academy-common-room` | the student common room | the common room | Valhal > the Valhal Academy > the student common room | room | established | — | TX-ASC-20261125-013 |
 | `LOC-academy-teaching-garden` | the Teaching Garden | the Academy Teaching Garden | Valhal > the Valhal Academy > the Teaching Garden | area | established | — | TX-ASC-20261130-030 |
-| `LOC-valhal-restaurant` | the Valhal restaurant | a Valhal restaurant; Gudrun's restaurant | Valhal > the Valhal restaurant | venue | inferred | Phill – Umbra | TX-ASC-20261201-019..020; Where the family had lunch after the Academy martial grounds; name not stated. |
+| `LOC-valhal-restaurant` | the Valhal restaurant | a Valhal restaurant; Gudrun's restaurant | Valhal > the Valhal restaurant | venue | inferred | — | TX-ASC-20261201-019..020; Where the family had lunch after the Academy martial grounds; name not stated. |
 | `LOC-valhal-tavern` | the Valhal tavern | the tavern with Valdemar | Valhal > the Valhal tavern | venue | inferred | — | TX-ASC-20261130-011..012; Where Valdemar, the two guards and Phill – Umbra's group drank; name not stated. |
 | `LOC-verdant-crucible` | The Verdant Crucible | Verdant Crucible | Valhal > The Verdant Crucible | building | established | — | TX-ASC-20261130-008..010 |
 | `LOC-villys-divine-realm` | Villy's Divine Realm | Villy's realm; the Divine Realm | Villy's Divine Realm | realm | established | — | TX-ASC-20261124-024..026 |

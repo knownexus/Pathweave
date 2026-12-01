@@ -90,6 +90,7 @@ locations:
   - {id: LOC-court-of-shadows, name: the Court of Shadows, aliases: [Court of Shadows, the Court], kind: realm, status: established, source: "court_of_shadows/"}
   - {id: LOC-court-academy, name: the Court of Shadows Training Academy, aliases: [the Court's Academy, the Court Academy], parent: LOC-court-of-shadows, kind: building, status: established, source: "reference/academy/Court_of_Shadows_Training_Academy.md"}
   - {id: LOC-pantheon-of-life, name: the Pantheon of Life, aliases: [Pantheon of Life], kind: realm, status: established, source: "TX-ASC-20261124-029..030"}
+  - {id: LOC-order-entrance-examination, name: the Order's entrance examination, aliases: [the entrance examination, the Order's entrance exam, the D-grade entrance dungeon, the Order entrance test], parent: LOC-order-of-the-malefic-viper, kind: area, status: established, source: "TX-ASC-20261201-030"}
   - {id: LOC-order-of-the-malefic-viper, name: the Order of the Malefic Viper, aliases: [the Order, Order of the Malefic Viper], kind: realm, status: established, source: "canon"}
   - {id: LOC-altmar-empire, name: the Altmar Empire, aliases: [Altmar Empire], kind: realm, status: established, source: "canon"}
   - {id: LOC-holy-church, name: the Holy Church, aliases: [Holy Church], kind: realm, status: established, source: "canon"}

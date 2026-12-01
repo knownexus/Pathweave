@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261201-081`
+- Last checkpoint ID: `ALT-CP-20261201-082`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261201-172` (`PARTIAL — TX-ASC-20261201-001..020 promoted; older provenance remains unresolved`)
-- Next checkpoint sequence: `082`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261201-081` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261201-173` (`PARTIAL — TX-ASC-20261201-021..030 promoted; 103 lost replies in GAP-ASC-20261201-001; older provenance remains unresolved`)
+- Next checkpoint sequence: `083`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261201-082` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -21,6 +21,7 @@
 - **Verbatim ledger through ALT-SYNC-20261130-171:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-171.md` (Git blob `918649eeec465037a2e24e369e2f8c44b9470023`).
 - **Verbatim ledger through ALT-SYNC-20261130-170:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-170.md` (Git blob `4859abb51b2e4936eeaa6f6a8e92ada956619543`).
 - **Verbatim ledger through ALT-SYNC-20261129-169:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261129-169.md` (Git blob `06a859656dfa1744585ed36f9b944202df618d94`).
+- **Verbatim ledger through ALT-SYNC-20261201-172:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261201-172.md` (Git blob `3f7f23528e2e719224d074a4203a4b400d35b7e9`); it holds the full `ALT-CP-20261201-081` and `ALT-SYNC-20261201-172` entries.
 - **Verbatim ledger through ALT-SYNC-20261128-168:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `1c7ffe040764f09032cf60b53ca4e74a885a78a5`).
 - **Verbatim ledger through ALT-SYNC-20261114-130:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`).
 - **Verbatim ledger through ALT-SYNC-20261113-126:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`).
@@ -126,15 +127,6 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 ## Rotated MERGED records (`ALT-INDEX-20261126-042` through `ALT-SYNC-20261127-167`)
 Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261127-167.md` (Git blob `360f61b5c241997e489277bb3527cac56bfc8a6d`). Covers 26–27 Nov: Sovereignty of Choice, the eleventh Transcendence, Caleb's Bloodline, the engagement announcement and delegations, the attempt on Phill, Bill's lessons and Elowen's covenant.
 
-## ALT-INDEX-20261128-045 — Liar's Hand, Bill and Hilda, the family evening, the Multiversal Games and the gate bet
-**Status:** MERGED by `ALT-SYNC-20261128-168`.
-**Source:** `TX-ASC-20261127-033` (live capture `CAP-ASC-20261127-000171`) and `TX-ASC-20261128-001`..`-020` (1,132 msgs; callbacks 338–342). `FIGHT-ASC-0228`..`0230`, `EXP-ASC-0274`..`0278`.
-- [relationships] The team learns Bill and Hilda are together; Hilda sees the Matron fight and Phill's strength.
-- [mechanics] Beneficial Authority changes without resistance are allowed (Erik's Identify); causally actualisable existential transposition; the title [A Feast Beyond One's Grade].
-- [world] The System accepts "The Multiversal Games" (not yet announced); a cross-academy tournament idea; absence-alchemy.
-- [bodies] Two 2,048-thread gate bodies; Phill – Valhal now 192,828 (inferred).
-- [rulings] Vex-chat icons are individual; Valdemar is past S-grade; keep all present characters in scenes.
-
 ## Rotated MERGED records (`ALT-INDEX-20261128-045` through `ALT-SYNC-20261128-168`)
 Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `1c7ffe040764f09032cf60b53ca4e74a885a78a5`). Covers 28 Nov: Liar's Hand, Bill and Hilda, the family evening, the Multiversal Games and the gate bet, with checkpoint `ALT-CP-20261128-077` (historical, not a resume point).
 
@@ -147,21 +139,31 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 ## Rotated MERGED records (`ALT-INDEX-20261130-048` through `ALT-SYNC-20261130-171`)
 Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-171.md` (Git blob `918649eeec465037a2e24e369e2f8c44b9470023`). Covers the 30 Nov evening export (brewing, the mana theory department, Anxious Melody's debut, Hilda and Lyrien), with checkpoint `ALT-CP-20261130-080` (historical, not a resume point).
 
-## ALT-INDEX-20261201-049 — The death match, the elixir gummies and the Order plan
-**Status:** MERGED by `ALT-SYNC-20261201-172`.
-**Source:** `TX-ASC-20261201-001`..`-020` (768 msgs; callbacks 371–379). `EXP-ASC-0321`..`0332`; `FIGHT-ASC-0237`.
-- [progression] [Desolate Arcana] → [Sovereign Arcana of Desolation] (Divine, by Authority); Phill's unused stat-elixir allowance (75,714 base points, Record-based, twice conventional); fox gummies for the full 75,713 remaining points, all eaten (owner, 1 Dec): §1.2 Reconciliation 6 (native 3,970,069, effective 4,030,286).
-- [world] Temporary Shadowbound Domain with automatic restoration (validated on Phill and Valdemar); Phill killed Valdemar in a full-strength duel (restored); a liquorice snake inducted into the System by Authority and blessed by Villy; the Confectionery Credit economy; Reginald & Associates (Phill 20%, 30% dividends); the Order of the Malefic Viper persona plan (Mix Mix, Pew Pew, Make Make, Stab Stab, Bonk Bonk, Plan Plan; Mab Mab).
-- [bodies] Phill – Umbra is now the focus (the restaurant); Bill's team had something else to do before the fight and went home (owner, 1 Dec).
-- [corrections] Owner OOC: the first fight narration omitted declared skills: only the redo (`-014` 0024 on) is canon; Phill's elixir allowance must be calculated from lore, not an illustrative figure.
+## ALT-CP-20261201-081 — A Valhal restaurant; the family lunch (historical, not a resume point)
+**Status:** MERGED by `ALT-SYNC-20261201-172`; superseded by `ALT-CP-20261201-082`. Endpoint: `TX-ASC-20261201-020` msg 0044.
 
-## ALT-CP-20261201-081 — A Valhal restaurant; the family lunch
-**Status:** MERGED by `ALT-SYNC-20261201-172`. Endpoint: `TX-ASC-20261201-020` msg 0044 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261130-080` is historical.
-**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261201-020` 0044 (focus); Phill – Bill `TX-ASC-20261130-051` 0034; Phill – gate guards `TX-ASC-20261130-018` 0003; Phill – Halvard `TX-ASC-20261130-002` 0006; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
-**Merges and losses:** the single-threaded domain trial manifestation and the duel avatar were temporary and merged back. 413 bodies, 491,520 threads.
+## ALT-SYNC-20261201-172 — Export "Test connection" (1 Dec) (historical)
+**Status:** PARTIAL. Superseded by `ALT-SYNC-20261201-173`.
 
-## ALT-SYNC-20261201-172 — Export "Test connection" (1 Dec)
-**Status:** PARTIAL. Next sequence `082`. Promoted into `00`, `01`, `02` (§1.4, §1.27), `03`, `04`, `05`, `07b`, `09`, `10`, the Phill, Umbra, Jake, Villy, Valdemar and Gudrun sheets, the skill sheets and the registry.
-**Still PARTIAL:** older transcript provenance gaps only.
-**Present:** Phill, Umbra, Jake, Villy, Valdemar, Gudrun, Mira, Art, Artemis and Eve.
-**Resume:** a Valhal restaurant; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 413 bodies) and the exact endpoint.
+## Rotated MERGED records (`ALT-INDEX-20261128-045` and `ALT-INDEX-20261201-049`)
+`ALT-INDEX-20261128-045` (the 28 Nov Liar's Hand, Hilda and Multiversal Games export) is preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md`; `ALT-INDEX-20261201-049` (the death match, the elixir gummies and the Order plan) in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261201-172.md` (Git blob `3f7f23528e2e719224d074a4203a4b400d35b7e9`). Both were MERGED.
+
+## ALT-INDEX-20261201-050 — The undercover plan, Valdemar's accidental alchemy, the student-budget contest and the Order entrance
+**Status:** MERGED by `ALT-SYNC-20261201-173`.
+**Source:** `TX-ASC-20261201-021`..`-030` (587 msgs; callbacks 380–385). `EXP-ASC-0333`..`0341`; no fights.
+- [plan] The six personas (Make Make level 161, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan) reach the Order; primary skills held to a pass; Phill's alchemy exam is under way.
+- [mechanics] Phill's craft is Rare, a D-grade avatar's Uncommon, Common only by sabotage (`07b`); Valdemar's twelve accidental products and the Slumbering Elixirs; the writing-instructions method.
+- [world] The Vex/Order research arrangement, handbook, recipe packs and certifications; the cooperative's personalised-goods idea; the bakery; the canonical D-grade entrance dungeon (lore lookup).
+- [corrections] The enrolment group is exactly six (Art, Mira, Eve, Artemis are not in it); Umbra must not give her own name under cover; Art's retracted academy-team idea; the avatar's thread allocation is open.
+- [coverage] 103 assistant replies are lost (`GAP-ASC-20261201-001`).
+
+## ALT-CP-20261201-082 — The Order's entrance examination; Phill's bodies spread across thirteen places
+**Status:** MERGED by `ALT-SYNC-20261201-173`. Endpoint: `TX-ASC-20261201-030` msg 0066 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261201-081` is historical.
+**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261201-030` 0066 (focus); Phill – Bill `TX-ASC-20261130-051` 0034; Phill – gate guards `TX-ASC-20261130-018` 0003; Phill – Halvard `TX-ASC-20261130-002` 0006; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
+**Merges and losses:** none recorded. A D-grade avatar was made for the cover (thread allocation unresolved). 413 bodies, 491,520 threads.
+
+## ALT-SYNC-20261201-173 — Export "Branch Pathweave connection status" (1 Dec, evening)
+**Status:** PARTIAL. Next sequence `083`. Promoted into `00`, `01`, `02` (§1.28), `03`, `04`, `05`, `07b`, `08`, `09`, `10`, `finances/` (PEND-002, the cover kit), the Phill, Umbra, Jake, Villy, Valdemar, Gudrun, Art, Duskleaf, Mira, Eve, Artemis and cooperative sheets, the crafting-projects file and the registry.
+**Still PARTIAL:** the 103 lost replies (`GAP-ASC-20261201-001`) and older transcript provenance gaps.
+**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun.
+**Resume:** the Order's entrance examination; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 413 bodies) and the exact endpoint.
