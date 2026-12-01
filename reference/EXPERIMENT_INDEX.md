@@ -276,6 +276,8 @@ Result: The System warned of permanent soul-level change; Jake consented to reve
 Tags: #jake #flutter #transformation
 
 ## EXP-ASC-0027 — Blue's continuity-substrate cube and Independent Anchoring
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-001_messages-0001-0100.md msg 0015 — "*I hesistate for a few moments* you said I don't need to solve you"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-001_messages-0001-0100.md msg 0036 — "The next room is quieter than the restaurant ever was."
 Chapter: chapters/Chapter_39_Blues_Truesoul.md § The Cube — "That evening, hesitating for a moment, Phill pulled out a small cube a"
      to: chapters/Chapter_39_Blues_Truesoul.md § Independent Anchoring — "Phill sat alone in the next room, cross-legged, deliberately available"
 Kind: experiment · Status: completed · Who: Blue, Phill; party
@@ -3107,4 +3109,35 @@ Location: Nevermore screening room
 Question: Does Phill's pattern of questioning premises persist when no breakthrough is available, when he is refused, and when he rests?
 Result: Aeon watches several floors, the Labyrinth chair archive, the Grand Champion and mirror fights, the Derek identification, the Jake plaque incident and a deliberately restful dinner; he concludes Phill values continuity over consistency and can stop, and he accepts the Wyrmgod's conditions (no divine pressure, no unsolicited Blessing invitation).
 Tags: #aeon #assessment #patience #consent
+
+## EXP-ASC-0324 — Correcting Aeon through the Morenaga relational thread
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-001_messages-0001-0100.md msg 0005 — "Continue from here: The connection was faint."
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-001_messages-0001-0100.md msg 0006 — "The restaurant stayed quiet for exactly three seconds."
+Chapter: chapters/Chapter_39_Blues_Truesoul.md § The Correction
+Kind: ability-test · Status: completed · Who: Phill; Aeon (remote); Morenaga, Mira, Jake, Blue, Billy
+Location: Fifteenth City Floor restaurant, Nevermore
+Question: Can Phill answer a statement made about him and Morenaga by pressing intent back along the relational thread, without using a Transcendent attack?
+Result: A correction ("Do not diminish him through me") reaches Aeon, who restates that Morenaga's independence was Morenaga's; Phill's relationship reading shows the distant subject is amused, not hostile.
+Tags: #aeon #morenaga #relationship #correction
+
+## EXP-ASC-0325 — Aeon's correspondence: obligations after a merge, and authority under dependency
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-001_messages-0001-0100.md msg 0007 — "*I reply back: there is no one clean answer, as it depends"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-001_messages-0001-0100.md msg 0014 — "The sound of the restaurant rushes back in all at once."
+Chapter: chapters/Chapter_39_Blues_Truesoul.md § Provenance Is Not Authority
+     to: chapters/Chapter_39_Blues_Truesoul.md § Meet Blue
+Kind: research · Status: completed · Who: Phill, Blue, Aeon (remote); Mira, Jake, Billy, Morenaga
+Location: Fifteenth City Floor restaurant, Nevermore
+Question: What obligations does a merged self inherit, and what authority does a creator have over what a dependent person becomes?
+Result: Prior obligations are evidence, not commands ("provenance is not authority"); Blue says Phill has power over her through the architecture but not moral authority over her, and she cannot claim ownership of him either; Aeon wants to meet her.
+Tags: #aeon #blue #identity #authority
+
+## EXP-ASC-0326 — Asking the System for titles: the retrospective Records audit
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-001_messages-0001-0100.md msg 0043 — "Do I get a title for having named a unique life form now?"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-001_messages-0001-0100.md msg 0062 — "Your thoughtful expression immediately alarms everyone."
+Chapter: chapters/Chapter_39_Blues_Truesoul.md § Titles
+Kind: experiment · Status: completed · Who: Phill; Jake, Blue, Morenaga, Mira, Billy; Valdemar, Minaga, the Wyrmgod (screening room)
+Location: Fifteenth City Floor restaurant, Nevermore
+Question: Does asking the System out loud whether an existing achievement qualifies for a title cause it to be recognized?
+Result: Yes for most queries: [Namer of the Unique], [Long-Suffering Companion], [Catalyst of the Unbound Legacy], [Challenger of Primordials], [Comforting Friend], and the Wyrmgod's [Long-Suffering Administrator]; Valdemar's contribution is recognized but its reward withheld until the manuscript is published; some queries (a ban, "complete set" requirements) return nothing or a refusal to disclose.
+Tags: #titles #system #records #jake
 
