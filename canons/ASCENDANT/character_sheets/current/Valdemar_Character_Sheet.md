@@ -77,3 +77,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 2 December — ALT-SYNC-20261202-174
 - Silver token as Bonk Bonk (seven attempts); his voice corrected (not all caps comic relief). Callbacks 386–394.
+
+## 2 December (late evening) — ALT-SYNC-20261202-175 (`CAP-ASC-20261202-000181`; partial coverage)
+- Agreed Gudrun could monitor actual risk via her Risk-o-meter; received own Adventure Cube. Replayed the earlier duel; Phill's lost avatar was not a Truesoul manifestation. Retired at Willowmere.

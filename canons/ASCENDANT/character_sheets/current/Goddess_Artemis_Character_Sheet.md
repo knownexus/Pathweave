@@ -100,3 +100,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - Took part in the student-budget contest only (16,880 MC); not in the Order plan. Callbacks 383.
+
+## 2 December (late evening) — ALT-SYNC-20261202-175 (`CAP-ASC-20261202-000181`; partial coverage)
+- Phill sent a causal risk cube monitoring Jake, with a note, from the Order tavern. Delivery action established; her receipt, reaction and choices not shown. Not present with the six students.

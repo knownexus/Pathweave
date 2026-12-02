@@ -953,7 +953,7 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Skill evolution:** [Desolate Arcana] (Legendary) → **[Sovereign Arcana of Desolation]** (Divine), by Phill's Authority (`EXP-ASC-0329`; §1.4).
 - **Stat elixirs (unused until now):** Phill had never used stat elixirs. Villy found his allowance is **Record-based, about twice the conventional**: **75,714** base points before multipliers (F 144, E 750, D 3,000, C 13,500, B 40,500, A 17,820), 0% consumed, an estimated 260,000–270,000 effective gain; bodies do not multiply it; it grows with level (`EXP-ASC-0321`). Phill made **[Make Make's Assorted Fox Gummies]** for the whole remaining 75,713 base points (Strength +15,499, Agility +15,103, Endurance +11,187, Vitality +14,775, Toughness +11,470, Wisdom +2,585, Intelligence +5,094) and has **eaten several** (potencies unspecified), plus two earlier +1 gummies (Toughness, Perception). **All were eaten (owner, 1 Dec) and §1.2 Reconciliation 6 applies them**: native 3,970,069, effective 4,030,286 (`EXP-ASC-0322`, `-0323`).
 - **Temporary Shadowbound Domain:** genuine death with automatic restoration (Phill and Valdemar tested; `EXP-ASC-0328`). Phill's whole existence could not die: it would take over 400 of him.
-- **Fight:** Phill killed Valdemar (restored) in an unprepared, full-strength duel (`FIGHT-ASC-0237`); his own causal save state restored him twice.
+- **Fight:** Phill killed Valdemar (restored) in an unprepared, full-strength duel (`FIGHT-ASC-0237`); his own causal save state restored him twice. **Owner correction, 2 Dec:** the destroyed combat avatar was not a distributed Truesoul manifestation; no corresponding manifestation/Truesoul loss. See `08` and `CAP-ASC-20261202-000181` 0018–0020.
 - **System induction:** a liquorice construct was inducted by Authority and blessed by Villy (`EXP-ASC-0327`).
 - **Elixir sweets:** animated sweets; the Confectionery Credit economy; Phill holds 20% and 30% dividends of Reginald & Associates (`EXP-ASC-0324`..`0326`).
 - **Hardest fights (his ranking):** Villy's C-grade manifestation fistfight, the serious spar with Jake, then Valdemar.
@@ -970,6 +970,12 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Audits:** ISA-000001 (250bn MC), ISA-000002 (1.25tn), ISA-000004 (3.75tn) and ISA-000003 (1.5tn) accepted: 6.75tn MC gross, Records awarded, no levels; PT-MC 7,263,999,999,999 (`finances/`).
 - **Order:** Make Make's Black token (inner membership) and cover persona (`TX-ASC-20261202`); no change to levels or attributes in §1.2.
 - Sealed information: a covenant gives Jake access to what Phill sealed (`EXP-ASC-0351`).
+
+### 1.30 2 December late-evening additions (`CAP-ASC-20261202-000181`, partial capture)
+- **Risk-o-meter:** causal serious-harm/death risk assessment; gifted variants for Gudrun (Valdemar), Umbra (Phill), and sent to Artemis (Jake, with note). Phill's variant distinguishes skill avatar loss, injury to actual manifestations, and existential danger; personal save states and available protections are included. No new skill granted.
+- **Adventure cubes:** six continuously operating personal observational/research journals with selective sharing; no new stats or rarity established. No prediction service supplying answers in active hunts. See `07b` and crafting projects.
+- **[Water Jug (Divine)]**: household jug whose rarity Phill elevated by Authority; water remains Common, no additional effects established (0057–0058). No appraisal.
+- **Treasury:** PAY-008 −12,480 MC; current liquid MC 7,263,999,987,519 per `finances/00`. UC93, noncash valuations, levels and attributes unchanged.
 
 ## SECTION 2 — History
 

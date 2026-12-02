@@ -1321,3 +1321,8 @@ Dina has not yet appeared on page; this section records canon relationships and 
 ## Currentization — ALT-SYNC-20261202-174 (sources `TX-ASC-20261202-001`–`-020`, callbacks 386–394)
 - **Phill ↔ the System:** a paid auditor; the System keeps screening his complaints and routes them to him; **Phill ↔ Jake:** the covenant over sealed information; Phill sent Jake 1 credit; **Phill ↔ Villy:** Villy Points and a shared book of unanswered questions; **Phill ↔ Umbra:** the audit ISA-000004 answers her inquiry (Novi, Blue and Art).
 - **The Order:** the party's Black token holder is Make Make; Merielle and Test Test know his persona only.
+
+## 2 December (late evening) — ALT-SYNC-20261202-175 (`CAP-ASC-20261202-000181`, PARTIAL literal coverage)
+- **Phill ↔ Umbra:** affianced, publicly married only as Make/Stab. Risk-o-meter gift requested and accepted; voluntary reassurance, not ownership or permission to control; both asleep together at Willowmere (0013–0017, 0047–0061).
+- **Phill ↔ Jake:** brother-like, non-romantic best friendship reaffirmed in their shared review; independent adventure cube with permission to annotate, retaining his discovery experience. The report's relationship scores are qualitative humour, not System measurements. Jake's risk cube went to Artemis, not Jake.
+- **Gudrun ↔ Valdemar:** both approve her knowing genuine risk; recipient has category-selective notifications; no implied restriction of his choices. **Six friends:** private report sharing by consent; individual accountability rather than an appointed supervisor.

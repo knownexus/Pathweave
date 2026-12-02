@@ -25,6 +25,9 @@ Private author-level reference, subordinate to current ownership, item and relat
 
 | Finished commercial equipment | Personally crafted stock for occasional sale; 5,343 sale units | PT-EQ 50,551,901,500,000 MC provisional retail; see 10_PERSONAL_COMMERCIAL_EQUIPMENT.md; not duplicated in raw materials |
 
+| Personal adventure cube | One of six personal devices; five others gifted to companions; private network sharing by consent | Unappraised; no commercial inventory posting |
+| [Water Jug (Divine)] | Willowmere household use; elevated by Phill's Authority, Common water unaffected | Unappraised; ownership of estate fixtures not separately adjudicated |
+
 ## Explicit exclusions
 
 Gifts already owned by others (e.g. Jake Thayne's Aegis and Hubris, Villy's hat, Mira's personal items) are not Phill's assets. People, companions, relationships, Legacies already transferred, other people's domains or corporate property are not his private property. Unbuilt proposals are not finished assets. Vanguard trial custody/loan-to-gift conditions are tracked in the corporate project dossier; personal funding alone is not proof of current inventory title, receivable or marketable asset.

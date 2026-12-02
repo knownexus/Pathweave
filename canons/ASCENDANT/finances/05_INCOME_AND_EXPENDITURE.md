@@ -33,3 +33,6 @@ Vanguard's 200-set pilot was personally funded in money/materials, exact cost an
 After each authorised checkpoint/sync containing financial changes, reconcile ledger totals in original denominations, list unresolved transactions rather than guessing, and preserve corporate separation. If no actual payment occurred, leave the balance unchanged. No automatic standing permission for Bill's wallet, household transfers or family budgets.
 
 Sources: `../economy/02_Canon_Economic_Anchors.md`; `../vex_inc/04_COMPENSATION_AND_OWNERSHIP.md`; `../vex_inc/10_PROJECT_VANGUARD.md`.
+
+## Recorded expenditure (2 Dec, late evening)
+PAY-008: 12,480 MC paid for the six-person tavern bill (6,240 MC) and equal gratuity (6,240 MC); personal expense, no corporate movement. `CAP-ASC-20261202-000181` 0045–0046.

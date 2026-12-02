@@ -23,3 +23,6 @@
 
 ## 2 December — ALT-SYNC-20261202-174
 - Silver token (3 stars) as Plan Plan; chose Willowmere's kitchen. Callbacks 386–394.
+
+## 2 December (late evening) — ALT-SYNC-20261202-175 (`CAP-ASC-20261202-000181`; partial coverage)
+- Gifted a Valdemar Risk-o-meter by Phill; can select alerts for being careless/in danger, with his consent, and distinguish justified danger from enjoyment. Received personal Adventure Cube. Retired at Willowmere.

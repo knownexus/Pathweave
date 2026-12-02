@@ -745,3 +745,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 2 December 2026
 - **[Independent System Auditor]**, **[Unpaid System Auditor]**, **Auditor's Interface** and its six functions, **ISA-000001..000004** — Phill's System appointment, its title and its accepted findings; **Multiversal Credits** — the System's payment, treated as MC; **Willowmere** — the party's Order estate; **Black token** — inner-member entry token; **Villy Points (VP)** and the **Bank of Villy** — Villy's rewards economy; **"Things I Have Yet to Understand"** — the shared book of unanswered questions; **Primal Hunter** — Phill's novel series about Jake.
+
+## Additions — 2 December 2026 (late evening)
+- **Risk-o-meter** — causal risk detector with selectable alert categories; Gudrun monitors Valdemar, Umbra monitors Phill, Artemis was sent one monitoring Jake. Not a danger scoreboard.
+- **Adventure cube / Adventure Cube — Shared Network** — personal continuous observation and retrospective learning device; six members with optional report sharing. **Shenanigan detector** — humorous commentary, not objective classification.
+- **[Water Jug (Divine)]** — Willowmere household jug upgraded by Phill; water remains Common.

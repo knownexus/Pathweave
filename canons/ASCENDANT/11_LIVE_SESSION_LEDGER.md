@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261202-083`
+- Last checkpoint ID: `ALT-CP-20261202-084`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261202-174` (`PARTIAL — TX-ASC-20261202-001..020 promoted; the 103 lost replies and older provenance remain unresolved`)
-- Next checkpoint sequence: `084`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261202-083` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
+- Latest sync attempt: `ALT-SYNC-20261202-175` (PARTIAL — known safe late-evening facts promoted; GAP-ASC-20261202-001, 103 older missing replies and earlier provenance remain unresolved)
+- Next checkpoint sequence: `085`
+- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261202-084` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -160,7 +160,7 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 - [corrections] Owner OOC: check lore before assuming (Valdemar's voice; Black-token privileges; the mural's secrecy); the alchemy conditions and proficiency caps were re-read; the quoted pay and charter are new in-session canon.
 
 ## ALT-CP-20261202-083 — Willowmere's tavern night; the Order
-**Status:** MERGED by `ALT-SYNC-20261202-174`. Endpoint: `TX-ASC-20261202-020` msg 0014 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261201-082` is historical.
+**Status:** MERGED by `ALT-SYNC-20261202-174`. Endpoint then recorded: `TX-ASC-20261202-020` msg 0014 (stale; owner corrected to 0048 in CAP180). Historical checkpoint superseded by ALT-CP-20261202-084. `ALT-CP-20261201-082` is historical.
 **Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261202-020` 0014 (focus); Phill – Bill `TX-ASC-20261130-051` 0034; Phill – gate guards `TX-ASC-20261130-018` 0003; Phill – Halvard `TX-ASC-20261130-002` 0006; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
 **Merges and losses:** none recorded. 413 bodies, 491,520 threads.
 
@@ -170,3 +170,20 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 **Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun.
 **Resume:** the Order's tavern; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 413 bodies) and the exact endpoint.
 
+## ALT-CP-20261202-084 — Order tavern to Willowmere bedtime
+**Status:** MERGED (safe facts below) by `ALT-SYNC-20261202-175`; literal source coverage PARTIAL, separate PENDING entry below.
+**Source:** `CAP-ASC-20261202-000180` (earlier exact portion) and `CAP-ASC-20261202-000181` 0001–0061 (packaged as `TX-ASC-20261202-022`; earlier compacted dialogue and rich-card replies missing; GAP-ASC-20261202-001). New safe in-scene facts supported by owner actions and visible session, not reconstructed transcript.
+**Changes:**
+- Causal Risk-o-meters for Gudrun (Valdemar; 0003–0012), Umbra (Phill; 0013–0017) and Jake (0023; sent to Artemis at 0028); special classifications, optional alerts, honest uncertainty; past replays at 0018–0020 and 0023. Owner correction 0019: loss was of a skill avatar, not a true manifestation, and no manifestation danger in Valdemar duel.
+- Continuous personal Adventure Cube (0028–0036), six clones and selective sharing (0037–0040); no verified suitable group supervisor from System query, individual accountability, shared to group. Retrospective findings and comedic scores are not historical telemetry or canonical objective ratings.
+- Personal bill and tip PAY-008 (0045–0046) 12,480 MC; 7,263,999,987,519 MC after deduction. Other balances unchanged.
+- Return home (0051–0052), Divine jug but Common water (0057–0058), sleep (0061). Other four arrive later and go to rooms. No advancement beyond sleep, no progression, marriages or body allocations changed.
+**Targets:** `00_CURRENT_STATE.md`, `registry/bodies.yaml`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`, `08_Retcons_and_Corrections.md`, `10_World_Glossary.md`, `reference/phill/Phill_Crafting_Projects.md`, `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`, character mirrors for Phill, Umbra, Jake, Artemis, Villy, Valdemar, Gudrun; `finances/00`, `01`, `03`, `05`.
+**Endpoint:** `TX-ASC-20261202-022#0061`, Willowmere, Phill – Umbra; room contains only Phill and Umbra. Others elsewhere in estate. All 491,520 threads and 413 bodies unchanged, unresolved cover-avatar thread allocation retained.
+
+## ALT-CP-20261202-084-PENDING — Earlier drinking games and missing literal replies
+**Status:** PENDING / PARTIAL SOURCE. The earlier post-CAP180 drinking-game sequence, individual disclosures (including first-arrow keepsake, Aven as proudest project, gift and hobby anecdotes, Gudrun's courtship, the essay/rebuttal exercise), exact reports and additional dialogue require original export for precise source verification. These are source-recovery leads from live conversation context, not newly verified historical facts. Do not invent exact wording or expand canon from leads. `GAP-ASC-20261202-001` tracks unresolved span.
+**Targets:** relevant relationship, character, timeline, crafting and callback authority on recovery; no unsupported delta promoted now.
+
+## ALT-SYNC-20261202-175 — Causal cubes, tavern and Willowmere bedtime
+**Status:** PARTIAL. Safe facts in `ALT-CP-20261202-084` promoted. Prior complete safe-canon sync unchanged (`ALT-SYNC-20261022-033`). Earlier pending provenance and GAP-ASC-20261202-001 remain open; missing exact source must not be reconstructed. Capture immutable, packaged as TX-ASC-20261202-022; semantic indexing is separate. Only resume point `ALT-CP-20261202-084`; next checkpoint sequence 085.
