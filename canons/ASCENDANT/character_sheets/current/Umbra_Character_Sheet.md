@@ -289,3 +289,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 2 December — ALT-SYNC-20261202-174
 - Her System inquiry on identity was answered by ISA-000004; bronze token (2 stars, level 6) as Stab Stab; "wife" of Make Make. Callbacks 386–394.
+
+## 2 December (late evening) — ALT-SYNC-20261202-175 (CAP-ASC-20261202-000181; partial coverage)
+- Requested and received a Phill-specific risk monitor (true manifestation vs existential risk, honest uncertainty rather than false reassurance), plus an adventure cube. Make/Stab are a married cover, actually engaged. Returned to Willowmere with Phill and fell asleep cuddling.

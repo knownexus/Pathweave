@@ -12,6 +12,9 @@
 
 | Creation | Made for / held by | Rarity | Status |
 |---|---|---|---|
+| Risk-o-meter (three personal devices) | Gudrun (Valdemar), Umbra (Phill), sent to Artemis (Jake) | Not established | Done; personal gifts (2 Dec, CAP-ASC-20261202-000181) |
+| Adventure cubes and shared network (six) | Phill, Umbra, Jake, Villy, Valdemar, Gudrun | Not established | Done (2 Dec, CAP-ASC-20261202-000181) |
+| [Water Jug (Divine)] | Willowmere household; used by Phill and Umbra | Divine, grade not established | Done (2 Dec, CAP-ASC-20261202-000181 0057–0058) |
 | **Raiment of the Sovereign Thread** (rebuilt, eight new matrices) | Phill (bought from Halvard, 185bn MC) | A-grade, Sacred | Done (30 Nov; `EXP-ASC-0290`) |
 | **Prototype propulsion boot** (three systems, no plating) | Kael | Not established | Done; given to Kael to study (30 Nov; `EXP-ASC-0296`) |
 | **[Continuity Reagent — Alchemical Production Protocol]** and three research volumes | Villy, Marielle (Volume III beginner's guide) | Not established | Done (30 Nov; `EXP-ASC-0300`..`0302`) |
@@ -686,6 +689,13 @@ See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pr
 | [Slumbering Elixir of the Guardian] | Done (prototype) | Legendary D-grade dormant restorative: 25,000 physical and 12,000 ethereal Health equivalent, 30 days; reproduction and commercial limits untested. | `EXP-ASC-0336` |
 | [Leather Coin Pouch of the Little Moon] | Done | Uncommon, D; black crescent; made by his avatar as Make; matching gold (Umbra) and silver (Art). | `EXP-ASC-0340` |
 | Cover kit as Make Make | Done | Common fitted D-grade set from the cooperative (15,850 MC, warranty). | `TX-ASC-20261201-026` |
+
+### 2 December late-evening personal devices
+| Creation | Status | Properties and limitations | Source |
+|---|---|---|---|
+| Risk-o-meter | Done; three personal devices | Causal serious-harm/death risk, mana-linked category alerts. Phill-specific version separates avatar loss, true manifestation danger and existential danger; uncertainty rather than a false safe result. No protective power. Artemis's cube sent, response not shown. | `CAP-ASC-20261202-000181` 0003–0028; `07b` |
+| Adventure cube and Shared Network | Done; six | Continuous observation; post-encounter discovery/learning report, personal annotations, spoiler-free active mode, unperceived serious-danger warning, humorous shenanigan detector; selective report sharing, private by default. No commercial commitment or established rarity. | `CAP-ASC-20261202-000181` 0028–0040; `07b` |
+| Water Jug | Done | Ordinary household jug elevated to Divine by Authority; contained water Common; no other effects or grade established. | `CAP-ASC-20261202-000181` 0055–0059 |
 
 ## Part 8 — Books and manuscripts
 

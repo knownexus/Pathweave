@@ -195,3 +195,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 2 December — ALT-SYNC-20261202-174
 - White token as Pew Pew; saw Phill read his life as a novel; accepted a covenant over sealed information; the snakes aside. Callbacks 386–394.
+
+## 2 December (late evening) — ALT-SYNC-20261202-175 (CAP-ASC-20261202-000181; partial coverage)
+- Brother-like, non-romantic friendship with Phill. Risk cube sent to Artemis; received an adventure/learning cube running continuously with no active-hunt spoilers, annotations and selective sharing. Retired at Willowmere.

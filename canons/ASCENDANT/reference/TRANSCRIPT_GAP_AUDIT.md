@@ -46,3 +46,6 @@ When new transcript material arrives:
 5. update transcript/callback/reverse-provenance routing;
 6. preserve the historical receipt;
 7. reconcile recovered story facts into long-term authority separately through normal sync.
+
+### GAP-ASC-20261202-001 — PARTIALLY SUPPORTED / GENUINELY MISSING LITERAL SPANS
+`CAP-ASC-20261202-000180` ends with the user asking whether mana manipulation is harder drunk. `CAP-ASC-20261202-000181` begins with the gift discussion and contains retained user/plain assistant text; earlier compacted drinking-game turns and rich-card assistant replies within the recovered tail (risk and adventure reports, group review, bill and final bedtime response) are not verbatim archived there. This is not contiguous full coverage. Preserve available owner actions and known safe facts; repair only from an exact export. Closing owner action is source message 0061. No invented dialogue or claim that earlier gaps were resolved.

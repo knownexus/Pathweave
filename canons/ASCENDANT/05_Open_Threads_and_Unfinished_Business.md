@@ -1312,3 +1312,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Jake:** reading Primal Hunter Book 1; the covenant (what he asks); the Eternal Hunger finding.
 - **Villy:** the shared book "Things I Have Yet to Understand"; the Bank of Villy; the mystery rewards.
 - **Phill's novels:** a series (Book 1 given to Jake) and a possible crossover with an autobiography.
+
+## Additions — ALT-SYNC-20261202-175
+- **Risk-o-meters:** new personal devices; reliability under unprecedented causal interference and any future independent reproduction are untested. No universal guarantee of prediction, protection or survival. Artemis was sent a cube and note; her receipt/reaction has not been shown.
+- **Adventure cubes:** six finished personal devices and a selective sharing network. Future use, annotation and research are open; no public release or commercial commitment. Keep individual journals private unless deliberately shared.
+- **The Order:** introduction to potions next; all six are resting at Willowmere. Entrance exams are completed, superseding the older 'assessment under way' line.
+- **Source recovery:** GAP-ASC-20261202-001 (earlier drinking-game exchanges and missing rich-card replies); review exact export before canonizing unverified gift anecdotes, courtship details or other earlier game disclosures.

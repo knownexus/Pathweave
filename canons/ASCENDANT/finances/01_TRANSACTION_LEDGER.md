@@ -43,6 +43,8 @@ Post-opening cash postings PAY-001 to PAY-003 (29 Nov, Valhal) are the first rec
 | AUD-004 | `TX-ASC-20261202-018` 0010 | Phill – Umbra | PT-MC / MC | Compensation (Independent System Auditor) | +1,500,000,000,000 MC | 7,264,000,000,000 MC | ISA-000003 (informed progression choices); gross audit earnings 6.75tn MC | POSTED |
 | PAY-007 | `TX-ASC-20261202-014` 0013 | Phill – Umbra | PT-MC / MC | Gift | −1 MC | 7,263,999,999,999 MC | One credit sent to Jake | POSTED |
 
+| PAY-008 | `CAP-ASC-20261202-000181` 0045–0046 (Order tavern) | Phill – Umbra, as Make | PT-MC / MC | Group meal/drinks and gratuity | −12,480 MC | 7,263,999,987,519 MC | Tavern; 6,240 MC bill plus 100% tip (6,240 MC) | POSTED |
+
 | EQ-OPEN-001 | Owner OOC approval, 30 Nov 2026 | Phill | PT-EQ / MC appraisal | Existing finished commercial inventory opening appraisal | +50,551,901,500,000 MC appraisal | 50,551,901,500,000 MC appraisal | 10_PERSONAL_COMMERCIAL_EQUIPMENT.md | POSTED NONCASH |
 
 Use POSTED only for supported completed movement; PENDING for authorised but unsettled items; UNRESOLVED for missing amount, currency, ownership, date or execution; VOID/REVERSAL via a new linked entry, not deletion. A quote, promised gift or requested purchase is not a payment. If payment occurred but chronology relative to opening is uncertain, keep it unresolved rather than deducting twice. Corrections require source and reason; no invented opening transaction history. Balances in 00 must match posted entries, independently per currency. PT-MAT also reconciles the noncash VAL-001 valuation; OPEN-003 is retained unchanged. Appraisal is not cash, production cost or realised sale proceeds.

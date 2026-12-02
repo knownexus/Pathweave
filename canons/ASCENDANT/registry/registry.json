@@ -2,18 +2,14 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261202-083",
-    "location_id": "LOC-order-tavern",
+    "checkpoint": "ALT-CP-20261202-084",
+    "location_id": "LOC-willowmere-estate",
     "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
-      "CHR-umbra",
-      "CHR-jake",
-      "CHR-villy",
-      "CHR-valdemar",
-      "CHR-gudrun"
+      "CHR-umbra"
     ],
-    "endpoint": "TX-ASC-20261202-020#0014"
+    "endpoint": "TX-ASC-20261202-022#0061"
   },
   "locations": [
     {
@@ -1564,15 +1560,11 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-order-tavern",
+      "location": "LOC-willowmere-estate",
       "mode": "focus",
-      "last_message": "TX-ASC-20261202-020 0014",
+      "last_message": "TX-ASC-20261202-022 0061",
       "with": [
-        "CHR-umbra",
-        "CHR-jake",
-        "CHR-villy",
-        "CHR-valdemar",
-        "CHR-gudrun"
+        "CHR-umbra"
       ]
     },
     {

@@ -1,0 +1,16 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261202-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-12-02
+coverage_repair: ALT-SYNC-20261202-175
+meaning: |
+  CAP-ASC-20261202-000180 ends with the user "Surely mana manipulation is harder drunk".
+  CAP-ASC-20261202-000181 begins with the user "Nope, sadly not" (gift discussion).
+  Earlier drinking-game exchanges are not retained verbatim. The latter capture contains
+  retained user and plain assistant messages but omits rich-card assistant replies including
+  risk/adventure reports, group review, System response, bill display and bedtime narration.
+  The owner-set bedtime endpoint is CAP181 msg 0061. Safe known facts separately promoted;
+  literal coverage remains partial.
+source_receipt: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261202-000181.md at a7829d1a00dba897058ff9b8507795dc64fcd217
+repair_rule: Import original exact export or owner-supplied text; never reconstruct missing dialogue.

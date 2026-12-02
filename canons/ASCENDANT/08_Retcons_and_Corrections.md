@@ -788,3 +788,8 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **The entrance examination is the canonical dungeon, not invented reception tests** (owner lookup, `-030` 0038–0039).
 - **The saved checkpoint predated the alchemy contest, the shopping contest and the lesson** (`-029` 0024); these are now merged. The avatar's thread allocation is still open.
 - **Lost replies:** the export reports 103 missing assistant replies (`GAP-ASC-20261201-001`).
+
+## Corrections — ALT-SYNC-20261202-175
+- Owner correction (`CAP-ASC-20261202-000181` 0019): **the destroyed combat avatar in the 1 December Valdemar duel was not a manifestation of Phill's distributed Truesoul.** The risk cube initially misclassified it as manifestation danger; corrected readings remain Fine/Having fun for Phill. Do not infer genuine manifestation loss, lost distributed Truesoul structure or existential danger from that avatar's destruction. Duel outcome unchanged.
+- Old CP083 pointer to TX-ASC-20261202-020 0014 was stale; owner flagged it and the chat verified 0048 in CAP-ASC-20261202-000180. CP084 supersedes both as sole resume point.
+- The Order's public wife/husband cover is not a real wedding; Phill and Umbra remain engaged.

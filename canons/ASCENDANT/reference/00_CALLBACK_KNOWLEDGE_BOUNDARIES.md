@@ -253,3 +253,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | The audit earnings (6.75tn MC) — `392`, `393` | The table at Willowmere's dinner; Jake heard "seven trillion"; not public. |
 | The covenant with Jake over sealed information — `391` | Jake, Phill, Villy, Umbra, Valdemar and Gudrun (at dinner); the content is Jake's. |
 
+| Risk-o-meter gifts, replay and avatar correction — `CAP-ASC-20261202-000181` 0003–0028 | Phill, Umbra, Jake, Villy, Valdemar, Gudrun at the table. Artemis was sent Jake's cube with a note; no receipt/reaction yet shown. No public access. |
+| Adventure cube network and System supervisor response — `CAP-ASC-20261202-000181` 0028–0040 | Six owners: Phill, Umbra, Jake, Villy, Valdemar, Gudrun; report sharing is selective and private by default; no blanket access to personal journals. Phill explicitly shares the System response. |
+| Divine jug and bedtime — `CAP-ASC-20261202-000181` 0051–0061 | Phill and Umbra only for the jug and private room; four friends later retire separately. No public knowledge. |

@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 180
-total_captures: 143
-total_messages: 2466
+next_sequence: 183
+total_captures: 146
+total_messages: 2563
 last_capture:
-  id: CAP-ASC-20261201-000179
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261201-000179.md
-  sha256: d2b65a5ce836c6b45a9f16e4c578324bfe95ea50f39952a39cdb5463023855df
-  message_count: 100
-  overlap_with_previous: 0
+  id: CAP-ASC-20261202-000182
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261202-000182.md
+  sha256: 121767f559c4319a257fe4bd126a6ae6979d96785747988fc0f7d2c5278791fb
+  message_count: 16
+  overlap_with_previous: 2
 last_message:
   role: USER
-  starts: "*i hand him a seven* ((meanwhile - jake))"
-  ends: "*i hand him a seven* ((meanwhile - jake))"
+  starts: "I'm honestly happy to do every day"
+  ends: "I'm honestly happy to do every day"

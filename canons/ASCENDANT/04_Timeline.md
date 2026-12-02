@@ -2092,3 +2092,9 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 2. The mural seminar; Phill's novel Primal Hunter; dinner; the covenant with Jake; the Independent System Auditor appointment and ISA-000001..000004 (6.75tn MC).
 3. Villy Points and the mystery book; the Order's tavern.
 4. **Endpoint (`ALT-CP-20261202-083`):** the Order's tavern; Make Make writes his potions essay in an odd way.
+
+## 2 December (late evening) — ALT-SYNC-20261202-175 / ALT-CP-20261202-084 (sources `CAP-ASC-20261202-000180` and `CAP-ASC-20261202-000181`; partial literal coverage)
+1. Corrected prior resume pointer to TX-ASC-20261202-020 msg 0048 in chat; Go Fish exam anecdote and drinking-contest proposal (CAP180). Drinking games followed; earlier exact turns remain missing.
+2. Risk-o-meter gifts; causal replay of Valdemar and Jake duels; correction that a destroyed avatar is not a true manifestation. Jake's risk monitor sent to Artemis. Adventure cubes, retrospective reviews and private report sharing; System query returned no verified suitable supervisor.
+3. Phill paid the group bill and 100% tip (12,480 MC); carried Umbra to Willowmere via token, made a Divine water jug (not Divine water), and the couple retired. The other four came back later and retired in their respective rooms.
+4. **Endpoint (`ALT-CP-20261202-084`):** Willowmere, Phill and Umbra asleep; user-established `CAP-ASC-20261202-000181` 0061. No automatic advancement.

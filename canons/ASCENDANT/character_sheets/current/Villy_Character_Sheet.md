@@ -184,3 +184,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 2 December — ALT-SYNC-20261202-174
 - White token (2 stars, level one) as Mix Mix; started the Bank of Villy and the mystery book with Phill. Callbacks 386–394.
+
+## 2 December (late evening) — ALT-SYNC-20261202-175 (CAP-ASC-20261202-000181; partial coverage)
+- Received a personal adventure cube; interested in retrospective research. The six share only selected reports. Retired at Willowmere.
