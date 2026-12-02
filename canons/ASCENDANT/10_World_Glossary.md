@@ -750,3 +750,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Risk-o-meter** — causal risk detector with selectable alert categories; Gudrun monitors Valdemar, Umbra monitors Phill, Artemis was sent one monitoring Jake. Not a danger scoreboard.
 - **Adventure cube / Adventure Cube — Shared Network** — personal continuous observation and retrospective learning device; six members with optional report sharing. **Shenanigan detector** — humorous commentary, not objective classification.
 - **[Water Jug (Divine)]** — Willowmere household jug upgraded by Phill; water remains Common.
+
+## Additions — 2–3 December 2026
+- **Risk-o-Meter** — Phill's causal harm-risk cubes; **Adventure Cube** — the spoiler-free post-hunt learning journal; **Academy Credits (AC)** — the Order Academy's lesson currency (Phill shows 24,990 AC); **Collaborative Group Analysis** — the six-cube network's report.

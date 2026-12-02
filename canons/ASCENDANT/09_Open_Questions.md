@@ -442,3 +442,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Is the 6.75tn MC all liquid and spendable, and does the System pay later findings? (`finances/01` AUD-001..004.)
 - What is on the mural beyond what Jake, Villy and Phill know?
 - What do Stab, Mix, Bonk, Plan and Pew each do in the introduction to potions tomorrow?
+
+## Additions — ALT-SYNC-20261202-176
+- ~~What was said in the earlier drinking games (`GAP-ASC-20261202-001`)?~~ Resolved by `TX-ASC-20261202-024`..`-033` (callbacks 395–399).
+- What do the 10:00 consultation and the noon potions lesson involve, and what do the Academy's service fees (indicative) cost?

@@ -1318,3 +1318,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Adventure cubes:** six finished personal devices and a selective sharing network. Future use, annotation and research are open; no public release or commercial commitment. Keep individual journals private unless deliberately shared.
 - **The Order:** introduction to potions next; all six are resting at Willowmere. Entrance exams are completed, superseding the older 'assessment under way' line.
 - **Source recovery:** GAP-ASC-20261202-001 (earlier drinking-game exchanges and missing rich-card replies); review exact export before canonizing unverified gift anecdotes, courtship details or other earlier game disclosures.
+
+## Additions — ALT-SYNC-20261202-176
+- **Today at the Order:** the 10:00 teaching consultation (mana theory and System studies), the 12:00 Foundations of Potion Brewing (the party's alchemy conditions and caps), the mural seminar, the inner-member catalogues, Villy's advanced formation instructors, Jake's hundred credits.
+- **Jake:** Phill told him to write Artemis poetry; the Adventure Cube; Phill's Primal Hunter novel.
+- **Camping:** a forest camping trip in F-grade avatars (proposed at the tavern); Phill's axes-essay joke for Bonk.
+- **Cubes:** the six-cube network; Plan and Umbra's Risk-o-Meters.

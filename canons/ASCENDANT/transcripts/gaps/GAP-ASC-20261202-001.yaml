@@ -1,7 +1,7 @@
 schema: pathweave-transcript-gap/v1
 gap_id: GAP-ASC-20261202-001
 canon: ASCENDANT
-status: unresolved
+status: resolved
 date_recorded: 2026-12-02
 coverage_repair: ALT-SYNC-20261202-175
 meaning: |
@@ -14,3 +14,6 @@ meaning: |
   literal coverage remains partial.
 source_receipt: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261202-000181.md at a7829d1a00dba897058ff9b8507795dc64fcd217
 repair_rule: Import original exact export or owner-supplied text; never reconstruct missing dialogue.
+resolved_by: ALT-SYNC-20261202-176
+resolution: |
+  Repaired by the owner's exact export "Pathweave Connection Status" (2026-12-02T22:20Z), packaged as TX-ASC-20261202-024..033, which contains the earlier drinking-game exchanges and the rich-card replies verbatim.

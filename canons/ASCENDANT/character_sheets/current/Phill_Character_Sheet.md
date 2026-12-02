@@ -325,3 +325,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 2 December (late evening) — ALT-SYNC-20261202-175 (CAP-ASC-20261202-000181; partial coverage)
 - Created risk monitors and six adventure cubes with a private sharing interface; owner correction: the lost combat avatar was not a distributed Truesoul manifestation. Sent Jake's risk cube to Artemis; paid tavern bill and tip (12,480 MC); raised a water jug to Divine by Authority. Resting with Umbra at Willowmere. PT-MC 7,263,999,987,519; levels and attributes unchanged.
+
+## 2 December (night) — ALT-SYNC-20261202-176
+- Exact source for the Order tavern games (pre-System facts, Aven as proudest project, the first arrow); six Adventure/Risk cubes; Divine jug; at breakfast with 24,990 Academy Credits, the noon potions lesson booked for 10 AC. Callbacks 395–399.

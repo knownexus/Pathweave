@@ -3,27 +3,27 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261202-084` — Willowmere (the active scene); Phill's other bodies are elsewhere
-**Latest sync attempt:** `ALT-SYNC-20261202-175` — PARTIAL (late tavern and bedtime facts promoted; `GAP-ASC-20261202-001`, `GAP-ASC-20261201-001` and earlier source gaps remain unresolved).
+**Current checkpoint:** `ALT-CP-20261203-085` — Willowmere (the active scene); Phill's other bodies are elsewhere
+**Latest sync attempt:** `ALT-SYNC-20261202-176` — PARTIAL (owner export `TX-ASC-20261202-024`..`-033` promoted; `GAP-ASC-20261202-001` resolved; `GAP-ASC-20261201-001` and earlier source gaps remain unresolved).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261202-022` msg 0061, **Willowmere**. Phill and Umbra have changed, cuddled and fallen asleep in their room; Jake, Villy, Valdemar and Gudrun arrive later and retire to their own rooms. The owner explicitly established this endpoint. Do not advance the morning without the user's cue.
-**Provenance:** exact indexed transcripts through `TX-ASC-20261201-030` (callbacks 380–385; the live captures `-031`..`-035` duplicate the start of the 2 Dec export) and `TX-ASC-20261202-001`..`-020` (callbacks 386–394), continuing `ALT-CP-20261201-082`. `CAP-ASC-20261202-000180` records the prior endpoint correction (TX-ASC-20261202-020 msg 0048, not 0014), Go Fish and the drinking-contest proposal; `CAP-ASC-20261202-000181` (packaged as `TX-ASC-20261202-022`) records the recoverable late tail through the owner-set bedtime (0061) and sync command (0062). Coverage PARTIAL, see `GAP-ASC-20261202-001`.
+**Saved endpoint:** `TX-ASC-20261202-033` msg 0048, **Willowmere** (the next morning's breakfast). Phill has booked the noon Foundations of Potion Brewing lesson through his black token (24,990 Academy Credits shown) and is looking at the inner-member catalogues while Villy, Jake and Gudrun comment over breakfast; the teaching consultation is at ten.
+**Provenance:** exact indexed transcripts through `TX-ASC-20261202-020` (callbacks 386–394), the live captures `-021`..`-023` (CAP 180–182) and `TX-ASC-20261202-024`..`-033` (callbacks 395–399), continuing `ALT-CP-20261202-084`.
 
-## Resume instruction — ALT-SYNC-20261202-175
+## Resume instruction — ALT-SYNC-20261202-176
 
 **Location:** Willowmere
 
 **Privacy:** Real names are private. At the Order the party uses personas (Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan); the examiner and receptionist know only those.
 
-**Present:** Phill, Umbra.
+**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun.
 
-**Also nearby (not in Present):** Jake, Villy, Valdemar and Gudrun are at Willowmere in their respective rooms, resting; Mira, Art, Artemis and Eve stayed in Valhal during the Order outing (Art studies at the Court of Shadows; the others only joined the shopping contest); the others' exams are not shown (candidates enter one at a time); Duskleaf is at his laboratory; Phill – Halvard is at Halvard's shop; Phill – Gate 1 and 2 are at the Great Gate; Bill, Ingrid, Erik and Lyrien are at Courtyard Twelve. Aeon, Caleb, Maja, Adam, Aven and Novi are not mentioned. Saelira is reachable by Vex-chat.
+**Also nearby (not in Present):** Mira, Art, Artemis and Eve stayed in Valhal during the Order outing (Art studies at the Court of Shadows; the others only joined the shopping contest); Duskleaf is at his laboratory; Bill and Team Anxiety are at Courtyard Twelve; Phill – Halvard is at Halvard's shop; Phill – Gate 1 and 2 are at the Great Gate. Saelira is reachable by Vex-chat.
 
 **Body roster** (one Phill; labels and rules `07a` §27; thread cap 491,520, at least 4 per body; 413 bodies):
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | Umbra | asleep together in their room after the tavern | focus | `TX-ASC-20261202-022 0061` |
+| Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | Umbra, Jake, Villy, Valdemar, Gudrun | breakfast and the day's lessons | focus | `TX-ASC-20261202-033 0048` |
 | Phill – Bill | 2,048 | 1 | Courtyard Twelve | 1:1 | Ingrid, Erik, Lyrien | at home with Team Anxiety after the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
 | Phill – Halvard | 1,024 | 1 | Halvard's shop | 1:1 | Halvard | the equipment commission discussion in a proper workspace | automated | `TX-ASC-20261130-002 0006` |
@@ -39,13 +39,11 @@
 
 **Thread total:** 491,520, all accounted for. A D-grade avatar of Phill (for the Make Make cover) exists; its thread allocation is unresolved (owner OOC) and is not in the roster. The two gate bodies' 4,096 threads and the 1,024-thread Phill – Halvard body are taken from Phill – Valhal (inferred; the export gives no source). The export mentions short-lived bodies (hot chocolate) that merged back. **Phill – Bill is a deliberately separate life**; he and Hilda are now open to Team Anxiety.
 
-**Just happened (late tavern, `CAP-ASC-20261202-000181`; PARTIAL coverage):**
-- Six friends enjoyed drinking games and conversation under their aliases; Phill and Jake reaffirmed brother-like, non-romantic friendship. Earlier dialogue and anecdotes await exact-source recovery.
-- Phill gave Gudrun a causal **Risk-o-meter** for Valdemar, Umbra an adapted one for Phill, and sent Jake's risk cube with a note to Artemis. Risk readings consider actual serious-harm/death probability and available safeguards. Owner correction: the lost combat avatar in the 1 Dec Valdemar duel was not a distributed Truesoul manifestation; Phill remained Fine/Having fun. Replays are retrospective estimates, not original telemetry.
-- **Adventure cubes:** six personal continuous observation and learning journals (Phill, Umbra, Jake, Villy, Valdemar, Gudrun); annotations, spoiler-free active mode, emergency warning, optional shared reports; private by default, not thought-reading. Group review and shared System response found no verified suitable supervisor; individual accountability recommended. Qualitative observations and jokes, not certified scores.
-- **Tavern:** paid 6,240 MC plus matching tip, 12,480 MC total (PAY-008). Carried Umbra home using token; a kitchen jug upgraded to Divine rarity by Authority (water unchanged). Both changed and slept. The other four returned later and retired separately.
-
-**Earlier this session (callbacks 386–394):**
+**Just happened (callbacks 395–399; the exact source now covers the earlier drinking games):**
+- **The tavern games:** Never Have I Ever and Two Truths and a Lie under the aliases (a mana-fox and mana-pincers test among the drinks); Phill's pre-System facts (stabbed his best friend about a millimetre after a dare; more Divine skills than any other rarity; baked scones in an apron; proposed first to Stab; horrific at table tennis; kept Jake's first arrow in his workshop; his proudest project is Aven's), Pew's pre-System poetry, Plan and Bonk's courtship, Bonk's axes essay and Phill's red-pen rebuttal. `GAP-ASC-20261202-001` is resolved.
+- **Cubes:** Risk-o-Meters for Plan (Bonk) and Umbra (Phill; a skill avatar lost in the duel was not a manifestation), Jake's Adventure Cube, six cubes with a permissioned network review; the System's supervisor query: no verified suitable candidate, individual accountability. Tavern bill 12,480 MC (PAY-008); the Divine jug with Common water.
+- **Next morning:** Phill's breakfast and hangover smoothies; the day: teaching consultation at ten, Foundations of Potion Brewing at noon (10 AC; **24,990 Academy Credits** shown on his token); the Academy's inner-member lesson and service catalogues.
+**Earlier (callbacks 386–394):**
 - **The entrance examination:** Make Make (Phill's cover) passed with a **Black token** (4 stars, level 7 of 10; inner membership); Jake white, Villy white, Gudrun silver, Valdemar silver, Umbra bronze; Phill's cover story is "bronze"; the party took the **Willowmere** estate; the agreed alchemy conditions were applied with off switches; a seminar on the Thayne mural and a letter inviting Jake; Phill's novel **Primal Hunter** (Book 1) was read to Jake (the covenant giving Jake access to the information Phill sealed away).
 - **The System:** Phill's complaint about [Eternal Hunger] became the title [Unpaid System Auditor] and then the appointment **[Independent System Auditor]** (charter; the Auditor's Interface; paid): ISA-000001 (Eternal Hunger) 250bn, ISA-000002 (skill descriptions) 1.25tn, ISA-000004 (identity and personhood; Umbra's inquiry, relevant to Novi, Blue and Art) 3.75tn and ISA-000003 (informed progression) 1.5tn: **6.75tn Multiversal Credits (MC) gross**; all findings accepted for phased, multiverse-wide implementation.
 - **Villy Points:** Phill has 1,000 VP; he redeemed the mystery reward, a book "Things I Have Yet to Understand" (two copies); the party went to the Order's tavern.
@@ -62,11 +60,11 @@
 
 ```yaml
 scene:
-  checkpoint: ALT-CP-20261202-084
+  checkpoint: ALT-CP-20261203-085
   location_id: LOC-willowmere-estate
   focus_body: BODY-umbra
-  present: [CHR-phill, CHR-umbra]
-  endpoint: TX-ASC-20261202-022#0061
+  present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
+  endpoint: TX-ASC-20261202-033#0048
 ```
 
-**Exact endpoint** `TX-ASC-20261202-022` msg 0061 (Willowmere): the owner's action establishes Phill and Umbra falling asleep and the other four arriving later and going to their respective rooms. The rich-card closing narration was not archived verbatim. No recap or automatic morning advancement.
+**Exact endpoint** `TX-ASC-20261202-033` msg 0048 (Willowmere): Phill books the noon potions lesson and sees the catalogues; Villy, Jake and Gudrun comment. Phill – Umbra's turn is answered next. No recap or advancement beyond it.
