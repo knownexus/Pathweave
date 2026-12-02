@@ -10,13 +10,15 @@
 
 **Valhal purchases and gifts (30 Nov story event, merged by `ALT-SYNC-20261130-170`):** three completed MC payments (PAY-004 to PAY-006): 185,000,000,000 MC for the Raiment of the Sovereign Thread, 1,000,000,000 MC to Edric and 50,000,000,000 MC to the Valhal cooperative. PT-MC is now **514,000,000,000 MC**; UC93 and materials are unchanged. Bill's own small transactions (BILL-001 to BILL-004) are recorded separately in the ledger and are not part of these balances.
 
+**Independent System Auditor compensation (2 Dec story event, merged by `ALT-SYNC-20261202-174`):** four accepted findings (AUD-001 to AUD-004) credited 6.75tn "Multiversal Credits" (treated as MC): 250bn, 1.25tn, 3.75tn and 1.5tn, with Records and no levels. PT-MC is now **7,263,999,999,999 MC** (after PAY-007, 1 MC to Jake). Further findings will be paid separately; the appointment is voluntary and carries no salary. Villy Points (1,000 VP, redeemed) are not currency.
+
 **Finished commercial reserve (30 Nov 2026):** owner-approved existing personally crafted equipment, 5,343 sale units, 50,551,901,500,000 MC provisional retail appraisal; separate PT-EQ account, no cash or raw material movement.
 
 ## Current reconciled position
 
 | Account | Denomination | Balance | Status |
 |---|---|---:|---|
-| PT-MC | MC | 514,000,000,000 | 750,000,000,000 owner-established opening, less PAY-004 to PAY-006 (30 Nov); liquid |
+| PT-MC | MC | 7,263,999,999,999 | 750,000,000,000 owner-established opening, less PAY-004 to PAY-006 (30 Nov) and PAY-007, plus AUD-001 to AUD-004 (2 Dec, 6.75tn Independent System Auditor compensation); liquid |
 | PT-UC93 | UC93 | 69,675,100,000 | 90,000,000,000 owner-established opening, less PAY-001 to PAY-003; liquid |
 | PT-MAT | MC appraisal | 277,908,655,000,000 | 275,420,000,000,000 owner-approved itemisation, plus MAT-001 and MAT-002 purchases, less the EXC-001 trade; not liquid |
 
@@ -26,7 +28,7 @@
 
 ## Illustrative valuation only
 
-At the owner-specified **illustrative-only** 100 MC per UC93, the current 69,675,100,000 UC93 would be 6,967,510,000,000 MC. Combined illustrative liquid wealth is **7,481,510,000,000 MC (7.48151 trillion)** after the 30 Nov payments (previously 7,717,510,000,000 MC, 7.71751 trillion), down from 9.75 trillion before the 29 Nov purchases (the sellers actually settled at 98 MC per UC93). Adding the provisional material appraisal of **277,908,655,000,000 MC (277.908655 trillion)** gives 285,626,165,000,000 MC before finished equipment; adding PT-EQ of 50,551,901,500,000 MC gives **336,178,066,500,000 MC** of included assets. This is not an executable exchange, transaction, guaranteed liquidation value, complete net worth or verified sale appraisal. The original 918bn MC estimate is replaced, not added. Corporate interests, receivables, other property, bound equipment, liabilities and unappraised assets remain outside this subtotal. Bulk inventory could materially affect market value and sellability.
+At the owner-specified **illustrative-only** 100 MC per UC93, the current 69,675,100,000 UC93 would be 6,967,510,000,000 MC. Combined illustrative liquid wealth is **14,231,509,999,999 MC (14.23151 trillion)** after the 2 Dec audit compensation (6.967510tn from UC93 plus 7,263,999,999,999 MC; previously 7,481,510,000,000 MC after the 30 Nov payments, and 7,717,510,000,000 MC before them), down from 9.75 trillion before the 29 Nov purchases (the sellers actually settled at 98 MC per UC93). Adding the provisional material appraisal of **277,908,655,000,000 MC (277.908655 trillion)** gives 292,140,164,999,999 MC before finished equipment; adding PT-EQ of 50,551,901,500,000 MC gives **342,692,066,499,999 MC** of included assets. This is not an executable exchange, transaction, guaranteed liquidation value, complete net worth or verified sale appraisal. The original 918bn MC estimate is replaced, not added. Corporate interests, receivables, other property, bound equipment, liabilities and unappraised assets remain outside this subtotal. Bulk inventory could materially affect market value and sellability.
 
 ## Accounts and control
 

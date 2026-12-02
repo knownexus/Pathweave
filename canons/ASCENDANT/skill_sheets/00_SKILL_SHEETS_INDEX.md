@@ -39,3 +39,6 @@ These are intentionally selective mirrors of current/high-use mechanics rather t
 
 ## 1 Dec
 - Updated: `Phill_Skills_Reference.md` ([Sovereign Arcana of Desolation], the domain, induction, elixirs; current through 1 Dec), `Phill_Current_Mechanics.md` (1 Dec update). Source: `02_Phill_Stat_Sheet.md` §1.27.
+
+## 2 Dec
+- Updated: `Phill_Skills_Reference.md` (the Independent System Auditor appointment; current through 2 Dec), `Phill_Current_Mechanics.md` (2 Dec update). Source: `02_Phill_Stat_Sheet.md` §1.29.

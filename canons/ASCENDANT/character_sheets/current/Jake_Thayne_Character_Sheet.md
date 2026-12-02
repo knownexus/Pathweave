@@ -192,3 +192,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - As "Pew Pew": his Sleeping Night Toxin recipe was the base of the Slumbering Elixirs; he made a Common mana potion in the contest and bought archery kit (a 15-minute demonstration); he must pass only barely in archery. Callbacks 380–385.
+
+## 2 December — ALT-SYNC-20261202-174
+- White token as Pew Pew; saw Phill read his life as a novel; accepted a covenant over sealed information; the snakes aside. Callbacks 386–394.

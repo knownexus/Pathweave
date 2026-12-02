@@ -436,3 +436,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Can anyone other than Phill or Valdemar reproduce the Slumbering Elixirs, the pure water and the three medical elixirs, and does the rarity come from the method or Valdemar's Records?
 - What will each of the six score at the entrance examination, and will the soul-based identification expose Jake's disguise?
 - What did the cooperative's craftspeople, Umbra, Art and the examiner say in the 103 lost replies (`GAP-ASC-20261201-001`)?
+
+## Additions — ALT-SYNC-20261202-174
+- How exactly will the approved audit changes appear in play (descriptions, progression screens, recognition)? Implementation is phased.
+- Is the 6.75tn MC all liquid and spendable, and does the System pay later findings? (`finances/01` AUD-001..004.)
+- What is on the mural beyond what Jake, Villy and Phill know?
+- What do Stab, Mix, Bonk, Plan and Pew each do in the introduction to potions tomorrow?

@@ -14,7 +14,7 @@
 | `BODY-minaga-impersonator` | Phill – Minaga | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
 | `BODY-caleb` | Phill – Caleb | `LOC-training-hall` | Phill's private facility > the training hall | automated |
 | `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | automated |
-| `BODY-umbra` | Phill – Umbra | `LOC-order-entrance-examination` | the Order of the Malefic Viper > the Order's entrance examination | focus |
+| `BODY-umbra` | Phill – Umbra | `LOC-order-tavern` | the Order of the Malefic Viper > the Order's tavern | focus |
 | `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | automated |
 | `BODY-library` | Phill – Library | `LOC-phill-library` | Phill's private facility > the Library | automated |
 | `BODY-tonken-wardens` | Phill – Tonken and Wardens | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
@@ -50,8 +50,10 @@
 | `LOC-wayhouse` | The Wayhouse | the transit house | The Hearth Between Worlds > The Wayhouse | building | established | — | TX-ASC-20261124-026 |
 | `LOC-holy-church` | the Holy Church | Holy Church | the Holy Church | realm | established | — | canon |
 | `LOC-order-of-the-malefic-viper` | the Order of the Malefic Viper | the Order; Order of the Malefic Viper | the Order of the Malefic Viper | realm | established | — | canon |
-| `LOC-order-entrance-examination` | the Order's entrance examination | the entrance examination; the Order's entrance exam; the D-grade entrance dungeon; the Order entrance test | the Order of the Malefic Viper > the Order's entrance examination | area | established | Phill – Umbra | TX-ASC-20261201-030 |
+| `LOC-order-entrance-examination` | the Order's entrance examination | the entrance examination; the Order's entrance exam; the D-grade entrance dungeon; the Order entrance test | the Order of the Malefic Viper > the Order's entrance examination | area | established | — | TX-ASC-20261201-030 |
+| `LOC-order-tavern` | the Order's tavern | the tavern in the Order; the Order tavern | the Order of the Malefic Viper > the Order's tavern | venue | inferred | Phill – Umbra | TX-ASC-20261202-019..020; A tavern within the Order; name not stated; Villy is its landlord (Jake). |
 | `LOC-viridias-office` | Viridia's office | — | the Order of the Malefic Viper > Viridia's office | room | established | — | TX-ASC-20261126-019 |
+| `LOC-willowmere-estate` | Willowmere | the Willowmere estate; Willowmere estate; the Willowmere dining room | the Order of the Malefic Viper > Willowmere | building | established | — | TX-ASC-20261202-006..010; The inner-member private estate the party took: six bedrooms, kitchen, gardens, balcony over a lake, workshops and cottages. |
 | `LOC-pantheon-of-life` | the Pantheon of Life | Pantheon of Life | the Pantheon of Life | realm | established | — | TX-ASC-20261124-029..030 |
 | `LOC-valhal` | Valhal | Valhal city; the capital of Valhal | Valhal | city | established | — | valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.. |
 | `LOC-brewers-row` | Brewer's Row | — | Valhal > Brewer's Row | district | established | — | TX-ASC-20261127-025; Where Hilda and Bill tasted ales; the Malt Lantern is also here (design). |

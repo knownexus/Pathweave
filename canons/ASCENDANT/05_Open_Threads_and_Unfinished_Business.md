@@ -1305,3 +1305,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **The cooperative:** the personalised-goods idea (for the next cooperative meeting); a possible return for more lessons (Make, Stab and Aria); the funded classes suggestion.
 - **Phill's D-grade avatar:** its thread allocation and how it relates to the body is unresolved (owner OOC); a cover identity as Make Make.
 - **The student-budget contest:** the final standings with the value column; Mira's new bow.
+
+## Additions — ALT-SYNC-20261202-174
+- **The audits:** phased implementation of ISA-000002..000004 across the multiverse; Umbra's and others' System inquiries; Valdemar's pending question; Phill's referral preferences; more complaints.
+- **The Order:** the introduction to potions class (Stab's transparent potion; Make Make's upside-down essay; Mix's 1 HP potion), the joint consultation with the mana theory and System studies departments, the mural seminar tomorrow, the invitation to Jake, array lessons, Dark Green membership, whether to frame the black token as bronze.
+- **Jake:** reading Primal Hunter Book 1; the covenant (what he asks); the Eternal Hunger finding.
+- **Villy:** the shared book "Things I Have Yet to Understand"; the Bank of Villy; the mystery rewards.
+- **Phill's novels:** a series (Book 1 given to Jake) and a possible crossover with an autobiography.

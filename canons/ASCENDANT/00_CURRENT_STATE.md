@@ -3,15 +3,15 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261201-082` — the Order's entrance examination (the active scene); Phill's other bodies are elsewhere
-**Latest sync attempt:** `ALT-SYNC-20261201-173` — PARTIAL (owner export `TX-ASC-20261201-021`..`-030` promoted; 103 lost replies recorded as `GAP-ASC-20261201-001`; older provenance remains unresolved).
+**Current checkpoint:** `ALT-CP-20261202-083` — the Order's tavern (the active scene); Phill's other bodies are elsewhere
+**Latest sync attempt:** `ALT-SYNC-20261202-174` — PARTIAL (owner export `TX-ASC-20261202-001`..`-020` promoted; the 103 lost replies (`GAP-ASC-20261201-001`) and older provenance remain unresolved).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261201-030` msg 0066, **the Order's entrance examination**. The six undercover students (Phill as Make Make, level 161; Umbra as Stab Stab; Jake as Pew Pew; Villy as Mix Mix; Valdemar as Bonk Bonk; Gudrun as Plan Plan) have reached the Order of the Malefic Viper; Phill is mid alchemy assessment with a scalekin examiner, who has just asked him to imbue a dull crystal with an affinity of his choosing that persists after he withdraws his mana, and to explain his reasoning.
-**Provenance:** exact indexed transcripts through `TX-ASC-20261201-020` (callbacks 371–379) and `TX-ASC-20261201-021`..`-030` (callbacks 380–385), continuing `ALT-CP-20261201-081`.
+**Saved endpoint:** `TX-ASC-20261202-020` msg 0014, **the Order's tavern**. After a tavern evening (Villy Points, the 1 HP health potion) the six students plan tomorrow's introduction to potions; Make Make writes his essay upside down, backwards and printer-style while Pew watches the pen cross the page.
+**Provenance:** exact indexed transcripts through `TX-ASC-20261201-030` (callbacks 380–385; the live captures `-031`..`-035` duplicate the start of the 2 Dec export) and `TX-ASC-20261202-001`..`-020` (callbacks 386–394), continuing `ALT-CP-20261201-082`.
 
-## Resume instruction — ALT-SYNC-20261201-173
+## Resume instruction — ALT-SYNC-20261202-174
 
-**Location:** the Order's entrance examination
+**Location:** the Order's tavern
 
 **Privacy:** Real names are private. At the Order the party uses personas (Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan); the examiner and receptionist know only those.
 
@@ -23,7 +23,7 @@
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Umbra | 2,048 | 1 | the Order's entrance examination | 1:1 | Umbra, Jake, Villy, Valdemar, Gudrun | alchemy assessment as Make Make | focus | `TX-ASC-20261201-030 0066` |
+| Phill – Umbra | 2,048 | 1 | the Order's tavern | 1:1 | Umbra, Jake, Villy, Valdemar, Gudrun | the Villy Points evening as Make Make | focus | `TX-ASC-20261202-020 0014` |
 | Phill – Bill | 2,048 | 1 | Courtyard Twelve | 1:1 | Ingrid, Erik, Lyrien | at home with Team Anxiety after the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
 | Phill – Halvard | 1,024 | 1 | Halvard's shop | 1:1 | Halvard | the equipment commission discussion in a proper workspace | automated | `TX-ASC-20261130-002 0006` |
@@ -39,11 +39,12 @@
 
 **Thread total:** 491,520, all accounted for. A D-grade avatar of Phill (for the Make Make cover) exists; its thread allocation is unresolved (owner OOC) and is not in the roster. The two gate bodies' 4,096 threads and the 1,024-thread Phill – Halvard body are taken from Phill – Valhal (inferred; the export gives no source). The export mentions short-lived bodies (hot chocolate) that merged back. **Phill – Bill is a deliberately separate life**; he and Hilda are now open to Team Anxiety.
 
-**Just happened (callbacks 380–385):**
-- **Phill – Umbra:** the plan in detail (avatars; middle D-grade; each primary skill held to a pass); Phill's craft is Rare, his avatar's Uncommon, Common only by sabotage. Villy, Duskleaf, Jake and then Valdemar competed to make the worst recognised potion: **Valdemar accidentally produced twelve products** (pure water by transmutation, three medical elixirs, a Legendary dormant restorative from Jake's Sleeping Night recipe), Phill improved it into the **[Slumbering Elixir of the Guardian]** and taught Villy, Duskleaf and Jake to write instructions; the Order keeps non-commercial rights and Vex Inc the commercial (Vex certifications and an alchemy handbook proposed).
-- **The contest and the cooperative:** a 30,000 MC student-budget contest (Phill as "Make" spent 19,580 MC; Villy led provisionally), a leatherwork lesson with Umbra and Art at the cooperative (little-moon pouches; Phill's is Uncommon), the personalised-goods idea, the baker (Art as "Aria"; Phill's pasty recipe), then the **Order's D-grade entrance examination** began. 103 replies in this stretch were lost (`GAP-ASC-20261201-001`).
-- **Money:** unchanged (PT-MC 514bn MC); the 19,580 MC cover spend is recorded as pending (`finances/01` PEND-002).
-**Earlier (callbacks 329–379):** the 1 Dec morning (the tavern, the unused stat elixirs and fox gummies, the Temporary Shadowbound Domain, the death match with Valdemar, [Sovereign Arcana of Desolation]); 28–30 Nov (Umbra's second True Blessing and [Chosen Beyond Singularity], the Valhal shops and the Raiment, the cooperative's 50bn MC donation, Bill and Hilda, Anxious Melody, the Multiversal Games, the engagement and the attempt on Phill). The full previous snapshot is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261201-081.md` (Git blob `02c58e6a6dbd0d8e7dccde7f67445c56b59c59ba`).
+**Just happened (callbacks 386–394):**
+- **The entrance examination:** Make Make (Phill's cover) passed with a **Black token** (4 stars, level 7 of 10; inner membership); Jake white, Villy white, Gudrun silver, Valdemar silver, Umbra bronze; Phill's cover story is "bronze"; the party took the **Willowmere** estate; the agreed alchemy conditions were applied with off switches; a seminar on the Thayne mural and a letter inviting Jake; Phill's novel **Primal Hunter** (Book 1) was read to Jake (the covenant giving Jake access to the information Phill sealed away).
+- **The System:** Phill's complaint about [Eternal Hunger] became the title [Unpaid System Auditor] and then the appointment **[Independent System Auditor]** (charter; the Auditor's Interface; paid): ISA-000001 (Eternal Hunger) 250bn, ISA-000002 (skill descriptions) 1.25tn, ISA-000004 (identity and personhood; Umbra's inquiry, relevant to Novi, Blue and Art) 3.75tn and ISA-000003 (informed progression) 1.5tn: **6.75tn Multiversal Credits (MC) gross**; all findings accepted for phased, multiverse-wide implementation.
+- **Villy Points:** Phill has 1,000 VP; he redeemed the mystery reward, a book "Things I Have Yet to Understand" (two copies); the party went to the Order's tavern.
+- **Money:** Phill's PT-MC is now **7,264,000,000,000 MC** (514bn plus 6.75tn); UC93 and materials unchanged (`finances/01` AUD-001 to AUD-004).
+**Earlier (callbacks 329–385):** the Order undercover plan, the student-budget contest and the cooperative (1 Dec evening);  the 1 Dec morning (the tavern, the unused stat elixirs and fox gummies, the Temporary Shadowbound Domain, the death match with Valdemar, [Sovereign Arcana of Desolation]); 28–30 Nov (Umbra's second True Blessing and [Chosen Beyond Singularity], the Valhal shops and the Raiment, the cooperative's 50bn MC donation, Bill and Hilda, Anxious Melody, the Multiversal Games, the engagement and the attempt on Phill). The full previous snapshot is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261201-081.md` (Git blob `02c58e6a6dbd0d8e7dccde7f67445c56b59c59ba`).
 
 **Knowledge:** the engagement is public across the multiverse. **Taren, Lysa, Orin, the Valhal baker and the Order's receptionist and examiner know only "Make" (not that he is Phill or the donor); Art used the alias Aria at the bakery.** The second Blessing is known only to the party at Freya's shop (not Gudrun or Valdemar); Halvard saw Phill's three Eidolon aspects; amounts spent are not public. **Edric's investment is private (Kael does not know it); Hadrik's party know Phill (not Bill) and that he beat Umbra twice as a C-grade, killed a Holy Church god at B-grade and is engaged to Umbra; Erik, Lyrien, Ingrid and Maera do not know Bill is Phill (Maera knows only that Bill is a qualified Court-trained field medic).** **Eryth, Othar, Vaelith and Serath** know Phill is an Eidolon whose Transcendence can restore the destroyed; the delegations saw Phill unmake one entity. Valdemar, Gudrun, Umbra and Hilda know Bill is Phill. Jake, Artemis, Caleb, Villy, Aeon and Minaga know the Authority and the restoration Transcendence. Keth does not know "Jake – the student" is Phill. "The Maker" is **not** an established public epithet (owner correction).
 
@@ -55,11 +56,11 @@
 
 ```yaml
 scene:
-  checkpoint: ALT-CP-20261201-082
-  location_id: LOC-order-entrance-examination
+  checkpoint: ALT-CP-20261202-083
+  location_id: LOC-order-tavern
   focus_body: BODY-umbra
   present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
-  endpoint: TX-ASC-20261201-030#0066
+  endpoint: TX-ASC-20261202-020#0014
 ```
 
-**Exact endpoint** `TX-ASC-20261201-030` msg 0066 (the Order's entrance examination): the examiner asks Make Make to imbue a dull crystal with an affinity of his choosing that persists after he withdraws his mana, and to explain his reasoning. Phill – Umbra's turn is answered next. No recap or advancement beyond it.
+**Exact endpoint** `TX-ASC-20261202-020` msg 0014 (the Order's tavern): Pew watches Make Make's pen travel horizontally across the page while he writes the essay. Phill – Umbra's turn is answered next. No recap or advancement beyond it.

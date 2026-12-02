@@ -2086,3 +2086,9 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 2. The 30,000 MC student-budget contest; Phill as "Make" at the cooperative; the leatherwork lesson with Umbra and Art; the bakery.
 3. The corrections to the Order roster; the party teleports to a public transport hub near the Order; reception and the D-grade entrance examination begins.
 4. **Endpoint (`ALT-CP-20261201-082`):** the Order's entrance examination; Phill's alchemy assessment as Make Make.
+
+## 2 December — ALT-SYNC-20261202-174 / ALT-CP-20261202-083 (sources `TX-ASC-20261202-001`–`-020`, callbacks 386–394)
+1. The Order's entrance examination (Black token); the waiting room reunion; token tiers; the Willowmere estate; the alchemy conditions applied.
+2. The mural seminar; Phill's novel Primal Hunter; dinner; the covenant with Jake; the Independent System Auditor appointment and ISA-000001..000004 (6.75tn MC).
+3. Villy Points and the mystery book; the Order's tavern.
+4. **Endpoint (`ALT-CP-20261202-083`):** the Order's tavern; Make Make writes his potions essay in an odd way.

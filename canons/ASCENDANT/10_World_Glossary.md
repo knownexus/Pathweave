@@ -742,3 +742,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Additions — 1 December 2026 (evening)
 - **Team Team** — the party's shorthand for the six undercover students; **Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan** — their personas (Phill, Umbra, Jake, Villy, Valdemar, Gudrun); **Aria** — Art's alias at the bakery; **Professor Bonk Bonk** — Valdemar as the accidental alchemist.
 - **[Slumbering Elixir of the Guardian]** — Phill's Legendary D-grade dormant restorative; **[Leather Coin Pouch of the Little Moon]** — his Uncommon first pouch; **vanity tooling** — his personalised-goods idea; **Vex certifications** — Eve's proposed independent competence qualifications.
+
+## Additions — 2 December 2026
+- **[Independent System Auditor]**, **[Unpaid System Auditor]**, **Auditor's Interface** and its six functions, **ISA-000001..000004** — Phill's System appointment, its title and its accepted findings; **Multiversal Credits** — the System's payment, treated as MC; **Willowmere** — the party's Order estate; **Black token** — inner-member entry token; **Villy Points (VP)** and the **Bank of Villy** — Villy's rewards economy; **"Things I Have Yet to Understand"** — the shared book of unanswered questions; **Primal Hunter** — Phill's novel series about Jake.

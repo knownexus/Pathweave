@@ -3283,3 +3283,143 @@ Question: How does Phill's restricted persona fare in the canonical examination?
 Result: Partial ingredient recognition, a Common D-grade health potion and three basic transmutations done easily; the examiner finds his practical grounding better than his recognition suggested and asks him to imbue a crystal with a persistent affinity. The result is not yet known.
 Tags: #order #examination #alchemy #persona #phill
 Source: callback 385.
+
+## EXP-ASC-0342 — Imbuing a dull crystal with Earth
+Start: TX-ASC-20261202-001 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-001/shard-001_messages-0001-0050.md msg 0005 — "((use the same lesson i taught the student at va"
+End:   TX-ASC-20261202-001 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-001/shard-001_messages-0001-0050.md msg 0014 — "The examiner checks his notes, looking rather pl"
+Kind: assessment · Status: completed · Who: Make Make (Phill) · Watching: the scalekin examiner
+Location: the Order of the Malefic Viper's entrance examination
+Question: Can he give a crystal a persistent affinity?
+Result: He tunes the crystal to his own frequency, introduces Earth by conceptual understanding, then re-tunes so the Earth attunement stays; the examiner notes he perceives mana frequencies directly.
+Tags: #order #exam #affinity #phill
+Source: callback 386.
+
+## EXP-ASC-0343 — Two restorative vials: stable and deteriorated
+Start: TX-ASC-20261202-001 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-001/shard-001_messages-0001-0050.md msg 0023 — "*i use both my transcendent identify and my myth"
+End:   TX-ASC-20261202-001 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-001/shard-001_messages-0001-0050.md msg 0030 — "The potion's faded colour immediately deepens. I"
+Kind: assessment · Status: completed · Who: Make Make (Phill) · Watching: the examiner
+Location: the Order of the Malefic Viper's entrance examination
+Question: Why did the second vial fail?
+Result: Stabilisation was incomplete, so frequency coherence faded after bottling; Phill restores it with [That Which Was Shall Be Again] and tells the examiner it is a Transcendent skill.
+Tags: #order #exam #potion #restoration
+Source: callback 386.
+
+## EXP-ASC-0344 — The four-pylon mana puzzle
+Start: TX-ASC-20261202-002 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-002/shard-001_messages-0001-0052.md msg 0009 — "*I make the frequency of the pylons match their"
+End:   TX-ASC-20261202-002 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-002/shard-001_messages-0001-0052.md msg 0014 — "The stored clusters of mana gradually change the"
+Kind: assessment · Status: completed · Who: Make Make (Phill) · Watching: the examiner
+Location: the Order of the Malefic Viper's entrance examination
+Question: Can he rebalance four pylons with mixed mana?
+Result: Matching each pylon's frequency draws in its own mana and converting stored affinities replenishes them.
+Tags: #order #exam #mana #pylons
+Source: callback 386.
+
+## EXP-ASC-0345 — The array exam and the binary-logic vent
+Start: TX-ASC-20261202-002 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-002/shard-001_messages-0001-0052.md msg 0023 — "*i observe the frequency and flow of the mana*"
+End:   TX-ASC-20261202-002 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-002/shard-001_messages-0001-0052.md msg 0038 — "The examiner smiles."
+Kind: assessment · Status: completed · Who: Make Make (Phill) · Watching: the examiner
+Location: the Order of the Malefic Viper's entrance examination
+Question: Can he repair an array and handle overflow?
+Result: Finds intake, channelling and storage irregularities, builds a collection array with three channels and a self-venting array using a binary-logic circuit.
+Tags: #order #exam #arrays #logic
+Source: callback 386.
+
+## EXP-ASC-0346 — Thirty days of mental endurance
+Start: TX-ASC-20261202-002 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-002/shard-001_messages-0001-0052.md msg 0043 — "*i sit down and play with the sphere, solving it"
+End:   TX-ASC-20261202-002 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-002/shard-001_messages-0001-0052.md msg 0052 — "The examiner laughs again and adds a note to Mak"
+Kind: assessment · Status: completed · Who: Make Make (Phill) · Watching: the examiner
+Location: the Order of the Malefic Viper's entrance examination
+Question: Can he endure a sphere of intensifying puzzles?
+Result: He enjoys thirty days of puzzles (maximum result) and asks to go again.
+Tags: #order #exam #endurance
+Source: callback 386.
+
+## EXP-ASC-0347 — Archery and the towel golem
+Start: TX-ASC-20261202-003 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-003/shard-001_messages-0001-0096.md msg 0001 — "i'm more of an archer than a swords man"
+End:   TX-ASC-20261202-003 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-003/shard-001_messages-0001-0096.md msg 0054 — "The examiner resets the arena, still smiling."
+Kind: assessment · Status: completed · Who: Make Make (Phill) · Watching: the examiner (Test Test)
+Location: the Order of the Malefic Viper's entrance examination
+Question: How does he fare against constructs?
+Result: Pre-System competition-level archery; a regenerating golem is tripped with a towel and pinned with short swords until the timer ends.
+Tags: #order #exam #combat #towel
+Source: callback 387.
+
+## EXP-ASC-0348 — Adaptability: shadow vault and Go Fish
+Start: TX-ASC-20261202-003 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-003/shard-001_messages-0001-0096.md msg 0055 — "*i use shadow vault to go to each*"
+End:   TX-ASC-20261202-004 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-004/shard-001_messages-0001-0078.md msg 0014 — "The examiner adds another supplementary observat"
+Kind: assessment · Status: completed · Who: Make Make (Phill) · Watching: the examiner (Test Test)
+Location: the Order of the Malefic Viper's entrance examination
+Question: Can he beat the adaptability markers?
+Result: He shadow-vaults past the barrier, takes the crystal and wins Go Fish while the distortions rage.
+Tags: #order #exam #shadow-vault #go-fish
+Source: callback 387.
+
+## EXP-ASC-0349 — The seven spheres in a sleeping bag
+Start: TX-ASC-20261202-004 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-004/shard-001_messages-0001-0078.md msg 0019 — "can i towel it?"
+End:   TX-ASC-20261202-004 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-004/shard-001_messages-0001-0078.md msg 0038 — "Examiner: Evidently. Although I'm beginning to s"
+Kind: assessment · Status: completed · Who: Make Make (Phill) · Watching: the examiner (Test Test)
+Location: the Order of the Malefic Viper's entrance examination
+Question: How does he handle seven distorted spheres?
+Result: He wraps each in a towel and stows them in a sleeping bag instead of using seven mana channels; the examiner concedes.
+Tags: #order #exam #towel
+Source: callback 388.
+
+## EXP-ASC-0350 — The agreed alchemical conditions with off switches
+Start: TX-ASC-20261202-008 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-008/shard-001_messages-0001-0042.md msg 0017 — "((i bring up the Agreed alchemical conditions an"
+End:   TX-ASC-20261202-008 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-008/shard-001_messages-0001-0042.md msg 0020 — "The agreed conditions settle into place, with co"
+Kind: agreement · Status: completed · Who: Phill, Jake, Villy, Umbra, Valdemar, Gudrun · Watching: —
+Location: Willowmere
+Question: Will everyone keep the Order-cover alchemy conditions?
+Result: Make Make reversed causality, Pew random restoratives and brewing times, Stab transparent potions, Bonk strawberry taste, Mix minimum passing, Plan the control; each holds their own switch.
+Tags: #order #alchemy #conditions #consent
+Source: callback 389.
+
+## EXP-ASC-0351 — Jake's sealed information and the covenant
+Start: TX-ASC-20261202-013 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-013/shard-001_messages-0001-0066.md msg 0003 — "I occasional reconciled some of the facts that s"
+End:   TX-ASC-20261202-013 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-013/shard-001_messages-0001-0066.md msg 0012 — "Jake accepts the Covenant, establishing his acce"
+Kind: covenant · Status: completed · Who: Phill, Jake · Watching: Villy, Umbra, Valdemar, Gudrun
+Location: Willowmere's dining room
+Question: What does Phill know of Jake's life, and how is access managed?
+Result: Phill reconciled doubtful facts with causal points, partitioned the section, stored it and wiped the thread; a covenant gives Jake access to the sealed information and authority over what Phill keeps.
+Tags: #phill #jake #covenant #causal
+Source: callback 391.
+
+## EXP-ASC-0352 — The Independent System Auditor appointment and ISA-000001
+Start: TX-ASC-20261202-013 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-013/shard-001_messages-0001-0066.md msg 0029 — "((ding))"
+End:   TX-ASC-20261202-014 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-014/shard-001_messages-0001-0036.md msg 0008 — "A substantially larger System notification appea"
+Kind: appointment · Status: completed · Who: Phill · Watching: Jake, Villy, Umbra, Valdemar, Gudrun
+Location: Willowmere's dining room
+Question: What happens when Phill complains about the System?
+Result: He receives [Unpaid System Auditor], then the appointment [Independent System Auditor] (charter, six functions in the Auditor's Interface) and 250bn Multiversal Credits for ISA-000001 (Eternal Hunger); no levels.
+Tags: #phill #system #auditor #isa-000001
+Source: callback 392.
+
+## EXP-ASC-0353 — ISA-000002: skill descriptions
+Start: TX-ASC-20261202-015 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-015/shard-001_messages-0001-0016.md msg 0001 — "*I examine the description-generation decision t"
+End:   TX-ASC-20261202-015 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-015/shard-001_messages-0001-0016.md msg 0014 — "Phill compiles the investigation into a formal a"
+Kind: audit · Status: completed · Who: Phill · Watching: Jake, Villy, Umbra
+Location: Willowmere's dining room
+Question: Can skill descriptions be made less vague?
+Result: Optional operational and mechanistic descriptions approved for staged rollout, limited voluntary developmental guidance, IR-05 revised; 1.25 trillion Multiversal Credits.
+Tags: #phill #system #auditor #isa-000002
+Source: callback 392.
+
+## EXP-ASC-0354 — ISA-000004: identity and personhood
+Start: TX-ASC-20261202-016 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-016/shard-001_messages-0001-0022.md msg 0009 — "*i take another bite on panna cotta and look at"
+End:   TX-ASC-20261202-017 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-017/shard-001_messages-0001-0020.md msg 0002 — "Phill compiles the complete investigation, incor"
+Kind: audit · Status: completed · Who: Phill · Watching: Umbra, Jake, Villy, Gudrun
+Location: Willowmere's dining room
+Question: How should identity, Records and independent personhood be recognised?
+Result: Provenance does not establish authority; an independent recognition layer, consent boundaries and non-destructive reconciliation are approved for phased rollout; 3.75 trillion Multiversal Credits.
+Tags: #phill #system #auditor #isa-000004 #novi
+Source: callback 393.
+
+## EXP-ASC-0355 — ISA-000003: informed progression choices
+Start: TX-ASC-20261202-017 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-017/shard-001_messages-0001-0020.md msg 0011 — "*I open ISA-000003*"
+End:   TX-ASC-20261202-018 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-018/shard-001_messages-0001-0018.md msg 0010 — "The report is transferred to the System for eval"
+Kind: audit · Status: completed · Who: Phill · Watching: Jake, Villy, Valdemar, Gudrun
+Location: Willowmere's dining room
+Question: Should progression offers disclose lost and retained capabilities?
+Result: Mandatory material-consequence disclosure and comparative descriptions approved; automated recommendations rejected; 1.5 trillion Multiversal Credits; gross audit earnings 6.75 trillion.
+Tags: #phill #system #auditor #isa-000003
+Source: callback 393.

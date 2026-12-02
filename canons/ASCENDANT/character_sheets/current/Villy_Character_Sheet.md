@@ -181,3 +181,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - As "Mix Mix": brewed Inferior potions on purpose, took Phill's remedial lesson on writing instructions, and agreed the research arrangement (Vex commercial, the Order non-commercial). Must pass only barely in alchemy. Callbacks 380–385.
+
+## 2 December — ALT-SYNC-20261202-174
+- White token (2 stars, level one) as Mix Mix; started the Bank of Villy and the mystery book with Phill. Callbacks 386–394.

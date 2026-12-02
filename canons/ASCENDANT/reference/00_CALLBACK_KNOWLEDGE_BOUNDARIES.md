@@ -249,3 +249,7 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Phill is "Make"; the cooperative craftspeople, the baker and the Order's staff do not know he is Phill or the donor — `383`–`385` | Umbra, Art, Jake, Villy, Valdemar, Gudrun, Mira, Eve and Artemis know the plan; the cooperative, the baker and the examiner know only the persona. |
 | Valdemar's twelve accidental products and the Slumbering Elixirs — `381`, `382` | Phill, Villy, Duskleaf, Jake, Gudrun, Umbra, Valdemar (and Eve for the certification idea); not public; nothing is signed. |
 | Art's alias "Aria" at the bakery — `385` | Art, Umbra, Phill and the baker. |
+| Phill's Black token and the Independent System Auditor appointment — `388`, `392` | The party (Umbra, Jake, Villy, Valdemar, Gudrun) and Merielle for the token; the System appointment is known to the table; not the Order. |
+| The audit earnings (6.75tn MC) — `392`, `393` | The table at Willowmere's dinner; Jake heard "seven trillion"; not public. |
+| The covenant with Jake over sealed information — `391` | Jake, Phill, Villy, Umbra, Valdemar and Gudrun (at dinner); the content is Jake's. |
+

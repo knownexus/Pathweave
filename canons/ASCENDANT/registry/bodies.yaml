@@ -110,9 +110,9 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-order-entrance-examination
+    location: LOC-order-tavern
     mode: focus
-    last_message: TX-ASC-20261201-030 0066
+    last_message: TX-ASC-20261202-020 0014
     with: [CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
     present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
     history:
@@ -124,6 +124,7 @@ bodies:
       - {cp: ALT-CP-20261130-080, location: LOC-valhal-restaurant, note: "Bill's team arrived and performed; Phill played violin and flute with them (a separate craftsman to them); settled beside Umbra"}
       - {cp: ALT-CP-20261201-081, location: LOC-valhal-restaurant, note: "after the tavern: the Temporary Shadowbound Domain, the duel with Valdemar, the martial grounds class and lunch; Mira, Art, Artemis and Eve were at the domain and are at the restaurant too (owner, 1 Dec)"}
       - {cp: ALT-CP-20261201-082, location: LOC-order-entrance-examination, note: "after the inverse alchemy contest, the student-budget contest, the cooperative lesson and the bakery, the six arrive at the Order as Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk and Plan Plan; Phill is mid alchemy assessment (Mira, Art, Artemis and Eve stayed in Valhal)"}
+      - {cp: ALT-CP-20261202-083, location: LOC-order-tavern, note: "after the entrance examination (Black token), the Willowmere estate, the mural seminar and dinner, the Independent System Auditor appointment and the Villy Points tavern evening"}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048

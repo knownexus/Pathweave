@@ -1,0 +1,8 @@
+# Callback 388 — The seven spheres, the black token and the waiting room
+
+**Source:** `TX-ASC-20261202-004` 0015 – `-005` 0076. `EXP-ASC-0349`. No fights.
+
+- **`-004` 0015–0038 (`EXP-ASC-0349`).** The extra challenge: seven floating mana-distorted spheres (about 20 cm each). Make Make shadow-steps to each, wraps it in a towel and stows all seven in a sleeping bag; the intended solution was seven individual mana-manipulation channels; he asks "why waste mana when you can wrap it in a towel" (the examiner concedes).
+- **`-004` 0039–0048.** Farewell to Test Test; the Academy Entry Token: **Black**, ranking ★★★★☆, level 7 of 10, with assessment feedback (Alchemical analysis, Energy manipulation, Transmutation, Adaptability and the additional challenge: Exceptional; Mental endurance: maximum; Potion brewing and Combat: Satisfactory). Black is the second-highest classification after Dark Green and brings a private courtyard residence, private facilities, guests, Academy credits and Order services.
+- **`-004` 0049 – `-005` 0004.** Make Make returns to the waiting room; receptionist **Merielle** (the Order's reception) agrees to play along when he asks to pretend he did badly; he tells Jake he got a bronze token ("towels don't get you graded well in combat"), then shows him the real black one; Jake got **White** ("perfectly respectable, thoroughly unremarkable").
+- **`-005` 0005–0076.** Make Make borrows a bronze demonstration token from Test Test to sell the story; Villy joins (white, two stars, level one) and Gudrun (silver, three stars); Valdemar emerges, delighted (silver; seven attempts, adaptability, excellent alchemy marks); Umbra emerges (bronze, two stars, level six). The group agrees to frame Make Make's black token as bronze.
