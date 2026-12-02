@@ -246,3 +246,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | The death match and the domain's restoration — `375`, `377` | Gudrun, Umbra, Villy, Jake, Eve, Mira, Art, Artemis (spectators) and Valdemar; later Valhal residents and the Academy's martial students saw the badges. |
 | System induction of the liquorice snake — `376` | Villy, Eve, Jake and Umbra; Art, Mira and Gudrun saw the snakes. |
 
+| Phill is "Make"; the cooperative craftspeople, the baker and the Order's staff do not know he is Phill or the donor — `383`–`385` | Umbra, Art, Jake, Villy, Valdemar, Gudrun, Mira, Eve and Artemis know the plan; the cooperative, the baker and the examiner know only the persona. |
+| Valdemar's twelve accidental products and the Slumbering Elixirs — `381`, `382` | Phill, Villy, Duskleaf, Jake, Gudrun, Umbra, Valdemar (and Eve for the certification idea); not public; nothing is signed. |
+| Art's alias "Aria" at the bakery — `385` | Art, Umbra, Phill and the baker. |

@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 175
-total_captures: 138
-total_messages: 2289
+next_sequence: 180
+total_captures: 143
+total_messages: 2466
 last_capture:
-  id: CAP-ASC-20261130-000174
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261130-000174.md
-  sha256: 4f2d5fd28ab2334b88e113a922e2feef4b98872a13b73f4a81bef325f4440088
-  message_count: 15
+  id: CAP-ASC-20261201-000179
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261201-000179.md
+  sha256: d2b65a5ce836c6b45a9f16e4c578324bfe95ea50f39952a39cdb5463023855df
+  message_count: 100
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "/transcript"
-  ends: "/transcript"
+  starts: "*i hand him a seven* ((meanwhile - jake))"
+  ends: "*i hand him a seven* ((meanwhile - jake))"

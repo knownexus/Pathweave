@@ -781,3 +781,10 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Aven is a talented apprentice, not an expert** (`-009` 0003–0004): her conceptual-enchanting knowledge is what Phill has taught her plus occasional intuition.
 - **Mantle of Harmonious Discord:** the first appraisal (low numbers) was judged too weak for an A-grade Sacred garment and replaced with +210,000 attributes (`-008` 0005–0006).
 - **Chapter 995:** "Not a cult, it's an Order" (`-002` 0057–0058).
+
+## Corrections — ALT-SYNC-20261201-173 (`TX-ASC-20261201-021`..`-030`)
+- **The Order enrolment group is exactly six** (Phill, Umbra, Jake, Villy, Valdemar, Gudrun); Art, Mira, Eve and Artemis are not part of it (`-029` 0020–0024). Art's suggested academy team and her two contradictory Vex messages are retracted.
+- **Umbra must not introduce herself as Umbra under cover** (owner, `-027` 0049); the persona is Stab Stab.
+- **The entrance examination is the canonical dungeon, not invented reception tests** (owner lookup, `-030` 0038–0039).
+- **The saved checkpoint predated the alchemy contest, the shopping contest and the lesson** (`-029` 0024); these are now merged. The avatar's thread allocation is still open.
+- **Lost replies:** the export reports 103 missing assistant replies (`GAP-ASC-20261201-001`).

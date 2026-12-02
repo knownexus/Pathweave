@@ -1311,3 +1311,9 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Villy and Jake:** Villy mentors the alchemy and watches his "Make Make"; Jake is the future god Phill is urging on; the "brothers" persona and the missed wedding gag.
 - **Phill ↔ Umbra:** playful; they will present as a married couple at the Order.
 - **Phill ↔ Reginald & Associates:** minority shareholder (20% ownership, 30% dividends); **Phill ↔ the liquorice snake nation (Sssamuel):** trade partner and underwriter; the snakes snub Jake by contract.
+
+## Currentization — ALT-SYNC-20261201-173 (sources `TX-ASC-20261201-021`–`-030`, callbacks 380–385)
+- **Phill ↔ Valdemar:** the teacher is now the observed student: Valdemar's accidental discoveries and Phill's clear instructions; "Professor Bonk Bonk" is a joke title.
+- **Phill ↔ Villy and Duskleaf:** Phill gave them remedial lessons in writing instructions; Villy wants to present the results to the Order's instructors.
+- **Phill ↔ the Valhal cooperative:** Phill (as Make) is a warm acquaintance of Taren, Lysa and Orin and trades ideas; they do not know he is the donor.
+- **Phill ↔ Umbra and Art:** they shared an undercover leatherwork lesson and pasty baking; matching little-moon pouches (black, gold, silver).

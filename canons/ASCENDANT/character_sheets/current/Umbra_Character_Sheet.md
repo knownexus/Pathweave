@@ -283,3 +283,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 1 December — ALT-SYNC-20261201-172
 - Will pose as Stab Stab, married to Make Make; received hooded assassin fox gummies; watched Phill die and be restored. Callbacks 371–379.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- As "Stab Stab": kept Phill's Rare hat, joined the leatherwork lesson pretending not to know him (gold crescent pouch), and went to the Order as his wife in the cover. Callbacks 380–385.

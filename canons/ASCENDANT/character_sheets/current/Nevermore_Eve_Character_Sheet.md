@@ -120,3 +120,6 @@ Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
 
 ## 1 December — ALT-SYNC-20261201-172
 - Verified the domain's restoration trials, examined the animated sweets (behavioural objectives, social interaction), received books of Phill's memories with her; at the restaurant afterwards. Callbacks 375–379.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- Proposed independent Vex certifications and a scoring value column; spent 15,410 MC in the contest. Callbacks 382–383.

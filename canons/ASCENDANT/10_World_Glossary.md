@@ -738,3 +738,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 1 December 2026
 - **[Sovereign Arcana of Desolation]** — Phill's Divine Desolation skill (from [Desolate Arcana]); **Temporary Shadowbound Domain** — his restoring duel realm; **[Make Make's Assorted Fox Gummies]** — his full-allowance elixir bag; **Confectionery Credit (CC)** — the gummy nation's currency; **Reginald & Associates**, **Sssamuel**, **Sssanctuary** — the owl consultancy, the snake diplomat and the snake nation; **Mix Mix, Pew Pew, Make Make, Stab Stab, Bonk Bonk, Plan Plan, Mab Mab** — the Order personas and their fictional child.
+
+## Additions — 1 December 2026 (evening)
+- **Team Team** — the party's shorthand for the six undercover students; **Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan** — their personas (Phill, Umbra, Jake, Villy, Valdemar, Gudrun); **Aria** — Art's alias at the bakery; **Professor Bonk Bonk** — Valdemar as the accidental alchemist.
+- **[Slumbering Elixir of the Guardian]** — Phill's Legendary D-grade dormant restorative; **[Leather Coin Pouch of the Little Moon]** — his Uncommon first pouch; **vanity tooling** — his personalised-goods idea; **Vex certifications** — Eve's proposed independent competence qualifications.

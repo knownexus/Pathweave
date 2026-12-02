@@ -1,0 +1,26 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261201-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-12-01
+coverage_repair: ALT-SYNC-20261201-173
+meaning: |
+  The owner's export "Branch Pathweave connection status" (2026-12-01T20:48Z, TX-ASC-20261201-021..030, 587
+  msgs) states that 103 assistant replies could not be captured. At least 102 are located here as runs of
+  consecutive user messages with no reply between them (message ordinals within each package):
+  - TX-ASC-20261201-021: runs of consecutive user messages at 0011-0013, 0037-0041
+  - TX-ASC-20261201-022: runs of consecutive user messages at 0001-0002, 0024-0026, 0030-0031, 0045-0048, 0050-0052
+  - TX-ASC-20261201-023: runs of consecutive user messages at 0017-0018, 0034-0035
+  - TX-ASC-20261201-024: runs of consecutive user messages at 0007-0009, 0017-0019, 0035-0040
+  - TX-ASC-20261201-025: runs of consecutive user messages at 0007-0008, 0010-0015, 0021-0022, 0026-0028
+  - TX-ASC-20261201-026: runs of consecutive user messages at 0003-0013, 0035-0043, 0051-0052
+  - TX-ASC-20261201-027: runs of consecutive user messages at 0007-0009, 0029-0035, 0043-0054
+  - TX-ASC-20261201-028: runs of consecutive user messages at 0033-0042
+  - TX-ASC-20261201-029: runs of consecutive user messages at 0015-0017
+  - TX-ASC-20261201-030: runs of consecutive user messages at 0021-0022, 0030-0036, 0040-0051
+  Most fall in the shopping contest, the cooperative leatherwork lesson and the Order examination, so what the
+  cooperative's craftspeople, Umbra, Art and the examiner said in reply to those messages is unavailable.
+  Canon for those turns rests on the visible user messages, the visible replies around them and the owner's
+  OOC statements, never on reconstruction.
+source_receipt: canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-021/manifest.yaml
+repair_rule: Import only an exact later export or owner-supplied copy. Never reconstruct from the event record or summaries.

@@ -17,3 +17,6 @@
 
 ## 1 December — ALT-SYNC-20261201-172
 - Started the duel, watched Valdemar die and be restored, is "Plan Plan". Callbacks 375–379.
+
+## 1 December (evening) — ALT-SYNC-20261201-173
+- As "Plan Plan": leads the party "barely adequately"; can make conventional divine avatars (a compatible extension); offered to help with the Vex leadership curriculum. Callbacks 380–385.

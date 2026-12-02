@@ -2080,3 +2080,9 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 1. The tavern: Phill and Valdemar agree a death match; Phill's unused stat elixirs; the Order of the Malefic Viper persona plan; the fox gummies.
 2. The Temporary Shadowbound Domain; the animated confectionery; the duel with Valdemar (Phill wins; Valdemar restored); the Academy martial grounds class and [Sovereign Arcana of Desolation].
 3. **Endpoint (`ALT-CP-20261201-081`):** lunch at a Valhal restaurant.
+
+## 1 December (evening) — ALT-SYNC-20261201-173 / ALT-CP-20261201-082 (sources `TX-ASC-20261201-021`–`-030`, callbacks 380–385)
+1. The Order plan in detail (avatars, grade, passing caps); Phill's craft-rarity tests; the inverse alchemy contest with Duskleaf; Valdemar's twelve accidental products; the Slumbering Elixirs; remedial lessons on writing instructions; the research arrangement and Vex certification ideas.
+2. The 30,000 MC student-budget contest; Phill as "Make" at the cooperative; the leatherwork lesson with Umbra and Art; the bakery.
+3. The corrections to the Order roster; the party teleports to a public transport hub near the Order; reception and the D-grade entrance examination begins.
+4. **Endpoint (`ALT-CP-20261201-082`):** the Order's entrance examination; Phill's alchemy assessment as Make Make.

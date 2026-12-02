@@ -1297,3 +1297,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Fights:** Phill wants Villy, Umbra, Aeon and Eversmile; a rematch with Valdemar; the temporal-magic idea.
 - **Academy:** the guest lecture offer; the martial class's students; Jake's katar lesson with Bill.
 - **Oras:** meeting the Void being and selling information about himself.
+
+## Additions — ALT-SYNC-20261201-173
+- **The Order's entrance examination:** Phill's alchemy assessment (a persistent crystal affinity) is under way; the others' exams, the star tiers and tokens, the soul-based identification that can penetrate Jake's [Shroud of the Primordial], and keeping each primary skill at a passing grade.
+- **Alchemy research:** Duskleaf's formal dossier; independent reproduction of Valdemar's twelve products (water, three medical elixirs, the affinity-conversion reagent) and of the Slumbering Elixirs; whether a non-Phill brewer can match them.
+- **Vex and the Order:** the handbook, progressive volumes and recipe packs; independent Vex certifications (Eve's board proposal, leadership included); Villy's remedial lessons for instructors; royalties and attribution; nothing is signed.
+- **The cooperative:** the personalised-goods idea (for the next cooperative meeting); a possible return for more lessons (Make, Stab and Aria); the funded classes suggestion.
+- **Phill's D-grade avatar:** its thread allocation and how it relates to the body is unresolved (owner OOC); a cover identity as Make Make.
+- **The student-budget contest:** the final standings with the value column; Mira's new bow.

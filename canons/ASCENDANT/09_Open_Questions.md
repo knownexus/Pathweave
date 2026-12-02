@@ -430,3 +430,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - ~~Did Bill's team go to watch the death match?~~ Resolved (owner, 1 Dec): no, they had something else to do before the fight and went home. Open: where Hilda and Einar went.
 - ~~Where are Mira, Art, Artemis and Eve after the domain?~~ Resolved (owner, 1 Dec): they are at the restaurant too.
 - Which Order of the Malefic Viper classes will the party attend, and when?
+
+## Additions — ALT-SYNC-20261201-173
+- How many threads does Phill's D-grade avatar hold, and does it merge with the body?
+- Can anyone other than Phill or Valdemar reproduce the Slumbering Elixirs, the pure water and the three medical elixirs, and does the rarity come from the method or Valdemar's Records?
+- What will each of the six score at the entrance examination, and will the soul-based identification expose Jake's disguise?
+- What did the cooperative's craftspeople, Umbra, Art and the examiner say in the 103 lost replies (`GAP-ASC-20261201-001`)?

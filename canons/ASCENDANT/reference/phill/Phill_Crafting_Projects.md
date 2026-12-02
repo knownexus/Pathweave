@@ -678,6 +678,15 @@ See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pr
 | Aven's pattern assembly; material sample books; "Material Experiments" notebook | Promised (Aven's own projects) | Aven designs first; Novi helps decorate the covers. | `TX-ASC-20261129-005`, `-009`, `-010` |
 | Family embroidery commissions (Freya) | Active | Umbra's midnight-blue dress (foxes and moons), Mira's fawn, Art's two dresses, Novi's jacket with moons; Phill's waistcoat done. | `TX-ASC-20261129-004` |
 
+### Active — alchemy, the cover kit and the coin pouch (ALT-SYNC-20261201-173, callbacks 380–385)
+
+| Project | Status | Notes | Source |
+|---|---|---|---|
+| Alchemy handbook, progressive volumes and recipe packs (Vex) | Proposed | About 250 recipes and variants from his 400 learner bodies; free updates for buyers; Duskleaf writes the research dossier; nothing signed. | `EXP-ASC-0338` |
+| [Slumbering Elixir of the Guardian] | Done (prototype) | Legendary D-grade dormant restorative: 25,000 physical and 12,000 ethereal Health equivalent, 30 days; reproduction and commercial limits untested. | `EXP-ASC-0336` |
+| [Leather Coin Pouch of the Little Moon] | Done | Uncommon, D; black crescent; made by his avatar as Make; matching gold (Umbra) and silver (Art). | `EXP-ASC-0340` |
+| Cover kit as Make Make | Done | Common fitted D-grade set from the cooperative (15,850 MC, warranty). | `TX-ASC-20261201-026` |
+
 ## Part 8 — Books and manuscripts
 
 
