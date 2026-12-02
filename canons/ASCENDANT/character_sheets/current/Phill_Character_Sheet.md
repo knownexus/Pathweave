@@ -319,3 +319,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - As "Make Make" (level 161, a D-grade cover with a D-grade avatar): tested his craft rarity (Rare; the avatar Uncommon), taught the writing-instructions method to Villy, Duskleaf and Jake, proposed personalised goods to the cooperative, made an Uncommon little-moon coin pouch, taught a baker his hometown pasty, and began the Order's alchemy entrance exam. Callbacks 380–385.
+
+## 2 December — ALT-SYNC-20261202-174
+- Independent System Auditor (appointment, six functions; 6.75tn MC from ISA-000001..000004); the Order's Black token (cover Make Make); a covenant with Jake over sealed information; 1,000 Villy Points redeemed for a book of unanswered questions. Callbacks 386–394.

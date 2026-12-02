@@ -1317,3 +1317,7 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Villy and Duskleaf:** Phill gave them remedial lessons in writing instructions; Villy wants to present the results to the Order's instructors.
 - **Phill ↔ the Valhal cooperative:** Phill (as Make) is a warm acquaintance of Taren, Lysa and Orin and trades ideas; they do not know he is the donor.
 - **Phill ↔ Umbra and Art:** they shared an undercover leatherwork lesson and pasty baking; matching little-moon pouches (black, gold, silver).
+
+## Currentization — ALT-SYNC-20261202-174 (sources `TX-ASC-20261202-001`–`-020`, callbacks 386–394)
+- **Phill ↔ the System:** a paid auditor; the System keeps screening his complaints and routes them to him; **Phill ↔ Jake:** the covenant over sealed information; Phill sent Jake 1 credit; **Phill ↔ Villy:** Villy Points and a shared book of unanswered questions; **Phill ↔ Umbra:** the audit ISA-000004 answers her inquiry (Novi, Blue and Art).
+- **The Order:** the party's Black token holder is Make Make; Merielle and Test Test know his persona only.

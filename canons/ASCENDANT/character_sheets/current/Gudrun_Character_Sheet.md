@@ -20,3 +20,6 @@
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - As "Plan Plan": leads the party "barely adequately"; can make conventional divine avatars (a compatible extension); offered to help with the Vex leadership curriculum. Callbacks 380–385.
+
+## 2 December — ALT-SYNC-20261202-174
+- Silver token (3 stars) as Plan Plan; chose Willowmere's kitchen. Callbacks 386–394.

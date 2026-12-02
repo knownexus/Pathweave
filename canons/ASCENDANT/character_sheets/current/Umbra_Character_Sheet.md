@@ -286,3 +286,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - As "Stab Stab": kept Phill's Rare hat, joined the leatherwork lesson pretending not to know him (gold crescent pouch), and went to the Order as his wife in the cover. Callbacks 380–385.
+
+## 2 December — ALT-SYNC-20261202-174
+- Her System inquiry on identity was answered by ISA-000004; bronze token (2 stars, level 6) as Stab Stab; "wife" of Make Make. Callbacks 386–394.

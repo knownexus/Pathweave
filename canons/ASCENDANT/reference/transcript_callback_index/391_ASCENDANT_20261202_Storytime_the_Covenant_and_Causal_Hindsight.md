@@ -1,0 +1,7 @@
+# Callback 391 — Storytime, the covenant and causal hindsight
+
+**Source:** `TX-ASC-20261202-011` 0001 – `-013` 0028. `EXP-ASC-0351`. No fights.
+
+- **`-011` 0001–0028 — the writing.** Phill explains why the last volume ends just before they met, whether to include a self-insert, a possible anonymous crossover, the title "The Maker"; he reads Book 1 chapter 1 ("Another Monday morning"); owner OOC: continue from the Primal Hunter canon with summaries and commentary and pause at Jake's Bloodline; Phill says this is why it sits in his private section (Jake reads the description of his Bloodline).
+- **`-012` 0001–0020 — chapters.** Phill reads through the Tutorial and the Challenge Dungeon (chapters 31–36; owner OOC: the actual Book 1 PDF in his library), skips the Bloodline details, then reads from Book 2 the section where Eversmile and Villy pause time after William dies; Jake and Villy are startled that Phill knows details neither told him.
+- **`-013` 0001–0028 (`EXP-ASC-0351`).** Phill explains that he reconciled doubtful facts with causal points in time (he did not "watch"), partitioned the section, processed it in seclusion, stored the result and wiped the thread; he offers Jake a **covenant** giving Jake access to the sealed information and authority over what Phill may keep (it contains every secret Jake consciously thought until they met); Jake accepts. Phill complains about the Path of Myriad Choices and reconstructing the simulation, and the causal difficulty of Jake's Eternal Hunger.

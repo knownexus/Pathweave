@@ -74,3 +74,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - As "Bonk Bonk": accidentally produced twelve alchemical products (including pure water by transmutation and Rare to Epic medical elixirs) and the Legendary Slumbering Elixir of Restoration; "Professor Bonk Bonk"; wears a Common hat; must pass only barely in martial skills. Callbacks 380–385.
+
+## 2 December — ALT-SYNC-20261202-174
+- Silver token as Bonk Bonk (seven attempts); his voice corrected (not all caps comic relief). Callbacks 386–394.

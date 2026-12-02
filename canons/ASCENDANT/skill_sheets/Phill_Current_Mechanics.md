@@ -136,3 +136,6 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 
 ## Update — 1 December 2026
 - [Desolate Arcana] → **[Sovereign Arcana of Desolation]** (Divine, by Authority); a Temporary Shadowbound Domain that restores the dead automatically; System induction of a construct; a Record-based stat elixir allowance (75,714 base points, mostly unspent). Levels unchanged (Race 521, Class 501, Profession 541); all the gummies were eaten and the attributes are reconciled (native 3,970,069, effective 4,030,286; `02` §1.2, Reconciliation 6).
+
+## Update — 2 December 2026
+- Appointed [Independent System Auditor] (Auditor's Interface; ISA-000001..000004 accepted, 6.75tn MC); Order Black token (cover Make Make). Levels and attributes unchanged (native 3,970,069, effective 4,030,286; `02` §1.29).

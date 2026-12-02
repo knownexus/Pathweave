@@ -2,8 +2,8 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261201-082",
-    "location_id": "LOC-order-entrance-examination",
+    "checkpoint": "ALT-CP-20261202-083",
+    "location_id": "LOC-order-tavern",
     "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
@@ -13,7 +13,7 @@
       "CHR-valdemar",
       "CHR-gudrun"
     ],
-    "endpoint": "TX-ASC-20261201-030#0066"
+    "endpoint": "TX-ASC-20261202-020#0014"
   },
   "locations": [
     {
@@ -951,6 +951,35 @@
       "path": "the Order of the Malefic Viper > the Order's entrance examination"
     },
     {
+      "id": "LOC-willowmere-estate",
+      "name": "Willowmere",
+      "aliases": [
+        "the Willowmere estate",
+        "Willowmere estate",
+        "the Willowmere dining room"
+      ],
+      "parent": "LOC-order-of-the-malefic-viper",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261202-006..010",
+      "note": "The inner-member private estate the party took: six bedrooms, kitchen, gardens, balcony over a lake, workshops and cottages.",
+      "path": "the Order of the Malefic Viper > Willowmere"
+    },
+    {
+      "id": "LOC-order-tavern",
+      "name": "the Order's tavern",
+      "aliases": [
+        "the tavern in the Order",
+        "the Order tavern"
+      ],
+      "parent": "LOC-order-of-the-malefic-viper",
+      "kind": "venue",
+      "status": "inferred",
+      "source": "TX-ASC-20261202-019..020",
+      "note": "A tavern within the Order; name not stated; Villy is its landlord (Jake).",
+      "path": "the Order of the Malefic Viper > the Order's tavern"
+    },
+    {
       "id": "LOC-order-of-the-malefic-viper",
       "name": "the Order of the Malefic Viper",
       "aliases": [
@@ -1535,9 +1564,9 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-order-entrance-examination",
+      "location": "LOC-order-tavern",
       "mode": "focus",
-      "last_message": "TX-ASC-20261201-030 0066",
+      "last_message": "TX-ASC-20261202-020 0014",
       "with": [
         "CHR-umbra",
         "CHR-jake",

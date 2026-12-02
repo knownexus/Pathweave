@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 1 Dec 2026 (the 1 Dec section at the end); earlier: 29 Nov 2026 (`02` §1.21–§1.24: the 26–28 Nov sections at the end, plus the 29 Nov Blessing of Umbra entries above); earlier: 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
+**Current through:** 2 Dec 2026 (the 2 Dec section at the end); earlier: 1 Dec 2026 (the 1 Dec section at the end); earlier: 29 Nov 2026 (`02` §1.21–§1.24: the 26–28 Nov sections at the end, plus the 29 Nov Blessing of Umbra entries above); earlier: 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
 
 ## Quick index
 
@@ -602,3 +602,7 @@ These are inherent abilities or techniques, not skills; they are listed so nobod
 - **Temporary Shadowbound Domain:** built on [Architecture of the Shadowbound World] with [That Which Was Shall Be Again] incorporated; genuine death permitted, automatic restoration of original identity (including after annihilation), no temporal reversal; validated on a single-threaded Phill and on Valdemar (`EXP-ASC-0328`).
 - **System induction by Authority:** an animated liquorice construct was inducted as an independent System subject (no life or consciousness; its Records are its own) and received a Lesser Blessing from Villy (`EXP-ASC-0327`).
 - **Stat elixirs by function:** an elixir can be made in any form (fox gummies); Phill's Eidolon allowance is Record-based, about twice the conventional (`EXP-ASC-0321`..`0323`).
+
+## 2 December (`02` §1.29)
+- **[Independent System Auditor]** (appointment, not a skill; separate from Class, Race, Profession and Titles): functions in the **Auditor's Interface** that do not occupy skill slots: [Formal Query], [Causal Provenance], [Decision Trace], [Isolated Test Environment], [Integrity Verification], [Case Management]. It gives no authority to change System mechanics, override choices, grant rewards or alter Records; referrals and workload are voluntary (`07b`). Earned after the title [Unpaid System Auditor].
+- No new skills or evolutions this export.

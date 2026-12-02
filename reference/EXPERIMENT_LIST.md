@@ -347,5 +347,19 @@
 | EXP-ASC-0339 | Personalised leather goods for adventuring teams | proposal | proposed | Phill (as Make) | TX-ASC-20261201-028 #0038 |
 | EXP-ASC-0340 | The little-moon coin pouch appraised | assessment | completed | Phill's D-grade avatar | TX-ASC-20261201-029 #0001 |
 | EXP-ASC-0341 | The Order of the Malefic Viper D-grade entrance examination: alchemy | assessment | ongoing | Phill ("Make Make", level 161), the examiner | TX-ASC-20261201-030 #0038 |
+| EXP-ASC-0342 | Imbuing a dull crystal with Earth | assessment | completed | Make Make (Phill) | TX-ASC-20261202-001 #0005 |
+| EXP-ASC-0343 | Two restorative vials: stable and deteriorated | assessment | completed | Make Make (Phill) | TX-ASC-20261202-001 #0023 |
+| EXP-ASC-0344 | The four-pylon mana puzzle | assessment | completed | Make Make (Phill) | TX-ASC-20261202-002 #0009 |
+| EXP-ASC-0345 | The array exam and the binary-logic vent | assessment | completed | Make Make (Phill) | TX-ASC-20261202-002 #0023 |
+| EXP-ASC-0346 | Thirty days of mental endurance | assessment | completed | Make Make (Phill) | TX-ASC-20261202-002 #0043 |
+| EXP-ASC-0347 | Archery and the towel golem | assessment | completed | Make Make (Phill) | TX-ASC-20261202-003 #0001 |
+| EXP-ASC-0348 | Adaptability: shadow vault and Go Fish | assessment | completed | Make Make (Phill) | TX-ASC-20261202-003 #0055 |
+| EXP-ASC-0349 | The seven spheres in a sleeping bag | assessment | completed | Make Make (Phill) | TX-ASC-20261202-004 #0019 |
+| EXP-ASC-0350 | The agreed alchemical conditions with off switches | agreement | completed | Phill, Jake, Villy, Umbra, Valdemar, Gudrun | TX-ASC-20261202-008 #0017 |
+| EXP-ASC-0351 | Jake's sealed information and the covenant | covenant | completed | Phill, Jake | TX-ASC-20261202-013 #0003 |
+| EXP-ASC-0352 | The Independent System Auditor appointment and ISA-000001 | appointment | completed | Phill | TX-ASC-20261202-013 #0029 |
+| EXP-ASC-0353 | ISA-000002: skill descriptions | audit | completed | Phill | TX-ASC-20261202-015 #0001 |
+| EXP-ASC-0354 | ISA-000004: identity and personhood | audit | completed | Phill | TX-ASC-20261202-016 #0009 |
+| EXP-ASC-0355 | ISA-000003: informed progression choices | audit | completed | Phill | TX-ASC-20261202-017 #0011 |
 
-341 entries.
+355 entries.

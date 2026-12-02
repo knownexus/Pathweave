@@ -965,6 +965,12 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Alchemy:** about 250 recipes and variants from the 400 bodies that learned alchemy; the Slumbering Elixir of the Guardian prototype (`EXP-ASC-0336`).
 - **Fights:** none. Levels, attributes and equipment unchanged (Reconciliation 6).
 
+### 1.29 2 December additions (sources `TX-ASC-20261202-001`–`-020`, callbacks 386–394)
+- **Independent System Auditor:** an appointment separate from Class, Race, Profession and Titles; functions in the Auditor's Interface; earned the title [Unpaid System Auditor] first (`EXP-ASC-0352`; `07b`).
+- **Audits:** ISA-000001 (250bn MC), ISA-000002 (1.25tn), ISA-000004 (3.75tn) and ISA-000003 (1.5tn) accepted: 6.75tn MC gross, Records awarded, no levels; PT-MC 7,263,999,999,999 (`finances/`).
+- **Order:** Make Make's Black token (inner membership) and cover persona (`TX-ASC-20261202`); no change to levels or attributes in §1.2.
+- Sealed information: a covenant gives Jake access to what Phill sealed (`EXP-ASC-0351`).
+
 ## SECTION 2 — History
 
 All dated addenda formerly here (the CP024 correction, index discoveries and the older "currentization" notes), the superseded attribute tables and the old §1.13 currentization text were **moved verbatim** to `reference/phill/Phill_Stat_Sheet_History.md` (13 Nov). Their current content is folded into Section 1 (§1.14, §1.15) and Part A. References to "Section 2 item N" mean the numbered entries in that file.
