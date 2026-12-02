@@ -2,14 +2,18 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261202-084",
+    "checkpoint": "ALT-CP-20261203-085",
     "location_id": "LOC-willowmere-estate",
     "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
-      "CHR-umbra"
+      "CHR-umbra",
+      "CHR-jake",
+      "CHR-villy",
+      "CHR-valdemar",
+      "CHR-gudrun"
     ],
-    "endpoint": "TX-ASC-20261202-022#0061"
+    "endpoint": "TX-ASC-20261202-033#0048"
   },
   "locations": [
     {
@@ -1562,9 +1566,13 @@
       "time_rate": "1:1",
       "location": "LOC-willowmere-estate",
       "mode": "focus",
-      "last_message": "TX-ASC-20261202-022 0061",
+      "last_message": "TX-ASC-20261202-033 0048",
       "with": [
-        "CHR-umbra"
+        "CHR-umbra",
+        "CHR-jake",
+        "CHR-villy",
+        "CHR-valdemar",
+        "CHR-gudrun"
       ]
     },
     {

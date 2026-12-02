@@ -361,5 +361,13 @@
 | EXP-ASC-0353 | ISA-000002: skill descriptions | audit | completed | Phill | TX-ASC-20261202-015 #0001 |
 | EXP-ASC-0354 | ISA-000004: identity and personhood | audit | completed | Phill | TX-ASC-20261202-016 #0009 |
 | EXP-ASC-0355 | ISA-000003: informed progression choices | audit | completed | Phill | TX-ASC-20261202-017 #0011 |
+| EXP-ASC-0356 | Mana foxes and pincers as a drinking contest | demonstration | completed | Make Make (Phill), Stab, Mix, Bonk, Pew, Plan | TX-ASC-20261202-024 #0023 |
+| EXP-ASC-0357 | Bonk's axes essay and the red-pen rebuttal | demonstration | completed | Phill, Bonk | TX-ASC-20261202-030 #0023 |
+| EXP-ASC-0358 | The Risk-o-Meter for Plan | creation | completed | Phill, Plan | TX-ASC-20261202-031 #0011 |
+| EXP-ASC-0359 | Umbra's cube and the causal replay of the duel | creation | completed | Phill, Umbra | TX-ASC-20261202-031 #0021 |
+| EXP-ASC-0360 | Pew's Adventure Cube | creation | completed | Phill, Pew | TX-ASC-20261202-032 #0003 |
+| EXP-ASC-0361 | The six cubes and the network review | creation | completed | Phill | TX-ASC-20261202-032 #0019 |
+| EXP-ASC-0362 | The System's supervisor query | query | completed | Make Make (Phill) | TX-ASC-20261202-033 #0001 |
+| EXP-ASC-0363 | The Divine water jug | creation | completed | Phill, Umbra | TX-ASC-20261202-033 #0023 |
 
-355 entries.
+363 entries.

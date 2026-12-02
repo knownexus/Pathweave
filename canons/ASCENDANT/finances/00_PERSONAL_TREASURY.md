@@ -48,3 +48,5 @@ All bodies of Phill belong to one continuing person; personal funds do not multi
 - If a higher-authority fact or explicit later owner correction conflicts, reconcile without silently rewriting history. Keep prior values and the reason for adjustment in the journal. No ROOT or corporate ledger changes follow from this register.
 
 Sources: owner instructions of 28 Nov 2026 (opening) and 29 Nov 2026 (approved material inventory and valuation); `../economy/00_ECONOMY_INDEX.md`; `../economy/01_VXC_Accounting_and_Exchange.md`; `../vex_inc/04_COMPENSATION_AND_OWNERSHIP.md`. No live FX conversion has been performed.
+
+**Academy Credits (2 Dec 2026, `TX-ASC-20261202-033`):** Make Make's black token shows **24,990 AC** (the Order Academy's lesson currency, not MC); the noon Foundations of Potion Brewing lesson costs 10 AC. Lesson and service prices in the catalogue are indicative; no MC moved.

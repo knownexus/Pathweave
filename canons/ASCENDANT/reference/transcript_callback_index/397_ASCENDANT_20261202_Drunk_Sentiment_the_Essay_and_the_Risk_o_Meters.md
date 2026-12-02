@@ -1,0 +1,10 @@
+# Callback 397 — Drunk sentiment, the essay and the Risk-o-Meters
+
+**Source:** `TX-ASC-20261202-029` 0001 – `-031` 0036. `EXP-ASC-0357`, `EXP-ASC-0358`, `EXP-ASC-0359`. No fights.
+
+- **`-029` 0001–0048.** More drinks (Plan has water); ideas for camping in a forest with F-grade avatars; Bonk's never-have-I-ever (deliberately skipped sleep); Make's pre-System insomnia (princess and the pea); the alcohol effects (owner OOC 0037): Villy and Jake least affected, then Valdemar; Stab unguarded; Make: "Handsome? She is objectively...".
+- **`-030` 0001–0022.** Make's remarks on interest ("if someone I care about is talking about something that interests them, it interests me"); two-truths rounds; Make: "as long as I'm more alive than my opponent, that's a win".
+- **`-030` 0023–0046 (`EXP-ASC-0357`).** The axes essay: Make asks Bonk whether he would buy a book titled why axes are objectively the worst weapon; Make writes an intellectually dishonest essay by shadow-writing in authoritative style; Bonk writes a rebuttal; Make annotates it in red pen, dismantling it with precisely targeted logic; the point: a novice could not tell; Vex Inc's aim of establishing a trustworthy (not infallible) source of information.
+- **`-031` 0001–0010.** Pew is never terrible at anything he cares about; Bonk's gift-embarrassment never-have-I-ever (Make: no; he enjoys making the other person feel seen).
+- **`-031` 0011–0020 (`EXP-ASC-0358`).** Make gives Plan a small **Risk-o-Meter** cube (display: Fine, Having fun, In danger…) built with causal connections and an interface: it measures the current causal probability of imminent death or serious harm for Bonk, with optional alerts when mana is added; Plan is touched.
+- **`-031` 0021–0036 (`EXP-ASC-0359`).** Umbra receives a black cube with silver trim configured for Phill; the group replays the Valdemar duel in a causal reconstruction bubble (Plan's and Stab's cubes watching): the cube flags the destruction of a skill avatar as a danger classification; owner correction recorded: Phill was fine, he lost an avatar not a manifestation.

@@ -3423,3 +3423,83 @@ Question: Should progression offers disclose lost and retained capabilities?
 Result: Mandatory material-consequence disclosure and comparative descriptions approved; automated recommendations rejected; 1.5 trillion Multiversal Credits; gross audit earnings 6.75 trillion.
 Tags: #phill #system #auditor #isa-000003
 Source: callback 393.
+
+## EXP-ASC-0356 — Mana foxes and pincers as a drinking contest
+Start: TX-ASC-20261202-024 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-024/shard-001_messages-0001-0074.md msg 0023 — "Sure"
+End:   TX-ASC-20261202-024 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-024/shard-001_messages-0001-0074.md msg 0036 — "Stab lifts the ball and deposits it neatly on th"
+Kind: demonstration · Status: completed · Who: Make Make (Phill), Stab, Mix, Bonk, Pew, Plan · Watching: the table
+Location: the Order's tavern
+Question: Can a cognitive task test who is too drunk?
+Result: Stab, Make and Mix make mana foxes (Make forms Vex); the lifting-the-ball-with-mana-pincers task tests precision of formation, pressure and movement; Bonk's pincers close too hard.
+Tags: #order #tavern #mana #game
+Source: callback 395.
+
+## EXP-ASC-0357 — Bonk's axes essay and the red-pen rebuttal
+Start: TX-ASC-20261202-030 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-030/shard-001_messages-0001-0046.md msg 0023 — "*i turn to bonk* so you're saying if you saw a b"
+End:   TX-ASC-20261202-030 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-030/shard-001_messages-0001-0046.md msg 0036 — "Bonk's laughter subsides, and he looks down at t"
+Kind: demonstration · Status: completed · Who: Phill, Bonk · Watching: Mix, Plan, Stab, Pew
+Location: the Order's tavern
+Question: Can a dishonest essay fool an expert?
+Result: Phill shadow-writes an authoritative false essay; Bonk rebuts it; Phill's red-pen annotations dismantle the rebuttal with targeted logic; a point about novices and why Vex Inc exists (trustworthy, not infallible).
+Tags: #phill #bonk #essay #vex-inc
+Source: callback 397.
+
+## EXP-ASC-0358 — The Risk-o-Meter for Plan
+Start: TX-ASC-20261202-031 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-031/shard-001_messages-0001-0036.md msg 0011 — "*i take out a small cube with a little screen, a"
+End:   TX-ASC-20261202-031 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-031/shard-001_messages-0001-0036.md msg 0020 — "Plan smiles broadly."
+Kind: creation · Status: completed · Who: Phill, Plan · Watching: Bonk, Stab, Pew, Mix
+Location: the Order's tavern
+Question: Can a cube report Bonk's risk of serious harm?
+Result: A causal cube reads the current probability of imminent death or serious harm (Fine, Having fun, In danger…), with optional alerts; honest about uncertainty.
+Tags: #phill #risk-o-meter #plan #bonk
+Source: callback 397.
+
+## EXP-ASC-0359 — Umbra's cube and the causal replay of the duel
+Start: TX-ASC-20261202-031 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-031/shard-001_messages-0001-0036.md msg 0021 — "Would you like one love?"
+End:   TX-ASC-20261202-031 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-031/shard-001_messages-0001-0036.md msg 0030 — "Mix looks at the display again, then nods."
+Kind: creation · Status: completed · Who: Phill, Umbra · Watching: Plan, Mix, Pew, Bonk
+Location: the Order's tavern
+Question: What would the cube have said during the Valdemar duel?
+Result: A black cube with silver trim is tuned to Phill; a causal replay classifies the loss of a skill avatar as danger, which Phill corrects (he lost an avatar, not a manifestation).
+Tags: #phill #risk-o-meter #umbra #replay
+Source: callback 397.
+
+## EXP-ASC-0360 — Pew's Adventure Cube
+Start: TX-ASC-20261202-032 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-032/shard-001_messages-0001-0022.md msg 0003 — "*i write a note, stick it to it and teleport it"
+End:   TX-ASC-20261202-032 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-032/shard-001_messages-0001-0022.md msg 0010 — "The cube expands its learning review into a deta"
+Kind: creation · Status: completed · Who: Phill, Pew · Watching: the table
+Location: the Order's tavern
+Question: Can a cube give Jake spoiler-free post-hunt reviews?
+Result: Discovery journal, learning review, spoiler-free mode and emergency warning; a replay of the Arena 7-C fight yields "The Wake-Up Call" (defeat, exceptional learning value).
+Tags: #phill #adventure-cube #jake
+Source: callback 398.
+
+## EXP-ASC-0361 — The six cubes and the network review
+Start: TX-ASC-20261202-032 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-032/shard-001_messages-0001-0022.md msg 0019 — "*i clone it and redirect it to umbra*"
+End:   TX-ASC-20261202-032 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-032/shard-001_messages-0001-0022.md msg 0022 — "All six cubes illuminate simultaneously. The net"
+Kind: creation · Status: completed · Who: Phill · Watching: all six
+Location: the Order's tavern
+Question: What does a shared cube network say about the group?
+Result: Six attuned cubes with permissioned sharing produce a Collaborative Group Analysis ("Six Questionable Individuals").
+Tags: #phill #cubes #network
+Source: callback 398.
+
+## EXP-ASC-0362 — The System's supervisor query
+Start: TX-ASC-20261202-033 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-033/shard-001_messages-0001-0048.md msg 0001 — "That'd actually an excellent point."
+End:   TX-ASC-20261202-033 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-033/shard-001_messages-0001-0048.md msg 0004 — "Five Vex notifications arrive simultaneously. Pl"
+Kind: query · Status: completed · Who: Make Make (Phill) · Watching: all six
+Location: the Order's tavern
+Question: Is there a reliable supervisor for this group?
+Result: The System: no verified suitable candidate; individual accountability recommended; the network adds an addendum.
+Tags: #system #query #supervisor
+Source: callback 399.
+
+## EXP-ASC-0363 — The Divine water jug
+Start: TX-ASC-20261202-033 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-033/shard-001_messages-0001-0048.md msg 0023 — "*i smile to myself and return to umbra, after ha"
+End:   TX-ASC-20261202-033 canons/ASCENDANT/transcripts/sessions/2026-12-02/TX-ASC-20261202-033/shard-001_messages-0001-0048.md msg 0026 — "Umbra: Oh, naturally. Heaven forbid we hydrate u"
+Kind: creation · Status: completed · Who: Phill, Umbra · Watching: —
+Location: Willowmere's bedroom
+Question: Can Phill raise a jug's rarity without touching the water?
+Result: By Authority the jug becomes [Water Jug (Divine)] while the water stays [Water (Common)].
+Tags: #phill #authority #jug
+Source: callback 399.
