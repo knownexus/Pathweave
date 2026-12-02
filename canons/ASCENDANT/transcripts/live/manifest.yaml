@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 180
-total_captures: 143
-total_messages: 2466
+next_sequence: 181
+total_captures: 144
+total_messages: 2487
 last_capture:
-  id: CAP-ASC-20261201-000179
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261201-000179.md
-  sha256: d2b65a5ce836c6b45a9f16e4c578324bfe95ea50f39952a39cdb5463023855df
-  message_count: 100
+  id: CAP-ASC-20261202-000180
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261202-000180.md
+  sha256: 80e05f99e477a5353306d369578695984270e3a9753fa21f0563e4f32b30d6a4
+  message_count: 21
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i hand him a seven* ((meanwhile - jake))"
-  ends: "*i hand him a seven* ((meanwhile - jake))"
+  starts: "Surely mana manipulation is harder drunk"
+  ends: "Surely mana manipulation is harder drunk"
