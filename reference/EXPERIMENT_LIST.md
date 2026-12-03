@@ -369,5 +369,67 @@
 | EXP-ASC-0361 | The six cubes and the network review | creation | completed | Phill | TX-ASC-20261202-032 #0019 |
 | EXP-ASC-0362 | The System's supervisor query | query | completed | Make Make (Phill) | TX-ASC-20261202-033 #0001 |
 | EXP-ASC-0363 | The Divine water jug | creation | completed | Phill, Umbra | TX-ASC-20261202-033 #0023 |
+| EXP-ASC-0364 | Academy Credits, tokens and the receptionist joke | demonstration | completed | Phill, Umbra, Jake, Villy | TX-ASC-20261203-001 #0013 |
+| EXP-ASC-0365 | Founding Jakeism and the Council of Dissent | proposal | completed | Phill, Jake, Valdemar, Villy | TX-ASC-20261203-002 #0033 |
+| EXP-ASC-0366 | The joint teaching consultation | assessment | completed | Phill (as Make Make), a Mana Theory and a System Studies representative (both B-grade) | TX-ASC-20261203-004 #0041 |
+| EXP-ASC-0367 | The Gilderoy Lockhart opening speech | demonstration | completed | Phill, Jake, Villy, Umbra | TX-ASC-20261203-007 #0033 |
+| EXP-ASC-0368 | Foundations of Potion Brewing class | demonstration | completed | Phill, Jake, Umbra, Villy, Stab Stab | TX-ASC-20261203-008 #0013 |
+| EXP-ASC-0369 | The faculty lounge conversation | assessment | completed | Potions instructor | TX-ASC-20261203-010 #0029 |
+| EXP-ASC-0370 | Duskleaf, the capacity request and Phill's own enrolment | demonstration | completed | Phill (Library body), Duskleaf | TX-ASC-20261203-010 #0049 |
+| EXP-ASC-0371 | Finding a D-grade Minaga for the Order | research | completed | Phill (Library body), Minaga, Maze Maze, Order examiners | TX-ASC-20261203-011 #0021 |
+| EXP-ASC-0372 | Maze Maze and the navigation arrows | demonstration | completed | Phill, Maze Maze, Order | TX-ASC-20261203-012 #0023 |
+| EXP-ASC-0373 | The Maze Walker interface | experiment | completed | Phill, Maze Maze | TX-ASC-20261203-013 #0001 |
+| EXP-ASC-0374 | Disclosing the Auditor role to Minaga | audit | completed | Phill, Maze Maze | TX-ASC-20261203-013 #0025 |
+| EXP-ASC-0375 | Minaga's recognition and progression investigations | audit | completed | Phill | TX-ASC-20261203-014 #0001 |
+| EXP-ASC-0376 | Compensation and the affected population | audit | completed | Phill | TX-ASC-20261203-016 #0003 |
+| EXP-ASC-0377 | Restoration limits and causal liability | research | completed | Phill | TX-ASC-20261203-018 #0001 |
+| EXP-ASC-0378 | ISA-000005 remuneration and oversight | audit | completed | Phill | TX-ASC-20261203-019 #0005 |
+| EXP-ASC-0379 | ISA-000005 submitted | audit | completed | Phill, the System | TX-ASC-20261203-022 #0001 |
+| EXP-ASC-0380 | The Continuity Sphere and a twelfth Transcendence | creation | completed | Phill | TX-ASC-20261203-023 #0001 |
+| EXP-ASC-0381 | R-006 and the fourth-generation Continuity Nexus | creation | completed | Phill | TX-ASC-20261203-025 #0005 |
+| EXP-ASC-0382 | The Continuity Nexus licence | proposal | completed | Phill, the System | TX-ASC-20261203-026 #0001 |
+| EXP-ASC-0383 | Validation restorations of 66 candidates | experiment | completed | Phill | TX-ASC-20261203-026 #0009 |
+| EXP-ASC-0384 | CN-V043 and the collective | experiment | completed | Phill, Constituent 9, the Collective | TX-ASC-20261203-028 #0003 |
+| EXP-ASC-0385 | Fifth-generation Nexus and first deployment | creation | completed | Phill | TX-ASC-20261203-030 #0007 |
+| EXP-ASC-0386 | The Restoration Trust endowment | proposal | completed | Phill, the System | TX-ASC-20261203-031 #0003 |
+| EXP-ASC-0387 | The Genesis Foundry prototype and valuation | creation | completed | Phill | TX-ASC-20261203-032 #0001 |
+| EXP-ASC-0388 | The Genesis Programme and institutional funding | proposal | completed | Phill, the System | TX-ASC-20261203-033 #0001 |
+| EXP-ASC-0389 | Foundry licence, tariffs and ownership | proposal | completed | Phill, the System | TX-ASC-20261203-033 #0009 |
+| EXP-ASC-0390 | Second and third generation Foundries and the Convergence | creation | completed | Phill | TX-ASC-20261203-035 #0003 |
+| EXP-ASC-0391 | The Genesis-Continuity licence | proposal | completed | Phill, the System | TX-ASC-20261203-037 #0005 |
+| EXP-ASC-0392 | Contractual interfaces and deployments | creation | completed | Phill | TX-ASC-20261203-038 #0007 |
+| EXP-ASC-0393 | Independent governance and the IERC | proposal | completed | Phill, the System | TX-ASC-20261203-039 #0007 |
+| EXP-ASC-0394 | Genesis Holdings capitalised | creation | completed | Phill | TX-ASC-20261203-040 #0005 |
+| EXP-ASC-0395 | Genesis Holdings administrative architecture and founder's licence | creation | completed | Phill | TX-ASC-20261203-001 #0001 |
+| EXP-ASC-0396 | Ratifying GH-L001 and deploying 160 instances | creation | completed | Phill, Foundation of Autonomous Enterprise | TX-ASC-20261203-041 #0001 |
+| EXP-ASC-0397 | Genesis Prime, the first commercial reality | creation | completed | Phill, Genesis Reality Holdings | TX-ASC-20261203-041 #0003 |
+| EXP-ASC-0398 | GH-RES-001 industrial market strategy | research | completed | Phill, Commercial Intelligence matrix | TX-ASC-20261203-042 #0001 |
+| EXP-ASC-0399 | Strategy C and the initial facility activation | proposal | completed | Phill | TX-ASC-20261203-043 #0001 |
+| EXP-ASC-0400 | GH-V001 industrial and temporal validation | experiment | completed | Phill | TX-ASC-20261203-043 #0003 |
+| EXP-ASC-0401 | GH-RES-002 autonomous high-grade materials and the Genesis Crucible | creation | completed | Phill | TX-ASC-20261203-044 #0001 |
+| EXP-ASC-0402 | GH-D002 Crucible deployment and licence extension | creation | completed | Phill | TX-ASC-20261203-045 #0001 |
+| EXP-ASC-0403 | Sacred rarity and Crucible II (GH-RES-003, GH-U001) | creation | completed | Phill | TX-ASC-20261203-046 #0001 |
+| EXP-ASC-0404 | Divine-grade materials and Crucible III (GH-RES-004) | research | completed | Phill | TX-ASC-20261203-047 #0001 |
+| EXP-ASC-0405 | Autonomous Divine craftsmanship and the Genesis Artificer (GH-RES-005) | creation | completed | Phill | TX-ASC-20261203-048 #0001 |
+| EXP-ASC-0406 | Crucible III upgrade and Artificer deployment (GH-U002, GH-D003) | creation | completed | Phill | TX-ASC-20261203-049 #0001 |
+| EXP-ASC-0407 | GH-CAT-001 product catalogue and approval | proposal | completed | Phill | TX-ASC-20261203-050 #0001 |
+| EXP-ASC-0408 | GH-V002 complete catalogue validation | experiment | completed | Phill | TX-ASC-20261203-052 #0001 |
+| EXP-ASC-0409 | Exclusive supply and distribution with Vex Inc (GH-VEX-001, -002, -SP001) | proposal | completed | Phill | TX-ASC-20261203-053 #0001 |
+| EXP-ASC-0410 | GH-VEX-SP001 approval and executive review | proposal | completed | Phill, Eve, Aeon, Morenaga | TX-ASC-20261203-056 #0001 |
+| EXP-ASC-0411 | Unresolved System obligations register | assessment | completed | Phill | TX-ASC-20261203-056 #0005 |
+| EXP-ASC-0412 | GC-V001 remuneration reconciliation | audit | completed | Phill, the System | TX-ASC-20261203-057 #0003 |
+| EXP-ASC-0413 | ISA-000006 Historical Consent Reconciliation | audit | completed | Phill, the System | TX-ASC-20261203-058 #0001 |
+| EXP-ASC-0414 | IIR-000001 implementation review of six audits | audit | completed | Phill | TX-ASC-20261203-059 #0001 |
+| EXP-ASC-0415 | IIR-000002 and IIR-000003 liability and continuing remediation | audit | completed | Phill, the System | TX-ASC-20261203-060 #0001 |
+| EXP-ASC-0416 | IIR-000004 Historical System Liability Reserve | audit | completed | Phill, the System | TX-ASC-20261203-061 #0003 |
+| EXP-ASC-0417 | IIR-000005 Individual Historical Compensation Framework | audit | completed | Phill | TX-ASC-20261203-062 #0001 |
+| EXP-ASC-0418 | IERC appointment procedures (IERC-001) | proposal | completed | Phill, Foundation of Existential Justice | TX-ASC-20261203-063 #0001 |
+| EXP-ASC-0419 | IIR-000006 and IIR-000007 compensation assessment and offers | audit | completed | Phill, the System | TX-ASC-20261203-064 #0001 |
+| EXP-ASC-0420 | IIR-000008 and IIR-000009 achievement recognition and offers | audit | completed | Phill, the System | TX-ASC-20261203-065 #0001 |
+| EXP-ASC-0421 | IIR-000010 Right to Restorative Choice | audit | completed | Phill | TX-ASC-20261203-067 #0001 |
+| EXP-ASC-0422 | Trust and Programme governance and obligations review | proposal | completed | Phill | TX-ASC-20261203-068 #0001 |
+| EXP-ASC-0423 | IIR-000011 consolidated corrective deployment | audit | completed | Phill | TX-ASC-20261203-069 #0001 |
+| EXP-ASC-0424 | IIR-000012 delegation and exception-only notifications | audit | completed | Phill | TX-ASC-20261203-070 #0001 |
+| EXP-ASC-0425 | CN-V043 reunion arrangements | assessment | completed | Phill, CN-V043 participants | TX-ASC-20261203-070 #0005 |
 
-363 entries.
+425 entries.

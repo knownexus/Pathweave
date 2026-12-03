@@ -17,5 +17,8 @@ No loan repayment, dividend, investment purchase, equity transfer, market valuat
 
 Private investment cash remains in the main treasury until explicitly allocated or invested. No suggested earmarks are adopted. Corporate ownership rights are not authority to override governance, private information, or others' consent.
 
+## Genesis Holdings
+Separate company account; see `11_GENESIS_HOLDINGS.md` (wholly owned, 100% Phill; 1 sextillion MC founding equity on 3 Dec 2026).
+
 ## Reginald & Associates (1 Dec 2026, `TX-ASC-20261201-011`)
 - Phill holds a 20% ownership stake with voting rights and 30% dividends in the animated-owl consultancy **Reginald & Associates**, paid for with 80 ordinary gummies; dividends are in Confectionery Credits; no cash value is established and no MC movement occurred.

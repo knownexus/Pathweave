@@ -4188,6 +4188,356 @@ packages:
     date: 2026-12-02
     manifest: transcripts/sessions/2026-12-02/TX-ASC-20261202-033/manifest.yaml
     semantic_index: done
+  - order: 847
+    id: TX-ASC-20261203-001
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-001/manifest.yaml
+    semantic_index: done
+  - order: 848
+    id: TX-ASC-20261203-002
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-002/manifest.yaml
+    semantic_index: done
+  - order: 849
+    id: TX-ASC-20261203-003
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-003/manifest.yaml
+    semantic_index: done
+  - order: 850
+    id: TX-ASC-20261203-004
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-004/manifest.yaml
+    semantic_index: done
+  - order: 851
+    id: TX-ASC-20261203-005
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-005/manifest.yaml
+    semantic_index: done
+  - order: 852
+    id: TX-ASC-20261203-006
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-006/manifest.yaml
+    semantic_index: done
+  - order: 853
+    id: TX-ASC-20261203-007
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-007/manifest.yaml
+    semantic_index: done
+  - order: 854
+    id: TX-ASC-20261203-008
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-008/manifest.yaml
+    semantic_index: done
+  - order: 855
+    id: TX-ASC-20261203-009
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-009/manifest.yaml
+    semantic_index: done
+  - order: 856
+    id: TX-ASC-20261203-010
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-010/manifest.yaml
+    semantic_index: done
+  - order: 857
+    id: TX-ASC-20261203-011
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-011/manifest.yaml
+    semantic_index: done
+  - order: 858
+    id: TX-ASC-20261203-012
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-012/manifest.yaml
+    semantic_index: done
+  - order: 859
+    id: TX-ASC-20261203-013
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-013/manifest.yaml
+    semantic_index: done
+  - order: 860
+    id: TX-ASC-20261203-014
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-014/manifest.yaml
+    semantic_index: done
+  - order: 861
+    id: TX-ASC-20261203-015
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-015/manifest.yaml
+    semantic_index: done
+  - order: 862
+    id: TX-ASC-20261203-016
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-016/manifest.yaml
+    semantic_index: done
+  - order: 863
+    id: TX-ASC-20261203-017
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-017/manifest.yaml
+    semantic_index: done
+  - order: 864
+    id: TX-ASC-20261203-018
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-018/manifest.yaml
+    semantic_index: done
+  - order: 865
+    id: TX-ASC-20261203-019
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-019/manifest.yaml
+    semantic_index: done
+  - order: 866
+    id: TX-ASC-20261203-020
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-020/manifest.yaml
+    semantic_index: done
+  - order: 867
+    id: TX-ASC-20261203-021
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-021/manifest.yaml
+    semantic_index: done
+  - order: 868
+    id: TX-ASC-20261203-022
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-022/manifest.yaml
+    semantic_index: done
+  - order: 869
+    id: TX-ASC-20261203-023
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-023/manifest.yaml
+    semantic_index: done
+  - order: 870
+    id: TX-ASC-20261203-024
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-024/manifest.yaml
+    semantic_index: done
+  - order: 871
+    id: TX-ASC-20261203-025
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-025/manifest.yaml
+    semantic_index: done
+  - order: 872
+    id: TX-ASC-20261203-026
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-026/manifest.yaml
+    semantic_index: done
+  - order: 873
+    id: TX-ASC-20261203-027
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-027/manifest.yaml
+    semantic_index: done
+  - order: 874
+    id: TX-ASC-20261203-028
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-028/manifest.yaml
+    semantic_index: done
+  - order: 875
+    id: TX-ASC-20261203-029
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-029/manifest.yaml
+    semantic_index: done
+  - order: 876
+    id: TX-ASC-20261203-030
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-030/manifest.yaml
+    semantic_index: done
+  - order: 877
+    id: TX-ASC-20261203-031
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-031/manifest.yaml
+    semantic_index: done
+  - order: 878
+    id: TX-ASC-20261203-032
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-032/manifest.yaml
+    semantic_index: done
+  - order: 879
+    id: TX-ASC-20261203-033
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-033/manifest.yaml
+    semantic_index: done
+  - order: 880
+    id: TX-ASC-20261203-034
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-034/manifest.yaml
+    semantic_index: done
+  - order: 881
+    id: TX-ASC-20261203-035
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-035/manifest.yaml
+    semantic_index: done
+  - order: 882
+    id: TX-ASC-20261203-036
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-036/manifest.yaml
+    semantic_index: done
+  - order: 883
+    id: TX-ASC-20261203-037
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-037/manifest.yaml
+    semantic_index: done
+  - order: 884
+    id: TX-ASC-20261203-038
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-038/manifest.yaml
+    semantic_index: done
+  - order: 885
+    id: TX-ASC-20261203-039
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-039/manifest.yaml
+    semantic_index: done
+  - order: 886
+    id: TX-ASC-20261203-040
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-040/manifest.yaml
+    semantic_index: done
+  - order: 887
+    id: TX-ASC-20261203-041
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-041/manifest.yaml
+    semantic_index: done
+  - order: 888
+    id: TX-ASC-20261203-042
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-042/manifest.yaml
+    semantic_index: done
+  - order: 889
+    id: TX-ASC-20261203-043
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-043/manifest.yaml
+    semantic_index: done
+  - order: 890
+    id: TX-ASC-20261203-044
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-044/manifest.yaml
+    semantic_index: done
+  - order: 891
+    id: TX-ASC-20261203-045
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-045/manifest.yaml
+    semantic_index: done
+  - order: 892
+    id: TX-ASC-20261203-046
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-046/manifest.yaml
+    semantic_index: done
+  - order: 893
+    id: TX-ASC-20261203-047
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-047/manifest.yaml
+    semantic_index: done
+  - order: 894
+    id: TX-ASC-20261203-048
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-048/manifest.yaml
+    semantic_index: done
+  - order: 895
+    id: TX-ASC-20261203-049
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-049/manifest.yaml
+    semantic_index: done
+  - order: 896
+    id: TX-ASC-20261203-050
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-050/manifest.yaml
+    semantic_index: done
+  - order: 897
+    id: TX-ASC-20261203-051
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-051/manifest.yaml
+    semantic_index: done
+  - order: 898
+    id: TX-ASC-20261203-052
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-052/manifest.yaml
+    semantic_index: done
+  - order: 899
+    id: TX-ASC-20261203-053
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-053/manifest.yaml
+    semantic_index: done
+  - order: 900
+    id: TX-ASC-20261203-054
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-054/manifest.yaml
+    semantic_index: done
+  - order: 901
+    id: TX-ASC-20261203-055
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-055/manifest.yaml
+    semantic_index: done
+  - order: 902
+    id: TX-ASC-20261203-056
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-056/manifest.yaml
+    semantic_index: done
+  - order: 903
+    id: TX-ASC-20261203-057
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-057/manifest.yaml
+    semantic_index: done
+  - order: 904
+    id: TX-ASC-20261203-058
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-058/manifest.yaml
+    semantic_index: done
+  - order: 905
+    id: TX-ASC-20261203-059
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-059/manifest.yaml
+    semantic_index: done
+  - order: 906
+    id: TX-ASC-20261203-060
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-060/manifest.yaml
+    semantic_index: done
+  - order: 907
+    id: TX-ASC-20261203-061
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-061/manifest.yaml
+    semantic_index: done
+  - order: 908
+    id: TX-ASC-20261203-062
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-062/manifest.yaml
+    semantic_index: done
+  - order: 909
+    id: TX-ASC-20261203-063
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-063/manifest.yaml
+    semantic_index: done
+  - order: 910
+    id: TX-ASC-20261203-064
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-064/manifest.yaml
+    semantic_index: done
+  - order: 911
+    id: TX-ASC-20261203-065
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-065/manifest.yaml
+    semantic_index: done
+  - order: 912
+    id: TX-ASC-20261203-066
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-066/manifest.yaml
+    semantic_index: done
+  - order: 913
+    id: TX-ASC-20261203-067
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-067/manifest.yaml
+    semantic_index: done
+  - order: 914
+    id: TX-ASC-20261203-068
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-068/manifest.yaml
+    semantic_index: done
+  - order: 915
+    id: TX-ASC-20261203-069
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-069/manifest.yaml
+    semantic_index: done
+  - order: 916
+    id: TX-ASC-20261203-070
+    date: 2026-12-03
+    manifest: transcripts/sessions/2026-12-03/TX-ASC-20261203-070/manifest.yaml
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md
