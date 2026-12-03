@@ -42,3 +42,6 @@ These are intentionally selective mirrors of current/high-use mechanics rather t
 
 ## 2 Dec
 - Updated: `Phill_Skills_Reference.md` (the Independent System Auditor appointment; current through 2 Dec), `Phill_Current_Mechanics.md` (2 Dec update). Source: `02_Phill_Stat_Sheet.md` §1.29.
+
+## 3 Dec
+- Updated: `Phill_Skills_Reference.md` (twelfth Transcendence [The Principle That Becomes Reality]; technologies; current through 3 Dec), `Phill_Current_Mechanics.md`, `Phill_Transcendences_and_Core_Path_Skills.md` (count 12). Source: `02_Phill_Stat_Sheet.md` §1.31.
