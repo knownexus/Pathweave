@@ -1,0 +1,6 @@
+# Callback 418 — The Genesis catalogue and its validation
+
+**Source:** `-050` 0001 – `-052` 0002. `EXP-ASC-0407`..`0408`. No fights.
+
+- **`-050`–`-051` (`EXP-ASC-0407`).** **GH-CAT-001** (currency MC; manufacturer Genesis Holdings; origin Genesis Prime) covers all seven brands, generally pricing comparable standard equipment about 10% under Phill's personal commercial catalogue (for example Genesis Spatial rings GS-R01 D 100 m³ 225,000 MC up to GS-R06 Divine 120 quadrillion MC). Phill approves it without amendments: customer discounts (retail 0%, trade 5%, wholesale 10%, major industrial 15%, bulk up to 30%, strategic partners negotiated), annual leasing rates (conventional 3–5%, magical industrial 4–6%, autonomous estates 5–8%, specialised 5–10%, Divine negotiated). Of the catalogue, 32 high-grade materials and 8 Divine equipment designs are validated; the rest require validation, and products cannot be represented as available until validated.
+- **`-052` (`EXP-ASC-0408`).** **GH-V002**: all seven families validated; the Artificers' work separates storage geometry from access mechanisms (replaceable interfaces, expandable compartments); six further principles; representative manufacturing costs measured; **110 trillion MC** recorded. Commercial status: ready for production; **no commercial sales have occurred** and market acceptance is unverified.

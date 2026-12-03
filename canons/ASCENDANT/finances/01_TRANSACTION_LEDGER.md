@@ -47,6 +47,8 @@ Post-opening cash postings PAY-001 to PAY-003 (29 Nov, Valhal) are the first rec
 | LIC-003 | `TX-ASC-20261203-038` 0002 | Phill – Umbra | PT-MC / MC | Licence income | +7,080,000,000,000,000,000,000 MC | — | Genesis-Continuity: 280 Qn commission plus 6,800 Qn licence; 680 Qn activation outstanding | POSTED
 | SVC-001 | `TX-ASC-20261203-038` 0004 | Phill – Umbra | PT-MC / MC | Service income | +5,475,000,000,000 MC | — | Restoration validation services (0.000005475 Qn) | POSTED
 | GH-001 | `TX-ASC-20261203-040` 0010 | Phill – Umbra | PT-MC to GH-MC | Founding equity contribution to Genesis Holdings | −1,000,000,000,000,000,000,000 MC | 8,909,250,012,738,999,987,519 MC | Company account in `11_GENESIS_HOLDINGS.md` | POSTED
+| AUD-006 | `TX-ASC-20261203-058` | Phill – Umbra | PT-MC / MC | Audit remuneration | +80,000,000,000,000,000 MC | 8,909,330,012,738,999,987,519 MC | ISA-000006 Historical Consent Reconciliation; cumulative audit remuneration 330.00675 quadrillion MC | POSTED
+| SVC-002 | `TX-ASC-20261203-057` | Phill – Umbra | PT-MC / MC | Commissioned research and service settlement | +13,560,000,000,000 MC | 8,909,330,026,298,999,987,519 MC | GC-V001 remuneration reconciliation; excludes licensing charges and participant compensation | POSTED
 | PAY-007 | `TX-ASC-20261202-014` 0013 | Phill – Umbra | PT-MC / MC | Gift | −1 MC | 7,263,999,999,999 MC | One credit sent to Jake | POSTED |
 
 | PAY-008 | `CAP-ASC-20261202-000181` 0045–0046 (Order tavern) | Phill – Umbra, as Make | PT-MC / MC | Group meal/drinks and gratuity | −12,480 MC | 7,263,999,987,519 MC | Tavern; 6,240 MC bill plus 100% tip (6,240 MC) | POSTED |

@@ -1,0 +1,9 @@
+# Callback 417 — Sacred and Divine materials, Crucible III and the Genesis Artificer
+
+**Source:** `-046` 0001 – `-049` 0002. `EXP-ASC-0403`..`0406`. No fights.
+
+- **`-046` (`EXP-ASC-0403`).** **GH-RES-003**: grade and rarity are distinct. Six principles; twelve Sacred/Divine-rarity materials (e.g. [Concordant Aethersteel], [Everform Silk]) and **Genesis Crucible II**; Phill keeps a 480 kg research inventory. Phill approves the upgrade of all 1,000 commercial Crucibles: **GH-U001**, **45 trillion MC** (transaction **GH-003**).
+- **`-047` (`EXP-ASC-0404`).** **GH-RES-004**: three research models; **GH-DV-003** (intrinsic existential composition) succeeds, showing a Divine-grade material can exist without borrowing a god's Authority (a demonstrated route, not a universal rule). Eight principles; eight Divine-grade materials; **[Genesis Crucible III]** prototype; Phill keeps 60 kg of specimens.
+- **`-048` (`EXP-ASC-0405`).** **GH-RES-005**: autonomous Divine craftsmanship. Seven principles; new Transcendent **[Genesis Artificer]** (Autonomous Foundational Craftsmanship Architecture), prototype and eight Divine-grade equipment designs.
+- **`-049` (`EXP-ASC-0406`).** Phill approves both. **GH-U002**: all 1,000 Crucibles become Crucible III (revised allocation: B 300, A 350, S 200, Divine Sacred 30, Divine Divine 20, general research 75, Divine research 25). **GH-D003**: **2,000** Artificers deployed on 2,000 of the 5,000 active manufacturing facilities (D 400, C 400, B 400, A 350, S 250, Divine 100, research 100). Combined **485 trillion MC** deducted. GH-L001 extended to the Artificer. No sales; throughput figures are projections.
+- **Totals after this callback.** 32 + 120 + 45 + 485 trillion MC of recorded corporate expenditure (see callback 418 for the remaining 110 trillion).

@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261203-086`
+- Last checkpoint ID: `ALT-CP-20261203-087`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261203-177` (`PARTIAL — TX-ASC-20261203-001..040 promoted; TX-ASC-20261202-024..033 earlier; GAP-ASC-20261202-001 resolved; the 103 lost replies and older provenance remain unresolved`)
-- Next checkpoint sequence: `087`
-- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261203-086` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
+- Latest sync attempt: `ALT-SYNC-20261203-178` (`PARTIAL — TX-ASC-20261203-001..070 promoted; TX-ASC-20261202-024..033 earlier; GAP-ASC-20261202-001 resolved; the 103 lost replies and older provenance remain unresolved`)
+- Next checkpoint sequence: `088`
+- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261203-087` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -142,11 +142,29 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 - [limits] The licences, endowments and earnings are in-session System figures; no GitHub-synced canon beyond this promotion. Sapient restoration remains subject to consent.
 
 ## ALT-CP-20261203-086 — Willowmere, Genesis Holdings founded
-**Status:** MERGED by `ALT-SYNC-20261203-177`. Endpoint: `TX-ASC-20261203-001` msg 0004 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261203-085` is historical.
+**Status:** MERGED by `ALT-SYNC-20261203-177`. Endpoint: `TX-ASC-20261203-001` msg 0004. Superseded by `ALT-CP-20261203-087`; historical.
 **Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261203-001` 0004 (focus); Phill – Library `TX-ASC-20261203-011` 0052 (Duskleaf and the Minaga errand); all other bodies unchanged from `ALT-CP-20261203-085`.
 **Merges and losses:** none recorded. 413 bodies, 491,520 threads.
 
 ## ALT-SYNC-20261203-177 — Export "School" (3 Dec)
 **Status:** PARTIAL. Next sequence `087`. Promoted into `00`, the registry and `finances/` (System earnings merged into PT-MC; Genesis Holdings has its own file `finances/11_GENESIS_HOLDINGS.md`). **Still PARTIAL:** `GAP-ASC-20261201-001` (the 103 lost replies) and older provenance gaps.
+**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun; Maze Maze waits.
+**Resume:** Willowmere; see `00_CURRENT_STATE.md`.
+
+## ALT-INDEX-20261203-054 — School export 2: Genesis Holdings' industrial base and the System implementation reviews (exact source)
+**Status:** MERGED by `ALT-SYNC-20261203-178`.
+**Source:** `TX-ASC-20261203-041`..`-070` (82 msgs; callbacks 415–425; `EXP-ASC-0396`..`0425`; no fights). Continues after `-001` msg 0004.
+- [Genesis Holdings] GH-L001 ratified; [Covenant of Foundational Enterprise]; 160 instances; Genesis Prime (100bn km², 40,000 facilities, 11,000 active); Strategy C; [Genesis Crucible] I–III (1,000 deployed), [Genesis Artificer] (2,000 deployed); catalogue GH-CAT-001 approved and validated (GH-V002); expenditure 32 + 120 + 45 + 485 + 110 = 792 trillion MC; no sales.
+- [Vex Inc] GH-VEX-001/-002 consolidated into GH-VEX-SP001; Genesis approved; submitted to Eve, Aeon and Morenaga; unratified, no replies.
+- [System] GC-V001 settlement 13.56tn MC; ISA-000006 accepted (80 quadrillion MC); IIR-000001..000012 (liability reconciliation 235.64bn individuals; 100 qn reserve; 20.4 qn undisputed compensation earmarked, offers to 48.92bn; 7.2bn verified achievements, 6.04bn offers; Right to Restorative Choice; delegation; exception-only notifications); IERC, Trust and Programme appointment procedures opened (no one appointed); CN-V043 reunion proposed.
+- [limits] All figures are in-session and unsynchronised with GitHub; prices, throughput and assessment results are provisional or extrapolated.
+
+## ALT-CP-20261203-087 — Willowmere, the Auditor's interface
+**Status:** MERGED by `ALT-SYNC-20261203-178`. Endpoint: `TX-ASC-20261203-070` msg 0006 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261203-086` is historical.
+**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261203-070` 0006 (focus); Phill – Library `TX-ASC-20261203-011` 0052; all other bodies unchanged from `ALT-CP-20261203-086`.
+**Merges and losses:** none recorded. 413 bodies, 491,520 threads.
+
+## ALT-SYNC-20261203-178 — Export "School" part 2 (3 Dec)
+**Status:** PARTIAL. Next sequence `088`. Promoted into `00`, the registry, `finances/` (PT-MC +80 quadrillion MC and +13.56 trillion MC; Genesis Holdings journal) and the Phill stat sheet note. **Still PARTIAL:** `GAP-ASC-20261201-001` (the 103 lost replies) and older provenance gaps.
 **Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun; Maze Maze waits.
 **Resume:** Willowmere; see `00_CURRENT_STATE.md`.
