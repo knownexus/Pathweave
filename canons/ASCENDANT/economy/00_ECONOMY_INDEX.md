@@ -15,7 +15,7 @@
 
 ## Personal finances (established canon, not proposed market ranges)
 
-Phill's [Personal Treasury](../finances/00_PERSONAL_TREASURY.md) and its companion ledger, material reserve, asset, investment and income registers were established by explicit owner ruling on 28 Nov 2026. They track actual personal balances, independently of the proposed economic framework and Vex Inc's accounting. Follow the treasury's reconciliation rules for later financial events; do not substitute illustrative exchange rates for actual FX.
+Phill's [Personal Treasury](../finances/00_PERSONAL_TREASURY.md) and its companion ledger, material reserve, asset, investment and income registers (plus the separate [Genesis Holdings](../finances/11_GENESIS_HOLDINGS.md) company account, from 3 Dec 2026) were established by explicit owner ruling on 28 Nov 2026. They track actual personal balances, independently of the proposed economic framework and Vex Inc's accounting. Follow the treasury's reconciliation rules for later financial events; do not substitute illustrative exchange rates for actual FX.
 
 ## Labels
 - **[BOOK]** transaction or principle in published Primal Hunter; **[PW]** established in live ASCENDANT; **[DESIGN-APPROVED]** approved OOC specification not enacted in-world; **[PROPOSED]** illustrative range, assumption or procedure; **[UNRESOLVED]** cannot be inferred from present evidence.

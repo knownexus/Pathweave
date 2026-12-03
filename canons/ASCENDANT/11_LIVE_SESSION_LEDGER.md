@@ -147,6 +147,6 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 **Merges and losses:** none recorded. 413 bodies, 491,520 threads.
 
 ## ALT-SYNC-20261203-177 — Export "School" (3 Dec)
-**Status:** PARTIAL. Next sequence `087`. Promoted into `00`, the registry and `finances/`. **Still PARTIAL:** `GAP-ASC-20261201-001` (the 103 lost replies) and older provenance gaps.
+**Status:** PARTIAL. Next sequence `087`. Promoted into `00`, the registry and `finances/` (System earnings merged into PT-MC; Genesis Holdings has its own file `finances/11_GENESIS_HOLDINGS.md`). **Still PARTIAL:** `GAP-ASC-20261201-001` (the 103 lost replies) and older provenance gaps.
 **Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun; Maze Maze waits.
 **Resume:** Willowmere; see `00_CURRENT_STATE.md`.
