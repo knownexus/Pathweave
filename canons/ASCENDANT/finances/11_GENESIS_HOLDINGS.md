@@ -2,6 +2,8 @@
 
 # Genesis Holdings — Company Account
 
+**Genesis documents (technologies, Genesis Prime, full catalogue):** `canons/ASCENDANT/genesis/00_GENESIS_INDEX.md`.
+
 **Status:** Story-established 3 Dec 2026 (`TX-ASC-20261203-040` 0008–0010; merged by `ALT-SYNC-20261203-177`; updated by `ALT-SYNC-20261203-178` for `TX-ASC-20261203-041`..`-070`, full read). More changes are expected; keep this file current. Company money is **not** part of Phill's personal balance (`00_PERSONAL_TREASURY.md`, PT-MC). Ownership: Phill 100% (Vex Inc, the System and external investors 0%). Founding equity is permanent, with no repayment or interest. Technology stays Phill's personal property.
 
 ## Company accounts

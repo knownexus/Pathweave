@@ -1,0 +1,41 @@
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
+
+# Genesis — Folder Index
+
+Everything Phill built under the Genesis name: the technologies, the licences, Genesis Prime, the Crucibles and Artificers, the materials and Divine equipment, the full commercial catalogue GH-CAT-001 and its validation, and the proposed Vex Inc partnership. Established 3 Dec 2026 in the two School uploads (`TX-ASC-20261203-001`..`-070`).
+
+## Authority
+
+This folder is a **reference mirror**. Money and ownership state is authoritative in `finances/11_GENESIS_HOLDINGS.md` (company) and `finances/00_PERSONAL_TREASURY.md` (Phill); skills and the Transcendence in `02_Phill_Stat_Sheet.md` §1.31; current position in `00_CURRENT_STATE.md`. If this folder disagrees with those, they win and this folder is repaired. Documents 02–10 are copied from the exact source transcripts (cleaned of images and headers); document 01 is a hand-written register.
+
+## Contents
+
+| File | What it holds |
+|---|---|
+| `01_Technology_and_Product_Register.md` | One-page register of every technology, architecture, licence and product family, with status and where to read more |
+| `02_Genesis_Prime_and_Industrial_Strategy.md` | Licence activation GH-L001 / GH-D001 (160 instances), Genesis Prime GH-R001 (zoning, 40,000 facilities, temporal tiers, valuation), market study GH-RES-001, Strategy C, GH-V001 validation |
+| `03_Crucibles_Materials_and_Divine_Research.md` | Genesis Crucible I–III, the 32 validated B/A/S/Divine-grade materials, Sacred/Divine rarity materials, the eight Divine equipment designs GA-D001..008, the Genesis Artificer |
+| `04_Catalogue_GH-CAT-001.md` | **The full catalogue:** all seven brands with every SKU, grade and price, customer discounts, launch priorities |
+| `05_Catalogue_Validation_GH-V002.md` | Validation results, verified specifications, six new principles, production costs, the 110 trillion MC expenditure |
+| `06_Continuity_Nexus_Licence_and_Tariffs.md` | Continuity Sphere, Nexus 4th and 5th generation, the 289 quintillion MC licence, restoration tariffs |
+| `07_Genesis_Foundry_Generations_1_to_3.md` | Genesis Foundry prototype and generations, the licence and hybrid ownership agreement |
+| `08_Genesis_Continuity_Convergence_and_Deployments.md` | [Convergence of Genesis and Continuity], its licence, GF-D001 and GC-D001 |
+| `09_Institutions_Foundation_of_Autonomous_Enterprise_and_GH-L001.md` | The Commission, Genesis Holdings' founding, [Foundation of Autonomous Enterprise], the founder's licence |
+| `10_Vex_Inc_Partnership_GH-VEX-SP001.md` | Exclusive supply, distribution and the combined agreement (proposed, not ratified) |
+| `11_Reality_Sizes_and_Construction_Capacity.md` | How big the realities are (Test World, habitat ring, Genesis Prime), tariffs and build speeds |
+| `12_Facility_Sizes_and_Reality_Classes_Proposal.md` | **Proposed** facility footprints, production capacity and reality size classes (pasted late reply, not yet approved) |
+
+## Related files elsewhere
+
+- Company account and journal: `finances/11_GENESIS_HOLDINGS.md`
+- Summaries: `reference/transcript_callback_index/408`..`425`; experiments `EXP-ASC-0380`..`0425` in `reference/EXPERIMENT_INDEX.md`
+- Skill sheet entry for the Transcendence: `skill_sheets/Phill_Skills_Reference.md`
+- Raw source: `transcripts/sessions/2026-12-03/TX-ASC-20261203-0NN/`
+
+## Not covered here
+
+The restoration-candidate reviews and CN-V043 case, the System audits and implementation reviews (ISA/IIR), the Liability Reserve and compensation work. See callbacks 405–407, 409–410 and 420–425.
+
+## Caveats
+
+No commercial sales or revenue have occurred. Catalogue prices are proposed retail launch prices; validation is technical (synthetic and isolated-environment), not market. Inhabited long-term performance of architecture products is unverified. Doc 03 and the catalogue include out-of-character notes marking what was newly invented in-session.
