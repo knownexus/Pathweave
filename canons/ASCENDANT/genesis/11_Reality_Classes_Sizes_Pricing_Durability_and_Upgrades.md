@@ -214,7 +214,7 @@ The base quality already includes its standard durability and recovery. These mu
 | Autonomous resource development | 2× |
 | Generative foundational development | 5× |
 
-The source does not say whether the multipliers from different categories are multiplied together. Its calculator shows a "combined specification multiplier" (1× in the default case), which suggests they combine; treat this as unconfirmed.
+The calculation formula below (owner-supplied) confirms that one multiplier is chosen from each category and they are multiplied together.
 
 ### Original intrinsic principles (separate research charge)
 
@@ -229,13 +229,52 @@ The source does not say whether the multipliers from different categories are mu
 
 These charges do not automatically transfer intellectual property or reproduction rights.
 
-### Bespoke reality quotation calculator
+### Divine quotation calculator: full option and multiplier reference (proposal)
 
-Inputs: quality (Divine / Sacred or Divine / Divine), reality size, spatial geometry, enhanced durability, recovery capability, temporal architecture, autonomous development, additional research. Outputs: planetary base tariff, size-adjusted tariff, combined specification multiplier, additional research, total proposed construction quotation. Default (Divine / Sacred, planetary, all standard) = 250qd MC. Excludes separately commissioned settlements, productive infrastructure and optional ongoing services.
+Replaces the single worked example. Not ratified catalogue tariffs.
 
+**Base quality tariffs (planetary):** Divine / Sacred 250qd MC; Divine / Divine 25qn MC.
 
+**Quotation modifiers** (select one per category):
 
-# Part D — Upgrades, durability and recovery (proposal)
+| Category | Configuration | Multiplier |
+|---|---|---|
+| Reality size | Private, 100 km² | 0.01× |
+| | Regional, 10,000 km² | 0.025× |
+| | Continental, 25m km² | 0.25× |
+| | Planetary, 452.4m km² | 1× |
+| | Superplanetary, 5bn km² | 4× |
+| | Stellar-scale, 1tn km² | 80× |
+| | Greater, 1qd km² | 2,000× |
+| | Expansive, 1qn km² | 50,000× |
+| | Generative, expandable | By quotation |
+| Spatial geometry | Conventional planetary | 1× |
+| | Layered environments | 1.15× |
+| | Nested independent domains | 1.3× |
+| | Distributed reality network | 1.5× |
+| | Recursively developing geometry | 2.5× |
+| Durability | Standard tier durability | 1× |
+| | Reinforced foundational resilience | 1.25× |
+| | Specialised Divine combat environment | 2× |
+| | Enhanced Primordial-scale resilience | 4× |
+| Recovery | Standard tier recovery | 1× |
+| | Enhanced environmental restoration | 1.25× |
+| | Enhanced causal continuity recovery | 1.5× |
+| | Comprehensive autonomous reconstruction | 2.5× |
+| Temporal architecture | Standard temporal progression | 1× |
+| | Configurable independent temporal regions | 1.25× |
+| | Advanced distributed temporal architecture | 1.75× |
+| | Intrinsic adaptive temporal architecture | 3× |
+| Autonomous development | Standard tier development | 1× |
+| | Autonomous territorial expansion | 1.5× |
+| | Autonomous resource development | 2× |
+| | Generative foundational development | 5× |
+
+**Additional research charges** (added after the multiplication): existing principles included; novel combination of existing principles from 1qd MC; original magical principle from 10qd; original conceptual principle from 100qd; original causal or existential principle from 1qn; original foundational law of reality from 10qn. They do not transfer intellectual property or reproduction rights.
+
+**Calculation:** Total quotation = Base tariff × Size × Geometry × Durability × Recovery × Temporal architecture × Autonomous development + Research charges. Standard features already in the chosen quality tier are 1×. Excludes separately commissioned settlements, productive infrastructure and optional ongoing services.
+
+**Maximum multiplier (derived):** excluding size, the highest combination is 2.5 × 4 × 2.5 × 3 × 5 = 375× the size-adjusted tariff, so a planetary Divine / Sacred reality with every option at maximum would be 93.75qn MC before research charges (derived arithmetic).
 
 ### Upgrade pricing
 
