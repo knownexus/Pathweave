@@ -64,21 +64,25 @@ Reference world is GF-W001 (the Genesis Test World): diameter 12,000 km; surface
 | S-grade | Extremely powerful foundational principles, high-grade resource development, exceptional existential stability |
 | Divine-grade | Bespoke intrinsic principles, unconventional geometries, autonomous development, specialised existential properties |
 
-## 3. Alternative reality sizes (proposed classes)
+## 3. Alternative reality sizes (proposed classes and price multipliers)
 
-| Reality class | Usable surface area | Example configuration |
-|---|---|---|
-| Private domain | Up to 100 km² | Personal estate or laboratory |
-| Regional domain | 10,000 km² | Large settlement region |
-| Continental domain | 25 million km² | Independent continent |
-| Planetary reality | 452.4 million km² | Standard habitable world |
-| Superplanetary reality | 5 billion km² | Extensive layered world |
-| Stellar-scale reality | 1 trillion km² | Habitation rings and connected worlds |
-| Greater reality | 1 quadrillion km² | Vast distributed territories |
-| Expansive reality | 1 quintillion km² | Nested and recursively arranged domains |
-| Generative reality | Dynamically expandable | Intrinsically developing independent reality |
+Multipliers were supplied by the owner in a follow-up message (3 Dec 2026, after the first paste); they are proposals, applied to the tariff for the chosen reality quality at the planetary baseline.
 
-**Pricing:** the reply proposes that price should *not* scale in proportion to surface area, because most of the value is in the foundational principles. It showed a calculator with planetary baseline: mana-compatible planetary reality = size multiplier 1× = 12.5 trillion MC. The multipliers for the other sizes are **not given** in the pasted text. Excludes settlement infrastructure, specialised resources, industrial equipment and ongoing services.
+| Reality class | Usable surface area | Price multiplier | Example configuration |
+|---|---|---|---|
+| Private domain | Up to 100 km² | 0.01× | Personal estate or laboratory |
+| Regional domain | 10,000 km² | 0.025× | Large settlement region |
+| Continental domain | 25 million km² | 0.25× | Independent continent |
+| Planetary reality | 452.4 million km² | 1× | Standard habitable world |
+| Superplanetary reality | 5 billion km² | 4× | Extensive layered world |
+| Stellar-scale reality | 1 trillion km² | 80× | Habitation rings and connected worlds |
+| Greater reality | 1 quadrillion km² | 2,000× | Vast distributed territories |
+| Expansive reality | 1 quintillion km² | 50,000× | Nested and recursively arranged domains |
+| Generative reality | Dynamically expandable | By quotation | Intrinsically developing independent reality |
+
+**Pricing logic:** price does not scale in proportion to surface area, because most of the value is in the foundational principles. The first reply's calculator showed a mana-compatible planetary reality at 1× = 12.5 trillion MC.
+
+**Worked examples (derived by me, mana-compatible quality, 12.5tn MC baseline; excludes settlement infrastructure, resources, equipment and services):** private domain 125bn MC; regional 312.5bn; continental 3.125tn; planetary 12.5tn; superplanetary 50tn; stellar-scale 1qd; greater 25qd; expansive 625qd MC. The same multipliers on other quality tariffs (for example S-grade 2qd at planetary) follow the same arithmetic; I have not tabulated them because it is not stated whether every quality tier uses the same multipliers.
 
 ## 4. Genesis Prime comparison
 
