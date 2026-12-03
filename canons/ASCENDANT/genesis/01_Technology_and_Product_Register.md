@@ -39,7 +39,7 @@ Hand-written summary of every Genesis-related item, drawn from the source docume
 
 ## Places and facilities
 
-- **Reality sizes and build rates:** `11_Reality_Sizes_and_Construction_Capacity.md`.
+- **Reality sizes and build rates:** `11_Reality_Classes_Sizes_Pricing_Durability_and_Upgrades.md`.
 - **Genesis Prime (GH-R001):** 100 billion km², population 0, 40,000 facilities (11,000 active under Strategy C), provisional replacement value 64.25 quadrillion MC.
 
 ## Commercial product families (GH-CAT-001)
