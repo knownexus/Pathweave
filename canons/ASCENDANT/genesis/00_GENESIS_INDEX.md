@@ -24,6 +24,7 @@ This folder is a **reference mirror**. Money and ownership state is authoritativ
 | `10_Vex_Inc_Partnership_GH-VEX-SP001.md` | Exclusive supply, distribution and the combined agreement (proposed, not ratified) |
 | `11_Reality_Sizes_and_Construction_Capacity.md` | How big the realities are (Test World, habitat ring, Genesis Prime), tariffs and build speeds |
 | `12_Facility_Sizes_and_Reality_Classes_Proposal.md` | **Proposed** facility footprints, production capacity and reality size classes (pasted late reply, not yet approved) |
+| `13_Divine_Tier_Pricing_Durability_and_Upgrades_Proposal.md` | **Proposed** Divine-tier base tariffs and size pricing, specification multipliers, research charges, upgrade pricing, combat durability and recovery by tier |
 
 ## Related files elsewhere
 
