@@ -6,7 +6,7 @@
 **Current checkpoint:** `ALT-CP-20261203-086` — Willowmere (the active scene); Phill's other bodies are elsewhere
 **Latest sync attempt:** `ALT-SYNC-20261203-177` — PARTIAL (owner export "School" `TX-ASC-20261203-001`..`-040` promoted; the first two message pairs of `-001` are story-last; `GAP-ASC-20261201-001` and earlier source gaps remain unresolved).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261203-001` msg 0004, **Willowmere**. After the teaching consultation, the potions class, hiring Maze Maze (a D-grade Minaga) into the Order and ISA-000005, Phill's research threads have built the Continuity Nexus, the Genesis Foundry and the Convergence, funded the Restoration Trust, Genesis Programme and IERC, capitalised **Genesis Holdings** and built [Foundation of Autonomous Enterprise] and the founder's licence GH-L001. Maze Maze is waiting for Phill; Phill – Umbra's turn is answered next. (The export's first two pairs `-001` 0001–0004 are story-last.)
+**Saved endpoint:** `TX-ASC-20261203-001` msg 0004, **Willowmere**. After the teaching consultation, the potions class, Maze Maze (a D-grade Minaga clone) passing the Order's entrance exam and moving into Willowmere, and ISA-000005, Phill's research threads have built the Continuity Nexus, the Genesis Foundry and the Convergence, funded the Restoration Trust, Genesis Programme and IERC, capitalised **Genesis Holdings** and built [Foundation of Autonomous Enterprise] and the founder's licence GH-L001. Maze Maze is waiting for Phill; Phill – Umbra's turn is answered next. (The export's first two pairs `-001` 0001–0004 are story-last.)
 **Provenance:** exact indexed transcripts through `TX-ASC-20261203-001`..`-040` (callbacks 400–414; story order `-001` 0005 → `-040` → `-001` 0001–0004), preceded by `TX-ASC-20261202-020` (callbacks 386–394), the live captures `-021`..`-023` (CAP 180–182) and `TX-ASC-20261202-024`..`-033` (callbacks 395–399), continuing `ALT-CP-20261202-084`.
 
 ## Resume instruction — ALT-SYNC-20261203-177
@@ -34,7 +34,7 @@
 | Phill – Caleb | 1,024 | 1 | the training hall | 300:1 | Caleb | Bloodline research | automated | `TX-ASC-20261126-012 0038` |
 | Phill – Mira and Art | 4,096 | 1 | Mira's home | 1:1 | Mira, Art | engagement dresses | automated | `TX-ASC-20261125-038 0004` |
 | Phill – Eve | 2,048 | 1 | reading with Eve | 1:1 | Eve | VASC development | automated | `TX-ASC-20261125-039 0004` |
-| Phill – Library | 200,000 | 400 | the Library | 300:1 | — | alchemy research (Vanguard paused) | automated | `TX-ASC-20261126-016 0022` |
+| Phill – Library | 200,000 | 400 | the Library | 300:1 | — | alchemy research (Vanguard paused) | automated | `TX-ASC-20261203-011 0052` |
 | Phill – Tonken and Wardens | 79,232 | 1 | The Hearth Between Worlds | 1:1 | Tonken, Novi | domain ecology | automated | `TX-ASC-20261125-037 0002` |
 
 **Thread total:** 491,520, all accounted for. A D-grade avatar of Phill (for the Make Make cover) exists; its thread allocation is unresolved (owner OOC) and is not in the roster. The two gate bodies' 4,096 threads and the 1,024-thread Phill – Halvard body are taken from Phill – Valhal (inferred; the export gives no source). The export mentions short-lived bodies (hot chocolate) that merged back. **Phill – Bill is a deliberately separate life**; he and Hilda are now open to Team Anxiety.

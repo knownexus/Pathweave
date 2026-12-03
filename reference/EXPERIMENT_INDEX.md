@@ -3504,13 +3504,13 @@ Result: By Authority the jug becomes [Water Jug (Divine)] while the water stays 
 Tags: #phill #authority #jug
 Source: callback 399.
 
-## EXP-ASC-0364 — Academy Credits for the family and the dark green token
+## EXP-ASC-0364 — Academy Credits, tokens and the receptionist joke
 Start: TX-ASC-20261203-001 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-001/shard-001_messages-0001-0030.md msg 0013 — "*i send umbra, jake and villy 4000 each*"
 End:   TX-ASC-20261203-002 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-002/shard-001_messages-0001-0080.md msg 0004 — "Valdemar looks at you, then at his token in your"
 Kind: demonstration · Status: completed · Who: Phill, Umbra, Jake, Villy · Watching: —
 Location: Willowmere
 Question: How do Academy Credits and the dark green token work?
-Result: Phill gives Umbra, Jake and Villy 4,000 AC each; token colours and perks discussed.
+Result: Phill sends Umbra, Jake and Villy 4,000 AC each (24,990 AC shown beforehand); he proves the token joke by taking Valdemar's silver token and returning it.
 Tags: #academy #credits #token
 Source: callback 400.
 
@@ -3520,17 +3520,17 @@ End:   TX-ASC-20261203-004 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-A
 Kind: proposal · Status: completed · Who: Phill, Jake, Valdemar, Villy · Watching: —
 Location: Willowmere
 Question: Can Phill found a Jakeism order inside Villy's borders?
-Result: Phill writes to Hall Master Viridia as anti-pope; Jake and Valdemar become the first Council of Dissent members.
+Result: Phill, as first anti-pope, registers the Order of Jakeism with Viridia (charter, 'Unfollowers', Jake outside the structure); Valdemar, then Jake, join the Council of Dissent.
 Tags: #jakeism #viridia #council
 Source: callback 400.
 
-## EXP-ASC-0366 — The teaching consultation and the recurring class
+## EXP-ASC-0366 — The joint teaching consultation
 Start: TX-ASC-20261203-004 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-004/shard-001_messages-0001-0054.md msg 0041 — "Good morning, it's a pleasure to meet you both."
 End:   TX-ASC-20261203-007 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-007/shard-001_messages-0001-0046.md msg 0012 — "You find everyone in the main sitting room. Umbr"
-Kind: assessment · Status: completed · Who: Phill, two Academy staff · Watching: —
-Location: Valhal Academy
-Question: Can Phill be hired to teach and what would he teach?
-Result: Phill explains his mana-sensing method and proposes a weekly cross-departmental class with a Make Make persona.
+Kind: assessment · Status: completed · Who: Phill (as Make Make), a Mana Theory and a System Studies representative (both B-grade) · Watching: —
+Location: Academy academic district
+Question: What courses and fees will the joint teaching programme have?
+Result: 'From Understanding to Application': Foundation (8 weeks, 2 h, 12 places, 800 AC) and Advanced (3 h, 20 places, 2,400 AC), instructor share 80%, workshops and tuition proposed and accepted; Phill coaches the Mana Theory Representative from [Harmonic Dominion of Mana] (Mythical) to [Symphony of Divergent Mana] (Sacred), unpaid; skills now have expandable mechanistic descriptions.
 Tags: #academy #teaching #consultation
 Source: callback 401.
 
@@ -3540,7 +3540,7 @@ End:   TX-ASC-20261203-008 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-A
 Kind: demonstration · Status: completed · Who: Phill, Jake, Villy, Umbra · Watching: —
 Location: Willowmere
 Question: What opening speech makes the class memorable?
-Result: A Lockhart-style opening speech is composed for Make Make's first lesson.
+Result: A Lockhart-style speech and a second, spectacular entrance (two dragons, a celestial staircase) are performed for Villy, Jake, Valdemar, Umbra and Gudrun.
 Tags: #teaching #humour #speech
 Source: callback 401.
 
@@ -3549,8 +3549,8 @@ Start: TX-ASC-20261203-008 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-A
 End:   TX-ASC-20261203-010 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-010/shard-001_messages-0001-0054.md msg 0028 — "Jake: Thank you! Finally, someone appreciating t"
 Kind: demonstration · Status: completed · Who: Phill, Jake, Umbra, Villy, Stab Stab · Watching: —
 Location: Valhal Academy
-Question: How does Phill fare as a timid student in a beginner potions class?
-Result: Phill brews a mismatched green potion and is gently reassured by the instructor.
+Question: How do the six fare in a beginner potions class under their covers?
+Result: Phill (as Make Make) makes a Rare D-grade health potion by his own extraction method, Jake an accidental Rare stamina potion, Stab a colourless Uncommon health potion (food colouring vanishes in it), Mix a Common one; Make's cover is a self-doubting alchemist with a fictional critical father.
 Tags: #academy #alchemy #class
 Source: callback 402.
 
@@ -3560,27 +3560,27 @@ End:   TX-ASC-20261203-010 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-A
 Kind: assessment · Status: completed · Who: Potions instructor · Watching: —
 Location: Faculty lounge
 Question: What does the instructor say about the group?
-Result: A scene run without Phill present; his information checks follow.
+Result: Phill reads the instructor's lounge conversation through its causal chain; the instructor decides to attend a mana theory lecture.
 Tags: #academy #faculty
 Source: callback 402.
 
-## EXP-ASC-0370 — Duskleaf and the Order's Academy presence
+## EXP-ASC-0370 — Duskleaf, the capacity request and Phill's own enrolment
 Start: TX-ASC-20261203-010 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-010/shard-001_messages-0001-0054.md msg 0049 — "My love, i'm a dark green token holder"
 End:   TX-ASC-20261203-011 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-011/shard-001_messages-0001-0054.md msg 0020 — "Villy: Ah, yes. The reluctant anticipation of an"
-Kind: demonstration · Status: completed · Who: Phill, Duskleaf · Watching: —
+Kind: demonstration · Status: completed · Who: Phill (Library body), Duskleaf · Watching: —
 Location: Valhal Academy
-Question: Who should Phill ask about Academy business?
-Result: Phill and Duskleaf talk shop; cards for thanking attendees are planned.
+Question: Who handles Academy matters and can the class grow?
+Result: Duskleaf enrols and offers to raise the Foundation course from 12 to 30 places (20 for developing students, with assistants); Phill had already booked a place as himself; Duskleaf is the Academy contact (Viridia runs the Order's administration).
 Tags: #duskleaf #academy
 Source: callback 403.
 
 ## EXP-ASC-0371 — Finding a D-grade Minaga for the Order
 Start: TX-ASC-20261203-011 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-011/shard-001_messages-0001-0054.md msg 0021 — "i've become the minaga of the malefic order..."
 End:   TX-ASC-20261203-012 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-012/shard-001_messages-0001-0044.md msg 0022 — "You transfer 800 Academy Credits to Minaga, cove"
-Kind: research · Status: completed · Who: Phill, Umbra, Minaga · Watching: —
+Kind: research · Status: completed · Who: Phill (Library body), Minaga, Maze Maze, Order examiners · Watching: —
 Location: Valhal Academy
 Question: Can Phill locate a Minaga suited to the Order's entrance exam?
-Result: A D-grade spatial specialist with no sense of direction ('Maze Maze') is found and his exam reconstructed live.
+Result: Minaga supplies a D-grade clone 'Maze Maze' (no sense of direction); Phill leads him to the Order's entrance; the exam is watched live: minimum passing standard, white token; Phill pays his 800 AC Foundation course tuition.
 Tags: #minaga #order #exam
 Source: callback 403.
 
@@ -3590,7 +3590,7 @@ End:   TX-ASC-20261203-012 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-A
 Kind: demonstration · Status: completed · Who: Phill, Maze Maze, Order · Watching: —
 Location: Willowmere
 Question: Can an interface guide a directionless traveller home?
-Result: Phill sends 800 AC, directions and a neon striplight; he imagines a navigation bloodline.
+Result: Maze Maze follows Phill's arrows to Willowmere and takes bedroom two (lake view); Phill designs a neon strip light and a navigation-bloodline idea.
 Tags: #minaga #bloodline #interface
 Source: callback 404.
 
@@ -3700,7 +3700,7 @@ End:   TX-ASC-20261203-028 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-A
 Kind: experiment · Status: completed · Who: Phill · Watching: —
 Location: Isolated workshop
 Question: Do restored identities validate?
-Result: 66 of 72 verified as original individuals; five more approved and restored.
+Result: 66 approved candidates are restored and verified as original individuals; five more (CN-V039, V047, V052, V068, V072) follow; the collective CN-V043 stays pending consent.
 Tags: #continuity #restoration #validation
 Source: callback 409.
 
@@ -3710,7 +3710,7 @@ End:   TX-ASC-20261203-030 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-A
 Kind: experiment · Status: completed · Who: Phill, Constituent 9, the Collective · Watching: —
 Location: Isolated workshop
 Question: Can a merged collective be restored with consent?
-Result: Constituent 9 and the eight others restored; the collective restored with an independent embodiment.
+Result: Constituent 9 chooses individual restoration; the eight others and the collective are restored with consent, an embodiment capability and a voluntary cognitive communion option; all 72 cases (81 conscious identities) resolve.
 Tags: #continuity #consent #collective
 Source: callback 410.
 

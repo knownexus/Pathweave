@@ -2,5 +2,6 @@
 
 **Source:** `TX-ASC-20261203-008` 0013 – `-010` 0040. `EXP-ASC-0368`, `0369`. No fights.
 
-- **`-008` 0013 – `-010` 0028 (`EXP-ASC-0368`).** The Foundations of Potion Brewing class: Phill plays a timid student, his potion comes out green where Stab's is clear, and the instructor reassures him.
-- **`-010` 0029–0040 (`EXP-ASC-0369`).** A faculty-lounge scene without Phill; he checks the related information afterwards.
+- **`-008` 0013–0020.** Phill's cover for the class is the 'painfully insecure alchemist': exceptional at mana control but shaky at alchemy because of a fictional critical father (Pew, Stab and Mix share it as siblings and spouse). Villy invents a seven-egg clutch when asked about siblings as a snake.
+- **`-008` 0033 – `-010` 0028 (`EXP-ASC-0368`).** The Foundations of Potion Brewing class (Lifebloom health potion): Phill's own extraction method (making the Life mana and the leaf's structural mana compatible with their destinations) gives a purer extract than the instructor's; he is asked to teach it and helps Pew, Mix and other students; his potion is a **Rare D-grade health potion** and Pew's an accidental **Rare stamina potion**; Stab's is a colourless **Uncommon** health potion (food colouring vanishes in it; the instructor cannot explain it); Mix's is Common. The instructor lets him keep his potion.
+- **`-010` 0029–0040 (`EXP-ASC-0369`).** In the faculty lounge the instructor describes the class to a colleague; Phill reads the causal chain at home and sees the instructor decide to attend a mana theory lecture. He also hears the Foundation timetable: tomorrow 10:00–12:00 and the Advanced class the day after at 14:00–17:00.

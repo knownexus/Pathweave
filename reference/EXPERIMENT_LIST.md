@@ -369,14 +369,14 @@
 | EXP-ASC-0361 | The six cubes and the network review | creation | completed | Phill | TX-ASC-20261202-032 #0019 |
 | EXP-ASC-0362 | The System's supervisor query | query | completed | Make Make (Phill) | TX-ASC-20261202-033 #0001 |
 | EXP-ASC-0363 | The Divine water jug | creation | completed | Phill, Umbra | TX-ASC-20261202-033 #0023 |
-| EXP-ASC-0364 | Academy Credits for the family and the dark green token | demonstration | completed | Phill, Umbra, Jake, Villy | TX-ASC-20261203-001 #0013 |
+| EXP-ASC-0364 | Academy Credits, tokens and the receptionist joke | demonstration | completed | Phill, Umbra, Jake, Villy | TX-ASC-20261203-001 #0013 |
 | EXP-ASC-0365 | Founding Jakeism and the Council of Dissent | proposal | completed | Phill, Jake, Valdemar, Villy | TX-ASC-20261203-002 #0033 |
-| EXP-ASC-0366 | The teaching consultation and the recurring class | assessment | completed | Phill, two Academy staff | TX-ASC-20261203-004 #0041 |
+| EXP-ASC-0366 | The joint teaching consultation | assessment | completed | Phill (as Make Make), a Mana Theory and a System Studies representative (both B-grade) | TX-ASC-20261203-004 #0041 |
 | EXP-ASC-0367 | The Gilderoy Lockhart opening speech | demonstration | completed | Phill, Jake, Villy, Umbra | TX-ASC-20261203-007 #0033 |
 | EXP-ASC-0368 | Foundations of Potion Brewing class | demonstration | completed | Phill, Jake, Umbra, Villy, Stab Stab | TX-ASC-20261203-008 #0013 |
 | EXP-ASC-0369 | The faculty lounge conversation | assessment | completed | Potions instructor | TX-ASC-20261203-010 #0029 |
-| EXP-ASC-0370 | Duskleaf and the Order's Academy presence | demonstration | completed | Phill, Duskleaf | TX-ASC-20261203-010 #0049 |
-| EXP-ASC-0371 | Finding a D-grade Minaga for the Order | research | completed | Phill, Umbra, Minaga | TX-ASC-20261203-011 #0021 |
+| EXP-ASC-0370 | Duskleaf, the capacity request and Phill's own enrolment | demonstration | completed | Phill (Library body), Duskleaf | TX-ASC-20261203-010 #0049 |
+| EXP-ASC-0371 | Finding a D-grade Minaga for the Order | research | completed | Phill (Library body), Minaga, Maze Maze, Order examiners | TX-ASC-20261203-011 #0021 |
 | EXP-ASC-0372 | Maze Maze and the navigation arrows | demonstration | completed | Phill, Maze Maze, Order | TX-ASC-20261203-012 #0023 |
 | EXP-ASC-0373 | The Maze Walker interface | experiment | completed | Phill, Maze Maze | TX-ASC-20261203-013 #0001 |
 | EXP-ASC-0374 | Disclosing the Auditor role to Minaga | audit | completed | Phill, Maze Maze | TX-ASC-20261203-013 #0025 |

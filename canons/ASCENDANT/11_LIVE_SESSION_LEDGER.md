@@ -137,13 +137,13 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 ## ALT-INDEX-20261203-053 — School export: the Academy, ISA-000005 and the Genesis institutions (exact source)
 **Status:** MERGED by `ALT-SYNC-20261203-177`.
 **Source:** `TX-ASC-20261203-001`..`-040` (854 msgs; callbacks 400–414; `EXP-ASC-0364`..`0395`; no fights). **Story order (owner-confirmed):** `-001` 0005 → `-040` 0010, then `-001` 0001–0004.
-- [Academy] Phill gave Umbra, Jake and Villy 4,000 AC each; Jakeism and the Council of Dissent (Jake, Valdemar; letters to Hall Master Viridia); the teaching consultation and a weekly recurring class; the Lockhart-style speech; the Foundations of Potion Brewing class; Duskleaf; Maze Maze (a D-grade Minaga) joins the Order (800 AC sent), with the Maze Walker interface and a navigation-bloodline idea.
+- [Academy] Phill gave Umbra, Jake and Villy 4,000 AC each; Jakeism and the Council of Dissent (Jake, Valdemar; letters to Hall Master Viridia); the joint teaching consultation (Foundation 800 AC, Advanced 2,400 AC, 80% instructor share) and the mana theory representative's [Harmonic Dominion of Mana] to [Symphony of Divergent Mana] (Sacred) evolution; the Lockhart-style speech; the Foundations of Potion Brewing class; Duskleaf; Maze Maze (a D-grade Minaga clone, found by a Library body) passes the Order's exam at the minimum (800 AC Foundation tuition sent) and moves into Willowmere, with the Maze Walker interface and a navigation-bloodline idea.
 - [System] ISA-000005 accepted: 250 quadrillion MC; Minaga's remediation 640tn MC; population and restoration findings; 12th Transcendence [The Principle That Becomes Reality]; Continuity Nexus and Genesis Foundry licences and tariffs; Restoration Trust, Genesis Programme and IERC endowments; [Convergence of Genesis and Continuity]; Genesis Holdings (GH-001, 1 sextillion MC); [Foundation of Autonomous Enterprise]; founder's licence GH-L001 (proposed).
 - [limits] The licences, endowments and earnings are in-session System figures; no GitHub-synced canon beyond this promotion. Sapient restoration remains subject to consent.
 
 ## ALT-CP-20261203-086 — Willowmere, Genesis Holdings founded
 **Status:** MERGED by `ALT-SYNC-20261203-177`. Endpoint: `TX-ASC-20261203-001` msg 0004 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261203-085` is historical.
-**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261203-001` 0004 (focus); all other bodies unchanged from `ALT-CP-20261203-085`.
+**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261203-001` 0004 (focus); Phill – Library `TX-ASC-20261203-011` 0052 (Duskleaf and the Minaga errand); all other bodies unchanged from `ALT-CP-20261203-085`.
 **Merges and losses:** none recorded. 413 bodies, 491,520 threads.
 
 ## ALT-SYNC-20261203-177 — Export "School" (3 Dec)
