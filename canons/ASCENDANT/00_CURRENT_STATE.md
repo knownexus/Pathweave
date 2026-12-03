@@ -3,13 +3,13 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261203-085` — Willowmere (the active scene); Phill's other bodies are elsewhere
-**Latest sync attempt:** `ALT-SYNC-20261202-176` — PARTIAL (owner export `TX-ASC-20261202-024`..`-033` promoted; `GAP-ASC-20261202-001` resolved; `GAP-ASC-20261201-001` and earlier source gaps remain unresolved).
+**Current checkpoint:** `ALT-CP-20261203-086` — Willowmere (the active scene); Phill's other bodies are elsewhere
+**Latest sync attempt:** `ALT-SYNC-20261203-177` — PARTIAL (owner export "School" `TX-ASC-20261203-001`..`-040` promoted; the first two message pairs of `-001` are story-last; `GAP-ASC-20261201-001` and earlier source gaps remain unresolved).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261202-033` msg 0048, **Willowmere** (the next morning's breakfast). Phill has booked the noon Foundations of Potion Brewing lesson through his black token (24,990 Academy Credits shown) and is looking at the inner-member catalogues while Villy, Jake and Gudrun comment over breakfast; the teaching consultation is at ten.
-**Provenance:** exact indexed transcripts through `TX-ASC-20261202-020` (callbacks 386–394), the live captures `-021`..`-023` (CAP 180–182) and `TX-ASC-20261202-024`..`-033` (callbacks 395–399), continuing `ALT-CP-20261202-084`.
+**Saved endpoint:** `TX-ASC-20261203-001` msg 0004, **Willowmere**. After the teaching consultation, the potions class, hiring Maze Maze (a D-grade Minaga) into the Order and ISA-000005, Phill's research threads have built the Continuity Nexus, the Genesis Foundry and the Convergence, funded the Restoration Trust, Genesis Programme and IERC, capitalised **Genesis Holdings** and built [Foundation of Autonomous Enterprise] and the founder's licence GH-L001. Maze Maze is waiting for Phill; Phill – Umbra's turn is answered next. (The export's first two pairs `-001` 0001–0004 are story-last.)
+**Provenance:** exact indexed transcripts through `TX-ASC-20261203-001`..`-040` (callbacks 400–414; story order `-001` 0005 → `-040` → `-001` 0001–0004), preceded by `TX-ASC-20261202-020` (callbacks 386–394), the live captures `-021`..`-023` (CAP 180–182) and `TX-ASC-20261202-024`..`-033` (callbacks 395–399), continuing `ALT-CP-20261202-084`.
 
-## Resume instruction — ALT-SYNC-20261202-176
+## Resume instruction — ALT-SYNC-20261203-177
 
 **Location:** Willowmere
 
@@ -23,7 +23,7 @@
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | Umbra, Jake, Villy, Valdemar, Gudrun | breakfast and the day's lessons | focus | `TX-ASC-20261202-033 0048` |
+| Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | Umbra, Jake, Villy, Valdemar, Gudrun | the audit, restoration and Genesis research; Maze Maze waits | focus | `TX-ASC-20261203-001 0004` |
 | Phill – Bill | 2,048 | 1 | Courtyard Twelve | 1:1 | Ingrid, Erik, Lyrien | at home with Team Anxiety after the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
 | Phill – Halvard | 1,024 | 1 | Halvard's shop | 1:1 | Halvard | the equipment commission discussion in a proper workspace | automated | `TX-ASC-20261130-002 0006` |
@@ -45,7 +45,7 @@
 - **Next morning:** Phill's breakfast and hangover smoothies; the day: teaching consultation at ten, Foundations of Potion Brewing at noon (10 AC; **24,990 Academy Credits** shown on his token); the Academy's inner-member lesson and service catalogues.
 **Earlier (callbacks 386–394):**
 - **The entrance examination:** Make Make (Phill's cover) passed with a **Black token** (4 stars, level 7 of 10; inner membership); Jake white, Villy white, Gudrun silver, Valdemar silver, Umbra bronze; Phill's cover story is "bronze"; the party took the **Willowmere** estate; the agreed alchemy conditions were applied with off switches; a seminar on the Thayne mural and a letter inviting Jake; Phill's novel **Primal Hunter** (Book 1) was read to Jake (the covenant giving Jake access to the information Phill sealed away).
-- **The System:** Phill's complaint about [Eternal Hunger] became the title [Unpaid System Auditor] and then the appointment **[Independent System Auditor]** (charter; the Auditor's Interface; paid): ISA-000001 (Eternal Hunger) 250bn, ISA-000002 (skill descriptions) 1.25tn, ISA-000004 (identity and personhood; Umbra's inquiry, relevant to Novi, Blue and Art) 3.75tn and ISA-000003 (informed progression) 1.5tn: **6.75tn Multiversal Credits (MC) gross**; all findings accepted for phased, multiverse-wide implementation.
+- **The System:** Phill's complaint about [Eternal Hunger] became the title [Unpaid System Auditor] and then the appointment **[Independent System Auditor]** (charter; the Auditor's Interface; paid): ISA-000001 (Eternal Hunger) 250bn, ISA-000002 (skill descriptions) 1.25tn, ISA-000004 (identity and personhood; Umbra's inquiry, relevant to Novi, Blue and Art) 3.75tn and ISA-000003 (informed progression) 1.5tn: **6.75tn Multiversal Credits (MC) gross**; all findings accepted for phased, multiverse-wide implementation. **ISA-000005** (3 Dec; inherited progression restrictions and unrecognised achievements; critical systemic integrity failure) was accepted: **250 quadrillion MC** remuneration, Minaga's remediation (640tn MC) approved for offer, 125.9bn historical cessations and 84.7bn continuing individuals identified, and independent oversight (the **Independent Existential Remediation Commission**, 92 quadrillion MC endowment, 25 quadrillion MC a year) established. Phill's 12th Transcendence is **[The Principle That Becomes Reality]** (from [A Principle Given Form]). His Transcendent technologies, all held personally: **Continuity Nexus** (5th generation; licence 289 quintillion MC; 100-instance deployment CN-D001), **Genesis Foundry** (3rd generation; licence; GF-D001, 1,024 instances), **[Convergence of Genesis and Continuity]** (GC-D001, 64 hubs) and **[Foundation of Autonomous Enterprise]** for **Genesis Holdings** (founded with 1 sextillion MC, 100% Phill). The Multiversal Restoration Trust and the Genesis Programme are each endowed at 1 nonillion MC. Phill's research and commercial earnings received: **9.909250012225 sextillion MC** (9.889250012225 sextillion MC after the Genesis Holdings contribution); ownership and amounts are in-session System figures, held apart from the PT-MC treasury (see `finances/00_PERSONAL_TREASURY.md`).
 - **Villy Points:** Phill has 1,000 VP; he redeemed the mystery reward, a book "Things I Have Yet to Understand" (two copies); the party went to the Order's tavern.
 - **Money:** after AUD-001..004, PAY-007 (1 MC to Jake) and PAY-008 (12,480 MC tavern), PT-MC is **7,263,999,987,519 MC**; UC93, materials and commercial equipment unchanged. `finances/00_PERSONAL_TREASURY.md` governs.
 **Earlier (callbacks 329–385):** the Order undercover plan, the student-budget contest and the cooperative (1 Dec evening);  the 1 Dec morning (the tavern, the unused stat elixirs and fox gummies, the Temporary Shadowbound Domain, the death match with Valdemar, [Sovereign Arcana of Desolation]); 28–30 Nov (Umbra's second True Blessing and [Chosen Beyond Singularity], the Valhal shops and the Raiment, the cooperative's 50bn MC donation, Bill and Hilda, Anxious Melody, the Multiversal Games, the engagement and the attempt on Phill). The full previous snapshot is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261201-081.md` (Git blob `02c58e6a6dbd0d8e7dccde7f67445c56b59c59ba`).
@@ -60,11 +60,11 @@
 
 ```yaml
 scene:
-  checkpoint: ALT-CP-20261203-085
+  checkpoint: ALT-CP-20261203-086
   location_id: LOC-willowmere-estate
   focus_body: BODY-umbra
   present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
-  endpoint: TX-ASC-20261202-033#0048
+  endpoint: TX-ASC-20261203-001#0004
 ```
 
-**Exact endpoint** `TX-ASC-20261202-033` msg 0048 (Willowmere): Phill books the noon potions lesson and sees the catalogues; Villy, Jake and Gudrun comment. Phill – Umbra's turn is answered next. No recap or advancement beyond it.
+**Exact endpoint** `TX-ASC-20261203-001` msg 0004 (Willowmere): the founder's licence GH-L001 between Phill and Genesis Holdings is proposed (not yet ratified). Maze Maze is still waiting. Phill – Umbra's turn is answered next. No recap or advancement beyond it.

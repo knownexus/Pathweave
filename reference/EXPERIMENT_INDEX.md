@@ -3503,3 +3503,323 @@ Question: Can Phill raise a jug's rarity without touching the water?
 Result: By Authority the jug becomes [Water Jug (Divine)] while the water stays [Water (Common)].
 Tags: #phill #authority #jug
 Source: callback 399.
+
+## EXP-ASC-0364 — Academy Credits for the family and the dark green token
+Start: TX-ASC-20261203-001 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-001/shard-001_messages-0001-0030.md msg 0013 — "*i send umbra, jake and villy 4000 each*"
+End:   TX-ASC-20261203-002 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-002/shard-001_messages-0001-0080.md msg 0004 — "Valdemar looks at you, then at his token in your"
+Kind: demonstration · Status: completed · Who: Phill, Umbra, Jake, Villy · Watching: —
+Location: Willowmere
+Question: How do Academy Credits and the dark green token work?
+Result: Phill gives Umbra, Jake and Villy 4,000 AC each; token colours and perks discussed.
+Tags: #academy #credits #token
+Source: callback 400.
+
+## EXP-ASC-0365 — Founding Jakeism and the Council of Dissent
+Start: TX-ASC-20261203-002 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-002/shard-001_messages-0001-0080.md msg 0033 — "is there a fucking god?"
+End:   TX-ASC-20261203-004 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-004/shard-001_messages-0001-0054.md msg 0032 — "> Viridia: Thank you, Phill. I find it rather re"
+Kind: proposal · Status: completed · Who: Phill, Jake, Valdemar, Villy · Watching: —
+Location: Willowmere
+Question: Can Phill found a Jakeism order inside Villy's borders?
+Result: Phill writes to Hall Master Viridia as anti-pope; Jake and Valdemar become the first Council of Dissent members.
+Tags: #jakeism #viridia #council
+Source: callback 400.
+
+## EXP-ASC-0366 — The teaching consultation and the recurring class
+Start: TX-ASC-20261203-004 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-004/shard-001_messages-0001-0054.md msg 0041 — "Good morning, it's a pleasure to meet you both."
+End:   TX-ASC-20261203-007 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-007/shard-001_messages-0001-0046.md msg 0012 — "You find everyone in the main sitting room. Umbr"
+Kind: assessment · Status: completed · Who: Phill, two Academy staff · Watching: —
+Location: Valhal Academy
+Question: Can Phill be hired to teach and what would he teach?
+Result: Phill explains his mana-sensing method and proposes a weekly cross-departmental class with a Make Make persona.
+Tags: #academy #teaching #consultation
+Source: callback 401.
+
+## EXP-ASC-0367 — The Gilderoy Lockhart opening speech
+Start: TX-ASC-20261203-007 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-007/shard-001_messages-0001-0046.md msg 0033 — "((come up with a very "gilderoy lockheart" esque"
+End:   TX-ASC-20261203-008 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-008/shard-001_messages-0001-0058.md msg 0012 — "Jake sits forward, grinning."
+Kind: demonstration · Status: completed · Who: Phill, Jake, Villy, Umbra · Watching: —
+Location: Willowmere
+Question: What opening speech makes the class memorable?
+Result: A Lockhart-style opening speech is composed for Make Make's first lesson.
+Tags: #teaching #humour #speech
+Source: callback 401.
+
+## EXP-ASC-0368 — Foundations of Potion Brewing class
+Start: TX-ASC-20261203-008 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-008/shard-001_messages-0001-0058.md msg 0013 — "okay, im torn between"
+End:   TX-ASC-20261203-010 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-010/shard-001_messages-0001-0054.md msg 0028 — "Jake: Thank you! Finally, someone appreciating t"
+Kind: demonstration · Status: completed · Who: Phill, Jake, Umbra, Villy, Stab Stab · Watching: —
+Location: Valhal Academy
+Question: How does Phill fare as a timid student in a beginner potions class?
+Result: Phill brews a mismatched green potion and is gently reassured by the instructor.
+Tags: #academy #alchemy #class
+Source: callback 402.
+
+## EXP-ASC-0369 — The faculty lounge conversation
+Start: TX-ASC-20261203-010 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-010/shard-001_messages-0001-0054.md msg 0029 — "((meanwhile, in the faculty lounge with the poti"
+End:   TX-ASC-20261203-010 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-010/shard-001_messages-0001-0054.md msg 0040 — "Gudrun: Then the trick is not to acknowledge his"
+Kind: assessment · Status: completed · Who: Potions instructor · Watching: —
+Location: Faculty lounge
+Question: What does the instructor say about the group?
+Result: A scene run without Phill present; his information checks follow.
+Tags: #academy #faculty
+Source: callback 402.
+
+## EXP-ASC-0370 — Duskleaf and the Order's Academy presence
+Start: TX-ASC-20261203-010 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-010/shard-001_messages-0001-0054.md msg 0049 — "My love, i'm a dark green token holder"
+End:   TX-ASC-20261203-011 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-011/shard-001_messages-0001-0054.md msg 0020 — "Villy: Ah, yes. The reluctant anticipation of an"
+Kind: demonstration · Status: completed · Who: Phill, Duskleaf · Watching: —
+Location: Valhal Academy
+Question: Who should Phill ask about Academy business?
+Result: Phill and Duskleaf talk shop; cards for thanking attendees are planned.
+Tags: #duskleaf #academy
+Source: callback 403.
+
+## EXP-ASC-0371 — Finding a D-grade Minaga for the Order
+Start: TX-ASC-20261203-011 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-011/shard-001_messages-0001-0054.md msg 0021 — "i've become the minaga of the malefic order..."
+End:   TX-ASC-20261203-012 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-012/shard-001_messages-0001-0044.md msg 0022 — "You transfer 800 Academy Credits to Minaga, cove"
+Kind: research · Status: completed · Who: Phill, Umbra, Minaga · Watching: —
+Location: Valhal Academy
+Question: Can Phill locate a Minaga suited to the Order's entrance exam?
+Result: A D-grade spatial specialist with no sense of direction ('Maze Maze') is found and his exam reconstructed live.
+Tags: #minaga #order #exam
+Source: callback 403.
+
+## EXP-ASC-0372 — Maze Maze and the navigation arrows
+Start: TX-ASC-20261203-012 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-012/shard-001_messages-0001-0044.md msg 0023 — "*I send him directions to my home and grant him "
+End:   TX-ASC-20261203-012 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-012/shard-001_messages-0001-0044.md msg 0044 — "Maze Maze studies the interface with intense fas"
+Kind: demonstration · Status: completed · Who: Phill, Maze Maze, Order · Watching: —
+Location: Willowmere
+Question: Can an interface guide a directionless traveller home?
+Result: Phill sends 800 AC, directions and a neon striplight; he imagines a navigation bloodline.
+Tags: #minaga #bloodline #interface
+Source: callback 404.
+
+## EXP-ASC-0373 — The Maze Walker interface
+Start: TX-ASC-20261203-013 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-013/shard-001_messages-0001-0040.md msg 0001 — "go for it, you have access, just intend to go so"
+End:   TX-ASC-20261203-013 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-013/shard-001_messages-0001-0040.md msg 0024 — "Minaga's grin falters."
+Kind: experiment · Status: completed · Who: Phill, Maze Maze · Watching: —
+Location: Willowmere
+Question: Can accessibility of a route be shown through the traveller's Records?
+Result: Phill designs an interface that displays reasons for inaccessibility; Minaga names the skill 'Maze Walker'.
+Tags: #minaga #interface #causal
+Source: callback 404.
+
+## EXP-ASC-0374 — Disclosing the Auditor role to Minaga
+Start: TX-ASC-20261203-013 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-013/shard-001_messages-0001-0040.md msg 0025 — "i'm officially employed by the system as an Inde"
+End:   TX-ASC-20261203-013 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-013/shard-001_messages-0001-0040.md msg 0040 — "You select the subject-specific Decision Trace f"
+Kind: audit · Status: completed · Who: Phill, Maze Maze · Watching: —
+Location: Willowmere
+Question: What does Minaga's consent unlock in the Auditor's Interface?
+Result: Phill shares the job description; with consent he requests [Decision Trace] on Minaga's identity recognition.
+Tags: #isa #auditor #consent
+Source: callback 405.
+
+## EXP-ASC-0375 — Minaga's recognition and progression investigations
+Start: TX-ASC-20261203-014 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-014/shard-001_messages-0001-0012.md msg 0001 — "complicated, give me a sec"
+End:   TX-ASC-20261203-016 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-016/shard-001_messages-0001-0008.md msg 0002 — "You execute the three investigations concurrentl"
+Kind: audit · Status: completed · Who: Phill · Watching: —
+Location: Auditor's Interface
+Question: Were Minaga's Transcendences legitimately unrecognised?
+Result: Decision traces and isolated tests establish a recognition defect around cross-existence restrictions.
+Tags: #isa #minaga #transcendence
+Source: callback 405.
+
+## EXP-ASC-0376 — Compensation and the affected population
+Start: TX-ASC-20261203-016 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-016/shard-001_messages-0001-0008.md msg 0003 — "*[Formal Query] — Candidate Transcendence descri"
+End:   TX-ASC-20261203-017 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-017/shard-001_messages-0001-0008.md msg 0008 — "You initiate the four investigations concurrentl"
+Kind: audit · Status: completed · Who: Phill · Watching: —
+Location: Auditor's Interface
+Question: What compensation and population are affected?
+Result: Minaga's valuation is 640 trillion MC; 216.8bn individuals affected, 84.7bn still exist, 125.9bn ceased.
+Tags: #isa #compensation #population
+Source: callback 406.
+
+## EXP-ASC-0377 — Restoration limits and causal liability
+Start: TX-ASC-20261203-018 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-018/shard-001_messages-0001-0006.md msg 0001 — "*[Isolated Test Environment] — Historical restor"
+End:   TX-ASC-20261203-019 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-019/shard-001_messages-0001-0006.md msg 0004 — "You execute the remaining four investigations, e"
+Kind: research · Status: completed · Who: Phill · Watching: —
+Location: Auditor's Interface
+Question: Who can be restored and who is liable?
+Result: Historical restoration tested with [That Which Was Shall Be Again]; 2,469,600 conflicting continuity cases reconciled.
+Tags: #isa #restoration #liability
+Source: callback 406.
+
+## EXP-ASC-0378 — ISA-000005 remuneration and oversight
+Start: TX-ASC-20261203-019 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-019/shard-001_messages-0001-0006.md msg 0005 — "*[Formal Query] — Independent audit remuneration"
+End:   TX-ASC-20261203-021 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-021/shard-001_messages-0001-0004.md msg 0004 — "You open all five investigations, instructing th"
+Kind: audit · Status: completed · Who: Phill · Watching: —
+Location: Auditor's Interface
+Question: What is the audit worth and who oversees remediation?
+Result: Proposed remuneration 250 quadrillion MC; independent oversight and resurrection consequences examined.
+Tags: #isa #oversight
+Source: callback 407.
+
+## EXP-ASC-0379 — ISA-000005 submitted
+Start: TX-ASC-20261203-022 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-022/shard-001_messages-0001-0006.md msg 0001 — "*[Formal Query] — System-assisted autonomous rea"
+End:   TX-ASC-20261203-022 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-022/shard-001_messages-0001-0006.md msg 0006 — "You separate the completed audit from the ongoin"
+Kind: audit · Status: completed · Who: Phill, the System · Watching: —
+Location: Auditor's Interface
+Question: Will the System accept the fifth audit?
+Result: Accepted as a critical systemic integrity failure; 250 quadrillion MC credited; Minaga's remediation approved.
+Tags: #isa #isa-000005 #finances
+Source: callback 407.
+
+## EXP-ASC-0380 — The Continuity Sphere and a twelfth Transcendence
+Start: TX-ASC-20261203-023 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-023/shard-001_messages-0001-0008.md msg 0001 — "*continue research*"
+End:   TX-ASC-20261203-025 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-025/shard-001_messages-0001-0008.md msg 0004 — "You accept the evolution."
+Kind: creation · Status: completed · Who: Phill · Watching: —
+Location: Isolated workshop
+Question: Can restoration be made an intrinsic property of an object?
+Result: Continuity Sphere R-001 works; [A Principle Given Form] evolves into [The Principle That Becomes Reality] (12th Transcendence).
+Tags: #transcendence #continuity #craft
+Source: callback 408.
+
+## EXP-ASC-0381 — R-006 and the fourth-generation Continuity Nexus
+Start: TX-ASC-20261203-025 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-025/shard-001_messages-0001-0008.md msg 0005 — "*I investigate all six R-006 research directions"
+End:   TX-ASC-20261203-025 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-025/shard-001_messages-0001-0008.md msg 0008 — "You establish a dedicated construction space wit"
+Kind: creation · Status: completed · Who: Phill · Watching: —
+Location: Isolated workshop
+Question: Can intrinsic principles build a Continuity Nexus?
+Result: The fourth-generation Nexus is constructed from intrinsic principles.
+Tags: #continuity #nexus
+Source: callback 408.
+
+## EXP-ASC-0382 — The Continuity Nexus licence
+Start: TX-ASC-20261203-026 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-026/shard-001_messages-0001-0010.md msg 0001 — "*[Formal Query] — Revised System valuation of th"
+End:   TX-ASC-20261203-026 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-026/shard-001_messages-0001-0010.md msg 0008 — "You ratify the agreement, allowing the System to"
+Kind: proposal · Status: completed · Who: Phill, the System · Watching: —
+Location: Auditor's Interface
+Question: What licence terms for the Nexus?
+Result: One-year conditional reproduction licence with priority partnership ratified: 289 quintillion MC contractual value.
+Tags: #licence #nexus #finances
+Source: callback 409.
+
+## EXP-ASC-0383 — Validation restorations of 66 candidates
+Start: TX-ASC-20261203-026 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-026/shard-001_messages-0001-0010.md msg 0009 — "*I execute all four queries concurrently*"
+End:   TX-ASC-20261203-028 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-028/shard-001_messages-0001-0016.md msg 0002 — "You authorise the Continuity Nexus to restore th"
+Kind: experiment · Status: completed · Who: Phill · Watching: —
+Location: Isolated workshop
+Question: Do restored identities validate?
+Result: 66 of 72 verified as original individuals; five more approved and restored.
+Tags: #continuity #restoration #validation
+Source: callback 409.
+
+## EXP-ASC-0384 — CN-V043 and the collective
+Start: TX-ASC-20261203-028 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-028/shard-001_messages-0001-0016.md msg 0003 — "*Investigate restorative contact with CN-V043's "
+End:   TX-ASC-20261203-030 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-030/shard-001_messages-0001-0012.md msg 0006 — "You conclude the final integrity assessment of C"
+Kind: experiment · Status: completed · Who: Phill, Constituent 9, the Collective · Watching: —
+Location: Isolated workshop
+Question: Can a merged collective be restored with consent?
+Result: Constituent 9 and the eight others restored; the collective restored with an independent embodiment.
+Tags: #continuity #consent #collective
+Source: callback 410.
+
+## EXP-ASC-0385 — Fifth-generation Nexus and first deployment
+Start: TX-ASC-20261203-030 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-030/shard-001_messages-0001-0012.md msg 0007 — "*Develop the fifth-generation Continuity Nexus i"
+End:   TX-ASC-20261203-031 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-031/shard-001_messages-0001-0010.md msg 0002 — "You formally accept the proposed general restora"
+Kind: creation · Status: completed · Who: Phill · Watching: —
+Location: Isolated workshop
+Question: Can the Nexus be licensed for reproduction?
+Result: Fifth generation built; reproduction interface active; 100-instance deployment CN-D001 approved; tariffs accepted.
+Tags: #nexus #deployment #tariffs
+Source: callback 410.
+
+## EXP-ASC-0386 — The Restoration Trust endowment
+Start: TX-ASC-20261203-031 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-031/shard-001_messages-0001-0010.md msg 0003 — "*Negotiate the collective restoration fund*"
+End:   TX-ASC-20261203-031 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-031/shard-001_messages-0001-0010.md msg 0010 — "You ratify the expanded restoration endowment ag"
+Kind: proposal · Status: completed · Who: Phill, the System · Watching: —
+Location: Auditor's Interface
+Question: How is mass restoration funded?
+Result: Trust endowed at 1 octillion MC (later 1 nonillion), Nexus infrastructure funding 110 quadrillion MC.
+Tags: #endowment #trust #finances
+Source: callback 411.
+
+## EXP-ASC-0387 — The Genesis Foundry prototype and valuation
+Start: TX-ASC-20261203-032 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-032/shard-001_messages-0001-0004.md msg 0001 — "*Construct the complete Genesis Foundry prototyp"
+End:   TX-ASC-20261203-032 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-032/shard-001_messages-0001-0004.md msg 0004 — "You submit the Genesis Foundry's construction Re"
+Kind: creation · Status: completed · Who: Phill · Watching: —
+Location: Isolated workshop
+Question: Can reality construction be automated?
+Result: Genesis Foundry prototype built with autonomous reproduction and submitted for valuation.
+Tags: #genesis #foundry
+Source: callback 411.
+
+## EXP-ASC-0388 — The Genesis Programme and institutional funding
+Start: TX-ASC-20261203-033 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-033/shard-001_messages-0001-0010.md msg 0001 — "*Request a separately funded Genesis Foundry set"
+End:   TX-ASC-20261203-033 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-033/shard-001_messages-0001-0010.md msg 0008 — "You ratify both institutional funding agreements"
+Kind: proposal · Status: completed · Who: Phill, the System · Watching: —
+Location: Auditor's Interface
+Question: Can the Genesis Programme be separately funded?
+Result: Both institutions endowed at 1 nonillion MC each; 12.2 nonillion MC reserves remain.
+Tags: #genesis #endowment #finances
+Source: callback 411.
+
+## EXP-ASC-0389 — Foundry licence, tariffs and ownership
+Start: TX-ASC-20261203-033 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-033/shard-001_messages-0001-0010.md msg 0009 — "*Negotiate Genesis Foundry conditional reproduct"
+End:   TX-ASC-20261203-035 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-035/shard-001_messages-0001-0006.md msg 0002 — "You ratify the enhanced hybrid ownership agreeme"
+Kind: proposal · Status: completed · Who: Phill, the System · Watching: —
+Location: Auditor's Interface
+Question: What licence, tariffs and ownership model for the Foundry?
+Result: Conditional reproduction with priority partnership (140 quintillion MC commission), construction tariffs and hybrid ownership ratified.
+Tags: #genesis #licence #tariffs
+Source: callback 412.
+
+## EXP-ASC-0390 — Second and third generation Foundries and the Convergence
+Start: TX-ASC-20261203-035 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-035/shard-001_messages-0001-0006.md msg 0003 — "*Perform comprehensive long-term environmental v"
+End:   TX-ASC-20261203-037 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-037/shard-001_messages-0001-0006.md msg 0004 — "You initiate a comprehensive validation programm"
+Kind: creation · Status: completed · Who: Phill · Watching: —
+Location: Isolated workshop
+Question: Can Genesis and Continuity be combined?
+Result: [Convergence of Genesis and Continuity] built and validated on an authorised sapient cohort.
+Tags: #genesis #convergence
+Source: callback 412.
+
+## EXP-ASC-0391 — The Genesis-Continuity licence
+Start: TX-ASC-20261203-037 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-037/shard-001_messages-0001-0006.md msg 0005 — "*Negotiate the Genesis-Continuity autonomous int"
+End:   TX-ASC-20261203-038 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-038/shard-001_messages-0001-0008.md msg 0006 — "You ratify the Genesis-Continuity integrated ser"
+Kind: proposal · Status: completed · Who: Phill, the System · Watching: —
+Location: Auditor's Interface
+Question: What terms for the integrated architecture?
+Result: Option C autonomous integration licence ratified; 280 quintillion MC commission plus tariffs; personal earnings 9.909 sextillion MC.
+Tags: #convergence #licence #finances
+Source: callback 413.
+
+## EXP-ASC-0392 — Contractual interfaces and deployments
+Start: TX-ASC-20261203-038 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-038/shard-001_messages-0001-0008.md msg 0007 — "*Construct and activate the Genesis Foundry cont"
+End:   TX-ASC-20261203-039 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-039/shard-001_messages-0001-0008.md msg 0006 — "You approve deployment request GC-D001 through ["
+Kind: creation · Status: completed · Who: Phill · Watching: —
+Location: Isolated workshop
+Question: Can both new technologies be deployed under contract?
+Result: Interfaces built; GF-D001 (1,024 instances) and GC-D001 (64 hubs) approved.
+Tags: #genesis #deployment
+Source: callback 413.
+
+## EXP-ASC-0393 — Independent governance and the IERC
+Start: TX-ASC-20261203-039 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-039/shard-001_messages-0001-0008.md msg 0007 — "*Establish independent governance for both insti"
+End:   TX-ASC-20261203-040 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-040/shard-001_messages-0001-0010.md msg 0004 — "You ratify the Independent Existential Remediati"
+Kind: proposal · Status: completed · Who: Phill, the System · Watching: —
+Location: Auditor's Interface
+Question: Who governs the institutions?
+Result: Independent governance; the Independent Existential Remediation Commission funded (92 quadrillion MC endowment, 25 quadrillion MC annually).
+Tags: #governance #ierc
+Source: callback 414.
+
+## EXP-ASC-0394 — Genesis Holdings capitalised
+Start: TX-ASC-20261203-040 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-040/shard-001_messages-0001-0010.md msg 0005 — "*Establish a separate company to hold Genesis pr"
+End:   TX-ASC-20261203-040 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-040/shard-001_messages-0001-0010.md msg 0010 — "You authorise the transfer of 1 sextillion MC fr"
+Kind: creation · Status: completed · Who: Phill · Watching: —
+Location: Phill's research interface
+Question: Can the commercial assets sit in a company?
+Result: Genesis Holdings founded with 1 sextillion MC equity (GH-001); personal funds fall to 9.889 sextillion MC.
+Tags: #genesis-holdings #finances
+Source: callback 414.
+
+## EXP-ASC-0395 — Genesis Holdings administrative architecture and founder's licence
+Start: TX-ASC-20261203-001 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-001/shard-001_messages-0001-0030.md msg 0001 — "*Establish the Genesis Holdings autonomous admin"
+End:   TX-ASC-20261203-001 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-ASC-20261203-001/shard-001_messages-0001-0030.md msg 0004 — "You develop a corporate technology licensing fra"
+Kind: creation · Status: completed · Who: Phill · Watching: —
+Location: Phill's research interface
+Question: Can Genesis Holdings run itself and use Phill's technology without tariffs?
+Result: [Foundation of Autonomous Enterprise] (Transcendent, no consciousness) with twelve administrative matrices; proposed founder's licence GH-L001 (no fees or royalties, no sale of the underlying technology). Story-order note: these are the first two pairs of the export but follow `-040` 0010.
+Tags: #genesis-holdings #licence #creation
+Source: callback 414.

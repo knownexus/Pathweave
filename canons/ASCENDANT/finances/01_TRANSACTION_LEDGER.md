@@ -41,6 +41,8 @@ Post-opening cash postings PAY-001 to PAY-003 (29 Nov, Valhal) are the first rec
 | AUD-002 | `TX-ASC-20261202-015` 0014 | Phill – Umbra | PT-MC / MC | Compensation (Independent System Auditor) | +1,250,000,000,000 MC | 2,014,000,000,000 MC | ISA-000002 (technical skill descriptions) | POSTED |
 | AUD-003 | `TX-ASC-20261202-017` 0002 | Phill – Umbra | PT-MC / MC | Compensation (Independent System Auditor) | +3,750,000,000,000 MC | 5,764,000,000,000 MC | ISA-000004 (identity and Record continuity) | POSTED |
 | AUD-004 | `TX-ASC-20261202-018` 0010 | Phill – Umbra | PT-MC / MC | Compensation (Independent System Auditor) | +1,500,000,000,000 MC | 7,264,000,000,000 MC | ISA-000003 (informed progression choices); gross audit earnings 6.75tn MC | POSTED |
+| AUD-005 | `TX-ASC-20261203-022` 0006 | Phill – Umbra | RC-MC / MC | Compensation (Independent System Auditor) | +250,000,000,000,000,000 MC | not reconciled with PT-MC | ISA-000005; accepted, 250 quadrillion MC credited to the personal balance | POSTED (pool RC-MC; see treasury note)
+| GH-001 | `TX-ASC-20261203-040` 0010 | Phill – Umbra | RC-MC to Genesis Holdings | Founding equity contribution | −1,000,000,000,000,000,000,000 MC | RC-MC 9,889,250,012,225,000,000,000 MC | Genesis Holdings 100% Phill; departmental budgets only | POSTED
 | PAY-007 | `TX-ASC-20261202-014` 0013 | Phill – Umbra | PT-MC / MC | Gift | −1 MC | 7,263,999,999,999 MC | One credit sent to Jake | POSTED |
 
 | PAY-008 | `CAP-ASC-20261202-000181` 0045–0046 (Order tavern) | Phill – Umbra, as Make | PT-MC / MC | Group meal/drinks and gratuity | −12,480 MC | 7,263,999,987,519 MC | Tavern; 6,240 MC bill plus 100% tip (6,240 MC) | POSTED |

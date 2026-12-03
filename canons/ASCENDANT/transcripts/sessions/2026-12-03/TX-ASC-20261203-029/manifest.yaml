@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261203-029
+canon: ASCENDANT
+date: 2026-12-03
+title: School
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: School_2026-12-03T07-45-22-002Z_part-029-of-040.md
+source_sha256: b758f97e0fa0d5cdf1a55dddee6c810934a8f99662369099cf3195ea8c8a474b
+notes: |
+  Imported from upload School_2026-12-03T07-45-22-002Z_part-029-of-040.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-12-03/School_2026-12-03T07-45-22-002Z_part-029-of-040.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0018.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-03/School_2026-12-03T07-45-22-002Z_part-029-of-040.md
+    legacy_byte_start: 0
+    legacy_byte_end: 28679
+    git_blob: 0443189f2b9f6bd3c28295a11f3db2df3ac1fae2
+    bytes: 28679
+    sha256: b758f97e0fa0d5cdf1a55dddee6c810934a8f99662369099cf3195ea8c8a474b
+    message_count: 18
+    messages_start: 0001
+    messages_end: 0018
+    boundary_reason: source-end

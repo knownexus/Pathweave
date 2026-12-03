@@ -112,7 +112,7 @@ bodies:
     time_rate: "1:1"
     location: LOC-willowmere-estate
     mode: focus
-    last_message: TX-ASC-20261202-033 0048
+    last_message: TX-ASC-20261203-001 0004
     with: [CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
     present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
     history:
@@ -127,6 +127,7 @@ bodies:
       - {cp: ALT-CP-20261202-083, location: LOC-order-tavern, note: "after the entrance examination (Black token), the Willowmere estate, the mural seminar and dinner, the Independent System Auditor appointment and the Villy Points tavern evening"}
       - {cp: ALT-CP-20261202-084, location: LOC-willowmere-estate, note: "after tavern gifts and drinking games, carried Umbra home by token, water and a Divine jug; both asleep; others retire separately"}
       - {cp: ALT-CP-20261203-085, location: LOC-willowmere-estate, note: "morning after the tavern: Phill made breakfast and hangover smoothies; Jake, Villy, Valdemar and Gudrun at the table; Phill books the noon potions lesson"}
+      - {cp: ALT-CP-20261203-086, location: LOC-willowmere-estate, note: "after the teaching consultation, the potions class, hiring Maze Maze (a D-grade Minaga) into the Order, ISA-000005, the Continuity Nexus and Genesis licences, and capitalising Genesis Holdings; Maze Maze is a guest at Willowmere"}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048

@@ -14,6 +14,8 @@
 
 **Order tavern (2 Dec late evening, PAY-008):** Phill paid 6,240 MC for the table of six plus a matching 6,240 MC gratuity, total 12,480 MC (`CAP-ASC-20261202-000181` 0045–0046). PT-MC is now **7,263,999,987,519 MC**. No separate tavern wallet or corporate reimbursement established; treat as personal spending. No change to UC93 or noncash balances.
 
+**System research and commercial earnings (3 Dec story event, merged by `ALT-SYNC-20261203-177`):** in-session System figures, held in a separate pool **RC-MC** (not added to PT-MC): ISA-000005 +250 quadrillion MC (AUD-005); Continuity Nexus 289 quintillion; Genesis Foundry 2,540 quintillion; Genesis-Continuity 7,080 quintillion; restoration validation services 5.475 trillion: **9.909250012225 sextillion MC received**; 980 quintillion outstanding. GH-001 moved **1 sextillion MC** into Genesis Holdings (100% Phill), leaving **9.889250012225 sextillion MC**. The earlier audit credits AUD-001..004 (6.75tn) also sit in PT-MC, so their relationship to the 0.25000675 quintillion audit total is an **open reconciliation question** for the owner. See `01_TRANSACTION_LEDGER.md` AUD-005 and GH-001 and `04_INVESTMENTS_AND_OWNERSHIP.md`.
+
 **Finished commercial reserve (30 Nov 2026):** owner-approved existing personally crafted equipment, 5,343 sale units, 50,551,901,500,000 MC provisional retail appraisal; separate PT-EQ account, no cash or raw material movement.
 
 ## Current reconciled position
