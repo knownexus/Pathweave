@@ -23,6 +23,7 @@ This folder is a **reference mirror**. Money and ownership state is authoritativ
 | `09_Institutions_Foundation_of_Autonomous_Enterprise_and_GH-L001.md` | The Commission, Genesis Holdings' founding, [Foundation of Autonomous Enterprise], the founder's licence |
 | `10_Vex_Inc_Partnership_GH-VEX-SP001.md` | Exclusive supply, distribution and the combined agreement (proposed, not ratified) |
 | `11_Reality_Sizes_and_Construction_Capacity.md` | How big the realities are (Test World, habitat ring, Genesis Prime), tariffs and build speeds |
+| `12_Facility_Sizes_and_Reality_Classes_Proposal.md` | **Proposed** facility footprints, production capacity and reality size classes (pasted late reply, not yet approved) |
 
 ## Related files elsewhere
 

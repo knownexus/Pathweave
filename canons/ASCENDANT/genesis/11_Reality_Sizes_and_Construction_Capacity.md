@@ -33,6 +33,8 @@ GF-V001 conventional habitable planet (the Test World; 1 million internal years)
 
 ## Reality size is not standardised
 
+A later pasted reply proposes standard size classes and facility footprints (`12`, proposal only).
+
 The source prices non-planetary realities by **functional capacity, environmental properties and metaphysical complexity, not external dimensions** (`07`). Spatial storage, by comparison, is sold by volume, up to 1 billion km³ for the Divine vault GS-C08 (`04`).
 
 ## Construction tariffs (System-negotiated, MC)
