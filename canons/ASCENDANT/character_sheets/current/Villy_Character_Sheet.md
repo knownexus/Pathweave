@@ -187,3 +187,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 2 December (late evening) — ALT-SYNC-20261202-175 (CAP-ASC-20261202-000181; partial coverage)
 - Received a personal adventure cube; interested in retrospective research. The six share only selected reports. Retired at Willowmere.
+
+## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
+- Awarded **[The Long-Suffering Primordial]** (+1% Willpower) at Phill's request; teasing "Interesting questions are currently discouraged". Owner-directed level: Race 28,418 / Class 24,650 / Profession 32,186 (assistant-proposed rationale: about 85 eras of Profession-heavy seclusion after the seventh era); total effective attributes proposed 8.72 billion. Moved when Phill chose Aven first ("You gave me my little girl back"); asks Phill privately about people from before the first era. His Vex icon is 🐍 (the export used 🦊 in error).

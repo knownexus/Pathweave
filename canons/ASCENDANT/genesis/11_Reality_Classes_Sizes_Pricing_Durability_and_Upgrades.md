@@ -6,6 +6,8 @@ All reality-class material in one place: what exists, the standard size classes 
 
 **Status by part:** Part A (existing realities, tariffs, build speeds) is established in the source transcripts. Parts B–D (size classes, multipliers, Divine tiers, durability, upgrades) are **proposals** from replies pasted by the owner on 3 Dec 2026; they are not ratified tariffs, not imported transcripts, and the Divine-tier durability is unvalidated. Source governs if figures disagree. Abbreviations: bn billion, tn trillion, qd quadrillion, qn quintillion, sxt sextillion, spt septillion (all MC).
 
+**Used in play (3 Dec refresh, callbacks 430–431):** the tier list (spatial, habitable, mana-compatible, high-density magical, A-grade, S-grade, Divine) and the reference prices (mana-compatible 100 km² 125bn MC; S-grade 100 km² 20tn MC) were quoted by Phill in the scene; realities smaller than 100 km² are allowed, and **10 km² prices were stated as habitable 31.62bn MC and mana-compatible 79.06bn MC**; upgrades preserve records and environment; a Genesis reality is a reality, not a domain. **First reality sold:** Jake Thayne's personal reality (10 km², high-density magical, 100m MC at Phill's brother's price, built in 7.721 ms). A **Reality Design Studio** interface was produced; the Valhal Training Reality (S-grade, 10 km², no ecology, restoration on request) was designed but not ordered. The rest of Parts B–D remain proposals.
+
 # Part A — Realities that exist, tariffs and build speed (established)
 
 ### Realities that exist

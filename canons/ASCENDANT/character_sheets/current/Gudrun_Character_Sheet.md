@@ -26,3 +26,6 @@
 
 ## 2 December (late evening) — ALT-SYNC-20261202-175 (`CAP-ASC-20261202-000181`; partial coverage)
 - Gifted a Valdemar Risk-o-meter by Phill; can select alerts for being careless/in danger, with his consent, and distinguish justified danger from enjoyment. Received personal Adventure Cube. Retired at Willowmere.
+
+## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
+- Negotiated the Valhal training reality's terms with Valdemar (30% mountains); will add the consent rule (the last explicit statement) to Valhal's warrior education; declined to sell Valhal for 10 quadrillion MC but invited investment; supports the right to remain dead.

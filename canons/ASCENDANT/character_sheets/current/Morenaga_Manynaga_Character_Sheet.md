@@ -27,3 +27,6 @@ Practical, knowledgeable, skeptical of spoiler/design leakage and comfortable ch
 
 ## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
 Established Vex icon: **🪙** (`> 🪙 **Morenaga:** text`).
+
+## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
+- Rejected Jake's expense claim for the Expedition Shelter in character ("enjoyment is the only return"; his Vex icon is 🪙, the export used 🦊). Eve, Aeon and Morenaga are reviewing GH-VEX-SP001 and the proposed System exception; a non-dilutive capital offer is pending.

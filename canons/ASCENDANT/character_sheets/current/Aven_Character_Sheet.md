@@ -10,3 +10,6 @@
 
 ## 29 November — ALT-SYNC-20261129-169
 - Talented apprentice, not an expert (owner correction): talked Villy into slippers, operated a professional loom, started a "Material Experiments" notebook, wants to design a pattern assembly and sample books; learns mana vision "soon". Callbacks 343–348.
+
+## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
+- **First Chosen of Phill** — True Blessing of The Unbound (3 Dec), Divine skill **[The Infinite Wonder of Discovery]**; she interviewed him first (her discoveries remain hers; no loss if she grows flowers; the Blessing is an investment, not a job; pancake and fox days stay). Calls him "my god uncle". Divine messages work both ways. She keeps predictions and the reasons she was wrong. Learned Phill is a god ("a god like Daddy now?!").

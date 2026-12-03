@@ -64,3 +64,6 @@ Sharp, amused, independent, comfortable challenging Phill and the rest of the bo
 
 ## 26 November — ALT-SYNC-20261126-165
 - A dead Minaga was restored (same person, remembers dying); every Minaga received a level at once; Phill gave the collective a level and impersonated a Minaga; Minaga solved nothing alone but loves the labyrinth button. Callbacks 323–324, 326.
+
+## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
+- Maze Maze received the ISA-000005 package (640tn MC; four retrospective Transcendences) and told everyone; as Vex Inc's Independent Director he rejected Jake's expense claim. A **True Blessing of The Unbound** is offered to his collective (collective eligible; Morenaga would not inherit); he will consider it across his collective and will wait until Aven is settled. His labyrinth research with Phill produced the third architecture and Phill's 13th Transcendence. His Vex icon is 🎲.

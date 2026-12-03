@@ -793,3 +793,26 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - Owner correction (`CAP-ASC-20261202-000181` 0019): **the destroyed combat avatar in the 1 December Valdemar duel was not a manifestation of Phill's distributed Truesoul.** The risk cube initially misclassified it as manifestation danger; corrected readings remain Fine/Having fun for Phill. Do not infer genuine manifestation loss, lost distributed Truesoul structure or existential danger from that avatar's destruction. Duel outcome unchanged.
 - Old CP083 pointer to TX-ASC-20261202-020 0014 was stale; owner flagged it and the chat verified 0048 in CAP-ASC-20261202-000180. CP084 supersedes both as sole resume point.
 - The Order's public wife/husband cover is not a real wedding; Phill and Umbra remain engaged.
+
+## Corrections and drift — ALT-SYNC-20261203-179 (`TX-ASC-20261203-071`..`-100`)
+**Owner corrections and directions in play (recorded as rulings):**
+- **The Auditor's Interface (`-071` 0023–0025):** the assistant invented a fresh menu and placed personal projects beside his Auditor duties. Owner: "((???))", then pasted the earlier transcript. The CN-V043 case interface is the right one.
+- **The ten CN-V043 individuals have been independent for about 30 subjective minutes since resurrection** (`-071` 0041). The assistant re-read `-070` 0005–0006 and kept their stated preferences.
+- **Public account of the programme** (`-073` 0015): leave out remuneration, cost and anything System- or auditor-specific.
+- **Owner-requested figures:** Jake's balance (~32bn MC, "calculate it", `-075` 0017); the old gods' levels ("then make it up… why is Umbra so far behind… explain why Aeon is ahead of Villy", `-098` 0001); Aven's Blessing skill ("come up with a skill for her", `-099` 0019); Phill's answer to Minaga ("help me come up with an answer", `-096` 0015).
+- **Scene knowledge:** Jake "went for a walk" as far as everyone but Umbra knows; Villy knew (`-096` 0025). The group deliberately does not tell Jake about S-grade.
+- **Jakeism** (`-100` 0029): the assistant's first explanation was "entirely wrong"; re-grounded in `TX-ASC-20261203-002`..`-004` (faith without compulsory obedience, not worship of Jake as a god).
+- **The day's summary** (`-098` 0043): must include the teaching consultation and the representative's skill upgrade.
+- **Phill misread the System's message** (`-088` 0031): it recommended an assessment of his Records against the S-grade Paths, not completing S-grade first.
+- **Other direction:** Jake's reality is a reality, not a domain (`-080` 0013); the Valhal reality should have no insurmountable rocks.
+
+**Drift, errors and ambiguities found in review (for the owner; none corrected by the owner on page):**
+- **Vex icons:** 🦊 was used for **Umbra** (`-081` 0012, 0014), **Villy** (`-099` 0006, 0026) and **Morenaga** (`-076` 0024, 0026, 0028). Canon: Umbra 🌑, Villy 🐍, Morenaga 🪙 (Phill 🦊). The callbacks note the correct icons.
+- **Time of day** contradicts itself: afternoon after lessons (`-072` 0018), "before lunch" (`-078` 0018), "before dinner" (`-098` 0044), pancakes and "your teaching appointment this morning" (`-100`). Unresolved (`09`).
+- **Progression regress:** the Shared Progression Assessment (`-091` 0008) restated A-grade numbers (591→649 etc.) although Phill was already S-grade (739/723/756); the next messages treat him as S-grade 999/999/999 with no on-page application. Recorded as the S-grade culmination (`02` §1.32); the gap is flagged.
+- **Assessments 09 and 10 were never run**; six titles registered but never approved; the thread-capacity re-assessment was recommended, not run.
+- **Umbra's Covenant:** her invitation was delivered (`-094` 0004) and her acceptance is not shown; Aeon accepted (`-097` 0012); the later recounting (`-098` 0044) says "Covenants with Umbra and Aeon".
+- **Labels:** from about `-085` the assistant's party labels drifted from the personas (Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan, Maze Maze) to real names; the characters remain at Willowmere, a private setting.
+- **Attributes:** the source never reconciled the last two titles and the nine levels (`02` A6). The "44× stronger" claim is Phill's attribute comparison with the A-grade death match, not a computed figure.
+- **Assistant-proposed explanations** kept only as proposals: Villy's 85 eras of seclusion after the seventh era; the illustrative 30 billion-year average era (2.76 trillion years); the god-attribute total for Villy (8.72 billion).
+- **Genesis payee:** Jake's reality payment has no stated receiving account (recorded under Genesis Holdings, inferred).

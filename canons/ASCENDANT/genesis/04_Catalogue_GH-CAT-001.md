@@ -2,7 +2,7 @@
 
 # Genesis Holdings Commercial Catalogue GH-CAT-001
 
-The full seven-family catalogue (Spatial, Materials, Energy, Artisan, Textiles, Botanicals, Architecture), pricing and customer policy, launch priorities. All prices are proposed retail launch prices in Multiversal Credits (MC); m = million, bn = billion, tn = trillion, qd = quadrillion, qn = quintillion. No sales have occurred. The customer policy follows in the next section (`-051`).
+The full seven-family catalogue (Spatial, Materials, Energy, Artisan, Textiles, Botanicals, Architecture), pricing and customer policy, launch priorities. All prices are proposed retail launch prices in Multiversal Credits (MC); m = million, bn = billion, tn = trillion, qd = quadrillion, qn = quintillion. **First sale (3 Dec refresh, callback 428):** a custom Expedition Shelter sold to Jake Thayne at the 10%-off wholesale price of 2.88bn MC (retail 3.2bn); production time 5 seconds, stock 0. Gifts of a 4 × 3 m bath and a golden-duck textile collection were custom-ordered for him (no price recorded); the golden-duck items are not catalogue lines and are not for sale until Vex sells them. The customer policy follows in the next section (`-051`).
 
 **Provenance:** the text below is the story-established source, copied from the transcript shards named in each section with images, headers and transcript-tail notes removed and headings demoted one level. Where it disagrees with `00_CURRENT_STATE.md` or `finances/11_GENESIS_HOLDINGS.md`, those files win and this file is to be repaired. Out-of-character notes in double brackets are kept because they say what was proposed versus established.
 

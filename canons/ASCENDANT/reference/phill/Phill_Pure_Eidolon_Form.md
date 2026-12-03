@@ -1,6 +1,9 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 # Phill — Pure Eidolon form
 
+**3 Dec 2026 update (`ALT-SYNC-20261203-179`):** Phill has since evolved to S-grade and then ascended to Divine (**The Unbound**, [God of Freedom and Unbound Potential]; Race [Eidolon of Unbound Becoming], `02` §1.32). The Eidolon identity and the forms below continue; the source states no appearance change at the ascension.
+
+
 **Status:** owner-approved canon ruling, 21 November 2026 (ALT-CANON-20261121-EIDOLON). Source: this OOC design conversation, including the four generated scenario references and owner requests "Make this and the descriptions of the 4 images, canon". The visual references describe poses and environments, not historical events. This dossier is the detail explicitly adopted by the stat sheet and Character Bible. No story advancement, new System skill, numerical modifier, or disclosure to any character is implied.
 
 ## Identity and visual form

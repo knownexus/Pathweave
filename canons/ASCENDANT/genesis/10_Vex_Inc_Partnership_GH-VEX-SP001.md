@@ -2,7 +2,7 @@
 
 # Vex Inc Partnership GH-VEX-SP001 (proposed, not ratified)
 
-Exclusive supply (GH-VEX-001), exclusive distribution (GH-VEX-002), the combined agreement GH-VEX-SP001 and Genesis Holdings' approval of it. **Status: approved by Genesis only; no reply from Eve, Aeon or Morenaga; not ratified.**
+Exclusive supply (GH-VEX-001), exclusive distribution (GH-VEX-002), the combined agreement GH-VEX-SP001 and Genesis Holdings' approval of it. **Status: approved by Genesis only; no reply from Eve, Aeon or Morenaga; not ratified.** **3 Dec refresh additions (proposals, callbacks 427–429):** Phill asked Maze Maze to amend the agreement so that **the System is an exception to the exclusivity** (authorised System shops and reward channels), and offered Vex Inc **permanent non-dilutive capital of a few trillion MC** (indicative five-trillion-MC envelope; nothing committed). Minaga is to have Aeon examine the wording and Eve and Morenaga reassess; Villy also asked about Divine-grade rewards. Morenaga's reply to Jake's expense claim (the shelter is a personal residence; the founder's amusement is not reimbursable) is recorded in callback 428.
 
 **Provenance:** the text below is the story-established source, copied from the transcript shards named in each section with images, headers and transcript-tail notes removed and headings demoted one level. Where it disagrees with `00_CURRENT_STATE.md` or `finances/11_GENESIS_HOLDINGS.md`, those files win and this file is to be repaired. Out-of-character notes in double brackets are kept because they say what was proposed versus established.
 

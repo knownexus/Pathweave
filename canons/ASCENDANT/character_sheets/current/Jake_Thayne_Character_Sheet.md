@@ -198,3 +198,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 2 December (late evening) — ALT-SYNC-20261202-175 (CAP-ASC-20261202-000181; partial coverage)
 - Brother-like, non-romantic friendship with Phill. Risk cube sent to Artemis; received an adventure/learning cube running continuously with no active-hunt spoilers, annotations and selective sharing. Retired at Willowmere.
+
+## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
+- Bought a custom **Expedition Shelter** (2.88bn MC) and his own **10 km² high-density-magical reality** (100m MC) from Phill at brother's prices (estimated balance ~32bn MC before); received a 4 × 3 m bath, a golden-duck bathmat, towels, dressing gowns and slippers; his expense claim to Vex was rejected. Away in his reality while Phill reached S-grade and divinity ("I WAS GONE FOR A WALK!"); asks for a blessing and a title of his own.

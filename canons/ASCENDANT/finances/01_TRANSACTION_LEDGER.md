@@ -52,6 +52,9 @@ Post-opening cash postings PAY-001 to PAY-003 (29 Nov, Valhal) are the first rec
 | PAY-007 | `TX-ASC-20261202-014` 0013 | Phill – Umbra | PT-MC / MC | Gift | −1 MC | 7,263,999,999,999 MC | One credit sent to Jake | POSTED |
 
 | PAY-008 | `CAP-ASC-20261202-000181` 0045–0046 (Order tavern) | Phill – Umbra, as Make | PT-MC / MC | Group meal/drinks and gratuity | −12,480 MC | 7,263,999,987,519 MC | Tavern; 6,240 MC bill plus 100% tip (6,240 MC) | POSTED |
+| LIC-004 | `TX-ASC-20261203-077` 0014 (`-077` 0013–0014) | Phill – Umbra | PT-MC / MC | Licence income | +400,000,000,000,000,000,000 MC | 9,309,330,026,298,999,987,519 MC | System licence for Genesis Crucible III and Genesis Artificer I (integration commission, 180 + 220 Qn) | POSTED |
+| LIC-005 | `TX-ASC-20261203-078` 0006 (`-078` 0005–0006) | Phill – Umbra | PT-MC / MC | Licence income | +8,550,000,000,000,000,000,000 MC | 17,859,330,026,298,999,987,519 MC | Activation payments on validation of 12,288 instances (7.6 sx reproduction rights + 475 Qn first-year licences + 475 Qn priority partnership) | POSTED |
+| PAY-009 | `TX-ASC-20261203-078` 0020 | Phill – Umbra | PT-MC / MC | Gift | −1 MC | 17,859,330,026,298,999,987,518 MC | A second single credit sent to Jake (a running joke, after PAY-007) | POSTED |
 
 | EQ-OPEN-001 | Owner OOC approval, 30 Nov 2026 | Phill | PT-EQ / MC appraisal | Existing finished commercial inventory opening appraisal | +50,551,901,500,000 MC appraisal | 50,551,901,500,000 MC appraisal | 10_PERSONAL_COMMERCIAL_EQUIPMENT.md | POSTED NONCASH |
 

@@ -45,3 +45,6 @@ These are intentionally selective mirrors of current/high-use mechanics rather t
 
 ## 3 Dec
 - Updated: `Phill_Skills_Reference.md` (twelfth Transcendence [The Principle That Becomes Reality]; technologies; current through 3 Dec), `Phill_Current_Mechanics.md`, `Phill_Transcendences_and_Core_Path_Skills.md` (count 12). Source: `02_Phill_Stat_Sheet.md` §1.31.
+
+## 3 Dec (refresh)
+- Updated: `Phill_Skills_Reference.md` (S-grade and Divine section; thirteenth Transcendence), `Phill_Transcendences_and_Core_Path_Skills.md` (count 13), `Phill_Current_Mechanics.md`. Source: `02_Phill_Stat_Sheet.md` §1.32.

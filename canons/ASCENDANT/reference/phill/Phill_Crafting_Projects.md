@@ -697,6 +697,13 @@ See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pr
 | Adventure cube and Shared Network | Done; six | Continuous observation; post-encounter discovery/learning report, personal annotations, spoiler-free active mode, unperceived serious-danger warning, humorous shenanigan detector; selective report sharing, private by default. No commercial commitment or established rarity. | `CAP-ASC-20261202-000181` 0028–0040; `07b` |
 | Water Jug | Done | Ordinary household jug elevated to Divine by Authority; contained water Common; no other effects or grade established. | `CAP-ASC-20261202-000181` 0055–0059 |
 
+### 3 December (refresh) — gifts, a reality and designs (ALT-SYNC-20261203-179, callbacks 428–431, 436)
+- **Made for Jake (done):** a custom **[Expedition Shelter]** (B-grade, 1,500 m²; sold, 2.88bn MC; produced in 5 s); a **Luxury Immersion Bath** (B-grade, 4 × 3 × 1.2 m: reclining benches, heating, self-cleaning, drinks ledge; gift); an **Expedition Bathmat** (15 m black, golden helmeted ducks; from Umbra) and **The Golden Duck Collection** (4 towels, 2 dressing gowns, 2 slippers; gift); a **personal reality** (10 km², high-density magical; sold, 100m MC; built in 7.721 ms) with a teleportation token.
+- **Made for Aven:** the Blessing skill **[The Infinite Wonder of Discovery]** (given with her True Blessing, 3 Dec) and a first joint creation (plain pancakes). Her top-hat designs are still hers.
+- **Designed, not ordered:** the **Valhal Training Reality** (S-grade, 10 km², no ecology, restoration on request) via the Reality Design Studio.
+- **Experiments:** daunting, dismissible and bothersome objects (Authority; the items were removed after the prank).
+- **Baking guide:** a beginner's baking guide given to the ninth CN-V043 individual (3 Dec).
+
 ## Part 8 — Books and manuscripts
 
 

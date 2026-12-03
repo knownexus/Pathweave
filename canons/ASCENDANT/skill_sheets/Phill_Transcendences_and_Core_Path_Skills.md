@@ -72,3 +72,6 @@ The tenth Transcendence [The Forged Origin] now uses nonconsumed knowledge-borne
 
 ## ALT-SYNC-20261203-178 — the twelfth Transcendence
 **[The Principle That Becomes Reality]** (from [A Principle Given Form], 3 Dec; no extra sacrifice): principles become materials of construction. The confirmed count is **12**, superseding the 10 stated above.
+
+## ALT-SYNC-20261203-179 — the thirteenth Transcendence
+**[Understanding Beyond the Known]** (3 Dec refresh; Record sacrifice severed with [Desolation of Connection]): recursive comprehension beyond established interpretations. The confirmed count is **13**, superseding 12. Full entry in `Phill_Skills_Reference.md` (S-grade and Divine section) and `02` §1.32.

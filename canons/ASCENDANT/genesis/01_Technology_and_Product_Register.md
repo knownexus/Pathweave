@@ -26,6 +26,7 @@ Hand-written summary of every Genesis-related item, drawn from the source docume
 - **System:** GF-D001 (1,024 Foundry III), CN-D001 (100 Nexus V), GC-D001 (64 hubs).
 - **Genesis Holdings (GH-D001):** 160 instances (128 Foundry III, 16 Nexus V, 16 integration hubs); plus 1,000 Crucibles and 2,000 Artificers.
 - **After the Artificer:** 4,355 personally owned instances (7 private, 1,188 System, 3,160 Genesis) across five Transcendent technology families (`finances/11_GENESIS_HOLDINGS.md`).
+- **After the System's Crucible and Artificer licence (3 Dec refresh, `EXP-ASC-0433`):** **16,643** instances (7 private, **13,476 System** — Foundry III 1,024, Nexus V 100, Genesis-Continuity 64, **Crucible III 4,096, Artificer I 8,192** — and 3,160 Genesis).
 
 ## Licences and agreements
 
@@ -35,7 +36,8 @@ Hand-written summary of every Genesis-related item, drawn from the source docume
 | Foundry licence and hybrid ownership | 2,840 Qn MC in all; construction tariffs 250 bn to 2 qd MC; materials at 40–95% of market value | Part paid | 07 |
 | Genesis-Continuity (Option C) licence | 280 Qn commission, 6,800 Qn licence paid; 7.76 Sx in all with pending first-year amounts | Part paid | 08 |
 | GH-L001 founder's licence | Indefinite, no fee or royalty, subsequent generations included; Phill owns technology, company owns output | Ratified | 02, 09 |
-| GH-VEX-SP001 with Vex Inc | Exclusive supply and distribution, revenue splits | Proposed, not ratified | 10 |
+| GH-VEX-SP001 with Vex Inc | Exclusive supply and distribution, revenue splits; **System exception and non-dilutive capital proposed 3 Dec (refresh)** | Proposed, not ratified | 10 |
+| System licence for Crucible III and Artificer I (Guaranteed Hybrid Commercial Licence) | 8.95 sx MC initial (400 Qn commission, 7.6 sx reproduction rights, 475 Qn first-year licences, 475 Qn priority partnership); **1.225 sx MC a year guaranteed** (475 Qn operational + 750 Qn commercial minimum); hybrid royalties by grade; humanitarian use royalty-free; 12,288 instances | Ratified and settled (3 Dec refresh) | callback 429; `finances/00_PERSONAL_TREASURY.md` |
 
 ## Places and facilities
 
@@ -48,4 +50,4 @@ Seven brands: Genesis Spatial, Materials, Energy, Artisan, Textiles, Botanicals,
 
 ## Financial snapshot
 
-GH-MC 999,999,208,000,000,000,000 MC after 792 trillion MC of recorded expenditure; revenue 0; debt 0 (`finances/11_GENESIS_HOLDINGS.md`).
+GH-MC 999,999,208,002,980,000,000 MC after 792 trillion MC of recorded expenditure; revenue 2.98bn MC (the first two sales, 3 Dec refresh); debt 0 (`finances/11_GENESIS_HOLDINGS.md`).
