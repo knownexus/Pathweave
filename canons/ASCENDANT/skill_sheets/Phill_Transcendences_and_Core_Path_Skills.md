@@ -69,3 +69,6 @@ The tenth Transcendence [The Forged Origin] now uses nonconsumed knowledge-borne
 
 ## ALT-SYNC-20261126-165 — the eleventh Transcendence
 **[That Which Was Shall Be Again]** (from [Repair Through Continuity], 26 Nov): restores any entity, object, structure, principle or phenomenon through its historical, conceptual or causal identity, without temporal reversal; the original returns, independent afterwards, and Phill gains no ownership. Original price (equivalent Records) severed with [Desolation of Connection] and Authority. Used to restore a dead Minaga, unrealised possibilities and failed creations (`02` §1.21).
+
+## ALT-SYNC-20261203-178 — the twelfth Transcendence
+**[The Principle That Becomes Reality]** (from [A Principle Given Form], 3 Dec; no extra sacrifice): principles become materials of construction. The confirmed count is **12**, superseding the 10 stated above.

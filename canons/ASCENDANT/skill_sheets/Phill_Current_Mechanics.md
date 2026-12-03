@@ -139,3 +139,6 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 
 ## Update — 2 December 2026
 - Appointed [Independent System Auditor] (Auditor's Interface; ISA-000001..000004 accepted, 6.75tn MC); Order Black token (cover Make Make). Levels and attributes unchanged (native 3,970,069, effective 4,030,286; `02` §1.29).
+
+## Update — 3 December 2026
+- Twelfth Transcendence **[The Principle That Becomes Reality]** (from [A Principle Given Form]; the Transcendence count is now **12**, superseding the 10 above). Transcendent technologies (Nexus V, Foundry III, Convergence, Foundation of Autonomous Enterprise, Crucible, Artificer) are personal inventions, not skills. Levels and attributes unchanged (`02` §1.31).

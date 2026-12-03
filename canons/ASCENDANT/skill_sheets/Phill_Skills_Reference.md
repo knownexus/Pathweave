@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 2 Dec 2026 (the 2 Dec section at the end); earlier: 1 Dec 2026 (the 1 Dec section at the end); earlier: 29 Nov 2026 (`02` §1.21–§1.24: the 26–28 Nov sections at the end, plus the 29 Nov Blessing of Umbra entries above); earlier: 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
+**Current through:** 3 Dec 2026 (the 3 Dec section at the end); earlier: 2 Dec 2026 (the 2 Dec section at the end); earlier: 1 Dec 2026 (the 1 Dec section at the end); earlier: 29 Nov 2026 (`02` §1.21–§1.24: the 26–28 Nov sections at the end, plus the 29 Nov Blessing of Umbra entries above); earlier: 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
 
 ## Quick index
 
@@ -25,6 +25,7 @@
 | [\[The Hunt Answers All Opposition\]](#the-hunt-answers-all-opposition) | Transcendent | Class (Transcendence) |
 | [\[The Forged Origin\]](#the-forged-origin) | Transcendent | Transcendence |
 | [\[The Hunter's Answer\]](#the-hunters-answer) | Transcendent | Transcendence |
+| [\[The Principle That Becomes Reality\]](#the-principle-that-becomes-reality) | Transcendent | Profession (Transcendence; evolved from [A Principle Given Form]) |
 | [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) | Transcendent | Class (Transcendence) |
 | [\[Archery of the Unwritten Hunt\]](#archery-of-the-unwritten-hunt) | Mythical | Class |
 | [\[Arrows of the Unmaking Horizon\]](#arrows-of-the-unmaking-horizon) | Sacred | Class |
@@ -52,7 +53,6 @@
 | [\[Form Follows the Living Legacy\]](#form-follows-the-living-legacy) | Mythical | Profession |
 | [\[Harmonization of Material and Record\]](#harmonization-of-material-and-record) | Legendary | Profession |
 | [\[The Heir Without a Chain\]](#the-heir-without-a-chain) | Divine | Profession (replaced [Inheritance Without Possession]) |
-| [\[A Principle Given Form\]](#a-principle-given-form) | Divine | Profession |
 | [\[The Shape of the Untouchable\]](#the-shape-of-the-untouchable) | Divine | Profession |
 | [\[The Form That Carries No Shape\]](#the-form-that-carries-no-shape) | Divine | Profession |
 | [\[The First Stone of a Sovereign Work\]](#the-first-stone-of-a-sovereign-work) | Divine | Profession (A-grade) |
@@ -352,9 +352,14 @@ Profession: [Maker of Independent Foundations] (A-grade, level 500; evolved 21 N
 - **Does:** preserves the legitimate transfer of a **separable legacy** into a compatible creation without ownership, and now supports inheritance of genuinely separable **developmental potential**, so the successor develops the inherited quality along its own independent Path.
 - **Limits:** cannot duplicate exclusive identity, Truesoul, non-transferable skills or personal Authority, and creates neither consent nor compatibility. Phill intends to test it with the restored Records of Yip of Yore (not yet done).
 
-### A Principle Given Form
+### The Principle That Becomes Reality
 
-**Rarity:** Divine · Profession selection 2 of 4
+**Rarity:** Transcendent (the twelfth Transcendence) · evolved 3 Dec from [A Principle Given Form] (Divine, Profession selection 2 of 4), which no longer exists as a separate skill; no extra sacrifice (`EXP-ASC-0380`, callback 408).
+
+- **Does:** principles become materials of construction: established principles can be built into creations as their basis (e.g. the Continuity Sphere, whose restoration is intrinsic rather than enchanted). Retains the original's discovery-based establishment of functional principles.
+- **Limits:** the original's limits carry over (no arbitrary physical laws, Authority, Transcendences or completed inventions); the exact boundary of the new skill beyond what was demonstrated is not established.
+
+#### Former skill: [A Principle Given Form]
 
 - **Does:** establishes original functional principles in crafted creations through genuine discovery and experimentation; once coherent, supported and demonstrated, a principle can become a persistent foundation and a reproducible family of techniques.
 - **Limits:** no arbitrary physical laws, Authority, Transcendences or completed inventions.
@@ -606,3 +611,9 @@ These are inherent abilities or techniques, not skills; they are listed so nobod
 ## 2 December (`02` §1.29)
 - **[Independent System Auditor]** (appointment, not a skill; separate from Class, Race, Profession and Titles): functions in the **Auditor's Interface** that do not occupy skill slots: [Formal Query], [Causal Provenance], [Decision Trace], [Isolated Test Environment], [Integrity Verification], [Case Management]. It gives no authority to change System mechanics, override choices, grant rewards or alter Records; referrals and workload are voluntary (`07b`). Earned after the title [Unpaid System Auditor].
 - No new skills or evolutions this export.
+
+## 3 December (`02` §1.31)
+- **Twelfth Transcendence [The Principle That Becomes Reality]** (from [A Principle Given Form]); see Transcendences above.
+- **Transcendent technologies (personal property, not System skills):** Continuity Nexus (5th generation), Genesis Foundry (3rd generation), [Convergence of Genesis and Continuity], [Foundation of Autonomous Enterprise], [Genesis Crucible] and [Genesis Artificer], plus [Continuity Contact Interface] and the governance architectures. Built from the new skill and licensed out; they are inventions, so no slot or level applies. Details: callbacks 408–425, `finances/`.
+- **Auditor's Interface:** ISA-000005 and -000006 and IIR-000001..000012 done; exception-only notifications configured; no new skill or authority.
+- Levels and attributes unchanged.

@@ -63,7 +63,7 @@
 | Blessing / Divine | True Blessing of Aeon Clok and **True Blessing of Umbra** (29 Nov); Chosen of Aeon Clok and **Chosen of Umbra** (§1.8d) |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
-| Transcendences | 11 ([That Which Was Shall Be Again] added 26 Nov, §1.21; Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
+| Transcendences | 12 ([The Principle That Becomes Reality] added 3 Dec, §1.31; [That Which Was Shall Be Again] added 26 Nov, §1.21; Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
 | Cognition | **491,520 threads at his highest comfortable point (owner-stated, 22 Nov, dynamic clustered architecture; see `EXP-ASC-0234`)**; earlier 2,048 comfortable, each about twice as fast (§1.3, ALT-SYNC-20261027-046) |
 | Unspent Free Points | 0 |
 
@@ -976,6 +976,12 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Adventure cubes:** six continuously operating personal observational/research journals with selective sharing; no new stats or rarity established. No prediction service supplying answers in active hunts. See `07b` and crafting projects.
 - **[Water Jug (Divine)]**: household jug whose rarity Phill elevated by Authority; water remains Common, no additional effects established (0057–0058). No appraisal.
 - **Treasury:** PAY-008 −12,480 MC; current liquid MC 7,263,999,987,519 per `finances/00`. UC93, noncash valuations, levels and attributes unchanged.
+
+### 1.31 3 December additions (sources `TX-ASC-20261203-001`–`-070`, callbacks 395–425)
+- **Twelfth Transcendence: [The Principle That Becomes Reality]** (Transcendent): evolved from [A Principle Given Form] (callback 408, `EXP-ASC-0380`); principles become materials of construction; no extra sacrifice. [A Principle Given Form] no longer exists as a separate skill.
+- **Transcendent technologies, held personally (not System skills; no slot or level effect):** Continuity Nexus (5th generation), Genesis Foundry (3rd generation), [Convergence of Genesis and Continuity], [Foundation of Autonomous Enterprise], [Genesis Crucible] (I–III), [Genesis Artificer]; also [Continuity Contact Interface] and the independent-governance architectures. Licensed to the System and Genesis Holdings (`finances/`); the portfolio was 4,355 instances after the Artificer (callback 417).
+- **Auditor's Interface:** ISA-000005 and ISA-000006 and implementation reviews IIR-000001..000012 completed; exception-only notifications configured; no new skill granted (callbacks 420–424).
+- **Levels and attributes unchanged** (Reconciliation 6).
 
 ## SECTION 2 — History
 
