@@ -20,6 +20,7 @@ Private investment cash remains in the main treasury until explicitly allocated 
 ## Genesis Holdings (3 Dec 2026, `TX-ASC-20261203-040` 0010)
 - Wholly owned (100% Phill; Vex Inc, the System and external investors 0%). Founded with **1 sextillion MC** founding equity (GH-001), no repayment or interest. Opening balance sheet: liquid capital 1 sextillion MC, no assets or debt.
 - Divisions and budgets: Reality Holdings 200 Qn, Industries 200 Qn, Resources 150 Qn, Logistics 100 Qn, Infrastructure 100 Qn, Capital 150 Qn, R&D 100 Qn MC.
+- **Proposed, unratified (`TX-ASC-20261203-001` 0002–0004):** GH-D001, 160 new instances (128 Foundry III, 16 Nexus V, 16 hubs) owned by Phill and licensed to the company; internal construction at operating cost.
 - Technology ownership stays personal (Continuity Nexus, Genesis Foundry, [Convergence of Genesis and Continuity]); founder's licence GH-L001 proposed (no fees), not ratified.
 - Separately funded institutions (Phill holds no vote): Multiversal Restoration Trust and Genesis Programme (1 nonillion MC each), Independent Existential Remediation Commission (92 quadrillion MC, 25 quadrillion MC annually).
 

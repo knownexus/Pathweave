@@ -3820,6 +3820,6 @@ End:   TX-ASC-20261203-001 canons/ASCENDANT/transcripts/sessions/2026-12-03/TX-A
 Kind: creation · Status: completed · Who: Phill · Watching: —
 Location: Phill's research interface
 Question: Can Genesis Holdings run itself and use Phill's technology without tariffs?
-Result: [Foundation of Autonomous Enterprise] (Transcendent, no consciousness) with twelve administrative matrices; proposed founder's licence GH-L001 (no fees or royalties, no sale of the underlying technology). Story-order note: these are the first two pairs of the export but follow `-040` 0010.
+Result: [Foundation of Autonomous Enterprise] (Transcendent, no consciousness) with twelve administrative matrices; proposed (unratified) founder's licence GH-L001 (no fees or royalties, no sale of the underlying technology), a proposed [Covenant of Foundational Enterprise] and a proposed 160-instance deployment GH-D001. Story-order note: these are the first two pairs of the export but follow `-040` 0010.
 Tags: #genesis-holdings #licence #creation
 Source: callback 414.
