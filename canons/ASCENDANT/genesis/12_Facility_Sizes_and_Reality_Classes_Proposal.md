@@ -82,7 +82,23 @@ Multipliers were supplied by the owner in a follow-up message (3 Dec 2026, after
 
 **Pricing logic:** price does not scale in proportion to surface area, because most of the value is in the foundational principles. The first reply's calculator showed a mana-compatible planetary reality at 1× = 12.5 trillion MC.
 
-**Worked examples (derived by me, mana-compatible quality, 12.5tn MC baseline; excludes settlement infrastructure, resources, equipment and services):** private domain 125bn MC; regional 312.5bn; continental 3.125tn; planetary 12.5tn; superplanetary 50tn; stellar-scale 1qd; greater 25qd; expansive 625qd MC. The same multipliers on other quality tariffs (for example S-grade 2qd at planetary) follow the same arithmetic; I have not tabulated them because it is not stated whether every quality tier uses the same multipliers.
+**Worked examples (derived by me, mana-compatible quality, 12.5tn MC baseline; excludes settlement infrastructure, resources, equipment and services):** private domain 125bn MC; regional 312.5bn; continental 3.125tn; planetary 12.5tn; superplanetary 50tn; stellar-scale 1qd; greater 25qd; expansive 625qd MC. ### Combined size and quality pricing (owner-supplied table, proposal)
+
+The size multipliers applied to the existing quality tariffs. All prices in MC. The stable physical and environmental tier (1.25tn at planetary) is not in the table, and Divine-grade realities stay bespoke.
+
+| Reality size | Spatial | Habitable | Mana-compatible | High-density magical | A-grade | S-grade |
+|---|---|---|---|---|---|---|
+| Private | 2.5bn | 50bn | 125bn | 750bn | 3.5tn | 20tn |
+| Regional | 6.25bn | 125bn | 312.5bn | 1.875tn | 8.75tn | 50tn |
+| Continental | 62.5bn | 1.25tn | 3.125tn | 18.75tn | 87.5tn | 500tn |
+| Planetary | 250bn | 5tn | 12.5tn | 75tn | 350tn | 2qd |
+| Superplanetary | 1tn | 20tn | 50tn | 300tn | 1.4qd | 8qd |
+| Stellar-scale | 20tn | 400tn | 1qd | 6qd | 28qd | 160qd |
+| Greater | 500tn | 10qd | 25qd | 150qd | 700qd | 4qn |
+| Expansive | 12.5qd | 250qd | 625qd | 3.75qn | 17.5qn | 100qn |
+| Generative | Quotation | Quotation | Quotation | Quotation | Quotation | Quotation |
+
+The Planetary row equals the existing institutional tariffs. I checked every cell against the section 3 multipliers (size multiplier × planetary tariff): all match exactly.
 
 ## 4. Genesis Prime comparison
 
