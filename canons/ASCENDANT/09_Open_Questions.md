@@ -449,11 +449,11 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 
 ## Additions — ALT-SYNC-20261203-179 (for the owner)
 - What are Phill's final effective attributes after [The Chosen Who Ascended], [Freedom to Choose Many] and the nine levels (the source stopped at 86,489,962 "before latest title reconciliation")?
-- Did Umbra accept the **Covenant of Divine Fellowship**? (Aeon did on page; Phill later says "Umbra and Aeon".)
-- How did Phill go from 739 / 723 / 756 to 999 / 999 / 999 (S-grade culmination)? The consolidated application is not shown on page (the shared-assessment message restated A-grade numbers).
-- Should the six registered titles ([Scholar of Transcendence], [The Foundations of a New Age], [The Teacher Who Opens Doors], [Many Minds, One Self], [Beyond the Language of Skills], [Architect of Progression]) be approved, and assessments 09 and 10 run?
+- Did Umbra accept the **Covenant of Divine Fellowship**? (Owner confirmed it is never shown; Aeon did on page; Phill later says "Umbra and Aeon".)
+- How did Phill go from 739 / 723 / 756 to 999 / 999 / 999 (S-grade culmination)? Re-checked: the 999 cap and the register are defined, but the application is not shown, the shared-assessment message restated A-grade numbers (`-091`), and the retained experience in `-093` (Class 98, Profession 266) does not reproduce from the displayed figures.
+- The six registered titles were never awarded or declined; assessment 09 was offered and not run, and 10 never ran by name. Should they be approved and run? ([Scholar of Transcendence], [The Foundations of a New Age], [The Teacher Who Opens Doors], [Many Minds, One Self], [Beyond the Language of Skills], [Architect of Progression]) be approved, and assessments 09 and 10 run?
 - Who received Jake's 100m MC for his reality: Genesis Holdings or Phill? (recorded as Genesis Holdings, payee inferred)
-- What is the time of day? (afternoon after lessons at `-072` 0018; "before lunch" at `-078` 0018; "before dinner" at `-098` 0044; pancakes and "this morning" at `-100`.)
+- ~~What is the time of day?~~ **Answered by the owner: about 14:40.**
 - Is the Villy explanation (85 eras of seclusion after the seventh era, Profession-heavy) to stand as canon?
 - Is the System's recommendation for a new thread-capacity assessment to be run, and what does the Valhal training reality cost?
 - Will Jake receive a blessing, and from whom?
