@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261203-088`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261203-179` (`PARTIAL — TX-ASC-20261203-071..100 promoted; the 103 lost replies (GAP-ASC-20261201-001) and older provenance remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261204-180` (owner screenshots; see below), after `ALT-SYNC-20261203-179` (`PARTIAL — TX-ASC-20261203-071..100 promoted; the 103 lost replies (GAP-ASC-20261201-001) and older provenance remain unresolved`)
 - Next checkpoint sequence: `089`
 - Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261203-088` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
 - Pending named coverage-repair items tracked here: `10`
@@ -111,7 +111,7 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 **Source:** `TX-ASC-20261203-071`..`-100` (940 msgs, 30 parts; callbacks 426–436; `EXP-ASC-0426`..`0456`; no fights). It continues `TX-ASC-20261203-070` 0006; its own `[[refresh]]` at message 343 re-grounded at `f5eed0e` (the first 342 messages ran from `67d473c`). No overlap with live captures.
 - [owner OOC / corrections] The assistant's invented Auditor menu (`-071`, `-072`: "((???))", previous transcript pasted); the ten CN-V043 individuals have been independent about 30 subjective minutes; the public account of the programme omits remuneration and System detail; Jake's balance (~32bn MC) and the god levels were directed by the owner ("calculate it"; "then make it up"); the teaching and the representative's skill were missing from the day's summary; Aven's skill ("come up with a skill for her"); Jakeism was "entirely wrong" and re-grounded.
 - [facts] See callbacks 426–436 and `02` §1.32: the reunion and **Ael**; Minaga's package; restoration insurance and the 1 nonillion MC fund; the **System's Crucible and Artificer licence (PT-MC 17,859,330,026,298,999,987,518 MC)**; the first Genesis sales (shelter 2.88bn; Jake's reality 100m MC); the Reality Design Studio; **A-grade culmination, S-grade and the 13th Transcendence [Understanding Beyond the Known], then divinity (The Unbound; 1,048/1,026/1,070; effective attributes 86,489,962)**; Independent Patronage Architecture; **Aven, first Chosen**; [Covenant of Divine Fellowship] (Aeon accepted); owner-directed levels for Aeon, Villy and Umbra.
-- [drift, `08`; owner review] Vex icons wrong (🦊 for Umbra, Villy, Morenaga): owner says fix in future; time is about 14:40; Umbra's Covenant never shown (owner confirmed). Re-checked against the source and still true: the Shared Progression message restated A-grade numbers and 999/999/999 is never applied on page; assessments 09 (offered) and 10 not run; six registered titles never awarded; attribute reconciliation marked pending by the System and never done. Persona labels drifted to real names.
+- [drift, `08`; owner review] Vex icons wrong (🦊 for Umbra, Villy, Morenaga): fix in future; time about 14:40; Umbra's Covenant never shown. Shared Progression message stale (A-grade numbers); persona labels drifted. Assessments 09/10, seven titles and the 999 culmination: see `ALT-SYNC-20261204-180`.
 - [limits] All figures are in-session System and Genesis figures, newly established by the assistant and accepted by play; the assistant marked them as proposals in OOC notes.
 
 ## ALT-CP-20261203-088 — Villy's family home, after Aven's Blessing
@@ -124,3 +124,7 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 **Present:** Phill, Villy, Saelira and Aven (Villy's family home).
 **Resume:** Villy's family home; see `00_CURRENT_STATE.md`.
 
+## ALT-SYNC-20261204-180 — Owner screenshots: assessments 09–10, S-grade culmination, seven titles (4 Dec)
+**Status:** MERGED. Source: five owner screenshots (`transcript_archive/owner_screenshots/2026-12-04/`), messages the export missed between `TX-ASC-20261203-091` and the Shared Progression question; not an immutable package.
+- [facts] Assessment 09 ran and was revised for Billy, Morenaga and Art; 10 ran (Pathway III); register Class +374 / Profession +509 / Race +442; S-grade ceiling 999 reached (779 levels; retained 364 = Class 98 + Profession 266); **seven titles acquired**. Details in `02` §1.32.
+- [corrects] `ALT-SYNC-20261203-179` and `08`: "09/10 not run", "six titles never awarded" and "999 not shown" are superseded. Open: attribute reconciliation after the last two titles; the stale Shared Progression message.
