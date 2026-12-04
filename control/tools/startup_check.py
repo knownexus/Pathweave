@@ -22,8 +22,10 @@ CONTROL = ['control/00_README_INDEX.md', 'control/00b_Project_Instructions_and_S
            'control/branch_registry.yaml']
 CANON = ['00_CURRENT_STATE.md', '11_LIVE_SESSION_LEDGER.md', '07_Rules_and_System_Mechanics.md']
 # Verified present at the pinned SHA but loaded only when the scene needs them (00d fast path).
-ON_DEMAND = ['01_Character_Bible.md', '02_Phill_Stat_Sheet.md', '02b_Mira_Stat_Sheet.md',
+ON_DEMAND = ['01_Character_Bible.md', '02_Phill_Stat_Sheet.md',
              '03_Relationship_Map.md', '05_Open_Threads_and_Unfinished_Business.md']
+# Mira's stat sheet: legacy canons keep 02b; ASCENDANT folded it into her system profile.
+MIRA_SHEET = {'ASCENDANT': 'character_sheets/system_profiles/Mira_System_Profile.md'}
 
 class StartupError(Exception):
     pass
@@ -36,6 +38,7 @@ def required_paths(canon, path):
 
 def on_demand_paths(canon, path):
     result = [path + '/' + name for name in ON_DEMAND]
+    result.append(path + '/' + MIRA_SHEET.get(canon, '02b_Mira_Stat_Sheet.md'))
     if canon == 'ASCENDANT':
         result.append(path + '/07b_Mechanics_Reference.md')
     return result

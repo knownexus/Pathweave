@@ -91,7 +91,7 @@ The older root-level sheets retain long-form history/portrayal material and rema
 - Arnold_Character_Sheet.md — source-canon portrayal/reference sheet with explicit chronology/knowledge guards; later B-grade material is quarantined from earlier-era RP unless deliberately imported.
 - Dina_Character_Sheet.md — long-form canon history and citations (Primal Hunter Books 9–16) for Dina; read `current/Dina_Character_Sheet.md` first.
 
-Mira, Minaga and the conscious System entity now have dedicated current mirrors in `current/`; Mira's exact mechanics remain in `02b_Mira_Stat_Sheet.md`. Characters not given a new current mirror in this pass did not receive a supported persistent status change from the supplied latest source that required a live-sheet update; their existing higher-authority/base material remains in force.
+Mira, Minaga and the conscious System entity now have dedicated current mirrors in `current/`; Mira's exact mechanics (her stat sheet, formerly `02b`) are in `system_profiles/Mira_System_Profile.md`. Characters not given a new current mirror in this pass did not receive a supported persistent status change from the supplied latest source that required a live-sheet update; their existing higher-authority/base material remains in force.
 
 ## Deviation safeguards
 Read `00_DEVIATION_SAFEGUARDS.md` when a corrected presentation/knowledge issue is relevant. It explicitly records existing-rule restorations from the supplied transcript, including:
