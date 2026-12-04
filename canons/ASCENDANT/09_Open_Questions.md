@@ -448,8 +448,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - What do the 10:00 consultation and the noon potions lesson involve, and what do the Academy's service fees (indicative) cost?
 
 ## Additions — ALT-SYNC-20261203-179 (for the owner)
-- What are Phill's final effective attributes after [The Chosen Who Ascended], [Freedom to Choose Many] and the nine levels (the source stopped at 86,489,962 "before latest title reconciliation")?
-- Did Umbra accept the **Covenant of Divine Fellowship**? (Owner confirmed it is never shown; Aeon did on page; Phill later says "Umbra and Aeon".)
+- ~~What are Phill's final effective attributes after [The Chosen Who Ascended], [Freedom to Choose Many] and the nine levels?~~ **Reconciled on the owner's request: 93,820,276 (`02` §1.2 Reconciliation 7).** Still to rule: the System's 194,400 vs the schedule's 252,000 fixed growth (schedule used), and that percentage bonuses add.
+- ~~Did Umbra accept the **Covenant of Divine Fellowship**?~~ **Owner: accepted implicitly** (Aeon on page).
 - ~~How did Phill go from 739 / 723 / 756 to 999 / 999 / 999?~~ **Answered by the owner's screenshots (4 Dec):** applied with the S-grade culmination (779 levels; retained experience Class 98 + Profession 266). The Shared Progression message in `-091` still restates stale A-grade numbers; read it as stale.
 - ~~The six registered titles, assessments 09 and 10~~ **Answered by the owner's screenshots (4 Dec):** 09 and 10 ran and seven titles were acquired (`02` §1.32).
 - Who received Jake's 100m MC for his reality: Genesis Holdings or Phill? (recorded as Genesis Holdings, payee inferred)
