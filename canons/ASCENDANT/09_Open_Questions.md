@@ -467,3 +467,6 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Should Mira, Art, Artemis and Eve (and later Hilda, Saelira, Aeon) be told Clara is the System, and who tells them?
 - The progression assessments Clara deferred "until tomorrow": run and when?
 - Does Phill build an independent, non-conscious progression architecture ("in a few eons")?
+
+## Additions — skills consolidation (4 Dec)
+- ~~Unrecorded predecessors and the unnamed racial predecessor~~ **Answered by the owner (4 Dec):** [Existence Without a Final Definition] replaced [Existence of Self-Written Truth]; [The Self Beyond Singular Existence], [The Distinction Between Power and Right] and [The Forge of Innate Potential] were S-grade skills that evolved immediately at ascension.
