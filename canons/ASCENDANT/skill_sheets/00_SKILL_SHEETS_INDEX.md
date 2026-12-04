@@ -6,9 +6,9 @@
 
 These files are **fast-reference mirrors**, not a new mechanics authority tier.
 
-For Phill mechanics, `canons/ASCENDANT/02_Phill_Stat_Sheet.md` is authoritative. For Mira mechanics, `canons/ASCENDANT/02b_Mira_Stat_Sheet.md` is authoritative. Never recalculate, “correct,” or override an explicit value from File 02/02b because a skill sheet looks stale.
+For Phill mechanics, `canons/ASCENDANT/02_Phill_Stat_Sheet.md` is authoritative. For Mira mechanics, `canons/ASCENDANT/character_sheets/system_profiles/Mira_System_Profile.md` is authoritative. Never recalculate, “correct,” or override an explicit value from File 02 or Mira's profile because a skill sheet looks stale.
 
-If a skill sheet conflicts with File 02/02b, a newer PENDING ledger entry, or an explicit correction/retcon, the skill sheet loses and must be repaired.
+If a skill sheet conflicts with File 02 or Mira's profile, a newer PENDING ledger entry, or an explicit correction/retcon, the skill sheet loses and must be repaired.
 
 ## Files
 
@@ -51,4 +51,4 @@ These are intentionally selective mirrors of current/high-use mechanics rather t
 - Updated: `Phill_Skills_Reference.md` (S-grade and Divine section; thirteenth Transcendence), `Phill_Transcendences_and_Core_Path_Skills.md` (count 13), `Phill_Current_Mechanics.md`. Source: `02_Phill_Stat_Sheet.md` §1.32.
 
 ## 4 Dec
-- Added: `Phill_Titles_Reference.md` (titles and descriptions moved out of `02` §1.6, A3 and §1.32; includes the nine S-grade and six Divine titles of 3 Dec and the multiplier derivation). Updated: `Phill_Skills_Reference.md` (current Divine/S-grade skill index, Transcendence count 13, current identities; assessments 09–10 add no skills). Source: `ALT-SYNC-20261203-179`/`-180`.
+- Added: `Phill_Titles_Reference.md` (titles and descriptions moved out of `02` §1.6, A3 and §1.32; includes the nine S-grade and six Divine titles of 3 Dec and the multiplier derivation). Updated: `Phill_Skills_Reference.md` (nine evolved skills replaced in place, table rows added for the new 3 Dec skills, Transcendence count 13, current identities; assessments 09–10 add no skills). Source: `ALT-SYNC-20261203-179`/`-180`.

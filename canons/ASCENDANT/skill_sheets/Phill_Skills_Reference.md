@@ -29,7 +29,7 @@
 | [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) | Transcendent | Class (Transcendence) |
 | [\[Archery of the Unwritten Hunt\]](#archery-of-the-unwritten-hunt) | Mythical | Class |
 | [\[Arrows of the Unmaking Horizon\]](#arrows-of-the-unmaking-horizon) | Sacred | Class |
-| [\[The Arsenal of Unrestricted Expression\]](#the-arsenal-of-unrestricted-expression) | Sacred | Class |
+| [\[The Principle of Unrestricted Expression\]](#the-principle-of-unrestricted-expression) | Divine | Class (evolved from [The Arsenal of Unrestricted Expression]) |
 | [\[Continuity of the Hunt\]](#continuity-of-the-hunt) | Legendary | Class |
 | [\[Sovereign Arcana of Desolation\]](#sovereign-arcana-of-desolation) | Divine | Class |
 | [\[Desolate Horizon\]](#desolate-horizon) | Mythical | Class |
@@ -43,25 +43,25 @@
 | [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) | Divine | Class |
 | [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) | Divine | Class |
 | [\[The Unbroken War of a Thousand Fangs\]](#the-unbroken-war-of-a-thousand-fangs) | Sacred | Class |
-| [\[The Silence Before the Knife\]](#the-silence-before-the-knife) | Sacred | Class (replaced [Unseen Hunter Beyond Notice]) |
+| [\[Silence Beyond the Witness\]](#silence-beyond-the-witness) | Divine | Class (evolved from [The Silence Before the Knife]) |
 | [\[Avatars of the Unbroken Self\]](#avatars-of-the-unbroken-self) | Divine | Class |
 | [\[The Arsenal That Has Not Chosen\]](#the-arsenal-that-has-not-chosen) | Sacred | Class |
-| [\[The End That Consumes Its Roads\]](#the-end-that-consumes-its-roads) | Divine | Class (A-grade) |
-| [\[Appraisal of Form, Record, Path, and Function\]](#appraisal-of-form-record-path-and-function) | Mythical | Profession |
+| [\[Desolation of the Inevitable\]](#desolation-of-the-inevitable) | Divine | Class (evolved from [The End That Consumes Its Roads]) |
+| [\[Comprehension of the Foundational Whole\]](#comprehension-of-the-foundational-whole) | Divine | Profession (evolved from [Appraisal of Form, Record, Path, and Function]) |
 | [\[Covenants of Living Connection\]](#covenants-of-living-connection) | Sacred | Profession |
 | [\[Equipment That Walks Beside the Path\]](#equipment-that-walks-beside-the-path) | Sacred | Profession |
 | [\[Form Follows the Living Legacy\]](#form-follows-the-living-legacy) | Mythical | Profession |
 | [\[Harmonization of Material and Record\]](#harmonization-of-material-and-record) | Legendary | Profession |
-| [\[The Heir Without a Chain\]](#the-heir-without-a-chain) | Divine | Profession (replaced [Inheritance Without Possession]) |
-| [\[The Shape of the Untouchable\]](#the-shape-of-the-untouchable) | Divine | Profession |
+| [\[The Creation That Surpasses Its Maker\]](#the-creation-that-surpasses-its-maker) | Divine | Profession (evolved from [The Heir Without a Chain]) |
+| [\[The Craft of the Immaterial World\]](#the-craft-of-the-immaterial-world) | Divine | Profession (evolved from [The Shape of the Untouchable]) |
 | [\[The Form That Carries No Shape\]](#the-form-that-carries-no-shape) | Divine | Profession |
-| [\[The First Stone of a Sovereign Work\]](#the-first-stone-of-a-sovereign-work) | Divine | Profession (A-grade) |
-| [\[Interface Without Assimilation\]](#interface-without-assimilation) | Divine | Profession |
+| [\[Foundations of the Unwritten Future\]](#foundations-of-the-unwritten-future) | Divine | Profession (evolved from [The First Stone of a Sovereign Work]) |
+| [\[Harmony Without Conformity\]](#harmony-without-conformity) | Divine | Profession (evolved from [Interface Without Assimilation]) |
 | [\[Legacy of Worthy Prey\]](#legacy-of-worthy-prey) | Mythical | Profession |
 | [\[Perfect Desolate Separation\]](#perfect-desolate-separation) | Mythical | Profession |
 | [\[Records of the Worthy Hunt\]](#records-of-the-worthy-hunt) | Mythical | Profession |
 | [\[That Which Was Shall Be Again\]](#that-which-was-shall-be-again) | Transcendent | Profession (Transcendence) |
-| [\[Architecture of the Shadowbound World\]](#architecture-of-the-shadowbound-world) | Sacred | Profession (A-grade; evolved from [Shadowed Assembly]) |
+| [\[Architecture Beyond the Foundations of Reality\]](#architecture-beyond-the-foundations-of-reality) | Divine | Profession (evolved from [Architecture of the Shadowbound World]) |
 | [\[Workshop of the Unbound Maker\]](#workshop-of-the-unbound-maker) | Mythical | Profession |
 | [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) | Unique | Race |
 | [\[Curious Spirit of Man\]](#curious-spirit-of-man) | Unique | Race |
@@ -74,40 +74,12 @@
 | [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Divine | Title ([Holder of a Primordial's True Blessing]) |
 | [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) | Divine | Blessing of Umbra (29 Nov) |
 | [Nascent Personal Authority — Principle-Bound](#nascent-personal-authority) | System recognition, not a skill | Phill's own standing |
+| [\[Understanding Beyond the Known\]](#transcendence-13-understanding-beyond-the-known) | Transcendent | 13th Transcendence (3 Dec) |
+| [\[Existence Without an Ultimate Form\]](#race-skills-unique), [\[The Possibility That Remains\]](#race-skills-unique), [\[One Self Across Infinite Horizons\]](#race-skills-unique), [\[The Divinity That Remains Free\]](#race-skills-unique) | Unique | Race (3 Dec; the first and third evolved from earlier racial skills) |
+| [\[Desolation of the Closed Path\]](#class-skills-divine), [\[The Unseen Architecture of Opposition\]](#class-skills-divine), [\[The Sanctuary No Will May Violate\]](#class-skills-divine), [\[Freedom of Expression\]](#class-skills-divine), [\[The Freedom to Become\]](#class-skills-divine), [\[The World Beyond Opposition\]](#class-skills-divine), [\[Before Authority, There Is Choice\]](#class-skills-divine), [\[A Future Worth Preserving\]](#class-skills-divine), [\[Protection Beyond Presence\]](#class-skills-divine) | Divine | Class (3 Dec) |
+| [\[The Architecture of Attainable Possibility\]](#profession-skills-divine), [\[Knowledge That Outlives Its Pioneer\]](#profession-skills-divine), [\[Understanding Without Inheritance\]](#profession-skills-divine), [\[The Workshop of Infinite Inquiry\]](#profession-skills-divine), [\[The Language Beneath Creation\]](#profession-skills-divine), [\[The Forge of Self-Determined Becoming\]](#profession-skills-divine), [\[The Foundations of Another's Path\]](#profession-skills-divine), [\[The Open Workshop of Creation\]](#profession-skills-divine) | Divine | Profession (3 Dec) |
 
-**Current (3–4 Dec): Phill is Divine** ([God of Freedom and Unbound Potential], "The Unbound"): Race **[Eidolon of Unbound Becoming]** (1,048), Class **[Guardian of the Inviolable Choice]** (1,026), Profession **[Architect of Unbound Horizons]** (1,070); 13 Transcendences; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice] and [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. His True Blessings of Aeon Clok and Umbra have culminated; he now grants True Blessings himself (first Chosen: Aven). **The table above lists the A-grade skills, many of which were evolved or replaced on 3 Dec;** the current list is the quick index below and the section at the end.
-
-### Current Divine and S-grade skills (3 Dec; details in [the refresh section](#3-december-refresh-s-grade-and-divine-02-132))
-
-| Skill | Rarity | Replaces / from |
-|---|---|---|
-| [Understanding Beyond the Known] | Transcendent (13th Transcendence) | new; severs the Record cost with [Desolation of Connection] |
-| [Existence Without an Ultimate Form] | Unique (Race) | evolved from [Existence Without a Final Definition] |
-| [The Possibility That Remains] | Unique (Race) | new at S-grade |
-| [One Self Across Infinite Horizons] | Unique (Race) | evolved from [The Self Beyond Singular Existence] |
-| [The Divinity That Remains Free] | Unique (Race) | new |
-| [Desolation of the Inevitable] | Divine (Class) | from [The End of Imposed Finality] ← [The End That Consumes Its Roads] |
-| [Desolation of the Closed Path] | Divine (Class) | new at S-grade |
-| [The Unseen Architecture of Opposition] | Divine (Class) | new at S-grade |
-| [The Sanctuary No Will May Violate] | Divine (Class) | from [Where Choice Cannot Be Taken] |
-| [The Principle of Unrestricted Expression] | Divine (Class) | from [The Arsenal of Unrestricted Expression] |
-| [Silence Beyond the Witness] | Divine (Class) | from [The Silence Before the Knife] |
-| [Freedom of Expression] | Divine (Class) | new |
-| [The Freedom to Become], [The World Beyond Opposition] | Divine (Class) | retrospective package |
-| [Before Authority, There Is Choice], [A Future Worth Preserving], [Protection Beyond Presence] | Divine (Class) | ascension |
-| [Foundations of the Unwritten Future] | Divine (Profession) | from [Foundations Without a Prescribed Horizon] ← [The First Stone of a Sovereign Work] |
-| [Knowledge That Outlives Its Pioneer] | Divine (Profession) | from [Knowledge Given Independent Form] |
-| [The Creation That Surpasses Its Maker] | Divine (Profession) | from [Creation Beyond the Creator] ← [The Heir Without a Chain] |
-| [The Architecture of Attainable Possibility] | Divine (Profession) | new at S-grade |
-| [Architecture Beyond the Foundations of Reality] | Divine (Profession) | from [Architecture of the Shadowbound World] |
-| [Comprehension of the Foundational Whole] | Divine (Profession) | from [Appraisal of Form, Record, Path, and Function] |
-| [Understanding Without Inheritance] | Divine (Profession) | new |
-| [The Workshop of Infinite Inquiry], [The Language Beneath Creation] | Divine (Profession) | retrospective package |
-| [Harmony Without Conformity] | Divine (Profession) | from [Interface Without Assimilation] |
-| [The Craft of the Immaterial World] | Divine (Profession) | from [The Shape of the Untouchable] |
-| [The Forge of Self-Determined Becoming] | Divine (Profession) | from [The Forge of Innate Potential] |
-| [The Foundations of Another's Path], [The Open Workshop of Creation] | Divine (Profession) | ascension |
-| [Convergence Without Horizons] (shared architecture, not a skill) | Divine | from [Convergence of Unbound Potential] ← [Sovereign Convergence] |
+**Current (3–4 Dec): Phill is Divine** ([God of Freedom and Unbound Potential], "The Unbound"): Race **[Eidolon of Unbound Becoming]** (1,048), Class **[Guardian of the Inviolable Choice]** (1,026), Profession **[Architect of Unbound Horizons]** (1,070); 13 Transcendences; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice] and [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. His True Blessings of Aeon Clok and Umbra have culminated; he now grants True Blessings himself (first Chosen: Aven). The new 3 Dec skills (those that did not evolve an existing skill) and the Divine faculties are in the refresh section at the end; evolved skills are replaced in place above.
 
 [↑ Back to index](#quick-index)
 
@@ -198,7 +170,7 @@
 
 ## Class skills
 
-Class: [Assassin of the Unseen Conclusion] (A-grade, level 500; evolved 21 Nov from [Relentless Hunter of the Living Principle]).
+Class: **[Guardian of the Inviolable Choice]** (Divine, level 1,026; S-grade [Assassin of the Unwritten Future] at 650; A-grade [Assassin of the Unseen Conclusion] before, evolved 21 Nov from [Relentless Hunter of the Living Principle]). Skills evolved on 3 Dec are replaced in place below; the new Class skills are in the 3 December refresh section at the end.
 
 The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers]) are in section 1.
 
@@ -215,11 +187,12 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 
 - **Does:** A projectile can establish a path of sustained Desolation through real flight, impact and legitimately reachable relationships. The destructive working may continue along proven connections through successive barriers or supports even if the carrier is broken or deflected; compatible relational archery can affect timing or terminal contact. One shot's finite energy is distributed, never duplicated; superior Records, severed routes and defended connections can end the effect.
 
-### The Arsenal of Unrestricted Expression
+### The Principle of Unrestricted Expression
 
-**Rarity:** Sacred · evolved 26 Nov from [Arsenal of the Desolate Hunter] (Ancient), which no longer exists as a separate skill.
+**Rarity:** Divine · Class evolution II at the 3 Dec A-grade culmination (evolved from Sacred [The Arsenal of Unrestricted Expression], which it replaces; that came 26 Nov from [Arsenal of the Desolate Hunter])
 
-- **Does:** weapon-based skills may be expressed through any suitable medium (physical, magical, spiritual, conceptual, or an extension of himself) while keeping mastery and Records. Still treats bow and paired blades as equally his tools, with fast transitions between Shadow, Desolation, mixed and mundane combat.
+- **Does:** compatible Class techniques may be expressed through physical, magical, spatial and conceptual media without their original implementation; mastery developed in one form of expression informs other compatible forms, so a technique's underlying principle can develop independently of its original application. Still treats bow and paired blades as equally his tools.
+- **Limits:** compatible techniques only; no further limit stated by the System.
 
 ### Continuity of the Hunt
 
@@ -301,12 +274,12 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 
 - **Does:** The dual-fang principle becomes a genuine coordinated many-front attack architecture. Body, blades, shadow, projectiles, domain pressure and legitimate Authority can cooperate as complementary openings, pursuits, restraints and executions. A committed response to one real attack offers a potential opening to the others in real time, across distinct media and locations. Does not multiply available energy, actions, authority, reach or damage without genuine means.
 
-### The Silence Before the Knife
+### Silence Beyond the Witness
 
-**Rarity:** Sacred · Level 380 selection, 21 Nov (evolved from Mythical [Unseen Hunter Beyond Notice], which it replaces)
+**Rarity:** Divine · Class evolution at the 3 Dec A-grade culmination (evolved from Sacred [The Silence Before the Knife], which it replaces)
 
-- **Does:** keeps and enhances concealment across sight, sound, scent, mana, physical disturbance, continuity and informational priority (including plausible false evidence), and adds **Concealment of Hostility** (preparations and developing attacks hidden from danger senses and hostile-intent detection), **The Innocent Moment** (an action stays recognisable as ordinary as it develops into an attack, until its hostile nature can no longer be concealed against the observer's perception and Records) and **Unified Concealment** (the methods operate together, so suppressing one detection channel exposes another less).
-- **Limits:** not absolute invisibility; stronger perception and Records contest it.
+- **Does:** extends his concealment mastery beyond conventional sensory and magical phenomena: selective concealment of his presence, magical expressions and conceptual interactions from compatible forms of perception, without suppressing his existence. He controls which aspects of his presence stay perceptible. Earlier concealment abilities (sight, sound, scent, mana, Concealment of Hostility, The Innocent Moment) carry over.
+- **Limits:** compatible forms of perception only; stronger perception and Records still contest it.
 
 ### The Killing Ground Without Horizon
 
@@ -329,27 +302,25 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 - **Does:** **Unwritten Commitment** (several viable offensive continuations behind one initiated action, committing at the last mechanically valid moment), **Persistent Possibilities** (unused compatible preparations survive across exchanges while their conditions hold) and **Convergent Execution** (compatible components of separately prepared continuations combine into one final attack).
 - **Limits:** only genuinely viable, compatible preparations; conditions must remain valid.
 
-### The End That Consumes Its Roads
+### Desolation of the Inevitable
 
-**Rarity:** Divine · A-grade Class skill gained with [Assassin of the Unseen Conclusion] (21 Nov)
+**Rarity:** Divine · Class (S-grade [The End of Imposed Finality] at 650, then this at ascension; evolved from [The End That Consumes Its Roads], which it replaces)
 
-- **Does:** during a genuine hunt, establish a single **execution event** by sacrificing multiple authentic, independently prepared attack avenues; their compatible power, positioning and hunt-relevant Records converge into one committed attack.
-- **Limits:** every contribution is spent whether it succeeds or fails; imaginary opportunities, duplicate attacks and shared dependencies cannot be counted; no impossible routes; stronger Records and defences can contest it.
+- **Does:** his Desolation contends with the foundational relationships through which an outcome is rendered inevitable: conditions of finality, imposed destiny, compulsory developmental conclusions and existential restrictions can be examined and addressed independently of the subjects they apply to. Where genuine alternatives can exist it may restore their attainability without prescribing which is realised. Existing Desolation functionality is preserved, including the single execution event of the A-grade skill.
+- **Limits:** only where genuine alternatives can exist; it does not choose the outcome.
 
 [↑ Back to index](#quick-index)
 
----
-
 ## Profession skills
 
-Profession: [Maker of Independent Foundations] (A-grade, level 500; evolved 21 Nov from [Crafter of Unbound Worth]). The Profession selections at levels 380–470 gave [The Heir Without a Chain], [A Principle Given Form], [The Shape of the Untouchable] and [The Form That Carries No Shape] (selection 4's result notification is not on page; its offer text is used).
+Profession: **[Architect of Unbound Horizons]** (Divine, level 1,070; S-grade [Architect of Unbound Potential] at 650; A-grade [Maker of Independent Foundations] before, evolved 21 Nov from [Crafter of Unbound Worth]). The A-grade Profession selections at levels 380–470 gave [The Heir Without a Chain] (now [The Creation That Surpasses Its Maker]), [A Principle Given Form] (now the 12th Transcendence), [The Shape of the Untouchable] (now [The Craft of the Immaterial World]) and [The Form That Carries No Shape] (selection 4's result notification is not on page; its offer text is used). New Profession skills are in the 3 December refresh section at the end.
 
-### Appraisal of Form, Record, Path, and Function
+### Comprehension of the Foundational Whole
 
-**Rarity:** Mythical
+**Rarity:** Divine · Profession evolution at the 3 Dec A-grade culmination (evolved from Mythical [Appraisal of Form, Record, Path, and Function], which it replaces)
 
-- **Does:** evidence-based appraisal of an item's form, Records, development, functions, compatibility and interactions; during observed use it can tell roles apart (substrate, catalyst, carrier, active property, contaminant, stabiliser, dependency). Repeated exposure refines the profile.
-- **Limits:** gives no unknown recipes, inaccessible Records or unsupported properties; inference stays inference.
+- **Does:** examines creations, skills, technologies and systems as complete functional architectures; reveals the relationships between intended purpose, actual functionality, underlying principles, accumulated Records and developmental potential; may identify inconsistencies, unnecessary dependencies, unrealised capabilities and discrepancies between stated and actual behaviour. Particularly compatible with independent auditing, technological research and informed progression.
+- **Limits:** still evidence-based; no unknown recipes, inaccessible Records or unsupported properties.
 
 ### Covenants of Living Connection
 
@@ -377,12 +348,12 @@ Profession: [Maker of Independent Foundations] (A-grade, level 500; evolved 21 N
 
 - **Does:** joins materials through physical and magical compatibility and how their Records express.
 
-### The Heir Without a Chain
+### The Creation That Surpasses Its Maker
 
-**Rarity:** Divine · Profession selection 1 of 4, 21 Nov (upgraded from Sacred [Inheritance Without Possession], which it replaces; that skill came on 1 Nov from [Perfect Harvest of Worthy Prey])
+**Rarity:** Divine · Profession (S-grade [Creation Beyond the Creator], then this at ascension; evolved from [The Heir Without a Chain], which it replaces; that came 21 Nov from [Inheritance Without Possession])
 
-- **Does:** preserves the legitimate transfer of a **separable legacy** into a compatible creation without ownership, and now supports inheritance of genuinely separable **developmental potential**, so the successor develops the inherited quality along its own independent Path.
-- **Limits:** cannot duplicate exclusive identity, Truesoul, non-transferable skills or personal Authority, and creates neither consent nor compatibility. Phill intends to test it with the restored Records of Yip of Yore (not yet done).
+- **Does:** his creations may have developmental architectures whose ultimate capabilities are not limited by his mastery, knowledge, existence or divine standing; compatible creations can independently originate principles, technologies, methodologies and further creations beyond what they were given, and may be foundations for others to exceed his own achievements. Still preserves the legitimate transfer of a separable legacy or developmental potential into a compatible creation.
+- **Limits:** neither his relationship to a creation nor his divine standing gives him any entitlement to its discoveries or resulting Records; cannot duplicate exclusive identity, Truesoul, non-transferable skills or personal Authority.
 
 ### The Principle That Becomes Reality
 
@@ -396,12 +367,12 @@ Profession: [Maker of Independent Foundations] (A-grade, level 500; evolved 21 N
 - **Does:** establishes original functional principles in crafted creations through genuine discovery and experimentation; once coherent, supported and demonstrated, a principle can become a persistent foundation and a reproducible family of techniques.
 - **Limits:** no arbitrary physical laws, Authority, Transcendences or completed inventions.
 
-### The Shape of the Untouchable
+### The Craft of the Immaterial World
 
-**Rarity:** Divine · Profession selection 3 of 4
+**Rarity:** Divine · Profession evolution (retrospective S-grade package, 3 Dec; evolved from [The Shape of the Untouchable], which it replaces)
 
-- **Does:** establishes persistent, coherent **nonmaterial crafted works** (information architectures, persistent magical processes, relationship networks) on genuine magical, informational, relational or Record-bearing foundations; they can be embodied in material creations without necessarily breaking their continuity.
-- **Limits:** legitimate anchors, energy, continuity and structural support required; produces no souls, free resources, arbitrary laws or unsupported concepts.
+- **Does:** independently functioning creations built from nonmaterial foundations: information, relationships, processes, conceptual structures and understood principles; they need no physical manifestation or material substrate, can interact, exchange information, gain functionality and develop independently. Integrates with [The Principle That Becomes Reality], so understood principles can serve as construction materials.
+- **Limits:** legitimate foundations and genuine understanding required; no souls, free resources or unsupported concepts.
 
 ### The Form That Carries No Shape
 
@@ -410,19 +381,19 @@ Profession: [Maker of Independent Foundations] (A-grade, level 500; evolved 21 N
 - **Does:** defines abstract, System-recognised **functional designs** that can be realised through different compatible material, magical or Record-bearing implementations (**One Meaning, Many Forms**), helps judge whether an implementation is valid (**The Valid Implementation**) and preserves functional identity and legitimately transferable operating Records through a genuine transition between implementations (**Continuity Through Translation**).
 - **Limits:** no universal substrate; each needs its resources and capabilities; cannot translate exclusive Authorities, innate Bloodlines, Transcendences or fundamentally incompatible operations; independent instances remain separate creations.
 
-### The First Stone of a Sovereign Work
+### Foundations of the Unwritten Future
 
-**Rarity:** Divine · A-grade Profession skill gained with [Maker of Independent Foundations] (21 Nov)
+**Rarity:** Divine · Profession (S-grade [Foundations Without a Prescribed Horizon], then this at ascension; evolved from [The First Stone of a Sovereign Work], which it replaces)
 
-- **Does:** constructs a foundational structure for a persistent, **independently operating Crafted Domain**: its initial principles, resources and governing architecture. With genuinely engineered sustaining systems it continues without his mana, presence or ownership, and develops its own legitimate Records.
-- **Limits:** independence gives no unlimited energy, automatic intelligence, **Divine Realm** or divine Authority; independent beings keep their own identities. Phill wants to build a realm and move his facility into it.
+- **Does:** constructs the foundational conditions that make previously unattainable possibilities genuinely accessible: physical environments, magical disciplines, conceptual architectures, existential structures and independently developing progression frameworks; compatible constructions can accommodate discoveries beyond those anticipated at creation. Still establishes the foundation of an independently operating Crafted Domain that continues without his mana, presence or ownership.
+- **Limits:** the realisation of an enabled possibility remains the achievement of those who pursue it; independence gives no unlimited energy, automatic intelligence or Divine Realm; independent beings keep their own identities.
 
-### Interface Without Assimilation
+### Harmony Without Conformity
 
-**Rarity:** Divine
+**Rarity:** Divine · Profession evolution (retrospective S-grade package, 3 Dec; evolved from [Interface Without Assimilation], which it replaces; that was his final C-grade Profession pick, 1 Nov)
 
-- **Does:** builds interfaces between fundamentally different systems (incompatible magic, souls and artificial systems, separate Record frameworks, different permission models, mixed technologies) so they can translate, route, mediate or isolate without either adopting the other's rules. Phill's aim: authority given through an interface belongs to the holder (for example a release the other person controls without needing his goodwill).
-- **Limits:** cannot grant permission that was never given, affinity that does not exist, knowledge nobody has, or compatibility that is genuinely impossible. An interface is a third thing with its own state and failure modes. His final C-grade Profession pick (1 Nov).
+- **Does:** fundamentally distinct architectures establish functional relationships without their foundations becoming alike; compatible interfaces can develop new methods of interaction as the connected architectures evolve; differences in magical principles, existential structures, Records, developmental frameworks and foundational laws are accommodated through genuinely understood intermediary relationships. Each connected architecture keeps its own identity, development and legitimate authority.
+- **Limits:** cannot grant permission never given, affinity that does not exist, knowledge nobody has or impossible compatibility; understanding of the intermediary is required.
 
 ### Legacy of Worthy Prey
 
@@ -450,31 +421,12 @@ Profession: [Maker of Independent Foundations] (A-grade, level 500; evolved 21 N
 - **Does:** restores the actual existence of any entity, object, structure, principle or phenomenon (including the dead and the annihilated) through its historical, conceptual or causal identity, without temporal reversal. The restored subject is the original and independent afterwards; Phill gains no ownership or authority over it. It also restores unrealised possibilities and failed creations (`EXP-ASC-0258`..`0260`): the result carries the Records of success without the knowledge of how.
 - **Price:** originally an equivalent portion of his accumulated Records per restoration; **severed** with [Desolation of Connection] and Authority.
 
-### Architecture of the Shadowbound World
+### Architecture Beyond the Foundations of Reality
 
-**Rarity:** Sacred — A-grade Profession
+**Rarity:** Divine · Profession evolution I at the 3 Dec A-grade culmination (evolved from Sacred [Architecture of the Shadowbound World], which it replaces; that came 24 Nov from [Shadowed Assembly]; the older text is in `Architecture_of_the_Shadowbound_World.md`)
 
-**Evolution:** [Shadowed Assembly] (Legendary, historical) → [Architecture of the Shadowbound World] (Sacred, current), owner-approved 24 Nov.
-
-*Where others shape shadows within the world, the Maker has learned to shape the world through shadows. Space, substance, structure and the laws that bind them are no longer separate foundations, but parts of a single architecture. A shadow need not obey the world in which it is cast, for the Maker may grant it a world of its own.*
-
-Allows the Maker to use shadow as a complete medium of construction, assembling not only physical and magical structures, but the space, geometry, boundaries and functional principles governing their existence.
-
-Shadowbound creations may establish their own spatial frameworks, including non-Euclidean geometries, independent internal dimensions, overlapping locations and relationships between space, distance, direction and adjacency that differ fundamentally from those of the surrounding reality.
-
-The Maker may define the physical and magical rules operating within these constructions, including the behaviour of movement, force, contact, orientation, structural continuity and the transmission of energy and effects. Such principles are genuine properties of the constructed environment, applying to anything interacting with it according to its established boundaries.
-
-These architectures need not remain separate from conventional reality. The Maker may construct over, through or alongside existing environments, imposing shadowbound geometry and functional principles upon the affected space. Multiple independently defined spatial frameworks may coexist, intersect and interact, allowing the Maker to construct layered environments whose internal relationships are impossible under ordinary geometry.
-
-Shadowbound creations may be reshaped, expanded, divided, connected or reassembled without dismantling their underlying architecture. They may incorporate compatible magical principles, independently operating mechanisms and persistent functions, allowing entire environments and complex constructions to operate without continuous direction from the Maker.
-
-A creation may be anchored to its own shadowbound framework rather than relying upon external physical structures or naturally occurring shadows. Properly established constructions can persist independently, drawing upon the foundations and resources provided during their creation.
-
-The scale, complexity and authority of a shadowbound work depend upon the Maker's understanding, invested power and Records. Creations established within another being's domain or under opposing Authority remain subject to genuine contests of power and control. The skill grants no independent Divine Realm or unlimited authority over existence beyond the architecture the Maker has actually established.
-
-*A world is merely a structure whose foundations have become too vast to see.*
-
-**Mechanics:** The constructed spatial and interaction rules are real local architecture; appropriately founded works do not require ambient shadows, Umbra's Realm or ongoing Phill input. Outside/competing Authority is contested at construction/overlay. This skill does not itself create a Divine Realm. Full application examples: [dedicated skill sheet](Architecture_of_the_Shadowbound_World.md).
+- **Does:** his architectural medium is no longer confined to spatial relationships: shadowbound constructions may incorporate independently functioning physical, magical, temporal and conceptual architectures, including foundational relationships ordinarily considered intrinsic to reality; compatible constructions persist independently of their creator and develop by their own principles. Integrates directly with [The Principle That Becomes Reality].
+- **Limits:** compatible constructions only; no further limit stated by the System.
 
 ### Workshop of the Unbound Maker
 
@@ -488,7 +440,7 @@ The scale, complexity and authority of a shadowbound work depend upon the Maker'
 
 ## Race skills
 
-Race: [Eidolon (A)] (level 500; Perfect Evolution 21 Nov; Human (B) before). **[Adaptive Spirit of Man] and [Curious Spirit of Man] carry over** with their B-grade benefits (owner-confirmed, 21 Nov); no A-grade upgrade is applied.
+Race: **[Eidolon of Unbound Becoming]** (Divine, level 1,045 → 1,048; S-grade [Eidolon of Unbounded Possibility] at 650; [Eidolon (A)] before, Perfect Evolution 21 Nov; Human (B) before that). New Unique racial skills are in the 3 December refresh section at the end. **[Adaptive Spirit of Man] and [Curious Spirit of Man] carry over** with their B-grade benefits (owner-confirmed, 21 Nov); no A-grade upgrade is applied.
 
 ### Adaptive Spirit of Man
 
@@ -651,7 +603,7 @@ These are inherent abilities or techniques, not skills; they are listed so nobod
 - Levels and attributes unchanged.
 
 ## 3 December, refresh: S-grade and Divine (`02` §1.32)
-**This section supersedes every A-grade Class, Profession and Race entry above for identity, levels and rarity.** Phill is **Divine** (The Unbound, [God of Freedom and Unbound Potential]); Race **[Eidolon of Unbound Becoming]**, Class **[Guardian of the Inviolable Choice]**, Profession **[Architect of Unbound Horizons]**. Every skill below was created in play and accepted; descriptions are condensed from the exact text (`TX-ASC-20261203-071`..`-100`, callbacks 432–436). Evolved skills replace their predecessors, which no longer exist as separate skills.
+**Skills that evolved are already replaced in place above; this section adds the new 3 Dec skills and the intermediate S-grade steps, and it supersedes any remaining A-grade Class, Profession and Race entry above for identity, levels and rarity.** Phill is **Divine** (The Unbound, [God of Freedom and Unbound Potential]); Race **[Eidolon of Unbound Becoming]**, Class **[Guardian of the Inviolable Choice]**, Profession **[Architect of Unbound Horizons]**. Every skill below was created in play and accepted; descriptions are condensed from the exact text (`TX-ASC-20261203-071`..`-100`, callbacks 432–436). Evolved skills replace their predecessors, which no longer exist as separate skills.
 
 ### Transcendence 13: [Understanding Beyond the Known]
 Transcendent (`EXP-ASC-0444`). Comprehension beyond established interpretations: separates a phenomenon's fundamental principles from the paths and architectures that expressed them; recursive (its discoveries improve the method that makes them); investigates what could exist, why and what would realise it. **Limits:** needs genuine evidence and reasoning; no multiplier; the four contributing skills remain independent ([Instincts of the Unwritten Hunt], [Comprehension of the Foundational Whole], [Understanding Without Inheritance], [The Possibility That Remains]). Price: the Record sacrifice was severed with [Desolation of Connection].

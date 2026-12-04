@@ -131,3 +131,6 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 
 ## ALT-SYNC-20261204-181 — Titles reference and skill sheet refresh (4 Dec)
 **Status:** MERGED. Titles and descriptions moved out of `02` (§1.6, A3, §1.32) to `skill_sheets/Phill_Titles_Reference.md` (with the multiplier derivation); `skill_sheets/Phill_Skills_Reference.md` refreshed (current Divine/S-grade index, 13 Transcendences); index updated. No canon facts changed.
+
+## ALT-SYNC-20261204-182 — Mira's stat sheet moved (4 Dec)
+**Status:** MERGED. `02b_Mira_Stat_Sheet.md` folded into `character_sheets/system_profiles/Mira_System_Profile.md` (cleaned; no mechanics changed; outdated sourcing and duplicate notes removed). `startup_check.py` (ASCENDANT on-demand path), `validate_pathweave.py`, `00_README_INDEX`, `00b` and the sheet indexes updated; legacy ROOT keeps its own 02b.

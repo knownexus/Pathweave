@@ -8,7 +8,7 @@ Mechanical profiles (levels, attributes, titles, skills, equipment) for the main
 |---|---|---|
 | Jake Thayne | `Jake_Thayne_System_Profile.md` | Canon level-349 status + story changes |
 | Caleb Thayne | `Caleb_Thayne_System_Profile.md` | Canon at matching time + invented gaps |
-| Mira | `Mira_System_Profile.md` | Story levels and skills + invented numbers |
+| Mira | `Mira_System_Profile.md` | Her full stat sheet (moved from `02b` on 4 Dec): story levels, skills and progression log + invented numbers |
 | Art | `Art_System_Profile.md` | Invented, story-consistent |
 | Blue | `Blue_System_Profile.md` | Story (class and profession unassigned) + invented numbers |
 | Billy | `Billy_System_Profile.md` | Invented, story-consistent |

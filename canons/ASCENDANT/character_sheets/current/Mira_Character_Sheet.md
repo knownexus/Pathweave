@@ -8,7 +8,7 @@
 
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Mira_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
-**Authority:** fast-reference mirror only. `02b_Mira_Stat_Sheet.md` controls exact mechanics; `01_Character_Bible.md` portrayal; `03_Relationship_Map.md` relationships.
+**Authority:** fast-reference mirror only. `../system_profiles/Mira_System_Profile.md` (her stat sheet) controls exact mechanics; `01_Character_Bible.md` portrayal; `03_Relationship_Map.md` relationships.
 
 **Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
 

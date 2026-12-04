@@ -35,7 +35,7 @@ Pre-fork material may be common ancestry, but post-fork writable records remain 
 
 Inside the selected story canon, use this fact priority:
 
-1. `02_Phill_Stat_Sheet.md` / `02b_Mira_Stat_Sheet.md` — current mechanics. Never recalculate or override explicit values.
+1. `02_Phill_Stat_Sheet.md` / Mira's `character_sheets/system_profiles/Mira_System_Profile.md` — current mechanics. Never recalculate or override explicit values.
 2. `01_Character_Bible.md` — personality, voice, status, motivations and character-knowledge boundaries.
 3. `03_Relationship_Map.md`.
 4. `04_Timeline.md`.
@@ -94,7 +94,7 @@ Transcript/source evidence is archival evidence, not a higher canon tier.
 
 ### Fail-closed live GitHub gate
 
-Use `control/tools/startup_check.py --emit-content` when a shell with Git and authenticated GitHub access is available. It fetches live `main` into a fresh temporary repository, verifies that the fetched commit still matches GitHub `main`, resolves the registered canon and checks the mandatory files at that commit. Its `contents` output carries only the core startup set: the control files, the selected canon's current state, live ledger and File 07, and for ASCENDANT `07a`. The Character Bible, both stat sheets, Relationship Map, Open Threads and (for ASCENDANT) `07b_Mechanics_Reference.md` are verified present and non-empty at the same commit and listed under `on_demand` with their hashes; read the relevant portions at that same `GROUNDING_SHA` when the scene needs them (step 7 below; `control/00d_Runtime_Fast_Path.md`). `--full` also emits them. `--canon <ID>` selects an explicitly requested registered canon. The checker rejects an outdated local copy of itself. A PASS receipt identifies the grounding SHA, branch and files read; the `contents` output supplies the pinned files to interpret. Its structural checks cannot establish semantic consistency, actual character knowledge or scene relevance.
+Use `control/tools/startup_check.py --emit-content` when a shell with Git and authenticated GitHub access is available. It fetches live `main` into a fresh temporary repository, verifies that the fetched commit still matches GitHub `main`, resolves the registered canon and checks the mandatory files at that commit. Its `contents` output carries only the core startup set: the control files, the selected canon's current state, live ledger and File 07, and for ASCENDANT `07a`. `control/00g_Transcript_Capture_Architecture.md`, the Character Bible, both stat sheets, Relationship Map, Open Threads and (for ASCENDANT) `07b_Mechanics_Reference.md` are verified present and non-empty at the same commit and listed under `on_demand` with their hashes; read the relevant portions at that same `GROUNDING_SHA` when the scene needs them (step 7 below; `control/00d_Runtime_Fast_Path.md`). `--full` also emits them. `--canon <ID>` selects an explicitly requested registered canon. The checker rejects an outdated local copy of itself. A PASS receipt identifies the grounding SHA, branch and files read; the `contents` output supplies the pinned files to interpret. Its structural checks cannot establish semantic consistency, actual character knowledge or scene relevance.
 
 If the checker is unavailable because the session cannot execute it, perform the equivalent gate using live GitHub tools: fetch the live index first, resolve `main` HEAD, and read the required files at that exact SHA. This is an access-method alternative, never permission to use local mirrors, cached project files, Drive, conversation memory or an earlier receipt as live authority. If the checker is available but fails, do not bypass its failure by switching methods. Report the failure and stop before in-character play. In either path, an inaccessible, missing, empty, incomplete or unreadable required file prevents startup; report the specific problem rather than substituting a snapshot. Never claim a successful check without evidence.
 
@@ -104,7 +104,7 @@ Before the first in-character reply in a fresh chat:
 
 1. Read live `main:control/00_README_INDEX.md` first.
 2. Resolve the current `main` HEAD commit SHA and store it as the session's `GROUNDING_SHA`.
-3. At `GROUNDING_SHA`, read this file, `control/00f_Transcript_Tail_Monitor.md`, `control/00g_Transcript_Capture_Architecture.md`, and `control/branch_registry.yaml`.
+3. At `GROUNDING_SHA`, read this file, `control/00f_Transcript_Tail_Monitor.md` and `control/branch_registry.yaml`. Read `control/00g_Transcript_Capture_Architecture.md` (verified present, on demand) before any `/transcript`, checkpoint, sync or handoff capture.
 4. With no explicit canon selection, resolve the registry's `primary`; otherwise use the explicitly selected registered canon.
 5. At the **same `GROUNDING_SHA`**, read that canon's `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`, `07_Rules_and_System_Mechanics.md`, **and, for ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md`**, plus relevant mutable canon. For ASCENDANT, read `07b_Mechanics_Reference.md` at the same SHA when the scene relies on a specific mechanic, equipment effect, skill application or organization rule.
 6. Check PENDING ledger entries since the last successful sync.
