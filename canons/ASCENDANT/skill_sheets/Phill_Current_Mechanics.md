@@ -11,7 +11,7 @@
 - Confirmed Transcendences: **10** ([The Forged Origin], 20 Nov).
 - Additional Divine racial skill: **[The Abyss That Remembers You]** (counter-identification; no numerical bonus specified, not a Transcendence and not a third Spirit of Man selection).
 - Stable demonstrated concurrent cognition: **1,024 cognitive threads**. *(Superseded 27 October: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
-- Current System title added in the latest arc: **`[Cuddlebound]`**.
+- Current System title added in the latest arc: **`[Cuddlebound]`**. All titles, effects and descriptions: `Phill_Titles_Reference.md`.
 - Current Vex-chat display identity: **🦊** (presentation identity, not a combat mechanic).
 
 No transcript reconciliation in this pass establishes a new race/class/profession/native-attribute/equipment change beyond what File 02 already records.

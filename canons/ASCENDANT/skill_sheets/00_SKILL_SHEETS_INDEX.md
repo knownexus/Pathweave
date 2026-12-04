@@ -13,6 +13,7 @@ If a skill sheet conflicts with File 02/02b, a newer PENDING ledger entry, or an
 ## Files
 
 - `Phill_Skills_Reference.md` — **every System skill Phill holds** (Transcendences, Class, Profession, Race, Bloodline, Shroud, Personal Authority), each with what it does and its limits. Start here for skills.
+- `Phill_Titles_Reference.md` — **every title Phill holds** (effects, descriptions, superseded titles, the additive percentage stack behind his multipliers). Moved from `02` §1.6 on 4 Dec 2026.
 - `Phill_Current_Mechanics.md` — current high-value mechanical snapshot, Transcendence count, stable cognition and title changes.
 - `Phill_Transcendences_and_Core_Path_Skills.md` — fast reference for current high-impact Path/Transcendent mechanics relevant to recent ASCENDANT play.
 - `Phill_Cognitive_Architecture.md` — current demonstrated thread capacity/architecture and modeling safeguards.
@@ -48,3 +49,6 @@ These are intentionally selective mirrors of current/high-use mechanics rather t
 
 ## 3 Dec (refresh)
 - Updated: `Phill_Skills_Reference.md` (S-grade and Divine section; thirteenth Transcendence), `Phill_Transcendences_and_Core_Path_Skills.md` (count 13), `Phill_Current_Mechanics.md`. Source: `02_Phill_Stat_Sheet.md` §1.32.
+
+## 4 Dec
+- Added: `Phill_Titles_Reference.md` (titles and descriptions moved out of `02` §1.6, A3 and §1.32; includes the nine S-grade and six Divine titles of 3 Dec and the multiplier derivation). Updated: `Phill_Skills_Reference.md` (current Divine/S-grade skill index, Transcendence count 13, current identities; assessments 09–10 add no skills). Source: `ALT-SYNC-20261203-179`/`-180`.

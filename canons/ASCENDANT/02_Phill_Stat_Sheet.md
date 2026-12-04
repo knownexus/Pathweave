@@ -121,28 +121,7 @@ Pools (native only): Health 4,465,520 (Vitality ×10); Mana 5,581,888 (Wisdom ×
 
 ### A3. Titles with numbers
 
-**New on 3 Dec (§1.32):** [Perfect Evolution (S)] +19,800 all; [The One Who Makes Tomorrow Possible] +10,000 all, +25% all; [Perfect Evolution (Divine)] +79,200 all; [God of Freedom and Unbound Potential] +100,000 all, +50% all; [Divinity of One's Own Making] +50,000 all, +25% all; [May Those Who Follow Surpass Me] +50,000 Wisdom/Intelligence/Willpower, +25% Wis/Int/Will; [The Chosen Who Ascended] +25,000 all, +10% all (reconciled, §1.2 Rec. 7); [Freedom to Choose Many] +25,000 all, +10% all (reconciled); [More Elves] replaces [Elves] (relations with elves, further improved); **seven S-grade culmination titles** ([Scholar of Transcendence], [The Foundations of a New Age], [The Teacher Who Opens Doors], [Many Minds, One Self], [Beyond the Language of Skills], [Architect of Progression], [Existence Beyond Its Origin]; effects in §1.32). The table below is the earlier (A-grade) list and still applies where not replaced.
-
-| Title | Effect |
-|---|---|
-| **[Godslayer]** (21 Nov) | +25,000 all, +150% all (permanent additive multiplier) |
-| **[Perfect Evolution (A)]** (21 Nov) | +5,940 all |
-| [Evolution (B)] (1 Nov) | +1,800 all (no percentage; ordinary, not Perfect Evolution) |
-| [Armourer of the Unbound Path] (1 Nov) | +500 all, +30% all |
-| [Divine Prodigy] | +1,000 all, +30% all |
-| [Nevermore All-Star Challenger] | +300 all, +5% all |
-| [Holder of a Primordial's True Blessing] | +5 all, +10% all |
-| **[Chosen Beyond Singularity]** (29 Nov) | +10 all, +10% all (applied in §1.2 Reconciliation 5) |
-| [Prodigious Slayer of the Mighty] | +10% all |
-| [Bloodline Patriarch] | +15 Vitality, +10% Vitality |
-| [Challenger of Primordials] | +250 Per, +250 Will, +200 Wis, +150 Agi, +150 Tough |
-| [Namer of the Unique] | +200 Per, +200 Wis, +200 Will |
-| [A Promise Made Structural] | +150 Will, +100 End, +100 Vit, +1% Will |
-| [Maker of a Door for Two] | +100 Wis, +100 Int, +100 Will, +75 Per, +1% Wis |
-| [Catalyst of the Unbound Legacy] | +150 Wis, +100 Per, +100 Will |
-| Others (no or small numbers) | Full list in §1.6 |
-
-Percentage stack: base ×3.45 (10 + 30 + 10 + 5 + 30 + **150** + **10** percent; the 150 from [Godslayer], the last 10 from [Chosen Beyond Singularity], 29 Nov). Racial skills ([Adaptive Spirit of Man], [Curious Spirit of Man]) add +10% to six attributes: Agility, Endurance, Intelligence, Perception ×3.55; Vitality ×3.65 (also [Bloodline Patriarch]); Willpower ×3.56 (also [A Promise Made Structural]); Wisdom ×3.46 (also [Maker of a Door for Two]); Strength and Toughness ×3.45.
+**Moved (4 Dec 2026): every title, its effects and its description now live in `skill_sheets/Phill_Titles_Reference.md`**, including the additive percentage stack that gives the multipliers in A2. Headline numbers: Phill gained 15 Divine and S-grade titles on 3 Dec (flat bonuses +19,800 and +10,000 at S-grade, +79,200 / +100,000 / +50,000 / +25,000 / +25,000 at divinity, plus the S-grade culmination titles' Wisdom, Intelligence, Willpower and Vitality bonuses) on top of the A-grade list ([Godslayer] +25,000 all and +150% all, [Divine Prodigy], [Armourer of the Unbound Path], and so on). Current multipliers: Strength/Toughness ×4.65; Agility/Endurance/Perception ×4.75; Vitality ×5.00; Wisdom ×5.56; Intelligence ×5.65; Willpower ×5.51 (§1.2 Reconciliation 7).
 
 ### A4. Skills at a glance
 
@@ -180,7 +159,7 @@ Percentage stack: base ×3.45 (10 + 30 + 10 + 5 + 30 + **150** + **10** percent;
 | Full attribute method and history | §1.2 |
 | Transcendent skill detail | §1.3 |
 | Class and Profession skill tables | §1.4, §1.5 |
-| All titles | §1.6 |
+| All titles | `skill_sheets/Phill_Titles_Reference.md` (formerly §1.6) |
 | Bloodline, Divine, Covenant | §1.7, §1.8, §1.8b |
 | Equipment, companions, limits | §1.9, §1.10, §1.11 |
 | Every skill with its description and limits (one file) | `skill_sheets/Phill_Skills_Reference.md` |
@@ -657,39 +636,7 @@ The recursive structure has no predetermined final layer, although the intensity
 
 ### 1.6 Titles (active)
 
-| Title | Effect |  
-|---|---|  
-| [Bloodline Patriarch] | +15 Vitality, +10% Vitality (embedded in baseline). |  
-| [Dungeoneer XV] | Established dungeon title; numerical contribution embedded in baseline. |  
-| [Dungeon Pioneer III] | Established dungeon title; numerical contribution embedded in baseline. |  
-| [Prodigious Slayer of the Mighty] | +10% all stats. |  
-| [Prodigious Arcanist] | Established title; no current source-supported numeric value. |  
-| [Perfect Evolution (D-grade)] | +220 all attributes (embedded in baseline). |  
-| [Evolution (C-grade)] | Established C-grade evolution title (not Perfect Evolution). |  
-| [Transcendent] | Reflects Transcendent attainment. |  
-| [Myth Originator] | For bringing a Mythical-rarity weapon into existence while D-grade. |
-| [The Soul That Refused to Tire] | Increased resistance to spiritual fatigue; improved efficiency adapting to sustained, non-destructive spiritual strain; recovery from spiritual exhaustion moderately improved; beneficial soul-tempering adaptations less likely to be diminished by restoratives that remove fatigue without restoring the underlying soul-state. Earned 27 October under Villy's graduated soul-pressure training (`TX-ASC-20261027-010` msg 0049). |  
-| [Nevermore All-Star Challenger] | +300 all stats, +5% all stats. Occupies the current Nevermore Challenge Dungeon title slot. |  
-| [Crafter of the Unique] | Record-based; numeric reward unspecified. |  
-| [Scion of Desolation] | Record-based; numeric reward unspecified. |  
-| [He Who Hunts Beyond His Reach] | Record-based; numeric reward unspecified. |  
-| [A Promise Made Structural] | +150 Willpower, +100 Endurance, +100 Vitality, +1% Willpower. |  
-| [Maker of a Door for Two] | +100 Wisdom, +100 Intelligence, +100 Willpower, +75 Perception, +1% Wisdom. |  
-| [Divine Prodigy] | +1,000 all stats, +30% all stats. Supersedes [Mythical Prodigy] — do not stack. |  
-| [Namer of the Unique] | +200 Perception, +200 Wisdom, +200 Willpower. |  
-| [Catalyst of the Unbound Legacy] | +150 Wisdom, +100 Perception, +100 Willpower. |  
-| [Challenger of Primordials] | +250 Perception, +250 Willpower, +200 Wisdom, +150 Agility, +150 Toughness. |  
-| [Holder of a Primordial's True Blessing] | +5 all stats, +10% all stats; grants [Shroud of the Primordial (Divine)]. |  
-| [Chosen Beyond Singularity] | **+10 all stats, +10% all stats** (29 Nov; owner-accepted; applied in §1.2 Reconciliation 5). Earned by becoming the Chosen of two gods at once with distinct True Blessings. Its text: "Through the natural development of your existence, you have become the Chosen of two gods simultaneously, sustaining distinct True Blessings without compromising either. May your Path remain your own, however many choose to walk beside it." Does not replace [Holder of a Primordial's True Blessing]. |  
-| [Overprotective Friend] *(newly confirmed, post-original-skill-sheet)* | +5 Perception. Evolved from [Comforting Friend] (Ch. 48, new canon — see Section 2 item 70); explicitly replaces [Comforting Friend]'s benefits rather than stacking with them. |  
-| [Godslayer] | **+25,000 all stats (flat), +150% all stats (permanent additive).** [The Mortal Exception], [The Weight of Godfall], [The Hunt Beyond Heaven]. Earned 21 Nov for killing the Lodestar Matron at B-grade (`FIGHT-ASC-0217`). |
-| [Perfect Evolution (A)] | **+5,940 all stats (flat).** Granted by the 21 Nov Perfect Evolution (Eidolon). |
-| [Evolution (B)] | +1,800 all stats (flat; no percentage). Granted by the ordinary B-grade evolution on 1 Nov; **Perfect Evolution (B) was not granted** (Race, Class and Profession were not all held at the C-grade peak together). |
-| [Armourer of the Unbound Path] | +500 all stats, +30% all stats. Earned 1 Nov for creating and binding Transcendent Path-Bound equipment (the Aegis of the Unseen Horizon) for Jake Thayne while still C-grade; accompanied by the Originator effect [The Craft Does Not Own the Bearer] (`TX-ASC-20261101-003`). |
-| [Bearer of the Unworn] | No attributes. Improves clarity when perceiving Phill's own equipment/attunement/ownership/set-synergy/attribute-grant relationships; Phill-established quasi-Soulbound equipment relations resist accidental disruption more, without bypassing equipment caps or legitimate deliberate severance. |
-| [Elves] | **Improved relations with elves.** Genuine System recognition during the ALT post-Floor-100 branch; Eve checked and did not create it. No numeric modifier, threshold, next tier, cap, or additional hidden effect is established. |
-
-**Superseded/historical titles (do not stack):** [Mythical Prodigy] (replaced by [Divine Prodigy]); [Colosseum of Mortals: True Grand Champion] (+200 all while active — replaced in the Challenge Dungeon title slot by [Nevermore All-Star Challenger]); [Comforting Friend] (+1 Perception — replaced by [Overprotective Friend], newly confirmed post-original-skill-sheet, see above).
+**Moved (4 Dec 2026) to `skill_sheets/Phill_Titles_Reference.md`**: the full table of active titles with effects and descriptions, the superseded titles (do not stack), the 3 Dec Divine and S-grade titles, and the percentage stack. Use that file for any title question; the numbers feed §1.2 and Part A2 here.
 
 ### 1.7 Bloodline
 
@@ -913,7 +860,7 @@ Folded in from the dated Section 2 addenda (now verbatim in `reference/phill/Phi
 - **Perception sharing** (consensual, thread-based): he can grant others his perception of connections and causal relationships, perception only (shared with Jake, Umbra, Artemis, Sylphie, Novi, Mira, Art and, narrowed, Keth Varun). **Attack-relationship suppression:** he can suppress the causal links by which specific people could attack him; it takes most of his threads.
 - **Functional immortality** (as he states it): no ageing; mana, health and stamina effectively inexhaustible (restored before about 1% is spent); undoes damage that doesn't kill instantly; can do the same for others only by active maintenance. "Immortal, not invincible"; instant lethal damage can bypass it; decapitation untested.
 - **Causal events:** copy all or part of an event and attach it to another; move an impact to an earlier moment; the cost accounts for every downstream consequence. **Kill-cost checks:** Caleb "very, very difficult"; Jake Thayne exhausted him almost at once; on himself it sets off extreme warnings. These are inferences, not destiny.
-- **Spiritual pressure:** Villy puts his passive resistance at about mid A-grade (benchmark, not a grade change); title [The Soul That Refused to Tire] (§1.6).
+- **Spiritual pressure:** Villy puts his passive resistance at about mid A-grade (benchmark, not a grade change); title [The Soul That Refused to Tire] (Titles Reference).
 - **Crystallised intent:** stored pre-decided intent applied later (the `return` marble); it can't exceed what it can supply and isn't rewritten once crystallised.
 - **Shadow armour** (manual shadow skill, not equipment), with spikes and lashes; it seats with his **shadow skin** (an active ability from Deep Shadow affinity and thread resonance with Umbra's Realm). Detail: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
 - **[Odyssey Suit] (Divine; Soulbound)** phasing armour, worn daily under his clothes (Selective Phasing, Remembered Form, Stasis of Harm, Emergency Reserve, Bound Contingency, Anchor of Return; only Authority-backed interference blocks it). **[Assassin Trap] / [Friendly Assassin Trap] (Mythical)** containment devices (passphrase `please`). **Phase gloves**, offered as the Pebble Contract prize, with properties unrecorded. **Umbra's three Legendary shadow daggers** are her property, not his inventory. Records: `reference/phill/Phill_Crafting_Projects.md`.
@@ -983,7 +930,7 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 
 ### 1.24 29 November additions: a second patron
 **Sources:** `TX-ASC-20261129-001`–`-010`, callbacks 343–348 (`ALT-INDEX-20261129-046`).
-- **Second True Blessing, title and skill:** see §1.8d and §1.6. **[Chosen Beyond Singularity]** (+10 all, +10% all) is **applied** in §1.2 Reconciliation 5 (native 3,597,539 → 3,702,736; effective 3,657,756 → 3,762,953).
+- **Second True Blessing, title and skill:** see §1.8d and the Titles Reference. **[Chosen Beyond Singularity]** (+10 all, +10% all) is **applied** in §1.2 Reconciliation 5 (native 3,597,539 → 3,702,736; effective 3,657,756 → 3,762,953).
 - **Finances:** UC93 now 69,675,100,000 after three payments (`finances/01_TRANSACTION_LEDGER.md`); MC unchanged at 750bn; the material reserves are re-appraised at 277.908655tn MC.
 - **Equipment:** he tried on the A-grade Sacred [Raiment of the Sovereign Thread] (not bought) and bought a waistcoat (midnight blue, silver woodland embroidery with foxes). A professional enchanting loom joined his workshop (`finances/03_PERSONAL_ASSET_REGISTER.md`).
 - **Forms shown to Halvard:** Convergence Aspect, Lattice and Paradox Aspect (§1.17; no change to the forms).
@@ -1065,7 +1012,7 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 
 **Divine ascension (`EXP-ASC-0448`).** Self-sustaining divinity: no worship, no divine realm, no external investiture, no obligations; all 13 Transcendences, all three Bloodlines, Authority, Truesoul, relationships and manifestations preserved. **Eight intrinsic divine faculties:** [Presence Beyond the Horizon] (divine presence across independent realities), [Sanctuary of Self-Determination], [The Open Path], [Inheritance Without a Ceiling], [Divinity Without Dependency], [The Freedom to Choose Otherwise], [No Path Is a Prison], [Freedom Without Allegiance]. **Divine skills (14):** Race (Unique) [Existence Without an Ultimate Form] (evolved), [One Self Across Infinite Horizons] (evolved from [The Self Beyond Singular Existence]; integrates with [The Thousandfold Soul]), [The Divinity That Remains Free] (new); Class [Desolation of the Inevitable], [The Sanctuary No Will May Violate], [Before Authority, There Is Choice], [A Future Worth Preserving], [Protection Beyond Presence]; Profession [Knowledge That Outlives Its Pioneer], [Foundations of the Unwritten Future], [The Creation That Surpasses Its Maker], [The Forge of Self-Determined Becoming] (links [The Forged Origin]), [The Foundations of Another's Path], [The Open Workshop of Creation]. Predecessors of these evolutions are superseded.
 
-**Titles (all new, 3 Dec).** [Perfect Evolution (S)] (+19,800 all); [The One Who Makes Tomorrow Possible] (+10,000 all, +25% all); [Perfect Evolution (Divine)] (+79,200 all); **[God of Freedom and Unbound Potential]** (+100,000 all, +50% all; divine blessings and covenants); [Divinity of One's Own Making] (+50,000 all, +25% all); [May Those Who Follow Surpass Me] (+50,000 Wisdom, Intelligence, Willpower; +25% Wis/Int/Will); [The Chosen Who Ascended] (+25,000 all, +10% all); [Freedom to Choose Many] (+25,000 all, +10% all) — both reconciled in §1.2 Rec. 7; [Elves] → **[More Elves]**. Kept: [Holder of a Primordial's True Blessing], [Chosen Beyond Singularity], [Shroud of the Primordial]. Combined ascension flat bonuses 2,212,800 base before multipliers. **Seven S-grade culmination titles acquired** (owner screenshots; all qualitative effects incorporated, `-091` supplementary assessments): [Scholar of Transcendence] (+5,000 Wis/Int/Will; +10% Wis/Int/Will); [The Foundations of a New Age] (+12,000 Wis/Int; +6,000 Will; +15% Wis/Int); [The Teacher Who Opens Doors] (+5,000 Wis/Int; +5% Wis/Int); [Many Minds, One Self] (+10,000 Int/Will; +5,000 Per; +15% Int/Will); [Beyond the Language of Skills] (+15,000 Wis; +10,000 Int; +10% Wis/Int/Mana); [Architect of Progression] (+10,000 Wis/Int/Will; +10% Wis/Int/Will); **[Existence Beyond Its Origin]** (assessment 09, revised from [Life Beyond Its Origin]; +20,000 Vit; +15,000 Wis/Will; +15% Vit/Wis/Will; provenance does not confer Authority).
+**Titles (all new, 3 Dec)** — moved to `skill_sheets/Phill_Titles_Reference.md` (effects, descriptions and the multiplier stack): the Divine ascension titles ([Perfect Evolution (Divine)], [God of Freedom and Unbound Potential], [Divinity of One's Own Making], [May Those Who Follow Surpass Me], [The Chosen Who Ascended], [Freedom to Choose Many]), the S-grade culmination titles ([Perfect Evolution (S)], [The One Who Makes Tomorrow Possible], [Scholar of Transcendence], [The Foundations of a New Age], [The Teacher Who Opens Doors], [Many Minds, One Self], [Beyond the Language of Skills], [Architect of Progression], [Existence Beyond Its Origin]) and the social titles ([Cuddlebound], [More Elves], [Overprotective Friend]).
 
 **Supplementary assessments 09 and 10 and the S-grade culmination (owner screenshots, 4 Dec; `ALT-SYNC-20261204-180`; they fill a gap in the export after `-091`).** **09 Creation of Independently Developing Life** (precedents Blue, Novi, Professor Ribbit; Class/Profession: independent existential substrates +6/+10, dependent→independent +8/+9, identity through transition +7/+8, original living existence +5/+12, provenance separate from ownership +7/+5, voluntary relational continuity +5/+6, independent progression foundations +4/+8, consent-bound development +6/+6 = +48/+64; first title [Life Beyond Its Origin]: +15,000 Vit, +10,000 Wis/Will, +10% Vit/Wis/Will). The owner then asked about **Billy, Morenaga and Art**; the System admitted the omission and reopened 09 (**addendum "Independence Beyond Origin"**): **Billy** (independent divine incarnation continuity, identity after severance from Vilastromoz) +14/+10; **Morenaga** (severed from Minaga's collective cognition with his consent; keeps Truesoul, identity, Records, Unique Lifeform status, clone skill) +14/+16; **Art** (progressive migration out of Nevermore by a methodology built with Blue, Minaga and the Wyrmgod; continuous identity) +13/+20; addendum total Class +41, Profession +46, derived Race +44; the collaborators' own progression excluded from Phill's reward. Revised 09: Class +89, Profession +110; the title became [Existence Beyond Its Origin]. **Consolidated register 01–09 (revised): Class +374, Profession +509, derived Race +442 (uncapped 739→1,181; 723→1,097; 756→1,265; 1,325 combined levels), seven titles.** **10 Divine Ascension Pathways:** qualitative requirements satisfied (Records, existential foundation, Authority, divine Path, exceptional achievements; external investiture and worshippers not required; conventional S-grade culmination pending; divine existence awaiting choice). Pathway I Conventional, II Self-Originated, **III Integrated Independent Ascension (recommended and the one taken)**. The System would first apply S-grade up to its thresholds, reconcile attributes and preserve the excess experience. **S-grade ceiling = level 999** ("the culmination of mortal progression"; divinity is the next qualitative evolution). **Reconciliation:** Race 739→999 (+260, derived), Class 723→999 (+276 needed, +374 available), Profession 756→999 (+243 needed, +509 available): **779 levels gained; retained experience 364 (Class 98 + Profession 266 — the figures later converted 4:1 at ascension).** Level growth checks against the S-grade schedule (Strength 639,600 = 260×600 + 276×1,400 + 243×400; Agility 646,200).
 

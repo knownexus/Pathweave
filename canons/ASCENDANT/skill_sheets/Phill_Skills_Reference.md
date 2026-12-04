@@ -2,13 +2,13 @@
 
 # Phill — Skills Reference
 
-**Purpose:** every System skill Phill currently holds, with what it does and what it cannot do, in one place. Stats, titles, equipment and history are elsewhere.
+**Purpose:** every System skill Phill currently holds, with what it does and what it cannot do, in one place. Stats, equipment and history are elsewhere; **titles are in `Phill_Titles_Reference.md`** (moved 4 Dec 2026).
 
 **Authority:** a fast-reference mirror of `02_Phill_Stat_Sheet.md` Section 1 (§1.3–§1.8 and §1.14). If anything here disagrees with the stat sheet, the stat sheet wins; fix this file to match. Deeper mechanics: `07b_Mechanics_Reference.md` and the other files in this folder.
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 3 Dec 2026 refresh (the S-grade and Divine section at the very end supersedes the A-grade entries); earlier: 3 Dec 2026 (the 3 Dec section); earlier: 2 Dec 2026 (the 2 Dec section at the end); earlier: 1 Dec 2026 (the 1 Dec section at the end); earlier: 29 Nov 2026 (`02` §1.21–§1.24: the 26–28 Nov sections at the end, plus the 29 Nov Blessing of Umbra entries above); earlier: 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
+**Current through:** 4 Dec 2026 (the owner's screenshots of assessments 09–10 add titles and reconcile levels but **no new skills**; the Divine ascension skill list below is complete: 3 Unique race, 5 Divine Class and 6 Divine Profession skills plus the earlier S-grade, integrated A-grade and retrospective skills); earlier: 3 Dec 2026 refresh (the S-grade and Divine section at the very end supersedes the A-grade entries); earlier: 3 Dec 2026 (the 3 Dec section); earlier: 2 Dec 2026 (the 2 Dec section at the end); earlier: 1 Dec 2026 (the 1 Dec section at the end); earlier: 29 Nov 2026 (`02` §1.21–§1.24: the 26–28 Nov sections at the end, plus the 29 Nov Blessing of Umbra entries above); earlier: 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
 
 ## Quick index
 
@@ -75,7 +75,39 @@
 | [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) | Divine | Blessing of Umbra (29 Nov) |
 | [Nascent Personal Authority — Principle-Bound](#nascent-personal-authority) | System recognition, not a skill | Phill's own standing |
 
-Class: [Assassin of the Unseen Conclusion] (A-grade, level 500). Profession: [Maker of Independent Foundations] (A-grade, level 500). Race: [Eidolon (A)] (level 500). Bloodlines: [Sovereign of the Hunt], [The Self-Sown Voice] and [The Thousandfold Soul]. Blessing: True Blessing of Aeon Clok.
+**Current (3–4 Dec): Phill is Divine** ([God of Freedom and Unbound Potential], "The Unbound"): Race **[Eidolon of Unbound Becoming]** (1,048), Class **[Guardian of the Inviolable Choice]** (1,026), Profession **[Architect of Unbound Horizons]** (1,070); 13 Transcendences; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice] and [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. His True Blessings of Aeon Clok and Umbra have culminated; he now grants True Blessings himself (first Chosen: Aven). **The table above lists the A-grade skills, many of which were evolved or replaced on 3 Dec;** the current list is the quick index below and the section at the end.
+
+### Current Divine and S-grade skills (3 Dec; details in [the refresh section](#3-december-refresh-s-grade-and-divine-02-132))
+
+| Skill | Rarity | Replaces / from |
+|---|---|---|
+| [Understanding Beyond the Known] | Transcendent (13th Transcendence) | new; severs the Record cost with [Desolation of Connection] |
+| [Existence Without an Ultimate Form] | Unique (Race) | evolved from [Existence Without a Final Definition] |
+| [The Possibility That Remains] | Unique (Race) | new at S-grade |
+| [One Self Across Infinite Horizons] | Unique (Race) | evolved from [The Self Beyond Singular Existence] |
+| [The Divinity That Remains Free] | Unique (Race) | new |
+| [Desolation of the Inevitable] | Divine (Class) | from [The End of Imposed Finality] ← [The End That Consumes Its Roads] |
+| [Desolation of the Closed Path] | Divine (Class) | new at S-grade |
+| [The Unseen Architecture of Opposition] | Divine (Class) | new at S-grade |
+| [The Sanctuary No Will May Violate] | Divine (Class) | from [Where Choice Cannot Be Taken] |
+| [The Principle of Unrestricted Expression] | Divine (Class) | from [The Arsenal of Unrestricted Expression] |
+| [Silence Beyond the Witness] | Divine (Class) | from [The Silence Before the Knife] |
+| [Freedom of Expression] | Divine (Class) | new |
+| [The Freedom to Become], [The World Beyond Opposition] | Divine (Class) | retrospective package |
+| [Before Authority, There Is Choice], [A Future Worth Preserving], [Protection Beyond Presence] | Divine (Class) | ascension |
+| [Foundations of the Unwritten Future] | Divine (Profession) | from [Foundations Without a Prescribed Horizon] ← [The First Stone of a Sovereign Work] |
+| [Knowledge That Outlives Its Pioneer] | Divine (Profession) | from [Knowledge Given Independent Form] |
+| [The Creation That Surpasses Its Maker] | Divine (Profession) | from [Creation Beyond the Creator] ← [The Heir Without a Chain] |
+| [The Architecture of Attainable Possibility] | Divine (Profession) | new at S-grade |
+| [Architecture Beyond the Foundations of Reality] | Divine (Profession) | from [Architecture of the Shadowbound World] |
+| [Comprehension of the Foundational Whole] | Divine (Profession) | from [Appraisal of Form, Record, Path, and Function] |
+| [Understanding Without Inheritance] | Divine (Profession) | new |
+| [The Workshop of Infinite Inquiry], [The Language Beneath Creation] | Divine (Profession) | retrospective package |
+| [Harmony Without Conformity] | Divine (Profession) | from [Interface Without Assimilation] |
+| [The Craft of the Immaterial World] | Divine (Profession) | from [The Shape of the Untouchable] |
+| [The Forge of Self-Determined Becoming] | Divine (Profession) | from [The Forge of Innate Potential] |
+| [The Foundations of Another's Path], [The Open Workshop of Creation] | Divine (Profession) | ascension |
+| [Convergence Without Horizons] (shared architecture, not a skill) | Divine | from [Convergence of Unbound Potential] ← [Sovereign Convergence] |
 
 [↑ Back to index](#quick-index)
 
@@ -83,7 +115,7 @@ Class: [Assassin of the Unseen Conclusion] (A-grade, level 500). Profession: [Ma
 
 ## Transcendences
 
-Ten confirmed ([The Forged Origin] added 20 Nov).
+**Thirteen held.** The sections below describe the first eleven in the A-grade form; the 12th ([The Principle That Becomes Reality], 2 Dec) and the 13th ([Understanding Beyond the Known], 3 Dec) are at the end. (The Shared Progression message that said "twelve" after the 13th was stale; owner, 4 Dec.)
 
 **Price of Severance and the other prices (owner, 10 Nov):** [Desolation of Connection] originally cost Phill a random connection of equal value for every cut. His first use severed that cost. Of his eight later Transcendences, those whose price is collected after the effect had that link severed; those whose price is taken before activation had it looped, so activating them is the price. Which skill is which is not stated; do not invent prices.
 
@@ -597,7 +629,7 @@ These are inherent abilities or techniques, not skills; they are listed so nobod
 ## 28 November (`02` §1.23)
 - **Causally actualisable existential transposition:** returning shadow balls (and potential returning weapons).
 - **Authority:** can evolve another willing person's skill by a grade without resistance (Erik's Identify).
-- **Title [A Feast Beyond One's Grade]:** a meal from ingredients above his grade that kept their properties; Profession experience awarded, no level or numeric bonus assigned yet. Titles are listed in `02` §1.6, not here.
+- **Title [A Feast Beyond One's Grade]:** a meal from ingredients above his grade that kept their properties; Profession experience awarded, no level or numeric bonus assigned yet. Titles are in `Phill_Titles_Reference.md`, not here.
 
 ## In progress (not a held skill)
 - **[The Unborrowed Principle] / Unfinished Token:** simulated results only (10 Nov, `EXP-ASC-0156`); recreation in progress. Not a held skill.
@@ -644,3 +676,6 @@ Transcendent (`EXP-ASC-0444`). Comprehension beyond established interpretations:
 
 ### Divine faculties and Authority
 Eight intrinsic faculties (not skills): [Presence Beyond the Horizon], [Sanctuary of Self-Determination], [The Open Path], [Inheritance Without a Ceiling], [Divinity Without Dependency], [The Freedom to Choose Otherwise], [No Path Is a Prison], [Freedom Without Allegiance]. Authority **[The Inviolable Freedom of Being]** (from [Sovereignty of Choice]); shared architecture **[Convergence Without Horizons]**. **Independent Patronage Architecture:** any number of True Blessings (limited by Records), each with its own endpoint, skill and consent (first Chosen: Aven, `[The Infinite Wonder of Discovery]`).
+
+### Assessments 09–10 and the 999 culmination (owner screenshots, 4 Dec)
+No skills came from them, only titles (nine S-grade titles in all, now in `Phill_Titles_Reference.md`) and levels: Race +260, Class +276, Profession +243 to 999/999/999 (retained experience 364), then divinity at 1,045 / 1,024 / 1,066 and 1,048 / 1,026 / 1,070 after [Freedom to Choose Many]. The skill list above is therefore unchanged by them; skills the System considered but did not grant (for example the 09 research opportunity) are proposals only.
