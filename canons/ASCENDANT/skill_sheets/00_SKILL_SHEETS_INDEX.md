@@ -58,3 +58,6 @@ These are intentionally selective mirrors of current/high-use mechanics rather t
 
 ## 4 Dec (third entry)
 - `Phill_Skills_Reference.md` restructured: every 3 and 4 Dec Divine skill, both new Transcendences and the eight divine faculties now have their **own entry** (rarity, source or evolution, what it does, limits) in the section for their track, and their own quick-index row; the dated bullet lists were removed. Source texts: `TX-ASC-20261203-083`..`-092`, `TX-ASC-20261204-008`.
+
+## 4 Dec (consolidation)
+- `Phill_Skills_Reference.md` fully consolidated (`ALT-SYNC-20261204-185`): one current list per track (Transcendences 14, Class 29, Profession 23, Race 9), alphabetical; divine-era skills are ordinary Class/Profession/Race skills; outdated skills removed and charted in "History of skill changes"; Nascent Personal Authority folded into the Authority entry; dated notes folded into "Not System skills". `02` §1.3–§1.5b and A4 match.
