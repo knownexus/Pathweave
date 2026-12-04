@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 3 Dec 2026 (the 3 Dec section at the end); earlier: 2 Dec 2026 (the 2 Dec section at the end); earlier: 1 Dec 2026 (the 1 Dec section at the end); earlier: 29 Nov 2026 (`02` §1.21–§1.24: the 26–28 Nov sections at the end, plus the 29 Nov Blessing of Umbra entries above); earlier: 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
+**Current through:** 3 Dec 2026 refresh (the S-grade and Divine section at the very end supersedes the A-grade entries); earlier: 3 Dec 2026 (the 3 Dec section); earlier: 2 Dec 2026 (the 2 Dec section at the end); earlier: 1 Dec 2026 (the 1 Dec section at the end); earlier: 29 Nov 2026 (`02` §1.21–§1.24: the 26–28 Nov sections at the end, plus the 29 Nov Blessing of Umbra entries above); earlier: 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
 
 ## Quick index
 
@@ -617,3 +617,30 @@ These are inherent abilities or techniques, not skills; they are listed so nobod
 - **Transcendent technologies (personal property, not System skills):** Continuity Nexus (5th generation), Genesis Foundry (3rd generation), [Convergence of Genesis and Continuity], [Foundation of Autonomous Enterprise], [Genesis Crucible] and [Genesis Artificer], plus [Continuity Contact Interface] and the governance architectures. Built from the new skill and licensed out; they are inventions, so no slot or level applies. Details: callbacks 408–425, `finances/`.
 - **Auditor's Interface:** ISA-000005 and -000006 and IIR-000001..000012 done; exception-only notifications configured; no new skill or authority.
 - Levels and attributes unchanged.
+
+## 3 December, refresh: S-grade and Divine (`02` §1.32)
+**This section supersedes every A-grade Class, Profession and Race entry above for identity, levels and rarity.** Phill is **Divine** (The Unbound, [God of Freedom and Unbound Potential]); Race **[Eidolon of Unbound Becoming]**, Class **[Guardian of the Inviolable Choice]**, Profession **[Architect of Unbound Horizons]**. Every skill below was created in play and accepted; descriptions are condensed from the exact text (`TX-ASC-20261203-071`..`-100`, callbacks 432–436). Evolved skills replace their predecessors, which no longer exist as separate skills.
+
+### Transcendence 13: [Understanding Beyond the Known]
+Transcendent (`EXP-ASC-0444`). Comprehension beyond established interpretations: separates a phenomenon's fundamental principles from the paths and architectures that expressed them; recursive (its discoveries improve the method that makes them); investigates what could exist, why and what would realise it. **Limits:** needs genuine evidence and reasoning; no multiplier; the four contributing skills remain independent ([Instincts of the Unwritten Hunt], [Comprehension of the Foundational Whole], [Understanding Without Inheritance], [The Possibility That Remains]). Price: the Record sacrifice was severed with [Desolation of Connection].
+
+### Race skills (Unique)
+- **[Existence Without a Final Definition]** (evolution of an existing racial skill): his physiology and existential architecture can develop beyond their definitions; existing forms stay available. → at ascension **[Existence Without an Ultimate Form]** (divine physiology and spirit develop through understanding and experience; compatible forms of existence may be incorporated without losing continuity; the divine nature may itself develop).
+- **[The Possibility That Remains]**: perceive unrealised avenues of development in people, objects, principles and systems; investigate what would make them attainable; reveals potential, not predetermined futures.
+- **[One Self Across Infinite Horizons]** (evolved from [The Self Beyond Singular Existence]): compatible manifestations across independent realities and substrates, each with its own specialised architecture, one identity; integrates with [The Thousandfold Soul] and [Presence Beyond the Horizon].
+- **[The Divinity That Remains Free]** (new): his divine identity can keep developing, incorporating compatible discoveries without external recognition.
+
+### Class skills (Divine)
+- S-grade: **[The End of Imposed Finality]** (from [The End That Consumes Its Roads]; separate conditions and restrictions from the mechanisms that sustain them) → **[Desolation of the Inevitable]**; **[Desolation of the Closed Path]** (isolate restrictions on a development as targets without destroying the subject); **[The Unseen Architecture of Opposition]**; **[Where Choice Cannot Be Taken]** → **[The Sanctuary No Will May Violate]** (persistent protective architectures around willing individuals; recipients may relinquish them).
+- Integrated A-grade: **[The Principle of Unrestricted Expression]** (from [The Arsenal of Unrestricted Expression]); **[Silence Beyond the Witness]** (from [The Silence Before the Knife]); **[Freedom of Expression]** (new).
+- Retrospective package: **[The Freedom to Become]** (separate present state from future potential; target the persistence of imposed restrictions without destroying identity or Records); **[The World Beyond Opposition]** (isolate the relationships that make principles incompatible where genuine compatibility is possible).
+- Divine ascension: **[Before Authority, There Is Choice]** (from [The Distinction Between Power and Right]; address unjust claims without destroying the claimant), **[A Future Worth Preserving]** (protective continuity around unrealised potential; links [That Which Was Shall Be Again]), **[Protection Beyond Presence]** (protection through divine constructs, covenants and connections; grants no ownership).
+
+### Profession skills (Divine)
+- S-grade: **[Foundations Without a Prescribed Horizon]** (from [The First Stone of a Sovereign Work]) → **[Foundations of the Unwritten Future]**; **[Knowledge Given Independent Form]** → **[Knowledge That Outlives Its Pioneer]**; **[Creation Beyond the Creator]** (from [The Heir Without a Chain]) → **[The Creation That Surpasses Its Maker]**; **[The Architecture of Attainable Possibility]**.
+- Integrated A-grade: **[Architecture Beyond the Foundations of Reality]** (from [Architecture of the Shadowbound World]); **[Comprehension of the Foundational Whole]** (from [Appraisal of Form, Record, Path, and Function]); **[Understanding Without Inheritance]** (new).
+- Retrospective package: **[The Workshop of Infinite Inquiry]**, **[The Language Beneath Creation]**, **[Harmony Without Conformity]** (from [Interface Without Assimilation]), **[The Craft of the Immaterial World]** (from [The Shape of the Untouchable]).
+- Divine ascension: **[The Forge of Self-Determined Becoming]** (from [The Forge of Innate Potential]; integrates with [The Forged Origin]), **[The Foundations of Another's Path]** (personalised developmental frameworks), **[The Open Workshop of Creation]** (shared research architectures across realities).
+
+### Divine faculties and Authority
+Eight intrinsic faculties (not skills): [Presence Beyond the Horizon], [Sanctuary of Self-Determination], [The Open Path], [Inheritance Without a Ceiling], [Divinity Without Dependency], [The Freedom to Choose Otherwise], [No Path Is a Prison], [Freedom Without Allegiance]. Authority **[The Inviolable Freedom of Being]** (from [Sovereignty of Choice]); shared architecture **[Convergence Without Horizons]**. **Independent Patronage Architecture:** any number of True Blessings (limited by Records), each with its own endpoint, skill and consent (first Chosen: Aven, `[The Infinite Wonder of Discovery]`).

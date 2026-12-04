@@ -1,5 +1,8 @@
 # Character Visual Identity Bible — ASCENDANT
 
+**3 Dec 2026 update (`ALT-SYNC-20261203-179`):** Phill has since evolved to S-grade and then ascended to Divine (**The Unbound**, [God of Freedom and Unbound Potential]; Race [Eidolon of Unbound Becoming], `02` §1.32). The Eidolon identity and the forms below continue; the source states no appearance change at the ascension.
+
+
 **Purpose:** master ensemble-continuity router for recurring ASCENDANT characters. This file answers: *who is visually locked, what are the identity-critical markers, how tall are they relative to one another, who inherits appearance from whom, which characters must not collapse into each other, and where is the full detailed lock?*
 
 **Authority:** visual-reference layer only. Higher-authority stat/character canon, explicit retcons/corrections and newer PENDING ledger facts win on conflict. This file does **not** create a new general canon tier.

@@ -2,7 +2,7 @@
 
 # Genesis — Folder Index
 
-Everything Phill built under the Genesis name: the technologies, the licences, Genesis Prime, the Crucibles and Artificers, the materials and Divine equipment, the full commercial catalogue GH-CAT-001 and its validation, and the proposed Vex Inc partnership. Established 3 Dec 2026 in the two School uploads (`TX-ASC-20261203-001`..`-070`).
+Everything Phill built under the Genesis name (updated for the 3 Dec refresh: the System's Crucible and Artificer licence, the first two sales, the Reality Design Studio): the technologies, the licences, Genesis Prime, the Crucibles and Artificers, the materials and Divine equipment, the full commercial catalogue GH-CAT-001 and its validation, and the proposed Vex Inc partnership. Established 3 Dec 2026 in the two School uploads (`TX-ASC-20261203-001`..`-070`).
 
 ## Authority
 
@@ -38,4 +38,4 @@ The restoration-candidate reviews and CN-V043 case, the System audits and implem
 
 ## Caveats
 
-No commercial sales or revenue have occurred. Catalogue prices are proposed retail launch prices; validation is technical (synthetic and isolated-environment), not market. Inhabited long-term performance of architecture products is unverified. Doc 03 and the catalogue include out-of-character notes marking what was newly invented in-session.
+**Two sales have occurred (3 Dec refresh, `TX-ASC-20261203-071`..`-100`, callbacks 428 and 430):** Jake Thayne's custom Expedition Shelter (2.88bn MC) and his personal reality (100m MC); nothing else has been sold, and the catalogue is not launched. Catalogue prices are proposed retail launch prices; validation is technical (synthetic and isolated-environment), not market. Inhabited long-term performance of architecture products is unverified. Doc 03 and the catalogue include out-of-character notes marking what was newly invented in-session.

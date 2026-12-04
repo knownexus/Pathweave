@@ -753,3 +753,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 2–3 December 2026
 - **Risk-o-Meter** — Phill's causal harm-risk cubes; **Adventure Cube** — the spoiler-free post-hunt learning journal; **Academy Credits (AC)** — the Order Academy's lesson currency (Phill shows 24,990 AC); **Collaborative Group Analysis** — the six-cube network's report.
+
+## Additions — 3 December 2026 (refresh)
+- **The Unbound / [God of Freedom and Unbound Potential]** — Phill's divine identity and moniker. **[Understanding Beyond the Known]** — the 13th Transcendence. **Independent Patronage Architecture** — his ability to hold any number of True Blessings. **[True Blessing of The Unbound]** — his Blessing (Aven is the first Chosen). **[Covenant of Divine Fellowship]** — voluntary peer relationship between independent divinities (no hierarchy). **[The Infinite Wonder of Discovery]** — Aven's Divine skill.
+- **Sovereign Convergence / [Convergence of Unbound Potential] / [Convergence Without Horizons]** — the shared Race/Class/Profession progression architecture. **Ael** — the collective individual's chosen name (CN-V043). **Reality Design Studio** — Genesis Architecture's design interface. **[Expedition Shelter]** — Genesis Architecture's B-grade portable home. **Golden Duck Collection / Expedition Bathmat** — Jake's custom gifts (not catalogue lines). **Daunting / dismissible / bothersome** — conceptual properties Phill gives objects by Authority.
+- **Restoration fund** — the "finite" 1 nonillion MC trust fund with a board of 15. **The consent rule** — the last explicit statement before death decides whether resurrection is offered.

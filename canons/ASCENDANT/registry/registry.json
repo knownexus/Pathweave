@@ -2,18 +2,16 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261203-087",
-    "location_id": "LOC-willowmere-estate",
+    "checkpoint": "ALT-CP-20261203-088",
+    "location_id": "LOC-villys-family-home",
     "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
-      "CHR-umbra",
-      "CHR-jake",
       "CHR-villy",
-      "CHR-valdemar",
-      "CHR-gudrun"
+      "CHR-saelira",
+      "CHR-aven"
     ],
-    "endpoint": "TX-ASC-20261203-070#0006"
+    "endpoint": "TX-ASC-20261203-100#0030"
   },
   "locations": [
     {
@@ -966,6 +964,21 @@
       "path": "the Order of the Malefic Viper > Willowmere"
     },
     {
+      "id": "LOC-villys-family-home",
+      "name": "Villy's family home",
+      "aliases": [
+        "Villy and Saelira's home",
+        "Villy's home",
+        "Saelira and Aven's home",
+        "Villy's family home study"
+      ],
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261203-098..100",
+      "note": "Villy, Saelira and Aven's home, reached by teleport from Willowmere (3 Dec refresh); it has a study and a kitchen. Its parent realm is not stated, so no parent is recorded.",
+      "path": "Villy's family home"
+    },
+    {
       "id": "LOC-order-tavern",
       "name": "the Order's tavern",
       "aliases": [
@@ -1564,15 +1577,13 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-willowmere-estate",
+      "location": "LOC-villys-family-home",
       "mode": "focus",
-      "last_message": "TX-ASC-20261203-070 0006",
+      "last_message": "TX-ASC-20261203-100 0030",
       "with": [
-        "CHR-umbra",
-        "CHR-jake",
         "CHR-villy",
-        "CHR-valdemar",
-        "CHR-gudrun"
+        "CHR-saelira",
+        "CHR-aven"
       ]
     },
     {

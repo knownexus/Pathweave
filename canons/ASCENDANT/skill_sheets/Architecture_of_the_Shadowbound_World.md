@@ -1,5 +1,7 @@
 # [Architecture of the Shadowbound World]
 
+**Superseded 3 Dec 2026:** this Sacred skill evolved at A-grade culmination into the Divine **[Architecture Beyond the Foundations of Reality]** (physical, magical, temporal and conceptual architectures; integrates with [The Principle That Becomes Reality]); see `Phill_Skills_Reference.md` (S-grade and Divine section) and `02` §1.32. The description below is the Sacred predecessor and remains the base of the Divine skill.
+
 **Rarity:** Sacred  
 **Grade:** A-grade  
 **Track:** Profession — [Maker of Independent Foundations]  

@@ -1324,3 +1324,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Jake:** Phill told him to write Artemis poetry; the Adventure Cube; Phill's Primal Hunter novel.
 - **Camping:** a forest camping trip in F-grade avatars (proposed at the tavern); Phill's axes-essay joke for Bonk.
 - **Cubes:** the six-cube network; Plan and Umbra's Risk-o-Meters.
+
+## Additions — ALT-SYNC-20261203-179
+- **Aven:** her Blessing is new; Phill and she will make more things "because we want to". **Minaga:** the Blessing (collective), the Bloodline compatibility discussion among the Minagas. **Jake:** wants a blessing of his own and explores his reality; the alchemy lesson he promised to return for.
+- **Vex Inc:** review of GH-VEX-SP001, the System exception and the capital envelope (Eve, Aeon, Morenaga). **Genesis:** the catalogue is not launched; Vex is meant to sell the golden-duck items; the Valhal Training Reality (designed, not ordered); the owner's reality prices are quoted only for the tiers named.
+- **System:** a notification option for unassessed achievements was suggested (not enabled); a new thread-capacity assessment; (assessments 09 and 10 and the seven titles are done: `02` §1.32); the 980 quintillion MC of earlier activation payments.
+- **Villy** wants to discuss people from before the first era privately. **Saelira** has not joined Jakeism. **CN-V043:** the ten decide their next arrangements (a regular meeting place, collaborative cognition).
+- **Aeon/Umbra:** Umbra's Covenant acceptance is implicit (owner). **The Phill – Umbra body** is at Villy's family home; Umbra, Jake, Valdemar, Gudrun and Maze Maze are at Willowmere.

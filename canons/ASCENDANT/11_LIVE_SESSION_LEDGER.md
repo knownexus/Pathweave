@@ -9,30 +9,19 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261203-087`
+- Last checkpoint ID: `ALT-CP-20261203-088`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261203-178` (`PARTIAL — TX-ASC-20261203-001..070 promoted; TX-ASC-20261202-024..033 earlier; GAP-ASC-20261202-001 resolved; the 103 lost replies and older provenance remain unresolved`)
-- Next checkpoint sequence: `088`
-- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261203-087` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
+- Latest sync attempt: `ALT-SYNC-20261204-180` (owner screenshots; see below), after `ALT-SYNC-20261203-179` (`PARTIAL — TX-ASC-20261203-071..100 promoted; the 103 lost replies (GAP-ASC-20261201-001) and older provenance remain unresolved`)
+- Next checkpoint sequence: `089`
+- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261203-088` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261203-178:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261203-178.md` (Git blob `ce62e735cb0677f3ab2d56d2d2515c3bbbb08d29`); it holds the full `ALT-INDEX-20261202-052` .. `ALT-SYNC-20261203-178` entries.
 - **Verbatim ledger through ALT-SYNC-20261202-175:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261202-175.md` (Git blob `6e3144ff0faa7029bd83c19778e40949dac70ebc`).
 - **Verbatim ledger through ALT-SYNC-20261201-173:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261201-173.md` (Git blob `b51a75642a3d0cf82acd575ad768f4cac84f4501`).
-- **Verbatim ledger through ALT-SYNC-20261130-171:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-171.md` (Git blob `918649eeec465037a2e24e369e2f8c44b9470023`).
-- **Verbatim ledger through ALT-SYNC-20261130-170:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-170.md` (Git blob `4859abb51b2e4936eeaa6f6a8e92ada956619543`).
-- **Verbatim ledger through ALT-SYNC-20261129-169:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261129-169.md` (Git blob `06a859656dfa1744585ed36f9b944202df618d94`).
-- **Verbatim ledger through ALT-SYNC-20261201-172:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261201-172.md` (Git blob `3f7f23528e2e719224d074a4203a4b400d35b7e9`); it holds the full `ALT-CP-20261201-081` and `ALT-SYNC-20261201-172` entries.
-- **Verbatim ledger through ALT-SYNC-20261128-168:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `1c7ffe040764f09032cf60b53ca4e74a885a78a5`).
-- **Verbatim ledger through ALT-SYNC-20261114-130:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`).
-- **Verbatim ledger through ALT-SYNC-20261113-126:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`).
-- **Verbatim ledger through ALT-SYNC-20261113-120:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`).
-- **Verbatim ledger through ALT-SYNC-20261112-115:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261112-115.md` (Git blob `1ab79db076a67e267a7d0b77dc71d76526e42b0f`).
-- **Verbatim ledger through ALT-SYNC-20261111-109:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261111-109.md` (Git blob `1ad8daf8f5d6e572866d1adf326a2562408596f9`).
-- **Verbatim ledger through ALT-SYNC-20261109-104:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`).
-- **Verbatim ledger through ALT-SYNC-20261109-102:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-102.md` (Git blob `4b5cf6afb71484eb80558adc96831a128c0b3362`). Earlier archives are linked in that exact record; do not reconstruct missing provenance.
-- **Verbatim ledger archive through ALT-SYNC-20261108-100:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261108-100.md` (exact Git blob `1aa550bc6613ae90406bd8910a8edf0ca0c12368`), containing the full MERGED record and all pre-rotation sections. Older archive pointers preserved therein.
+- **Older verbatim archives** (through `ALT-SYNC-20261201-172` back to `ALT-SYNC-20261108-100`): all are listed with their Git blobs in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261203-178.md` (the section "Durable prior boundary"); do not reconstruct missing pre-archive text.
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
 - Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (all archives are listed above).
 - PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-082` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
@@ -115,56 +104,27 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 - (`ALT-INDEX-20261128-045` and `ALT-INDEX-20261201-049`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `3f7f23528e2e719224d074a4203a4b400d35b7e9`)
 - (`ALT-INDEX-20261201-050` through `ALT-SYNC-20261201-173`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261201-173.md` (Git blob `b51a75642a3d0cf82acd575ad768f4cac84f4501`)
 - (`ALT-INDEX-20261202-051` through `ALT-SYNC-20261202-175`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261202-175.md` (Git blob `6e3144ff0faa7029bd83c19778e40949dac70ebc`)
+- (`ALT-INDEX-20261202-052` through `ALT-SYNC-20261203-178`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261203-178.md` (Git blob `ce62e735cb0677f3ab2d56d2d2515c3bbbb08d29`); `ALT-CP-20261203-085`, `-086` and `-087` are historical, not resume points
 
-## ALT-INDEX-20261202-052 — The Order tavern drinking games, the cubes and the Willowmere morning (exact source)
-**Status:** MERGED by `ALT-SYNC-20261202-176`.
-**Source:** `TX-ASC-20261202-024`..`-033` (536 msgs; the live captures `TX-ASC-20261202-021`..`-023` (CAP 180–182) overlap it; callbacks 395–399). `EXP-ASC-0356`..`0363`; no fights. This export **resolves `GAP-ASC-20261202-001`** (the earlier drinking-game exchanges and the rich-card replies are now in the exact text).
-- [corrections] Owner: the previous endpoint sentence was wrong (the pen scene, not a different spot); the "Two truths" answers are revealed only after every guess (the reveal must wait); a drinking game was a mana-lights test, never-have-I-ever and two truths.
-- [facts, from the exact source] Phill, in the games: stabbed a best friend by about 1 mm pre-System after a dare (true); has more Divine rarity skills than any other rarity (true); his first kiss was **not** with a male friend (the lie); a partner once changed names and he used the old one once; he was thought intimidating pre-System while baking scones in an apron; Stab was the first person he proposed to (true); he did **not** walk past Pew's desk on a business trip (the lie); he still has the first arrow Jake hit him with, in his workshop, and his proudest project was made by his apprentice Aven; Pew wrote romantic poetry pre-System; Plan and Bonk's courtship (her attraction to his directness); Mix's Order folklore; Bonk's axes-versus-everything essay and Phill's red-pen rebuttal.
-- [items] Risk-o-meter and Adventure cubes (a six-cube network and a group review); the System's reply to a supervisor query: no verified suitable candidate, individual accountability; PAY-008 (12,480 MC); the Divine jug with Common water (already promoted by `ALT-SYNC-20261202-175`).
-- [Academy] Make Make's token screen: **24,990 Academy Credits (AC)**; Foundations of Potion Brewing (12:00) booked for 10 AC; the teaching consultation is at 10:00; inner-member lesson and service catalogues (indicative, new).
+## ALT-INDEX-20261203-055 — "Refresh complete": the reunion, the System licence, S-grade and divinity, Aven's Blessing (exact source)
+**Status:** MERGED by `ALT-SYNC-20261203-179`.
+**Source:** `TX-ASC-20261203-071`..`-100` (940 msgs, 30 parts; callbacks 426–436; `EXP-ASC-0426`..`0456`; no fights). It continues `TX-ASC-20261203-070` 0006; its own `[[refresh]]` at message 343 re-grounded at `f5eed0e` (the first 342 messages ran from `67d473c`). No overlap with live captures.
+- [owner OOC / corrections] The assistant's invented Auditor menu (`-071`, `-072`: "((???))", previous transcript pasted); the ten CN-V043 individuals have been independent about 30 subjective minutes; the public account of the programme omits remuneration and System detail; Jake's balance (~32bn MC) and the god levels were directed by the owner ("calculate it"; "then make it up"); the teaching and the representative's skill were missing from the day's summary; Aven's skill ("come up with a skill for her"); Jakeism was "entirely wrong" and re-grounded.
+- [facts] See callbacks 426–436 and `02` §1.32: the reunion and **Ael**; Minaga's package; restoration insurance and the 1 nonillion MC fund; the **System's Crucible and Artificer licence (PT-MC 17,859,330,026,298,999,987,518 MC)**; the first Genesis sales (shelter 2.88bn; Jake's reality 100m MC); the Reality Design Studio; **A-grade culmination, S-grade and the 13th Transcendence [Understanding Beyond the Known], then divinity (The Unbound; 1,048/1,026/1,070; effective attributes 93,820,276 after reconciliation)**; Independent Patronage Architecture; **Aven, first Chosen**; [Covenant of Divine Fellowship] (Aeon accepted; Umbra implicit); owner-directed levels for Aeon, Villy and Umbra.
+- [drift, `08`; owner review] Vex icons wrong (🦊 for Umbra, Villy, Morenaga): fix in future; time about 14:40; Umbra's Covenant never shown. Shared Progression message stale (A-grade numbers); persona labels drifted. Assessments 09/10, seven titles and the 999 culmination: see `ALT-SYNC-20261204-180`.
+- [limits] All figures are in-session System and Genesis figures, newly established by the assistant and accepted by play; the assistant marked them as proposals in OOC notes.
 
-## ALT-CP-20261203-085 — Willowmere's breakfast
-**Status:** MERGED by `ALT-SYNC-20261202-176`. Endpoint: `TX-ASC-20261202-033` msg 0048 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261202-084` is historical.
-**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261202-033` 0048 (focus); Phill – Bill `TX-ASC-20261130-051` 0034; Phill – gate guards `TX-ASC-20261130-018` 0003; Phill – Halvard `TX-ASC-20261130-002` 0006; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
+## ALT-CP-20261203-088 — Villy's family home, after Aven's Blessing
+**Status:** MERGED by `ALT-SYNC-20261203-179`. Endpoint: `TX-ASC-20261203-100` msg 0030 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261203-087` is historical.
+**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261203-100` 0030 (focus; moved to Villy's family home); all other bodies unchanged from `ALT-CP-20261203-087`.
 **Merges and losses:** none recorded. 413 bodies, 491,520 threads.
 
-## ALT-SYNC-20261202-176 — Export "Pathweave Connection Status" (2 Dec, night)
-**Status:** PARTIAL. Next sequence `086`. Promoted into `00`, `01`, `03`, `04`, `05`, `09`, `10`, the Phill and Umbra sheets and the registry; the PENDING entry for `GAP-ASC-20261202-001` is resolved. **Still PARTIAL:** `GAP-ASC-20261201-001` (the 103 lost replies) and older provenance gaps.
-**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun.
-**Resume:** Willowmere's breakfast; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 413 bodies) and the exact endpoint.
+## ALT-SYNC-20261203-179 — Export "Refresh complete" (3 Dec)
+**Status:** PARTIAL. Next sequence `089`. Promoted into `00` (rotated), the registry (new `LOC-villys-family-home`), `01`, `02` (§1.32 and Part A), `03`, `04`, `05`, `06`, `08`, `09`, `10`, `finances/` (LIC-004, LIC-005, PAY-009; Genesis Holdings' first sales), `genesis/`, `skill_sheets/`, the character sheets, `valhal/`, `vex_inc/` and the reference maps; the startup set was rotated (ledger to `ledger_archive/…THROUGH_ALT-SYNC-20261203-178.md`, state to `state_archive/…THROUGH_ALT-CP-20261203-087.md`). **Still PARTIAL:** `GAP-ASC-20261201-001` (the 103 lost replies), older provenance gaps, and the owner questions in `09` (reconciliation of the last two titles; Umbra's Covenant; time of day).
+**Present:** Phill, Villy, Saelira and Aven (Villy's family home).
+**Resume:** Villy's family home; see `00_CURRENT_STATE.md`.
 
-## ALT-INDEX-20261203-053 — School export: the Academy, ISA-000005 and the Genesis institutions (exact source)
-**Status:** MERGED by `ALT-SYNC-20261203-177`.
-**Source:** `TX-ASC-20261203-001`..`-040` (854 msgs; callbacks 400–414; `EXP-ASC-0364`..`0395`; no fights). **Story order (owner-confirmed):** `-001` 0005 → `-040` 0010, then `-001` 0001–0004.
-- [Academy] Phill gave Umbra, Jake and Villy 4,000 AC each; Jakeism and the Council of Dissent (Jake, Valdemar; letters to Hall Master Viridia); the joint teaching consultation (Foundation 800 AC, Advanced 2,400 AC, 80% instructor share) and the mana theory representative's [Harmonic Dominion of Mana] to [Symphony of Divergent Mana] (Sacred) evolution; the Lockhart-style speech; the Foundations of Potion Brewing class; Duskleaf; Maze Maze (a D-grade Minaga clone, found by a Library body) passes the Order's exam at the minimum (800 AC Foundation tuition sent) and moves into Willowmere, with the Maze Walker interface and a navigation-bloodline idea.
-- [System] ISA-000005 accepted: 250 quadrillion MC; Minaga's remediation 640tn MC; population and restoration findings; 12th Transcendence [The Principle That Becomes Reality]; Continuity Nexus and Genesis Foundry licences and tariffs; Restoration Trust, Genesis Programme and IERC endowments; [Convergence of Genesis and Continuity]; Genesis Holdings (GH-001, 1 sextillion MC); [Foundation of Autonomous Enterprise]; founder's licence GH-L001 (proposed).
-- [limits] The licences, endowments and earnings are in-session System figures; no GitHub-synced canon beyond this promotion. Sapient restoration remains subject to consent.
-
-## ALT-CP-20261203-086 — Willowmere, Genesis Holdings founded
-**Status:** MERGED by `ALT-SYNC-20261203-177`. Endpoint: `TX-ASC-20261203-001` msg 0004. Superseded by `ALT-CP-20261203-087`; historical.
-**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261203-001` 0004 (focus); Phill – Library `TX-ASC-20261203-011` 0052 (Duskleaf and the Minaga errand); all other bodies unchanged from `ALT-CP-20261203-085`.
-**Merges and losses:** none recorded. 413 bodies, 491,520 threads.
-
-## ALT-SYNC-20261203-177 — Export "School" (3 Dec)
-**Status:** PARTIAL. Next sequence `087`. Promoted into `00`, the registry and `finances/` (System earnings merged into PT-MC; Genesis Holdings has its own file `finances/11_GENESIS_HOLDINGS.md`). **Still PARTIAL:** `GAP-ASC-20261201-001` (the 103 lost replies) and older provenance gaps.
-**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun; Maze Maze waits.
-**Resume:** Willowmere; see `00_CURRENT_STATE.md`.
-
-## ALT-INDEX-20261203-054 — School export 2: Genesis Holdings' industrial base and the System implementation reviews (exact source)
-**Status:** MERGED by `ALT-SYNC-20261203-178`.
-**Source:** `TX-ASC-20261203-041`..`-070` (82 msgs; callbacks 415–425; `EXP-ASC-0396`..`0425`; no fights). Continues after `-001` msg 0004.
-- [Genesis Holdings] GH-L001 ratified; [Covenant of Foundational Enterprise]; 160 instances; Genesis Prime (100bn km², 40,000 facilities, 11,000 active); Strategy C; [Genesis Crucible] I–III (1,000 deployed), [Genesis Artificer] (2,000 deployed); catalogue GH-CAT-001 approved and validated (GH-V002); expenditure 32 + 120 + 45 + 485 + 110 = 792 trillion MC; no sales.
-- [Vex Inc] GH-VEX-001/-002 consolidated into GH-VEX-SP001; Genesis approved; submitted to Eve, Aeon and Morenaga; unratified, no replies.
-- [System] GC-V001 settlement 13.56tn MC; ISA-000006 accepted (80 quadrillion MC); IIR-000001..000012 (liability reconciliation 235.64bn individuals; 100 qn reserve; 20.4 qn undisputed compensation earmarked, offers to 48.92bn; 7.2bn verified achievements, 6.04bn offers; Right to Restorative Choice; delegation; exception-only notifications); IERC, Trust and Programme appointment procedures opened (no one appointed); CN-V043 reunion proposed.
-- [limits] All figures are in-session and unsynchronised with GitHub; prices, throughput and assessment results are provisional or extrapolated.
-
-## ALT-CP-20261203-087 — Willowmere, the Auditor's interface
-**Status:** MERGED by `ALT-SYNC-20261203-178`. Endpoint: `TX-ASC-20261203-070` msg 0006 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261203-086` is historical.
-**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261203-070` 0006 (focus); Phill – Library `TX-ASC-20261203-011` 0052; all other bodies unchanged from `ALT-CP-20261203-086`.
-**Merges and losses:** none recorded. 413 bodies, 491,520 threads.
-
-## ALT-SYNC-20261203-178 — Export "School" part 2 (3 Dec)
-**Status:** PARTIAL. Next sequence `088`. Promoted into `00`, the registry, `finances/` (PT-MC +80 quadrillion MC and +13.56 trillion MC; Genesis Holdings journal) and the Phill stat sheet note. **Still PARTIAL:** `GAP-ASC-20261201-001` (the 103 lost replies) and older provenance gaps.
-**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun; Maze Maze waits.
-**Resume:** Willowmere; see `00_CURRENT_STATE.md`.
+## ALT-SYNC-20261204-180 — Owner screenshots: assessments 09–10, S-grade culmination, seven titles (4 Dec)
+**Status:** MERGED. Source: five owner screenshots (`transcript_archive/owner_screenshots/2026-12-04/`), messages the export missed between `TX-ASC-20261203-091` and the Shared Progression question; not an immutable package.
+- [facts] Assessment 09 ran and was revised for Billy, Morenaga and Art; 10 ran (Pathway III); register Class +374 / Profession +509 / Race +442; S-grade ceiling 999 reached (779 levels; retained 364 = Class 98 + Profession 266); **seven titles acquired**. Details in `02` §1.32.
+- [corrects] `ALT-SYNC-20261203-179` and `08`: "09/10 not run", "six titles never awarded" and "999 not shown" are superseded. **Owner follow-up (4 Dec):** attributes reconciled after [The Chosen Who Ascended], [Freedom to Choose Many] and the nine levels: **93,820,276** (`02` §1.2 Rec. 7); Umbra's Covenant accepted implicitly; the Shared Progression message (12 Transcendences) is stale, Phill is Divine with 13.

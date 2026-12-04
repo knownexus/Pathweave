@@ -1326,3 +1326,14 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Umbra:** affianced, publicly married only as Make/Stab. Risk-o-meter gift requested and accepted; voluntary reassurance, not ownership or permission to control; both asleep together at Willowmere (0013–0017, 0047–0061).
 - **Phill ↔ Jake:** brother-like, non-romantic best friendship reaffirmed in their shared review; independent adventure cube with permission to annotate, retaining his discovery experience. The report's relationship scores are qualitative humour, not System measurements. Jake's risk cube went to Artemis, not Jake.
 - **Gudrun ↔ Valdemar:** both approve her knowing genuine risk; recipient has category-selective notifications; no implied restriction of his choices. **Six friends:** private report sharing by consent; individual accountability rather than an appointed supervisor.
+
+## Currentization — (ALT-SYNC-20261203-179; sources `TX-ASC-20261203-071`–`-100`, the "Refresh complete" export, callbacks 426–436)
+- **Phill ↔ Aven:** apprentice, niece and now **Chosen**; same terms as Aeon's (no worship, control or required agreement; she can relinquish it); private divine messages work both ways; pancakes and fox days stay.
+- **Phill ↔ Villy and Saelira:** Villy's pride and the parents' joint explanation to Aven; Saelira's condition that Aven can distinguish wanting him from wanting the Blessing; Villy's title from the System at Phill's request.
+- **Phill ↔ Umbra:** both patron relationships ended in culmination; the Covenant with Umbra is described but not shown accepted; she holds him on the sofa throughout; "my little god" / "my little goddess".
+- **Phill ↔ Aeon:** Covenant of Divine Fellowship accepted (equal peers).
+- **Phill ↔ Jake:** brother-price sales, gifts and pranks; Jake learns Phill is a god; "get your own Chosen" (Villy) — Phill will not poach.
+- **Phill ↔ Minaga:** remediation delivered; a Blessing offered; Minaga as independent director refuses Jake's claim.
+- **Phill ↔ Valdemar and Gudrun:** restoration insurance (Valdemar free); consent rule; the Rock of Valdemar; the flagstone joke.
+- **Phill ↔ the System:** mutual thanks; the System honours "elves are not a collectible resource" yet evolves [Elves].
+- **Phill ↔ Morenaga/Vex Inc:** the expense claim rejected; the System exception and capital proposed.

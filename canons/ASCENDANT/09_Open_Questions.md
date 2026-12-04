@@ -446,3 +446,14 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 ## Additions — ALT-SYNC-20261202-176
 - ~~What was said in the earlier drinking games (`GAP-ASC-20261202-001`)?~~ Resolved by `TX-ASC-20261202-024`..`-033` (callbacks 395–399).
 - What do the 10:00 consultation and the noon potions lesson involve, and what do the Academy's service fees (indicative) cost?
+
+## Additions — ALT-SYNC-20261203-179 (for the owner)
+- ~~What are Phill's final effective attributes after [The Chosen Who Ascended], [Freedom to Choose Many] and the nine levels?~~ **Reconciled on the owner's request: 93,820,276 (`02` §1.2 Reconciliation 7).** Still to rule: the System's 194,400 vs the schedule's 252,000 fixed growth (schedule used), and that percentage bonuses add.
+- ~~Did Umbra accept the **Covenant of Divine Fellowship**?~~ **Owner: accepted implicitly** (Aeon on page).
+- ~~How did Phill go from 739 / 723 / 756 to 999 / 999 / 999?~~ **Answered by the owner's screenshots (4 Dec):** applied with the S-grade culmination (779 levels; retained experience Class 98 + Profession 266). The Shared Progression message in `-091` still restates stale A-grade numbers; read it as stale.
+- ~~The six registered titles, assessments 09 and 10~~ **Answered by the owner's screenshots (4 Dec):** 09 and 10 ran and seven titles were acquired (`02` §1.32).
+- Who received Jake's 100m MC for his reality: Genesis Holdings or Phill? (recorded as Genesis Holdings, payee inferred)
+- ~~What is the time of day?~~ **Answered by the owner: about 14:40.**
+- Is the Villy explanation (85 eras of seclusion after the seventh era, Profession-heavy) to stand as canon?
+- Is the System's recommendation for a new thread-capacity assessment to be run, and what does the Valhal training reality cost?
+- Will Jake receive a blessing, and from whom?

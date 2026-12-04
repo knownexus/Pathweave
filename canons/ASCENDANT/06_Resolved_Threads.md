@@ -368,3 +368,11 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 
 ## Resolved — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
 - **The Lodestar Matron and Ell'Hakan's soul:** resolved. She is dead; the Truesoul went to Jake to release (`FIGHT-ASC-0217`).
+
+## Resolved — (ALT-SYNC-20261203-179; sources `TX-ASC-20261203-071`–`-100`, the "Refresh complete" export, callbacks 426–436)
+- **CN-V043 reunion proposed (callback 425):** held (callback 426); the ten individuals chose a limited collaborative-cognition trial; no communion required.
+- **Minaga's package undisclosed / Maze Maze waiting:** delivered and accepted (callback 427).
+- **"No sales have occurred" (Genesis Holdings):** two sales (shelter 2.88bn MC; reality 100m MC).
+- **Phill's first Chosen:** decided and granted (Aven, callback 436).
+- **Jake's reality:** purchased and delivered (callback 430).
+- **Jakeism:** explained to Saelira (callback 436); she reserves her right to disagree.

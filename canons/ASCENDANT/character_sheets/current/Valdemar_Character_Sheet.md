@@ -80,3 +80,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 2 December (late evening) — ALT-SYNC-20261202-175 (`CAP-ASC-20261202-000181`; partial coverage)
 - Agreed Gudrun could monitor actual risk via her Risk-o-meter; received own Adventure Cube. Replayed the earlier duel; Phill's lost avatar was not a Truesoul manifestation. Retired at Willowmere.
+
+## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
+- Restoration insurance: for Valdemar the fee is **0** (Phill waives it; a god of his kind would be 25 quadrillion MC); the consent rule means "fight to the true death" should be worded carefully. Designing an S-grade, ecology-free **Valhal Training Reality** with Gudrun (30% mountains, a waterfall; not ordered). The Rock of Valdemar remains unmoved.

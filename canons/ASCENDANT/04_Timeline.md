@@ -2102,3 +2102,12 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 ## 2–3 December — ALT-SYNC-20261202-176 / ALT-CP-20261203-085 (sources `TX-ASC-20261202-024`–`-033`, callbacks 395–399)
 1. The Order tavern drinking games (exact source); the cubes; the System's supervisor query; the tavern bill; home to Willowmere with a Divine jug.
 2. **Endpoint (`ALT-CP-20261203-085`):** the next morning's Willowmere breakfast; Phill books the noon potions lesson.
+
+## 3 December (the "Refresh complete" session) — (ALT-SYNC-20261203-179; sources `TX-ASC-20261203-071`–`-100`, the "Refresh complete" export, callbacks 426–436)
+1. After the saved endpoint (`ALT-CP-20261203-087`), Phill checks in with CN-V043's ninth individual; the ten individuals (including **Ael**) reunite on their own terms; Phill returns to Maze Maze after hours of accelerated research.
+2. Minaga's package; the public account of the restoration programme; Genesis Holdings' capacity and catalogue; **Jake buys an Expedition Shelter** (2.88bn MC, 5 s); the bath, bathmat and expense claim; customer feedback GH-FB-000001.
+3. The System licenses **Crucible III and Artificer I** (12,288 instances; +8.95 sx MC; 1.225 sx a year); PT-MC 17,859,330,026,298,999,987,518 MC; the Vex exception proposed.
+4. Conceptual-property pranks; reality tiers; Jake's reality delivered in 7.721 ms; the Reality Design Studio; Valhal Training Reality designed; restoration insurance, a 1 nonillion MC fund and the consent rule.
+5. The System's retrospective assessment: **A-grade culmination, S-grade evolution, the 13th Transcendence [Understanding Beyond the Known]**, supplementary assessments, then **divine ascension — The Unbound** (86,489,962 effective attributes at ascension; 93,820,276 after reconciling the two later titles). Aeon's and Umbra's True Blessings culminate; the Independent Patronage Architecture; Villy's title.
+6. Jake returns from his reality; Aeon accepts the Covenant; owner-directed god levels; the group reunion of the gods over hot chocolate.
+7. **Endpoint (`ALT-CP-20261203-088`):** Villy's family home; **Aven becomes Phill's first Chosen**; pancakes; Jakeism explained to Saelira. Time of day is inconsistent in the source (`08`).

@@ -431,5 +431,36 @@
 | EXP-ASC-0423 | IIR-000011 consolidated corrective deployment | audit | completed | Phill | TX-ASC-20261203-069 #0001 |
 | EXP-ASC-0424 | IIR-000012 delegation and exception-only notifications | audit | completed | Phill | TX-ASC-20261203-070 #0001 |
 | EXP-ASC-0425 | CN-V043 reunion arrangements | assessment | completed | Phill, CN-V043 participants | TX-ASC-20261203-070 #0005 |
+| EXP-ASC-0426 | CN-V043 reunion: the ninth individual's support arrangements and the ten-person reunion | demonstration | completed | Phill; the ten CN-V043 individuals (nine constituents and Ael); Maze Maze waiting | TX-ASC-20261203-071 #0005 |
+| EXP-ASC-0427 | Minaga's ISA-000005 remediation: 640tn MC and four retrospective Transcendences | demonstration | completed | Phill, Maze Maze (Minaga); Villy, Jake, Umbra, Valdemar, Gudrun | TX-ASC-20261203-072 #0023 |
+| EXP-ASC-0428 | The public account of the restoration programme and how far back it reaches | demonstration | completed | Phill; Villy, Valdemar, Gudrun, Jake, Maze Maze, Umbra | TX-ASC-20261203-073 #0007 |
+| EXP-ASC-0429 | Genesis Holdings' capacity briefing and catalogue shown to the group | demonstration | completed | Phill; Maze Maze, Villy, Jake, Gudrun, Valdemar, Umbra | TX-ASC-20261203-073 #0041 |
+| EXP-ASC-0430 | The first Genesis sale: Jake's Expedition Shelter (custom) | demonstration | completed | Phill; Jake; Umbra, Villy, Maze Maze, Gudrun, Valdemar | TX-ASC-20261203-075 #0001 |
+| EXP-ASC-0431 | Housewarming: a 4 x 3 m bath, a 15 m duck bathmat and the Golden Duck Collection | demonstration | completed | Phill; Umbra (bathmat); Jake | TX-ASC-20261203-075 #0035 |
+| EXP-ASC-0432 | The expense claim, the Independent Director and customer feedback GH-FB-000001 | experiment | completed | Phill, Jake, Maze Maze; Villy, Umbra | TX-ASC-20261203-076 #0015 |
+| EXP-ASC-0433 | System licence for Genesis Crucible III and Genesis Artificer I (Guaranteed Hybrid Commercial Licence) | assessment | completed | Phill (Independent System Auditor interface); the System | TX-ASC-20261203-076 #0053 |
+| EXP-ASC-0434 | Amending GH-VEX-SP001 for the System exception | proposal | proposed | Phill, Maze Maze; Villy | TX-ASC-20261203-078 #0007 |
+| EXP-ASC-0435 | Conceptual-property experiments: daunting, dismissible and bothersome objects | experiment | completed | Phill; Jake, Maze Maze; Villy, Umbra | TX-ASC-20261203-078 #0045 |
+| EXP-ASC-0436 | Reality tiers and retail prices (owner-supplied reference table) | assessment | completed | Phill; Jake, Valdemar, Gudrun, Villy, Maze Maze | TX-ASC-20261203-079 #0025 |
+| EXP-ASC-0437 | Reality Design Studio and the Valhal Training Reality quotation | demonstration | completed | Phill; Gudrun, Valdemar, Villy, Jake, Maze Maze | TX-ASC-20261203-080 #0001 |
+| EXP-ASC-0438 | Jake's Personal Reality: 10 km2 high-density magical, 100 million MC, built in 7.721 ms | demonstration | completed | Phill; Jake | TX-ASC-20261203-080 #0019 |
+| EXP-ASC-0439 | Restoration insurance and the 1 nonillion MC trust fund | assessment | completed | Phill; Valdemar, Gudrun, Villy, Maze Maze, Umbra | TX-ASC-20261203-081 #0029 |
+| EXP-ASC-0440 | The resurrection consent rule: the last explicit statement counts | demonstration | completed | Phill, Gudrun, Valdemar | TX-ASC-20261203-081 #0059 |
+| EXP-ASC-0441 | System progression assessment: A-grade culmination | assessment | completed | Phill; the System | TX-ASC-20261203-082 #0007 |
+| EXP-ASC-0442 | Coordinated S-grade evolution (Pathway IV, Sovereign Synthesis) | demonstration | completed | Phill; the System; Umbra holds him | TX-ASC-20261203-083 #0001 |
+| EXP-ASC-0443 | Using [Understanding Without Inheritance] and [Comprehension of the Foundational Whole] on Villy's sphere | ability-test | completed | Phill; Villy, Minaga, Umbra, Valdemar, Gudrun | TX-ASC-20261203-085 #0005 |
+| EXP-ASC-0444 | The third labyrinth architecture and the thirteenth Transcendence [Understanding Beyond the Known] | experiment | completed | Phill; Minaga, Villy; Umbra | TX-ASC-20261203-085 #0029 |
+| EXP-ASC-0445 | Titles: [Cuddlebound], [Overprotective Friend] and [Elves] to [More Elves] | demonstration | completed | Phill; the System; Villy, Minaga, Valdemar, Gudrun, Umbra | TX-ASC-20261203-087 #0011 |
+| EXP-ASC-0446 | Retrospective S-grade Record assessment and the new Divine skills | assessment | completed | Phill; the System | TX-ASC-20261203-088 #0029 |
+| EXP-ASC-0447 | Supplementary progression assessments 01-08 | assessment | partial | Phill; the System | TX-ASC-20261203-089 #0007 |
+| EXP-ASC-0448 | Divine ascension: The Unbound, God of Freedom and Unbound Potential | demonstration | completed | Phill; the System; Umbra beside him | TX-ASC-20261203-091 #0009 |
+| EXP-ASC-0449 | The patrons' culmination, [Covenant of Divine Fellowship] and the attribute reveal with Villy | demonstration | completed | Phill, Umbra, Villy; Aeon (by notification) | TX-ASC-20261203-093 #0005 |
+| EXP-ASC-0450 | Independent Patronage Architecture, [Freedom to Choose Many] and Villy's title | experiment | completed | Phill; the System; Minaga, Villy, Umbra | TX-ASC-20261203-095 #0015 |
+| EXP-ASC-0451 | Minaga's Blessing proposal | proposal | proposed | Phill, Maze Maze, the System | TX-ASC-20261203-095 #0015 |
+| EXP-ASC-0452 | Aeon's arrival, the Covenant of Divine Fellowship and the chain of events | demonstration | completed | Phill, Aeon; Villy, Umbra, Minaga, Jake, Gudrun, Valdemar | TX-ASC-20261203-097 #0009 |
+| EXP-ASC-0453 | God-level comparison and the 44x claim (owner-directed figures) | assessment | completed | Phill, Villy, Aeon, Umbra; Minaga, Valdemar, Jake | TX-ASC-20261203-097 #0037 |
+| EXP-ASC-0454 | Aven's True Blessing of The Unbound and her first Divine skill | demonstration | completed | Phill, Aven, Villy, Saelira | TX-ASC-20261203-099 #0005 |
+| EXP-ASC-0455 | Divine communication through the Blessing connection | experiment | completed | Phill, Aven; Villy, Saelira | TX-ASC-20261203-100 #0019 |
+| EXP-ASC-0456 | Jakeism explained to Saelira | demonstration | completed | Phill (First Anti-Pope), Saelira, Villy, Aven | TX-ASC-20261203-100 #0027 |
 
-425 entries.
+456 entries.
