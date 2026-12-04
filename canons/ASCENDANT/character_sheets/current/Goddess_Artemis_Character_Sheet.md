@@ -103,3 +103,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## 2 December (late evening) — ALT-SYNC-20261202-175 (`CAP-ASC-20261202-000181`; partial coverage)
 - Phill sent a causal risk cube monitoring Jake, with a note, from the Order tavern. Delivery action established; her receipt, reaction and choices not shown. Not present with the six students.
+
+## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
+- Invited to tea by crystal; arrived at the Gentle Vast café, greeted Jake affectionately, accepted tea from Clara and asked to be introduced ("I don't believe we've been introduced"). Has not been told Clara is the System or that the realm is Phill's.

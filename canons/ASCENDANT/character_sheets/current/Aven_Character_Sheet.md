@@ -13,3 +13,8 @@
 
 ## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
 - **First Chosen of Phill** — True Blessing of The Unbound (3 Dec), Divine skill **[The Infinite Wonder of Discovery]**; she interviewed him first (her discoveries remain hers; no loss if she grows flowers; the Blessing is an investment, not a job; pancake and fox days stay). Calls him "my god uncle". Divine messages work both ways. She keeps predictions and the reasons she was wrong. Learned Phill is a god ("a god like Daddy now?!").
+
+## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
+- Met **Clara** as "a long-time friend" of Uncle Phill; Clara is her **Chosen sister** (Aven: "I'm her big Chosen sister!"; Clara: "You're my senior in matters of divine patronage"). Aven asked whether Clara "can give yourself achievements", which suggests she understands what Clara is. Wants Clara at pancakes; teaches her to make biscuits ("then we can eat the experiments that go wrong").
+- Came to Willowmere in Phill's arms and told Umbra "I'm Uncle Phill's Chosen!". Accepted the **[Sandwiches]** quest. Her True Blessing cost Phill 240bn RU (`02` §1.33).
+- Designing her **research garden** in the Chosen Horizons ("people should be able to make places where they can learn things without being worried about getting them wrong"; it can have **several lakes**); wants **neighbouring worlds** with Clara; her idea shaped the realm's failure-safe environments.

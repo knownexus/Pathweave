@@ -123,3 +123,6 @@ Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - Proposed independent Vex certifications and a scoring value column; spent 15,410 MC in the contest. Callbacks 382–383.
+
+## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
+- Invited to tea by crystal; on arrival noticed at once "This is an independent reality… the architecture doesn't feel quite like any independent reality I've encountered before". Accepted tea from Clara; has not been told Clara is the System or that the realm is Phill's.

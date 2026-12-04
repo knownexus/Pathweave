@@ -190,3 +190,8 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
 - Awarded **[The Long-Suffering Primordial]** (+1% Willpower) at Phill's request; teasing "Interesting questions are currently discouraged". Owner-directed level: Race 28,418 / Class 24,650 / Profession 32,186 (assistant-proposed rationale: about 85 eras of Profession-heavy seclusion after the seventh era); total effective attributes proposed 8.72 billion. Moved when Phill chose Aven first ("You gave me my little girl back"); asks Phill privately about people from before the first era. His Vex icon is 🐍 (the export used 🦊 in error).
+
+## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
+- Learned **Clara is the System** at Clara's DING and over tea at his home; accepted friendship ("You're rapidly becoming my favourite multiversal institution"); "I have been a god for ninety-three fucking eras, and not once have I considered offering the System a Blessing". He has no Chosen from Phill and is told Phill "has spaces available" for patrons.
+- Owes Jake an **afternoon tea** (says "my treat"); keeps teasing Phill ("corrupted the System"). Cannot extend Clara's deferral of Phill's progression ("I've had ninety-three eras, Clara. He's had a fucking afternoon"). Tells Phill his divine realm question: "Why did you give him that last option?"
+- Vex icon 🐍. Villy's compared attribute total (8.72bn) is now about 23× Phill's (373,408,545).

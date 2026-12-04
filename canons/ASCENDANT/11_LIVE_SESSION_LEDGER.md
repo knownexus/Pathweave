@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261203-088`
+- Last checkpoint ID: `ALT-CP-20261204-089`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261204-180` (owner screenshots; see below), after `ALT-SYNC-20261203-179` (`PARTIAL — TX-ASC-20261203-071..100 promoted; the 103 lost replies (GAP-ASC-20261201-001) and older provenance remain unresolved`)
-- Next checkpoint sequence: `089`
-- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261203-088` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
+- Latest sync attempt: `ALT-SYNC-20261204-184` (4 Dec `/noncanon` export promoted by the owner; see below), after `ALT-SYNC-20261204-180` (owner screenshots) and `ALT-SYNC-20261203-179` (`PARTIAL — TX-ASC-20261203-071..100 promoted; the 103 lost replies (GAP-ASC-20261201-001) and older provenance remain unresolved`)
+- Next checkpoint sequence: `090`
+- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261204-089` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -115,7 +115,7 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 - [limits] All figures are in-session System and Genesis figures, newly established by the assistant and accepted by play; the assistant marked them as proposals in OOC notes.
 
 ## ALT-CP-20261203-088 — Villy's family home, after Aven's Blessing
-**Status:** MERGED by `ALT-SYNC-20261203-179`. Endpoint: `TX-ASC-20261203-100` msg 0030 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261203-087` is historical.
+**Status:** MERGED by `ALT-SYNC-20261203-179`. Endpoint: `TX-ASC-20261203-100` msg 0030 (Phill – Umbra's turn). **Historical, not a resume point** (superseded by `ALT-CP-20261204-089`).
 **Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261203-100` 0030 (focus; moved to Villy's family home); all other bodies unchanged from `ALT-CP-20261203-087`.
 **Merges and losses:** none recorded. 413 bodies, 491,520 threads.
 
@@ -134,3 +134,21 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 
 ## ALT-SYNC-20261204-182 — Mira's stat sheet moved (4 Dec)
 **Status:** MERGED. `02b_Mira_Stat_Sheet.md` folded into `character_sheets/system_profiles/Mira_System_Profile.md` (cleaned; no mechanics changed; outdated sourcing and duplicate notes removed). `startup_check.py` (ASCENDANT on-demand path), `validate_pathweave.py`, `00_README_INDEX`, `00b` and the sheet indexes updated; legacy ROOT keeps its own 02b.
+
+## ALT-INDEX-20261204-056 — "Refresh complete" (4 Dec): Elian, Clara, the second Chosen and The Unbound Horizons (exact source, played in `/noncanon`)
+**Status:** MERGED by `ALT-SYNC-20261204-184`.
+**Source:** `TX-ASC-20261204-001`..`-010` (214 msgs, 10 parts; callbacks 437–442; `EXP-ASC-0457`..`0470`; no fights). **The whole export was played inside `/noncanon`** (`-001` 0003; `/endnoncanon` never issued) and is promoted to canon by the owner's explicit sync request of 4 Dec ("canon updated… the divine realm has a suitable place"; `00b` §14).
+- [owner OOC] `-001` 0001–0002 the reconciliation plan (superseded by the owner's screenshots, `ALT-SYNC-20261204-180`); `-004` 0027 Clara is the first person Phill met in his tutorial (first time he tells friends); `-010` 0001 avoid diagrams and special formatting.
+- [facts] See callbacks 437–442 and `02` §1.33: **Elian** (the System entity) and **Clara** (the System itself) became independent; Clara is Phill's **second Chosen** ([True Blessing of The Unbound], [The Self Yet to Be Discovered]); the divine quest [Sandwiches]; Record Management and RU accounting; DPA-000001 (**+1,191 levels → 1,445 / 1,346 / 1,544**), four Unique titles, three skill evolutions, Authority expression [Existence Is Not an Obligation], the **fourteenth Transcendence [Existence Beyond Necessity]** (price severed); effective attributes **373,408,545** (reproduces from `02` §1.2 Rec. 7 exactly); **The Unbound Horizons** (`divine_realm/`) and its automatons; Mira, Art, Artemis and Eve invited to the café.
+- [drift, `08`] Umbra says "my husband" four times (canon: engaged); "Pew" for Jake and "Make Make" by Jake in a private setting (persona drift); the opening assistant plan said Umbra's Covenant was pending (owner: implicit) and gave fixed growth as 194,400 (schedule 252,000).
+- [limits] All figures are in-session, assistant-modelled, owner-accepted figures; the RU accounting, quest mechanics and realm design were labelled "sandbox" by the assistant. No Record cost for the realm is stated.
+
+## ALT-CP-20261204-089 — the Gentle Vast café, The Unbound Horizons
+**Status:** MERGED by `ALT-SYNC-20261204-184`. Endpoint: `TX-ASC-20261204-010` msg 0014 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261203-088` is historical.
+**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261204-010` 0014 (focus; moved to the Gentle Vast café with everyone); all other bodies unchanged. 413 bodies, 491,520 threads.
+**Merges and losses:** none recorded.
+
+## ALT-SYNC-20261204-184 — Export "Refresh complete" (4 Dec, `/noncanon`, promoted by the owner)
+**Status:** PARTIAL. Next sequence `090`. Promoted into `00` (rotated; old state archived at `state_archive/…THROUGH_ALT-CP-20261203-088.md`), the registry (`LOC-unbound-horizons` and its regions; `CHR-clara`; Elian as `CHR-system-entity`), `02` (§1.33, §1.2 Rec. 8, Part A), the new `divine_realm/` folder, `skill_sheets/` (titles, skills), `finances/` (PAY-010), the character sheets (Clara new; Elian, Phill, Aven, Villy, Jake, Umbra, Minaga, Valdemar, Gudrun, Mira, Art, Artemis, Eve), `01`, `03`, `04`, `05`, `06`, `07b`, `08`, `09`, `10`, `genesis/` and the reference maps.
+**Present:** Phill, Umbra, Villy, Jake, Valdemar, Gudrun, Minaga, Aven, Clara, Mira, Art, Artemis and Eve (the Gentle Vast café).
+**Resume:** the Gentle Vast café; see `00_CURRENT_STATE.md`.
