@@ -39,3 +39,5 @@ The restoration-candidate reviews and CN-V043 case, the System audits and implem
 ## Caveats
 
 **Two sales have occurred (3 Dec refresh, `TX-ASC-20261203-071`..`-100`, callbacks 428 and 430):** Jake Thayne's custom Expedition Shelter (2.88bn MC) and his personal reality (100m MC); nothing else has been sold, and the catalogue is not launched. Catalogue prices are proposed retail launch prices; validation is technical (synthetic and isolated-environment), not market. Inhabited long-term performance of architecture products is unverified. Doc 03 and the catalogue include out-of-character notes marking what was newly invented in-session.
+
+**4 Dec 2026 (`ALT-SYNC-20261204-184`, callback 442):** Phill adapted the Genesis Holdings automation architecture for **non-sapient service automatons** in his own divine realm, **The Unbound Horizons** (`../divine_realm/`); this is a one-off adaptation, not a Genesis product or sale. The realm was built by Phill's own abilities, not bought from Genesis (the Divine-grade reality tiers in `11_Reality_Classes…` are unaffected).

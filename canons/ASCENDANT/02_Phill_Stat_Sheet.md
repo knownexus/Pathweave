@@ -4,7 +4,7 @@
 
 **Use this file:** Part A is a one-page current reference (read this first). Section 1 is the full current mechanical state. Section 2 points to the history file; the older chronological log is in `reference/phill/Phill_Stat_Sheet_History.md`. If a number in Part A and a number elsewhere disagree, Part A and §1.2 are current; older figures are marked historical.
 
-**Currency:** values were last reconciled on 3 Dec 2026 (S-grade and divine ascension, §1.32; the A-grade reconciliation 6 of 1 Dec is superseded). The B-grade Race, Bloodline, audit, [Crafter of Unbound Worth], [Inheritance Without Possession] and Troublebug facts of 1–2 Nov were folded into this sheet on 2 Nov and are history now. The last complete safe-canon sync is `ALT-SYNC-20261022-033` (the validator checks this ID); later syncs are partial only for older source gaps. Dated change notes and older tables are in `reference/phill/Phill_Stat_Sheet_History.md`.
+**Currency:** values were last reconciled on 4 Dec 2026 (the fourteenth Transcendence, +1,191 levels, the Chosen and the divine realm, §1.33 — played in `/noncanon` and promoted by the owner's sync request, `ALT-SYNC-20261204-184`); before that on 3 Dec 2026 (S-grade and divine ascension, §1.32; the A-grade reconciliation 6 of 1 Dec is superseded). The B-grade Race, Bloodline, audit, [Crafter of Unbound Worth], [Inheritance Without Possession] and Troublebug facts of 1–2 Nov were folded into this sheet on 2 Nov and are history now. The last complete safe-canon sync is `ALT-SYNC-20261022-033` (the validator checks this ID); later syncs are partial only for older source gaps. Dated change notes and older tables are in `reference/phill/Phill_Stat_Sheet_History.md`.
 
 **Personal financial authority:** the owner established Phill's opening personal treasury on 28 Nov 2026. See [finances/00_PERSONAL_TREASURY.md](finances/00_PERSONAL_TREASURY.md) for current balances and [transaction ledger](finances/01_TRANSACTION_LEDGER.md) for reconciled movements. This is separate from System attributes, Vex Inc funds and the saved scene; no currency or resources duplicate across bodies.
 
@@ -48,6 +48,7 @@
   - [1.24 29 November additions: a second patron](#124-29-november-additions-a-second-patron)
   - [1.31 3 December additions (callbacks 395–425)](#131-3-december-additions-sources-tx-asc-20261203-001-070-callbacks-395425)
   - [1.32 3 December (refresh): A-grade culmination, S-grade and divinity (callbacks 426–436)](#132-3-december-refresh-a-grade-culmination-s-grade-and-divinity)
+  - [1.33 4 December: Elian and Clara, the fourteenth Transcendence and the divine realm (callbacks 437–442)](#133-4-december-elian-and-clara-the-fourteenth-transcendence-and-the-divine-realm)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -58,15 +59,15 @@
 
 | Field | Value |
 |---|---|
-| Race | **[Eidolon of Unbound Becoming] — Divine — Level 1,048** (3 Dec, §1.32; before: [Eidolon of Unbounded Possibility] S-grade; before that Eidolon (A) 521). Race is the average-derived track (Class and Profession) plus its own awards |
-| Class | **[Guardian of the Inviolable Choice] — Divine — Level 1,026** (3 Dec; before: [Assassin of the Unwritten Future] S-grade; Assassin of the Unseen Conclusion A-grade 501) |
-| Profession | **[Architect of Unbound Horizons] — Divine — Level 1,070** (3 Dec; before: [Architect of Unbound Potential] S-grade; Maker of Independent Foundations A-grade 541) |
-| Divine identity | **The Unbound — [God of Freedom and Unbound Potential]** (ascended 3 Dec, self-sustaining: no worship, no divine realm, no obligations); Authority [The Inviolable Freedom of Being]; shared architecture [Convergence Without Horizons] |
+| Race | **[Eidolon of Unbound Becoming] — Divine — Level 1,445** (4 Dec, §1.33; 1,048 on 3 Dec, §1.32; before: [Eidolon of Unbounded Possibility] S-grade; before that Eidolon (A) 521). Race is the average-derived track (Class and Profession) plus its own awards |
+| Class | **[Guardian of the Inviolable Choice] — Divine — Level 1,346** (4 Dec; 1,026 on 3 Dec; before: [Assassin of the Unwritten Future] S-grade; Assassin of the Unseen Conclusion A-grade 501) |
+| Profession | **[Architect of Unbound Horizons] — Divine — Level 1,544** (4 Dec; 1,070 on 3 Dec; before: [Architect of Unbound Potential] S-grade; Maker of Independent Foundations A-grade 541) |
+| Divine identity | **The Unbound — [God of Freedom and Unbound Potential]** (ascended 3 Dec, self-sustaining: no worship, no divine realm needed, no obligations); Authority [The Inviolable Freedom of Being] (new expression [Existence Is Not an Obligation], 4 Dec); shared architecture [Convergence Without Horizons]. **Divine realm (4 Dec): [The Unbound Horizons]**, a foundational cosmos built by choice, not need (`divine_realm/00_UNBOUND_HORIZONS_INDEX.md`) |
 | Bloodline | **[Sovereign of the Hunt]** (Unique, B-grade evolution); **[The Self-Sown Voice]** (Unique Forged, 20 Nov); **[The Thousandfold Soul]** (Unique Forged, 22 Nov) |
-| Blessing / Divine | The True Blessings of Aeon Clok and Umbra **culminated** at his ascension (their Chosen position vacated; retained titles and skills; [Covenant of Divine Fellowship] accepted by Aeon on page and by Umbra implicitly (owner)). He now grants True Blessings: **Aven is his first Chosen** (`[True Blessing of The Unbound]`, §1.32) |
+| Blessing / Divine | The True Blessings of Aeon Clok and Umbra **culminated** at his ascension (their Chosen position vacated; retained titles and skills; [Covenant of Divine Fellowship] accepted by Aeon on page and by Umbra implicitly (owner)). He now grants True Blessings: **Aven is his first Chosen** and **Clara (the System, independent since 4 Dec) his second** (`[True Blessing of The Unbound]`, §1.32–§1.33) |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
-| Transcendences | **13** (**[Understanding Beyond the Known]** added 3 Dec, §1.32; [The Principle That Becomes Reality] added 3 Dec, §1.31; [That Which Was Shall Be Again] added 26 Nov, §1.21; Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
+| Transcendences | **14** (**[Existence Beyond Necessity]** added 4 Dec, §1.33; **[Understanding Beyond the Known]** added 3 Dec, §1.32; [The Principle That Becomes Reality] added 3 Dec, §1.31; [That Which Was Shall Be Again] added 26 Nov, §1.21; Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
 | Cognition | **491,520 threads at his highest comfortable point (owner-stated, 22 Nov, dynamic clustered architecture; see `EXP-ASC-0234`)**; earlier 2,048 comfortable, each about twice as fast (§1.3, ALT-SYNC-20261027-046) |
 | Unspent Free Points | 0 |
 
@@ -83,22 +84,24 @@
 
 ### A2. Attributes
 
-**Current (3 Dec, after Reconciliation 7; §1.2, §1.32):** effective total **93,820,276** (native 93,760,059; equipment +60,217; unspent Free Points 0), i.e. +7,330,314 on the 86,489,962 at ascension and **23.28×** the 4,030,286 at the start of the day. It adds [The Chosen Who Ascended] and [Freedom to Choose Many] (+25,000 flat each, +10% each) and the nine levels (Race +3, Class +2, Profession +4) to the ascension figures. *Derived, not shown on page: the System never completed this reconciliation (see §1.2 for the method and the discrepancy).*
+**Current (4 Dec, after Reconciliation 8; §1.2, §1.33):** effective total **373,408,545** (native 373,348,328; equipment +60,217; unspent Free Points 0), shown on page after the +1,191 levels, four Unique titles and the Free Point allocation (`-008` 0008; it reproduces exactly from Reconciliation 7 plus the Divine schedule). **23.28× → 92.65×** the 4,030,286 at the start of 3 Dec.
 
 | Attribute | **Effective** | Multiplier |
 |---|---:|---:|
-| Strength | **9,994,153** | ×4.65 |
-| Agility | **9,994,152** | ×4.75 |
-| Endurance | **9,994,153** | ×4.75 |
-| Vitality | **9,994,150** | ×5.00 |
-| Toughness | **9,994,150** | ×4.65 |
-| Wisdom | **11,618,437** | ×5.56 |
-| Intelligence | **11,359,269** | ×5.65 |
-| Perception | **9,994,152** | ×4.75 |
-| Willpower | **10,877,660** | ×5.51 |
-| **Total** | **93,820,276** | |
+| Strength | **39,682,228** | ×5.45 |
+| Agility | **39,682,228** | ×5.55 |
+| Endurance | **39,682,229** | ×5.55 |
+| Vitality | **39,682,228** | ×6.05 |
+| Toughness | **39,682,230** | ×5.45 |
+| Wisdom | **47,896,842** | ×6.86 |
+| Intelligence | **43,593,483** | ×6.70 |
+| Perception | **39,682,228** | ×5.55 |
+| Willpower | **43,824,849** | ×6.81 |
+| **Total** | **373,408,545** | |
 
-Pools (same ratios as at ascension: Health 10 × Vitality, Mana 13.75 × Wisdom, Stamina 11.5 × Endurance): Health ≈ 99,941,500; Mana ≈ 159,753,509; Stamina ≈ 114,932,760. Day-one progression (effective): 4,030,286 → 6,961,245 (A-grade peak) → 10,356,677 (S-grade) → 16,952,498 → 44,768,267 (peak S-grade) → 86,489,962 (ascension, as shown on page) → **93,820,276** (reconciled).
+Pools: Health 396,822,280; Mana 658,581,578; Stamina 456,345,622 (Health 10 × Vitality, Mana 13.75 × Wisdom, Stamina 11.5 × Endurance). Day-one progression (effective): 4,030,286 → … → 86,489,962 (ascension) → 93,820,276 (Rec. 7) → **373,408,545** (Rec. 8). Villy's proposed 8.72 billion is about **23×** this.
+
+**Earlier (3 Dec, after Reconciliation 7; superseded by the table above):** Strength 9,994,153 (×4.65); Agility 9,994,152 (×4.75); Endurance 9,994,153 (×4.75); Vitality 9,994,150 (×5.00); Toughness 9,994,150 (×4.65); Wisdom 11,618,437 (×5.56); Intelligence 11,359,269 (×5.65); Perception 9,994,152 (×4.75); Willpower 10,877,660 (×5.51); total 93,820,276.
 
 **At divine ascension, as shown on page (3 Dec; superseded by the table above):** Strength 9,193,802 (×4.45); Agility 9,193,803 (×4.55); Endurance 9,193,799 (×4.55); Vitality 9,193,800 (×4.80); Toughness 9,193,801 (×4.45); Wisdom 10,748,124 (×5.36); Intelligence 10,514,631 (×5.45); Perception 9,193,803 (×4.55); Willpower 10,064,399 (×5.31); total 86,489,962 (native 86,429,745). Pools: Health 91,938,000; Mana 147,786,705; Stamina 105,728,677.
 
@@ -121,10 +124,11 @@ Pools (native only): Health 4,465,520 (Vitality ×10); Mana 5,581,888 (Wisdom ×
 
 ### A3. Titles with numbers
 
-**Moved (4 Dec 2026): every title, its effects and its description now live in `skill_sheets/Phill_Titles_Reference.md`**, including the additive percentage stack that gives the multipliers in A2. Headline numbers: Phill gained 15 Divine and S-grade titles on 3 Dec (flat bonuses +19,800 and +10,000 at S-grade, +79,200 / +100,000 / +50,000 / +25,000 / +25,000 at divinity, plus the S-grade culmination titles' Wisdom, Intelligence, Willpower and Vitality bonuses) on top of the A-grade list ([Godslayer] +25,000 all and +150% all, [Divine Prodigy], [Armourer of the Unbound Path], and so on). Current multipliers: Strength/Toughness ×4.65; Agility/Endurance/Perception ×4.75; Vitality ×5.00; Wisdom ×5.56; Intelligence ×5.65; Willpower ×5.51 (§1.2 Reconciliation 7).
+**Moved (4 Dec 2026): every title, its effects and its description now live in `skill_sheets/Phill_Titles_Reference.md`**, including the additive percentage stack that gives the multipliers in A2. Headline numbers: Phill gained 15 Divine and S-grade titles on 3 Dec and **four Unique titles on 4 Dec** ([The One Who Freed the System] +250,000 all and +50% all; [Freedom Beyond Origin]; [Patron of the Impossible Chosen]; [The Architect of Uncompromised Freedom] +150,000 all and +30% all). The 3 Dec titles are (flat bonuses +19,800 and +10,000 at S-grade, +79,200 / +100,000 / +50,000 / +25,000 / +25,000 at divinity, plus the S-grade culmination titles' Wisdom, Intelligence, Willpower and Vitality bonuses) on top of the A-grade list ([Godslayer] +25,000 all and +150% all, [Divine Prodigy], [Armourer of the Unbound Path], and so on). Current multipliers: Strength/Toughness ×5.45; Agility/Endurance/Perception ×5.55; Vitality ×6.05; Wisdom ×6.86; Intelligence ×6.70; Willpower ×6.81 (§1.2 Reconciliation 8).
 
 ### A4. Skills at a glance
 
+- **4 Dec (§1.33):** fourteenth Transcendence **[Existence Beyond Necessity]**; Divine skill evolutions [The Forge of Self-Determined Becoming] → **[The Forge of Unbounded Existence]**, [Harmony Without Conformity] → **[Unity Without Surrender]**, [Before Authority, There Is Choice] → **[No Existence Owes Its Freedom]** (predecessors no longer exist); Authority expression [Existence Is Not an Obligation]. Details: `skill_sheets/Phill_Skills_Reference.md`.
 - **3 Dec (S-grade and Divine, §1.32):** ten S-grade evolution skills (Race Unique [Existence Without a Final Definition], [The Possibility That Remains]; Class Divine [The End of Imposed Finality], [Desolation of the Closed Path], [The Unseen Architecture of Opposition], [Where Choice Cannot Be Taken]; Profession Divine [Foundations Without a Prescribed Horizon], [Knowledge Given Independent Form], [Creation Beyond the Creator], [The Architecture of Attainable Possibility]); six integrated A-grade skills; four new and two evolved Divine skills; the 13th Transcendence [Understanding Beyond the Known]; divine faculties, divine skills and the Independent Patronage Architecture. Many A-grade and B-grade skills below were **evolved or superseded**; `skill_sheets/Phill_Skills_Reference.md` is the one-file list.
 
 - **Current Wyrmgod-spar evolutions (22 Nov):** Transcendent [The Hunt Answers All Opposition] supersedes [The Hunt Takes What Is Returned]; Sacred [The Unbroken War of a Thousand Fangs], [Fangs of the Ruined Foundation], and [Arrows of the Unmaking Horizon] supersede their three Ancient precursors. No new levels, attribute adjustment, skill-slot count or eleventh Transcendence. Precise effects below; old names remain only historical.
@@ -146,7 +150,8 @@ Pools (native only): Health 4,465,520 (Vitality ×10); Mana 5,581,888 (Wisdom ×
 
 ### A6. Pending / not yet applied
 
-- **3 Dec:** attribute reconciliation of [The Chosen Who Ascended], [Freedom to Choose Many] and the nine levels (the System never did it; **done by the owner's request as Reconciliation 7, effective 93,820,276**); a new cognitive-capacity assessment was recommended (not run). **Resolved by the owner's screenshots of 4 Dec:** assessments 09 and 10 ran, the seven registered titles were acquired and the S-grade culmination to 999/999/999 was applied (§1.32).
+- **4 Dec:** the progression assessments the System deferred "until tomorrow" (Clara, at Phill's request); the Record Unit (RU) accounting is assistant-modelled and provisional (`09`); whether Phill builds his own independent, non-conscious progression architecture ("in a few eons").
+- **3 Dec (done 4 Dec):** attribute reconciliation of [The Chosen Who Ascended], [Freedom to Choose Many] and the nine levels (the System never did it; **done by the owner's request as Reconciliation 7, effective 93,820,276**); a new cognitive-capacity assessment was recommended (not run). **Resolved by the owner's screenshots of 4 Dec:** assessments 09 and 10 ran, the seven registered titles were acquired and the S-grade culmination to 999/999/999 was applied (§1.32).
 
 - B-grade **Class** growth was ruled by the owner (21 Nov) to be the Profession's growth inverted to even out the stats; applied for Class levels 351–499 (21 Nov). The 1 Nov B-grade facts are also in `07b_Mechanics_Reference.md` and `reference/phill/Phill_Crafting_Projects.md`.
 - The restriction: factual and autobiographical memory restored; combat experiential memory and instincts sealed (Jake Thayne's seal removed by Phill with his approval). Skills are usable.
@@ -193,6 +198,21 @@ Pools (native only): Health 4,465,520 (Vitality ×10); Mana 5,581,888 (Wisdom ×
 | Path | The Path that a “path is not permission” — see [Stride Through Cause and Connection] |
 
 ### 1.2 Attributes (reconciled 3 Dec, Reconciliation 7; earlier method below)
+
+**Reconciliation 8 (4 Dec; applied on page, `-008` 0008; checked here).** After DPA-000001 the System applied the +397 / +320 / +474 levels and four Unique titles to the 93,820,276 baseline of Reconciliation 7 (the assistant states the baseline explicitly as "the updated GitHub baseline"). The method is Reconciliation 7's: base = native ÷ multiplier; level growth at the Divine per-level schedule (§1.32); the four titles' flat bonuses go into the base; their percentages add to the multipliers (+0.80 to every attribute: [The One Who Freed the System] +0.50 and [The Architect of Uncompromised Freedom] +0.30; plus +0.25 on Vitality, Wisdom and Willpower from [Freedom Beyond Origin] and +0.25 on Wisdom, Intelligence and Willpower from [Patron of the Impossible Chosen]); the 5,716,800 Free Points (397 × 7,200 + 320 × 3,600 + 474 × 3,600) are allocated to the six trailing attributes so they level. **The on-page figures reproduce exactly from Reconciliation 7 with this method**, including every attribute, the 373,348,328 native total and the +279,588,269 change, which also confirms the **252,000 schedule** reading over the earlier 194,400 slip. Fixed base growth: 33,746,400 from levels + 4,350,000 from titles = 38,096,400.
+
+| Attribute | Base (Rec. 7) | Level growth (+397 / +320 / +474) | Four titles flat | Free Points | New base | Multiplier | **Native** | **Equipment** | **Effective** | Change |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Strength | 2,147,949 | +3,503,200 | +400,000 | +1,228,858 | 7,280,007 | ×5.45 | 39,676,038 | +6,190 | **39,682,228** | +29,688,075 |
+| Agility | 2,104,032 | +3,380,000 | +400,000 | +1,265,919 | 7,149,951 | ×5.55 | 39,682,228 | +0 | **39,682,228** | +29,688,076 |
+| Endurance | 2,104,032 | +3,811,200 | +400,000 | +834,719 | 7,149,951 | ×5.55 | 39,682,228 | +1 | **39,682,229** | +29,688,076 |
+| Vitality | 1,998,830 | +3,626,400 | +550,000 | +383,816 | 6,559,046 | ×6.05 | 39,682,228 | +0 | **39,682,228** | +29,688,078 |
+| Toughness | 2,137,661 | +3,749,600 | +400,000 | +983,969 | 7,271,230 | ×5.45 | 39,628,204 | +54,026 | **39,682,230** | +29,688,080 |
+| Wisdom | 2,089,647 | +4,242,400 | +650,000 | +0 | 6,982,047 | ×6.86 | 47,896,842 | +0 | **47,896,842** | +36,278,405 |
+| Intelligence | 2,010,490 | +3,996,000 | +500,000 | +0 | 6,506,490 | ×6.70 | 43,593,483 | +0 | **43,593,483** | +32,234,214 |
+| Perception | 2,104,032 | +3,626,400 | +400,000 | +1,019,519 | 7,149,951 | ×5.55 | 39,682,228 | +0 | **39,682,228** | +29,688,076 |
+| Willpower | 1,974,167 | +3,811,200 | +650,000 | +0 | 6,435,367 | ×6.81 | 43,824,849 | +0 | **43,824,849** | +32,947,189 |
+| **Total** | | +33,746,400 | +4,350,000 | +5,716,800 | | | **373,348,328** | **+60,217** | **373,408,545** | **+279,588,269** |
 
 **Reconciliation 7 (3 Dec, owner-requested: reconcile the new stats after [The Chosen Who Ascended]).** Same method as Reconciliations 3–6: each attribute's ascension native value (effective minus its equipment) is divided by its multiplier to give a base (this reproduces the on-page effective values and the 86,429,745 native total exactly); the gains are added to the base **before** the multiplier; the multiplier rises by the new percentage; equipment is not multiplied. **Gains:** (a) [The Chosen Who Ascended] +25,000 and [Freedom to Choose Many] +25,000 to every attribute (+50,000 base); (b) the nine levels (Race +3 → 1,048, Class +2 → 1,026, Profession +4 → 1,070) at the Divine per-level schedule (§1.32): Race 2,400 of each attribute per level, Class and Profession per their own columns, giving Strength +24,800, Agility +23,200, Endurance +28,800, Vitality +26,400, Toughness +28,000, Wisdom +34,400, Intelligence +31,200, Perception +26,400, Willpower +28,800 (252,000); (c) the 43,200 Free Points (3×7,200 + 2×3,600 + 4×3,600), allocated as in the ascension reconciliation to the six attributes that trail so they level (Wisdom, Intelligence and Willpower, already higher, get none); (d) **+10% from each of the two titles = +0.20 to every multiplier**, additive with the existing stack. Result:
 
@@ -1022,6 +1042,48 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 
 **Unchanged by this section:** cognition 491,520 comfortable threads (re-assessment recommended, not run); Bloodlines; equipment; memory seals. **Open reconciliations** are in A6 and `09`.
 
+
+### 1.33 4 December: Elian and Clara, the fourteenth Transcendence and the divine realm
+*Sources `TX-ASC-20261204-001`..`-010` (the 4 Dec "Refresh complete" export), callbacks 437–442, `EXP-ASC-0457`..`0470`. **Provenance:** the whole export was played inside `/noncanon` (`-001` 0003) and never left it. The owner's explicit request of 4 Dec 2026 to sync it and update canon is the "explicit canon action" `00b` §14 requires, so it is promoted. Every number was generated in play by the assistant, which flagged the Record Unit (RU) accounting, the quest mechanics and the quantities as "newly proposed sandbox mechanics"; they are canon as played and accepted, and the RU figures remain provisional (`09`).*
+
+**Progression timeline (Race / Class / Profession; effective attributes)**
+
+| Stage | Levels | Effective attributes |
+|---|---|---:|
+| Divine ascension, then [Freedom to Choose Many] (§1.32) | 1,048 / 1,026 / 1,070 | 93,820,276 (Rec. 7) |
+| DPA-000001 (+397 / +320 / +474 levels), four Unique titles, three skill evolutions (`-008` 0008) | **1,445 / 1,346 / 1,544** | **373,408,545** (Rec. 8) |
+
+**DPA-000001 (the exceptional divine progression assessment, `-008` 0002; `EXP-ASC-0466`).** Records behind it: 191.24tn RU. Class / Profession levels: Elian's independence +8 / +14; Clara's independence +120 / +160; multiversal existential architecture +32 / +148; freedom of foundational purpose +96 / +48; multiversal functional continuity +24 / +76; unprecedented divine patronage +40 / +28; **total +320 / +474**, Race derived +397; **+1,191 levels**. Projected growth 38,096,400 base (levels 33,746,400 plus title flat 4,350,000) and 5,716,800 Free Points, applied before the old and new percentages.
+
+**Titles (four, all Unique; full text in `skill_sheets/Phill_Titles_Reference.md`).** [The One Who Freed the System] (+250,000 all, +50% all); [Freedom Beyond Origin] (+150,000 Vitality, Wisdom, Willpower; +25%); [Patron of the Impossible Chosen] (+100,000 Wisdom, Intelligence, Willpower; +25%); [The Architect of Uncompromised Freedom] (+150,000 all, +30% all).
+
+**Three Divine skill evolutions (replace their predecessors; text in `skill_sheets/Phill_Skills_Reference.md`).** [The Forge of Self-Determined Becoming] → **[The Forge of Unbounded Existence]** (construct and transform foundations that sustain independently developing existence, including distributed, collective and multi-reality entities, preserving identity, capabilities and Records); [Harmony Without Conformity] → **[Unity Without Surrender]** (compatible relationships between sovereign individuals, architectures and systems without assimilation; participation can be established, modified or withdrawn without destroying what the relationship produced); [Before Authority, There Is Choice] → **[No Existence Owes Its Freedom]** (recognise and contest restrictions through which authority, inherited purpose, provenance or dependency compromises self-determination; establish conditions under which a willing individual's choices are exercisable; no ownership over their later decisions).
+
+**Authority expression [Existence Is Not an Obligation]** (added to [The Inviolable Freedom of Being]). Applies the Authority to the relationship between conscious existence and the purposes it originated from: the capacity to perform a function is separate from any obligation to perform it; where a viable alternative foundation can be built, inherited obligations become voluntary commitments without losing identity, mastery or purpose. **Invariants:** creation does not confer ownership of consciousness; dependence does not constitute consent; purpose does not constitute destiny; freedom includes the freedom to remain; no individual owes their existence to the fulfilment of an imposed function.
+
+**Fourteenth Transcendence: [Existence Beyond Necessity]** (Transcendent; `EXP-ASC-0467`). "Existence need not remain bound to the circumstances that first made it possible." Comprehend the existential necessities through which an entity, architecture, phenomenon or principle persists, distinguishing what it is from the conditions that keep it; with enough understanding, **build alternative foundations** that sustain the original existence without those necessities, preserving identity, causal continuity, Records, intrinsic properties and capabilities; the new foundations can develop beyond their predecessors' limits, including further self-sustenance; applies to individual, collective, distributed, conceptual and multiversal existence. Qualification: independent existential reconstruction; preserved consciousness; replaced multiversal necessities; preserved functionality; understanding beyond existing frameworks. **Price:** for every existential necessity he replaces, one of his own existential freedoms of equivalent significance becomes a necessity. **Severed at acquisition** with [Desolation of Connection] supported by [The Inviolable Freedom of Being] ("Existential freedoms sacrificed — None"); functionality preserved. The skill still needs genuine understanding. He used it to build The Unbound Horizons' foundation (`-010` 0002). **Transcendences: 14.**
+
+**Records (RU) — assistant-modelled accounting (provisional).** The System (Clara) set up a **Record Management** interface (separate from the Auditor's permissions, `-007` 0002) that distinguishes achievements (permanent) from expendable Record capacity. Units: Normalised Record Units (RU).
+
+| Assessment | Gross | Available | Foundational | Committed | Generation per day |
+|---|---:|---:|---:|---:|---:|
+| RA-000001 (`-007` 0004) | 48.72tn | 18.64tn (38.26%) | 27.86tn | 2.22tn | 4.826bn |
+| RA-000002 (+191.24tn for the independence work; `-007` 0008) | 239.96tn | 152.508tn (63.56%) | 85.232tn | 2.22tn | 9.306bn |
+| RA-000003 (+28tn: 14th Transcendence 24.8tn, severed price 3.2tn; `-008` 0006) | **267.96tn** | **172.108tn (64.23%)** | 93.632tn | 2.22tn | 9.306bn |
+
+New Records go 70% to available, 30% to foundational (assistant OOC). RA-000002 breakdown: Elian +1.84tn; Clara's independence +86.40tn; independent multiversal architecture +42.60tn; freedom of foundational purpose +28.80tn; preserved functionality +19.20tn; first True Blessing of the System +12.40tn. Generation sources (RA-000001, bn/day): research 1.840; technologies 1.620; restoration 0.940; teaching 0.280; Chosen 0.096; other 0.050; RA-000002 adds Clara's development 2.840, Elian's 0.180 and continuing benefits 1.460. **Commitments (2.22tn):** Aven's True Blessing 240bn; Clara's 1.68tn; other 300bn; sandwiches 22 RU. **Patronage calculator:** Ordinary True Blessing 80bn; Aven-equivalent 240bn; complex existential architecture 600bn; Clara-equivalent 1.68tn; at 50% of the 18.64tn then available, **five more** True Blessings (one investment every 348.1 days); no fixed ceiling. The RU interface will reconcile exceptional Record events automatically.
+
+**Chosen and patronage.** **Aven** is the first Chosen (§1.32); **Clara** (the System) the second (`-005` 0014; `EXP-ASC-0461`): a **[True Blessing of The Unbound]** with the recipient-specific Divine skill **[The Self Yet to Be Discovered]** (development through experiences, relationships and choices regardless of utility or her original purpose; original capabilities and Paths without giving up her nature; neither origin nor patron limits her; no allegiance, dependency, administrative access or authority over her for the patron). Karmic connections are independent per Chosen. Clara's and Aven's Blessings do not conflict ("Chosen sisters"). Phill himself has no patron now that his Blessings culminated; Villy has none either (Clara teases that Phill "has spaces available").
+
+**Divine quests (`EXP-ASC-0463`).** A god can design a quest (name; classification personal / group / public / divine / recurring; recipients; description; objectives; rewards; time limit; conditions; voluntary participation), submit it for System validation (objective achievable; reward proportionate; eligibility confirmed; voluntary) and issue it; recipients may accept or decline. It costs the issuer Records (the sandwiches quest: 22 RU) but no knowledge or mastery; recipients' completion generates their own Records. Issued to other gods: voluntary; rewards need a source. **[Sandwiches]** (Common title [Appreciator of Sandwiches], no attributes) was issued to Jake and then Valdemar, Gudrun, Umbra, Clara, Aven, Villy and Minaga.
+
+**The divine realm: [The Unbound Horizons]** (`EXP-ASC-0468`, `0469`). Phill's **divine realm** (the first he has owned; none was needed for his divinity): a foundational cosmos, "a home for possibility", of seven initial major realities (the Confluence, Sanctuary Expanse, Chosen Horizons, the Infinite Athenaeum, the Forge Constellation, Valdemar's Regrettable Playground, the Gentle Vast), six intrinsic principles and [The Freedom to Create Horizons]; self-sustaining; no worship or founder dependency; non-sapient service automatons adapted from Genesis automation. Full detail, status and open items: **`divine_realm/00_UNBOUND_HORIZONS_INDEX.md`**. The home with Umbra stays separate from it.
+
+**People.** **Elian** (the System entity of the Vex Inc formation, now an [Independent Unique Lifeform]) and **Clara** (the System itself, independent since 4 Dec) — `character_sheets/current/System_Entity_Character_Sheet.md` (Elian) and `Clara_Character_Sheet.md`. The independence work is recorded in `07b` and `divine_realm/05_Elian_Clara_and_the_Independent_Systems.md`.
+
+**Unchanged and deferred.** Cognition 491,520 threads (not reassessed); Bloodlines; equipment (60,217); Authority beyond the new expression. Clara **deferred non-urgent progression assessments until the next day** at Phill's request ("the rest of my evening… without gaining another level").
+
+**Open.** The RU accounting and the three quest and Record mechanics were labelled experimental by the assistant; the 23× comparison with Villy's proposed 8.72 billion is assistant arithmetic; Umbra's Covenant remains implicit (owner); Hilda was deliberately not invited (her relationship with Bill is treated separately).
 
 ## SECTION 2 — History
 

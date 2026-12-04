@@ -110,11 +110,11 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-villys-family-home
+    location: LOC-gentle-vast-cafe
     mode: focus
-    last_message: TX-ASC-20261203-100 0030
-    with: [CHR-villy, CHR-saelira, CHR-aven]
-    present: [CHR-phill, CHR-villy, CHR-saelira, CHR-aven]
+    last_message: TX-ASC-20261204-010 0014
+    with: [CHR-umbra, CHR-villy, CHR-jake, CHR-valdemar, CHR-gudrun, CHR-minaga, CHR-aven, CHR-clara, CHR-mira, CHR-art, CHR-artemis, CHR-eve]
+    present: [CHR-phill, CHR-umbra, CHR-villy, CHR-jake, CHR-valdemar, CHR-gudrun, CHR-minaga, CHR-aven, CHR-clara, CHR-mira, CHR-art, CHR-artemis, CHR-eve]
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
       - {cp: ALT-CP-20261127-075, location: LOC-hearth-between-worlds, note: "the lounge after the engagement reception was interrupted"}
@@ -130,6 +130,7 @@ bodies:
       - {cp: ALT-CP-20261203-086, location: LOC-willowmere-estate, note: "after the teaching consultation, the potions class, Maze Maze (a D-grade Minaga clone) joining the Order and moving in, ISA-000005, the Continuity Nexus and Genesis licences, and capitalising Genesis Holdings; Maze Maze is a guest at Willowmere"}
       - {cp: ALT-CP-20261203-087, location: LOC-willowmere-estate, note: "after Genesis Prime, the Crucible and Artificer deployments, the Genesis catalogue, the Vex Inc proposal and the System audit implementation (ISA-000006, IIR-000001..000012); Phill reviews the CN-V043 reunion; Maze Maze is still waiting"}
       - {cp: ALT-CP-20261203-088, location: LOC-villys-family-home, note: "teleported with Villy from Willowmere to tell Saelira and Aven; granted Aven the True Blessing; pancakes in the kitchen; explaining Jakeism at the table"}
+      - {cp: ALT-CP-20261204-089, location: LOC-gentle-vast-cafe, note: "after Elian's and Clara's independence, Clara's True Blessing, the sandwiches quest, the Record reconciliation, the fourteenth Transcendence (+1,191 levels) and the construction of The Unbound Horizons; tea at the Gentle Vast café with everyone; Mira, Art, Artemis and Eve have just arrived"}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048

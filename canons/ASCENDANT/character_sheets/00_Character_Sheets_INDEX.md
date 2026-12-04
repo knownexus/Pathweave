@@ -51,6 +51,7 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Oda_Character_Sheet.md` — Oda (Artifice instructor) (27 Nov 2026).
 - `current/Selka_Character_Sheet.md` — Selka (Magical Ecology instructor) (27 Nov 2026).
 - `current/Aven_Character_Sheet.md` — Aven (Villy and Saelira's daughter) (27 Nov 2026).
+- `current/Clara_Character_Sheet.md` — **Clara**, the System (independent since 4 Dec 2026; Phill's second Chosen). `current/System_Entity_Character_Sheet.md` is now **Elian**, the independent System entity (4 Dec 2026).
 - `current/Saelira_Character_Sheet.md` — Saelira (Villy's wife) (27 Nov 2026).
 - `current/Maja_Character_Sheet.md` — Maja (Caleb's wife) (27 Nov 2026).
 - `current/Adam_Character_Sheet.md` — Adam (Caleb and Maja's child) (27 Nov 2026).

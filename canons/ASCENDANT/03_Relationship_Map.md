@@ -1337,3 +1337,10 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Valdemar and Gudrun:** restoration insurance (Valdemar free); consent rule; the Rock of Valdemar; the flagstone joke.
 - **Phill ↔ the System:** mutual thanks; the System honours "elves are not a collectible resource" yet evolves [Elves].
 - **Phill ↔ Morenaga/Vex Inc:** the expense claim rejected; the System exception and capital proposed.
+
+## Currentization — (ALT-SYNC-20261204-184; sources `TX-ASC-20261204-001`–`-010`, the 4 Dec "Refresh complete" export, played in `/noncanon` and promoted by the owner, callbacks 437–442)
+- **Phill – Clara (the System):** patron and second Chosen (True Blessing of The Unbound, [The Self Yet to Be Discovered]); friends since his tutorial, which she administered; she is his apprentice in the realm and calls him "my god". She depends on him for nothing; her administrative authority is unchanged.
+- **Phill – Elian:** friends ("my first friendship entered into entirely of my own volition"); he asked for nothing; they will meet again at a café Elian chooses.
+- **Clara – Aven:** Chosen sisters ("my senior in matters of divine patronage"); Aven will teach her to be a person (biscuits). **Clara – Villy:** friends; she teases him; he is "my favourite Primordial so far" (she has met one). **Clara – Jake:** Unfollower of Jakeism; quest giver; he calls her "the fucking System" fondly. **Clara – Minaga:** research companions. **Clara – Umbra:** warm, mutual curiosity.
+- **Umbra – Phill:** unchanged (engaged); she wants the home separate from the divinities; she says "my husband" in the export as part of the Make Make / Stab Stab cover (the personas pretend to be married; owner, 4 Dec).
+- **Mira, Art, Artemis, Eve – Phill:** invited together to tea; no change in relationship status; they do not yet know what the realm is.

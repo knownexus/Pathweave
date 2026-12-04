@@ -295,3 +295,8 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
 - Her True Blessing of Phill **culminated** when he ascended (exceptional Records; Chosen position vacated); she kept him on the sofa through it ("You became a god whilst cuddling me on the bloody sofa!"). A Covenant of Divine Fellowship invitation was delivered; her acceptance is implicit (owner). Owner-directed level: Race 27,964 / Class 30,214 / Profession 25,714 (including +20 / +24 / +16 from the culmination). Her Vex icon is 🌑 (the export used 🦊 in error). She gave Jake the 15 m golden-duck bathmat, and stayed at Willowmere when Phill and Villy teleported to Villy's family home.
+
+## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
+- Welcomed Clara and Aven at Willowmere; met Clara "in a personal capacity"; helped with sandwiches; "Darling, I think you've given Clara something rather more valuable than a title." Asked whether he'd "genuinely" granted the System a True Blessing. Accepted **[Sandwiches]** ("My husband's first public contribution to divine questing").
+- Wants Phill's **home kept separate** from either divinity ("somewhere that belongs to us as people, not as gods"), and a place for Phill to make things without filling their home with experimental magic.
+- **"My husband" (owner ruling, 4 Dec):** she says it four times (`-006` 0002, 0018, 0030; `-009` 0002) in the cover joke: **Make Make and Stab Stab are pretending to be married; Phill and Umbra are engaged** (unchanged). Calling Jake "Pew" in a private setting was a **mistake** (drift; real names apply at Willowmere and in the realm).

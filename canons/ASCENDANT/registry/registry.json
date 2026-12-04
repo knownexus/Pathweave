@@ -2,16 +2,25 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261203-088",
-    "location_id": "LOC-villys-family-home",
+    "checkpoint": "ALT-CP-20261204-089",
+    "location_id": "LOC-gentle-vast-cafe",
     "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
+      "CHR-umbra",
       "CHR-villy",
-      "CHR-saelira",
-      "CHR-aven"
+      "CHR-jake",
+      "CHR-valdemar",
+      "CHR-gudrun",
+      "CHR-minaga",
+      "CHR-aven",
+      "CHR-clara",
+      "CHR-mira",
+      "CHR-art",
+      "CHR-artemis",
+      "CHR-eve"
     ],
-    "endpoint": "TX-ASC-20261203-100#0030"
+    "endpoint": "TX-ASC-20261204-010#0014"
   },
   "locations": [
     {
@@ -954,7 +963,9 @@
       "aliases": [
         "the Willowmere estate",
         "Willowmere estate",
-        "the Willowmere dining room"
+        "the Willowmere dining room",
+        "the Willowmere kitchen",
+        "the Willowmere lounge"
       ],
       "parent": "LOC-order-of-the-malefic-viper",
       "kind": "building",
@@ -977,6 +988,155 @@
       "source": "TX-ASC-20261203-098..100",
       "note": "Villy, Saelira and Aven's home, reached by teleport from Willowmere (3 Dec refresh); it has a study and a kitchen. Its parent realm is not stated, so no parent is recorded.",
       "path": "Villy's family home"
+    },
+    {
+      "id": "LOC-unbound-horizons",
+      "name": "The Unbound Horizons",
+      "aliases": [
+        "Phill's divine realm",
+        "the foundational cosmos",
+        "the realm of the Unbound",
+        "the Realm of The Unbound"
+      ],
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261204-008..010",
+      "note": "Phill's own divine realm: a foundational cosmos ('a home for possibility') of seven major regions; the name is provisional. Played in /noncanon and promoted by the owner. See divine_realm/.",
+      "path": "The Unbound Horizons"
+    },
+    {
+      "id": "LOC-confluence-of-the-unbound",
+      "name": "The Confluence of the Unbound",
+      "aliases": [
+        "the Confluence"
+      ],
+      "parent": "LOC-unbound-horizons",
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261204-009 0008; -010 0002",
+      "note": "Central arrival and coordination reality.",
+      "path": "The Unbound Horizons > The Confluence of the Unbound"
+    },
+    {
+      "id": "LOC-sanctuary-expanse",
+      "name": "Sanctuary Expanse",
+      "aliases": [
+        "the Sanctuary",
+        "Sanctuary of the Unbound"
+      ],
+      "parent": "LOC-unbound-horizons",
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261204-009 0008; -010 0002",
+      "note": "Habitable stellar systems for refuge, restoration and independent civilisation.",
+      "path": "The Unbound Horizons > Sanctuary Expanse"
+    },
+    {
+      "id": "LOC-chosen-horizons",
+      "name": "Chosen Horizons",
+      "aliases": [
+        "the Chosen's estates"
+      ],
+      "parent": "LOC-unbound-horizons",
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261204-009 0008; -010 0002",
+      "note": "Individually sovereign personal realities for Phill's Chosen.",
+      "path": "The Unbound Horizons > Chosen Horizons"
+    },
+    {
+      "id": "LOC-infinite-athenaeum",
+      "name": "The Infinite Athenaeum",
+      "aliases": [
+        "the Athenaeum"
+      ],
+      "parent": "LOC-unbound-horizons",
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261204-009 0008; -010 0002",
+      "note": "Research worlds with adjustable time.",
+      "path": "The Unbound Horizons > The Infinite Athenaeum"
+    },
+    {
+      "id": "LOC-forge-constellation",
+      "name": "The Forge Constellation",
+      "aliases": [
+        "the Forge"
+      ],
+      "parent": "LOC-unbound-horizons",
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261204-009 0008; -010 0002",
+      "note": "Crafting, materials and Genesis facilities; makes the automatons.",
+      "path": "The Unbound Horizons > The Forge Constellation"
+    },
+    {
+      "id": "LOC-valdemars-regrettable-playground",
+      "name": "Valdemar's Regrettable Playground",
+      "aliases": [
+        "the sparring cosmos",
+        "the sparring world"
+      ],
+      "parent": "LOC-unbound-horizons",
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261204-009 0008; -010 0002",
+      "note": "Isolated, resilient cosmos for consensual divine contests (working title approved by Valdemar).",
+      "path": "The Unbound Horizons > Valdemar's Regrettable Playground"
+    },
+    {
+      "id": "LOC-gentle-vast",
+      "name": "The Gentle Vast",
+      "aliases": [
+        "Gentle Vast"
+      ],
+      "parent": "LOC-unbound-horizons",
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261204-009 0008; -010 0004",
+      "note": "Recreation worlds with no expectation of productivity.",
+      "path": "The Unbound Horizons > The Gentle Vast"
+    },
+    {
+      "id": "LOC-gentle-vast-cafe",
+      "name": "the Gentle Vast café",
+      "aliases": [
+        "the café",
+        "the lakeside terrace café",
+        "the café terrace",
+        "the terrace"
+      ],
+      "parent": "LOC-gentle-vast",
+      "kind": "venue",
+      "status": "established",
+      "source": "TX-ASC-20261204-010 0004..0014",
+      "note": "Lakeside terrace café on a lake with hills, flowering meadows and woodland; hospitality automatons; Clara 'the café owner for today'.",
+      "path": "The Unbound Horizons > The Gentle Vast > the Gentle Vast café"
+    },
+    {
+      "id": "LOC-system-consultation-room",
+      "name": "the windowless consultation room",
+      "aliases": [
+        "the room without windows or doors",
+        "the System consultation room"
+      ],
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261204-001 0012",
+      "note": "A table and two chairs, no windows or doors; reached by voluntary relocation through the Auditor's Interface; where Elian became independent. Parent not stated.",
+      "path": "the windowless consultation room"
+    },
+    {
+      "id": "LOC-lakeside-hillside-cafe",
+      "name": "the hillside lake café",
+      "aliases": [
+        "the lakeside café where Phill and Clara had afternoon tea"
+      ],
+      "kind": "venue",
+      "status": "unstated",
+      "source": "TX-ASC-20261204-004 0012",
+      "note": "Where Phill took Clara for afternoon tea (a terrace café on a hillside above a lake, mountains beyond). Location and name not stated; outside the Unbound Horizons.",
+      "path": "the hillside lake café"
     },
     {
       "id": "LOC-order-tavern",
@@ -1215,11 +1375,24 @@
     },
     {
       "id": "CHR-system-entity",
-      "name": "System Entity",
+      "name": "Elian (the System Entity)",
       "aliases": [
-        "The System"
+        "Elian",
+        "System Entity",
+        "the System entity"
       ],
       "sheet": "character_sheets/current/System_Entity_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-clara",
+      "name": "Clara (the System)",
+      "aliases": [
+        "Clara",
+        "The System",
+        "the System",
+        "System"
+      ],
+      "sheet": "character_sheets/current/Clara_Character_Sheet.md"
     },
     {
       "id": "CHR-tavian",
@@ -1577,13 +1750,22 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-villys-family-home",
+      "location": "LOC-gentle-vast-cafe",
       "mode": "focus",
-      "last_message": "TX-ASC-20261203-100 0030",
+      "last_message": "TX-ASC-20261204-010 0014",
       "with": [
+        "CHR-umbra",
         "CHR-villy",
-        "CHR-saelira",
-        "CHR-aven"
+        "CHR-jake",
+        "CHR-valdemar",
+        "CHR-gudrun",
+        "CHR-minaga",
+        "CHR-aven",
+        "CHR-clara",
+        "CHR-mira",
+        "CHR-art",
+        "CHR-artemis",
+        "CHR-eve"
       ]
     },
     {

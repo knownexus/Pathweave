@@ -376,3 +376,11 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 - **Phill's first Chosen:** decided and granted (Aven, callback 436).
 - **Jake's reality:** purchased and delivered (callback 430).
 - **Jakeism:** explained to Saelira (callback 436); she reserves her right to disagree.
+
+## Resolved — (ALT-SYNC-20261204-184; sources `TX-ASC-20261204-001`–`-010`, the 4 Dec "Refresh complete" export, played in `/noncanon` and promoted by the owner, callbacks 437–442)
+- **The Vex Inc System-entity promise (open since `ALT-SYNC-20261010-009`):** kept; the entity chose independence and named itself **Elian** (callback 437).
+- **"No mechanic for separating a System entity from the System":** established (a self-sustaining foundation, validated, with [Desolation of Connection] on the last link; continuity preserved).
+- **"Phill has no divine realm":** he now has **The Unbound Horizons** (callback 442; he does not need it).
+- **Phill's second Chosen:** Clara (callback 439).
+- **The System's own freedom (a possible future in earlier notes):** done on 4 Dec (callback 438).
+- **Assessments the System left open on 3 Dec:** done earlier by the owner's screenshots (`ALT-SYNC-20261204-180`); a further round (DPA-000001) was run and applied on 4 Dec.

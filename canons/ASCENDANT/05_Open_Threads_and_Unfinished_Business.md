@@ -1331,3 +1331,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **System:** a notification option for unassessed achievements was suggested (not enabled); a new thread-capacity assessment; (assessments 09 and 10 and the seven titles are done: `02` §1.32); the 980 quintillion MC of earlier activation payments.
 - **Villy** wants to discuss people from before the first era privately. **Saelira** has not joined Jakeism. **CN-V043:** the ten decide their next arrangements (a regular meeting place, collaborative cognition).
 - **Aeon/Umbra:** Umbra's Covenant acceptance is implicit (owner). **The Phill – Umbra body** is at Villy's family home; Umbra, Jake, Valdemar, Gudrun and Maze Maze are at Willowmere.
+
+## Additions — ALT-SYNC-20261204-184
+- **Realm:** naming (provisional), governance, Sanctuary admissions, whether the facility moves into it, any Record cost, and the first residents (`divine_realm/06`). **Aven's** research garden and **Clara's** café and neighbouring worlds; **Valdemar's** sparring rules.
+- **Clara and Elian:** Clara's independent Path; Elian's chosen form and what he becomes; the joint investigation of other conscious System-native individuals (none named); compensation for Phill from the System (none negotiated).
+- **Progression:** the assessments Clara deferred to "tomorrow"; whether Phill builds a non-conscious System of his own ("a few eons"); the RU accounting (`09`).
+- **Telling the partners:** Mira, Art, Artemis and Eve at the café do not know Clara is the System or what the realm is; Hilda is deliberately not told yet (her relationship with Bill is separate); Saelira and Aeon have not heard.
+- **Quests:** more divine quests are possible; [Sandwiches] is complete for its recipients.

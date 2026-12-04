@@ -201,3 +201,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
 - Bought a custom **Expedition Shelter** (2.88bn MC) and his own **10 km² high-density-magical reality** (100m MC) from Phill at brother's prices (estimated balance ~32bn MC before); received a 4 × 3 m bath, a golden-duck bathmat, towels, dressing gowns and slippers; his expense claim to Vex was rejected. Away in his reality while Phill reached S-grade and divinity ("I WAS GONE FOR A WALK!"); asks for a blessing and a title of his own.
+
+## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
+- Learned that **Clara is the System** and Phill's second Chosen (Clara sent him a private notification inviting "feedback"); "Please tell me your second Chosen isn't the fucking System." Accepted **[Sandwiches]** and holds the Common title **[Appreciator of Sandwiches]** ("I'm going to have that in my fucking Records forever"). Clara joined Jakeism as an **Unfollower**; Jake: "I'm making a sandwich. I'm not dealing with this."
+- Wants the afternoon tea Villy now owes him; calls Phill "brother"; Phill reminds him Villy once locked him in an alchemy lab and poisoned him (he was just an archer before).
+- Persona slip (owner: a mistake, 4 Dec): Umbra calls him "Pew" and he says "It's Make Make" at Willowmere and in the realm; real names apply in private settings (`08`).

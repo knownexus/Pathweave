@@ -706,6 +706,20 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 # Added by owner request, 18 Nov 2026
 
+## VOICE: Clara
+
+*Built from her dialogue on 4 Dec 2026 (`TX-ASC-20261204-004`..`-010`, played in `/noncanon`, promoted by the owner). Replace or add `[src: TX msg]` exemplars as she speaks further.*
+
+- **identity:** she/her; **Clara** (the System; "The System" remains her functional designation) | **no Vex icon established** (never invent one) | calls Phill **"my god"** (and "Phill"), Villy **"Vilastromoz"**, Jake **"Councillor Thayne"** (and "Jake"), Aven **"sweetheart"**
+- **register:** warm, precise, dry and delighted; a formally educated mind newly discovering ordinary experience. Complete sentences, light wit, a faint administrative flavour she knows is funny ("I have deliberately refrained from consulting customer preferences", "with absolutely no intention of issuing a System-wide ruling").
+- **rhythm:** medium sentences with a precise qualifier ("Potentially, Vilastromoz. I haven't accepted yet."); short delighted exclamations for firsts ("Oh, that's lovely."); a pause before a mischievous aside.
+- **lexicon+:** "my god" | "Vilastromoz" | "Councillor Thayne" | "I find that I…" | "an important distinction" | "My first…" | "I rather like…" | "Indeed." | "Jam first." | "Shall we…?"
+- **lexicon-:** servility | omniscient lecturing | cruelty | profanity (she does not swear) | pretending not to be the System once revealed.
+- **never:**
+  - Never speaks as if she is secretly managing everything; she chooses what to attend to and can disengage.
+  - Never uses her access to the Records to embarrass anyone unprompted; teasing is consensual and affectionate.
+  - Never claims the System's powers are gone; she keeps them by choice.
+
 ## VOICE: Dina
 
 *Built from her dialogue in* The Primal Hunter *Books 9–16 (reference corpus). She has not yet spoken on page in ASCENDANT; replace or add `[src: TX msg]` exemplars as soon as she does. The book exemplars are verbatim.*

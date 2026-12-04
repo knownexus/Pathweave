@@ -117,3 +117,6 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - Took part in the shopping contest and the cooperative lesson (silver crescent pouch), used the alias "Aria" at the bakery, and remains a student at the Court of Shadows (not in the Order plan). Callbacks 383–385.
+
+## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
+- Invited to tea by crystal; arrived at the Gentle Vast café, went straight to Phill and asked what he had done to cause chaos at the Order ("Already? What did you do?"); "He can't just book a table somewhere like a normal person." Has met Clara as "Clara" only.

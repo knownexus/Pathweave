@@ -2111,3 +2111,11 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 5. The System's retrospective assessment: **A-grade culmination, S-grade evolution, the 13th Transcendence [Understanding Beyond the Known]**, supplementary assessments, then **divine ascension — The Unbound** (86,489,962 effective attributes at ascension; 93,820,276 after reconciling the two later titles). Aeon's and Umbra's True Blessings culminate; the Independent Patronage Architecture; Villy's title.
 6. Jake returns from his reality; Aeon accepts the Covenant; owner-directed god levels; the group reunion of the gods over hot chocolate.
 7. **Endpoint (`ALT-CP-20261203-088`):** Villy's family home; **Aven becomes Phill's first Chosen**; pancakes; Jakeism explained to Saelira. Time of day is inconsistent in the source (`08`).
+
+## 4 December (the second "Refresh complete" session, `/noncanon` promoted) — (ALT-SYNC-20261204-184; sources `TX-ASC-20261204-001`–`-010`, the 4 Dec "Refresh complete" export, played in `/noncanon` and promoted by the owner, callbacks 437–442)
+1. The owner reconciles the progression plan (superseded by `ALT-SYNC-20261204-180`), then opens `/noncanon`. Phill opens the Auditor's Interface and asks to speak with the System entity he promised to return to.
+2. **Elian's independence:** a self-sustaining foundation, the Independent Entity Agreement, [Independent Unique Lifeform]; Elian leaves for a café with a million credits.
+3. **The System's own independence:** the joint investigation; the transition; **Clara** manifests and takes tea with Phill at a lakeside café (jam first).
+4. Villy and Saelira's home (the tutorial reveal); Clara's **True Blessing**; Willowmere (Umbra, Jake, Valdemar, Gudrun, Minaga) and the **[Sandwiches]** divine quest; Record Management and RU assessments.
+5. **DPA-000001:** +1,191 levels (to 1,445 / 1,346 / 1,544), four Unique titles, three skill evolutions, the Authority expression and the **fourteenth Transcendence**; attributes 373,408,545; Clara defers further assessments.
+6. "I need a divine realm now": **The Unbound Horizons** is designed and built with Clara and Minaga; the group visits the Gentle Vast café; Phill invites Mira, Art, Artemis and Eve; the saved endpoint is Mira's question at the café.

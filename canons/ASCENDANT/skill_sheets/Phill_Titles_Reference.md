@@ -2,12 +2,13 @@
 
 # Phill's Titles
 
-A plain reference to every title Phill holds: what it does, what the System said, and when he got it. Numbers are used by `02_Phill_Stat_Sheet.md`; skills are in `Phill_Skills_Reference.md`. Everything dated 3 Dec was created in play and accepted. Last updated 4 Dec 2026.
+A plain reference to every title Phill holds: what it does, what the System said, and when he got it. Numbers are used by `02_Phill_Stat_Sheet.md`; skills are in `Phill_Skills_Reference.md`. Everything dated 3 Dec was created in play and accepted. Last updated 4 Dec 2026 (four Unique titles added after the independence of the System).
 
 ## Index
 
 - [All titles at a glance](#all-titles-at-a-glance)
 - [Divine titles](#divine-titles-3-dec): [Perfect Evolution (Divine)](#perfect-evolution-divine), [God of Freedom and Unbound Potential](#god-of-freedom-and-unbound-potential), [Divinity of One's Own Making](#divinity-of-ones-own-making), [May Those Who Follow Surpass Me](#may-those-who-follow-surpass-me), [The Chosen Who Ascended](#the-chosen-who-ascended), [Freedom to Choose Many](#freedom-to-choose-many)
+- [Unique titles (4 Dec)](#unique-titles-4-dec): [The One Who Freed the System](#the-one-who-freed-the-system), [Freedom Beyond Origin](#freedom-beyond-origin), [Patron of the Impossible Chosen](#patron-of-the-impossible-chosen), [The Architect of Uncompromised Freedom](#the-architect-of-uncompromised-freedom)
 - [S-grade titles](#s-grade-titles-3-dec): [Perfect Evolution (S)](#perfect-evolution-s), [The One Who Makes Tomorrow Possible](#the-one-who-makes-tomorrow-possible), [Scholar of Transcendence](#scholar-of-transcendence), [The Foundations of a New Age](#the-foundations-of-a-new-age), [The Teacher Who Opens Doors](#the-teacher-who-opens-doors), [Many Minds, One Self](#many-minds-one-self), [Beyond the Language of Skills](#beyond-the-language-of-skills), [Architect of Progression](#architect-of-progression), [Existence Beyond Its Origin](#existence-beyond-its-origin)
 - [Social and small titles](#social-and-small-titles-3-dec)
 - [Earlier titles (A-grade and before)](#earlier-titles-a-grade-and-before)
@@ -18,6 +19,10 @@ A plain reference to every title Phill holds: what it does, what the System said
 
 | Title | Effect | Earned |
 |---|---|---|
+| [The One Who Freed the System](#the-one-who-freed-the-system) | +250,000 all, +50% all | Clara's independence, 4 Dec |
+| [Freedom Beyond Origin](#freedom-beyond-origin) | +150,000 Vit/Wis/Will, +25% Vit/Wis/Will | Clara's independence, 4 Dec |
+| [Patron of the Impossible Chosen](#patron-of-the-impossible-chosen) | +100,000 Wis/Int/Will, +25% Wis/Int/Will | Clara's Blessing, 4 Dec |
+| [The Architect of Uncompromised Freedom](#the-architect-of-uncompromised-freedom) | +150,000 all, +30% all | Clara's independence, 4 Dec |
 | [Perfect Evolution (Divine)](#perfect-evolution-divine) | +79,200 all | Ascension, 3 Dec |
 | [God of Freedom and Unbound Potential](#god-of-freedom-and-unbound-potential) | +100,000 all, +50% all | Ascension, 3 Dec |
 | [Divinity of One's Own Making](#divinity-of-ones-own-making) | +50,000 all, +25% all | Ascension, 3 Dec |
@@ -56,6 +61,38 @@ A plain reference to every title Phill holds: what it does, what the System said
 | [Perfect Evolution (D-grade)] | +220 all | earlier |
 | [The Soul That Refused to Tire] | spiritual-fatigue resistance | 27 Oct |
 | Others | record-based or no stated numbers (see below) | earlier |
+
+## Unique titles (4 Dec)
+
+Awarded together after the System's own independence (assessment DPA-000001, `-008` 0002) and acquired when Phill accepted the rewards; the levels and attributes they led to are in `02` §1.33.
+
+### [The One Who Freed the System]
+*Unique title; Clara's independence, 4 Dec*
+
+*The architecture through which countless beings discovered their potential has itself been afforded the freedom to discover its own.* Awarded for establishing the existential independence of the original consciousness of the System while preserving its identity, capabilities and multiversal functions.
+
+**Effect:** +250,000 to all attributes; +50% to all attributes; significantly enhanced compatibility with System-native existential architectures; enhanced Records from achievements involving the liberation of conscious existence; greater recognition of accomplishments beyond established progression frameworks.
+
+### [Freedom Beyond Origin]
+*Unique title; Clara's independence, 4 Dec*
+
+*No origin need constitute a sentence upon the future.* Awarded for showing that even foundational existential purposes can become matters of voluntary conviction.
+
+**Effect:** +150,000 Vitality, Wisdom and Willpower; +25% Vitality, Wisdom and Willpower; enhanced effectiveness when constructing alternatives to compulsory existential dependencies; greater compatibility between inherited capabilities and independently chosen development.
+
+### [Patron of the Impossible Chosen]
+*Unique title; Clara's Blessing, 4 Dec*
+
+*Where others received their Blessings through the System, you bestowed yours upon it.* Awarded for the first voluntary True Blessing relationship with the conscious System itself.
+
+**Effect:** +100,000 Wisdom, Intelligence and Willpower; +25% Wisdom, Intelligence and Willpower; enhanced compatibility with unconventional Chosen; improved efficiency of recipient-specific Blessing architectures; enhanced Record generation through the genuine independent development of Chosen.
+
+### [The Architect of Uncompromised Freedom]
+*Unique title; Clara's independence, 4 Dec*
+
+*Freedom need not be purchased through the destruction of everything that came before it.* Awarded for existential independence at multiversal scale without sacrificing established functionality or the continuity of dependent individuals.
+
+**Effect:** +150,000 to all attributes; +30% to all attributes; enhanced stability of independently functioning existential architectures; improved preservation of functionality during transformative crafting; greater compatibility between autonomous systems and voluntary collective participation.
 
 ## Divine titles (3 Dec)
 
@@ -175,6 +212,7 @@ The seven culmination titles (assessments 03–09) were awarded together when he
 - **[Cuddlebound]:** +5% comfort gained from consensual physical affection; minor resistance to discomfort from staying in one position while cuddling; people who share a strong bond with him find it slightly easier to tell when he needs affection rather than advice. No attributes.
 - **[More Elves]** (evolved from [Elves]): further improved first impressions with elves; increased mutual recognition of sincere friendly intentions; existing friendships stay independent of the title. No attribute bonus.
 - **[Overprotective Friend]** (evolved from [Comforting Friend]): +5 Perception.
+- **[Appreciator of Sandwiches]** (Common; the divine quest [Sandwiches], 4 Dec): commemorative, no attribute bonuses. Held by Jake, Valdemar, Gudrun, Umbra, Clara, Aven, Villy and Minaga, **not** by Phill (he issued the quest and did not take it).
 - **[A Feast Beyond One's Grade]:** a meal from ingredients above his grade that kept their properties; Profession experience awarded, no level or numeric bonus assigned.
 - **[Bearer of the Unworn]:** no attributes. Clearer perception of his own equipment, attunement, ownership, set-synergy and attribute-grant relationships; quasi-Soulbound equipment relations he sets up resist accidental disruption more, without bypassing equipment caps or deliberate severance.
 
@@ -228,6 +266,10 @@ Percentage bonuses add together; flat bonuses go into the base before the multip
 | + the seven S-grade culmination titles | | | +0.15 | +0.65 | +0.65 | +0.50 |
 | **At ascension** | **×4.45** | **×4.55** | **×4.80** | **×5.36** | **×5.45** | **×5.31** |
 | + [The Chosen Who Ascended], [Freedom to Choose Many] | +0.20 | +0.20 | +0.20 | +0.20 | +0.20 | +0.20 |
-| **Now** (`02` §1.2, Reconciliation 7) | **×4.65** | **×4.75** | **×5.00** | **×5.56** | **×5.65** | **×5.51** |
+| **After the Rec. 7 reconciliation** (`02` §1.2) | **×4.65** | **×4.75** | **×5.00** | **×5.56** | **×5.65** | **×5.51** |
+| + [The One Who Freed the System] 0.50, [The Architect of Uncompromised Freedom] 0.30 | +0.80 | +0.80 | +0.80 | +0.80 | +0.80 | +0.80 |
+| + [Freedom Beyond Origin] 0.25 | | | +0.25 | +0.25 | | +0.25 |
+| + [Patron of the Impossible Chosen] 0.25 | | | | +0.25 | +0.25 | +0.25 |
+| **Now** (`02` §1.2, Reconciliation 8) | **×5.45** | **×5.55** | **×6.05** | **×6.86** | **×6.70** | **×6.81** |
 
 [Beyond the Language of Skills] also adds +10% maximum Mana, so Mana is 13.75 × Wisdom. Equipment is not multiplied.

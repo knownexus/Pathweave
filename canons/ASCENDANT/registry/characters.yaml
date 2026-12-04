@@ -114,9 +114,13 @@ characters:
     aliases: []
     sheet: character_sheets/current/Sable_Character_Sheet.md
   - id: CHR-system-entity
-    name: System Entity
-    aliases: ["The System"]
+    name: Elian (the System Entity)
+    aliases: [Elian, System Entity, the System entity]
     sheet: character_sheets/current/System_Entity_Character_Sheet.md
+  - id: CHR-clara
+    name: Clara (the System)
+    aliases: [Clara, The System, the System, System]
+    sheet: character_sheets/current/Clara_Character_Sheet.md
   - id: CHR-tavian
     name: Tavian
     aliases: []

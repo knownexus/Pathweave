@@ -52,3 +52,6 @@ These are intentionally selective mirrors of current/high-use mechanics rather t
 
 ## 4 Dec
 - Added: `Phill_Titles_Reference.md` (titles and descriptions moved out of `02` §1.6, A3 and §1.32; includes the nine S-grade and six Divine titles of 3 Dec and the multiplier derivation). Updated: `Phill_Skills_Reference.md` (nine evolved skills replaced in place, table rows added for the new 3 Dec skills, Transcendence count 13, current identities; assessments 09–10 add no skills). Source: `ALT-SYNC-20261203-179`/`-180`.
+
+## 4 Dec (second entry)
+- Updated (`ALT-SYNC-20261204-184`): `Phill_Skills_Reference.md` (Transcendence 14; three Divine skills replaced in place), `Phill_Titles_Reference.md` (four Unique titles; multipliers ×5.45–×6.86), `Phill_Transcendences_and_Core_Path_Skills.md`, `Phill_Current_Mechanics.md`. Source: `02` §1.33.

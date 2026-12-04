@@ -733,3 +733,9 @@ See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pr
 - **[Witness of the Unclaimed Past]** — Mythical False Hydra reward; holds deliberately recorded "witnessed states" with protected provenance.
 - **Shard of Qualified Knowing** — Archive of Partial Truths reward; resists imposed certainty, improves provenance retention.
 
+## Addition — 4 Dec 2026 (`ALT-SYNC-20261204-184`; played in `/noncanon`, promoted by the owner)
+- **The Unbound Horizons** — a foundational divine cosmos built with [Existence Beyond Necessity], [The Principle That Becomes Reality] and [The Forge of Unbounded Existence] (`divine_realm/04`); no cost stated.
+- **Service automatons** for the realm — non-sapient workers adapted from Genesis automation; safeguard for emergent consciousness (`divine_realm/03`).
+- **Independent foundations** for Elian and Clara (self-sustaining existence built alongside the old one; not products or sales).
+- **[Sandwiches]** — a divine quest, not a crafted item.
+- The book *Divine Realms — A Mortal's Guide to a Personal Domain* (above): Phill now owns a personal domain; the book's status is unchanged (unverified).

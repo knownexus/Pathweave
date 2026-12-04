@@ -824,3 +824,17 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Attributes:** the System marked reconciliation pending (`-096`) and never did it; the owner asked for it and it is now `02` §1.2 Reconciliation 7 (93,820,276). Flag: the System printed 194,400 fixed growth for the nine levels where the Divine schedule gives 252,000; the schedule was used. The "44× stronger" claim is Phill's attribute comparison with the A-grade death match, not a computed figure.
 - **Assistant-proposed explanations** kept only as proposals: Villy's 85 eras of seclusion after the seventh era; the illustrative 30 billion-year average era (2.76 trillion years); the god-attribute total for Villy (8.72 billion).
 - **Genesis payee:** Jake's reality payment has no stated receiving account (recorded under Genesis Holdings, inferred).
+
+## Corrections and drift — ALT-SYNC-20261204-184 (`TX-ASC-20261204-001`..`-010`, played in `/noncanon`)
+**Owner directions and rulings in play:**
+- **Canon action:** the whole export was played inside `/noncanon` (`-001` 0003; `/endnoncanon` never issued). The owner's explicit sync request of 4 Dec 2026 ("canon updated… the divine realm has a suitable place") is the explicit action `00b` §14 requires, so it is promoted; the assistant's own "sandbox" labels on the RU accounting, quest mechanics and realm design remain recorded as provisional (`09`).
+- **Tutorial:** "this is the first time I've mentioned the content of my tutorial to any of my friends" (`-004` 0027): Clara was the first person he met in his tutorial.
+- **Formatting:** "avoid diagrams and special formatting, it doesn't transcribe well" (`-010` 0001).
+- **Superseded by earlier owner rulings:** the opening assistant plan (`-001` 0002) says Umbra's Covenant acceptance "remains pending" (owner: **implicit**) and reconstructs levels and assessments (the owner's screenshots, `ALT-SYNC-20261204-180`, settled them). It gives fixed growth as 194,400; the Divine schedule gives **252,000**, and the replay's own attribute reconciliation (`-008` 0008) reproduces exactly from the 252,000 method (`02` §1.2 Rec. 8).
+**Drift and ambiguities found in review (for the owner; not corrected on page):**
+- **Umbra's "my husband"** (four times: `-006` 0002, 0018, 0030; `-009` 0002) — **owner ruling (4 Dec): not an error.** **Make Make and Stab Stab (the Order personas) are pretending to be married**; **Phill and Umbra are engaged**. She is speaking in the cover joke; their real status is unchanged.
+- **Persona labels in a private setting** (Umbra calls Jake "Pew", `-006` 0002; Jake says "It's Make Make", `-010` 0014) — **owner ruling (4 Dec): a mistake.** Real names apply at Willowmere and in the realm; "Pew" and "Make Make" there are drift, not canon.
+- **Elian's pronouns** — **owner ruling (4 Dec): "he" and "they" are both valid** (use either); "it" in the export is not endorsed.
+- **Clara's "ninety-three eras":** the System observed the multiverse for ninety-three eras; Villy has been a god for the same count (owner-directed level scale, `02` §1.32). Not reconciled with the registry's 48 eras reached by restoration.
+- **RU accounting** (gross 267.96tn etc.), the **Blessing costs** (80bn–1.68tn RU), the **quest costs** (22 RU) and the **23× comparison with Villy** are assistant models; flagged "newly proposed sandbox mechanics" in the source.
+- **The realm's cost:** none stated (`divine_realm/04`).

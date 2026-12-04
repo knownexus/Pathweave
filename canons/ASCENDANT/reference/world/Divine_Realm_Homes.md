@@ -258,3 +258,6 @@ All four are established as having the same core functional control set:
 - Do not transfer Artemis's pool braking system or slide modes into Villy's aquatic complex without explicit source support.
 - No precise bedroom/bathroom count, guest-room layout, workshop/forge, card room or indoor lounge inventory is established in the reviewed source.
 - The house's existence does not make Villy's private Bloodline/memory-interface information public; knowledge boundaries around his private research remain unchanged.
+
+## See also — Phill's own divine realm (4 Dec 2026)
+Phill's own realm, **The Unbound Horizons** (a foundational cosmos with seven regions), is documented in `../../divine_realm/00_UNBOUND_HORIZONS_INDEX.md`. It is separate from Villy's Divine Realm and from the homes above, and was built on 4 Dec in `/noncanon` and promoted by the owner.

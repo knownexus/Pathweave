@@ -143,3 +143,6 @@ Phill established a future personal choice conversation with the conscious Syste
 - **GH-VEX-SP001** (five-year reciprocal exclusivity with Genesis Holdings; Vex as exclusive distributor) is still **proposed and unratified**; Eve, Aeon and Morenaga are reviewing independently (`genesis/10_Vex_Inc_Partnership_GH-VEX-SP001.md`).
 - **New proposals:** an amendment making **the System an exception to the exclusivity** (authorised System shops and reward channels; Phill is now the System's licensed provider of Genesis Crucible and Artificer production), and **permanent non-dilutive capital of a few trillion MC** (indicative five-trillion-MC envelope; nothing committed; Vex's founder loan of 25m MC is separate). Minaga (Independent Director) is routing both to Aeon, Eve and Morenaga.
 - **Jake's expense claim** for his Expedition Shelter was rejected (Morenaga: a personal residence; the founder's amusement is not reimbursable). The golden-duck bathwear is not for sale until Vex sells it.
+
+## Addition — 4 Dec 2026
+The System is now independent (**Clara**, `divine_realm/05`); the open item about a System exception to Vex Inc's exclusivity and the capital envelope is **unchanged** (no corporate action was taken; services were uninterrupted). The service automatons in Phill's divine realm are not Vex or Genesis products.
