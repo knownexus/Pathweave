@@ -55,3 +55,6 @@ These are intentionally selective mirrors of current/high-use mechanics rather t
 
 ## 4 Dec (second entry)
 - Updated (`ALT-SYNC-20261204-184`): `Phill_Skills_Reference.md` (Transcendence 14; three Divine skills replaced in place), `Phill_Titles_Reference.md` (four Unique titles; multipliers ×5.45–×6.86), `Phill_Transcendences_and_Core_Path_Skills.md`, `Phill_Current_Mechanics.md`. Source: `02` §1.33.
+
+## 4 Dec (third entry)
+- `Phill_Skills_Reference.md` restructured: every 3 and 4 Dec Divine skill, both new Transcendences and the eight divine faculties now have their **own entry** (rarity, source or evolution, what it does, limits) in the section for their track, and their own quick-index row; the dated bullet lists were removed. Source texts: `TX-ASC-20261203-083`..`-092`, `TX-ASC-20261204-008`.
