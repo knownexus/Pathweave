@@ -18,8 +18,9 @@ import tempfile
 REMOTE = 'https://github.com/knownexus/Pathweave.git'
 CHECKER_PATH = 'control/tools/startup_check.py'
 CONTROL = ['control/00_README_INDEX.md', 'control/00b_Project_Instructions_and_Session_Rules.md',
-           'control/00f_Transcript_Tail_Monitor.md', 'control/00g_Transcript_Capture_Architecture.md',
-           'control/branch_registry.yaml']
+           'control/00f_Transcript_Tail_Monitor.md', 'control/branch_registry.yaml']
+# Verified present but read only when capturing, checkpointing, syncing or handing off.
+CONTROL_ON_DEMAND = ['control/00g_Transcript_Capture_Architecture.md']
 CANON = ['00_CURRENT_STATE.md', '11_LIVE_SESSION_LEDGER.md', '07_Rules_and_System_Mechanics.md']
 # Verified present at the pinned SHA but loaded only when the scene needs them (00d fast path).
 ON_DEMAND = ['01_Character_Bible.md', '02_Phill_Stat_Sheet.md',
@@ -37,7 +38,7 @@ def required_paths(canon, path):
     return result
 
 def on_demand_paths(canon, path):
-    result = [path + '/' + name for name in ON_DEMAND]
+    result = CONTROL_ON_DEMAND + [path + '/' + name for name in ON_DEMAND]
     result.append(path + '/' + MIRA_SHEET.get(canon, '02b_Mira_Stat_Sheet.md'))
     if canon == 'ASCENDANT':
         result.append(path + '/07b_Mechanics_Reference.md')
