@@ -86,7 +86,6 @@
 | [\[The Possibility That Remains\]](#the-possibility-that-remains) | Unique | Race |
 | [\[One Self Across Infinite Horizons\]](#one-self-across-infinite-horizons) | Unique | Race |
 | [\[The Divinity That Remains Free\]](#the-divinity-that-remains-free) | Unique | Race |
-| [\[Existence of Self-Written Truth\]](#existence-of-self-written-truth) | Unique | Race |
 | [\[Potential Without Precedent\]](#potential-without-precedent) | Unique | Race |
 | [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) | Unique | Race |
 | [\[Curious Spirit of Man\]](#curious-spirit-of-man) | Unique | Race |
@@ -368,7 +367,7 @@
 
 ### No Existence Owes Its Freedom
 
-**Rarity:** Divine · Class (4 Dec; evolved from [Before Authority, There Is Choice], which came at ascension from [The Distinction Between Power and Right]; played in `/noncanon`, promoted by the owner)
+**Rarity:** Divine · Class (4 Dec; evolved from [Before Authority, There Is Choice], which came at ascension from [The Distinction Between Power and Right] (an S-grade Class skill, evolved immediately at ascension); played in `/noncanon`, promoted by the owner)
 
 - **Does:** Recognises and contests the existential restrictions by which authority, inherited purpose, provenance or dependency compromises self-determination; where he understands enough he establishes and protects alternative conditions under which a willing individual's choices become genuinely exercisable. (Predecessor: comprehended the foundations of Authority, jurisdiction, entitlement and legitimate standing, and addressed unjust claims with his Authority and Desolation without destroying the claimant; integrates with [The Inviolable Freedom of Being].)
 - **Limits:** preserving someone's freedom grants no ownership over their later decisions; legitimate consent, chosen commitments and genuine jurisdiction stay distinguishable from coercion.
@@ -487,7 +486,7 @@
 
 ### The Forge of Unbounded Existence
 
-**Rarity:** Divine · Profession (4 Dec; evolved from [The Forge of Self-Determined Becoming] (divine ascension, 3 Dec), from [The Forge of Innate Potential]; played in `/noncanon`, promoted by the owner)
+**Rarity:** Divine · Profession (4 Dec; evolved from [The Forge of Self-Determined Becoming] (divine ascension, 3 Dec), from [The Forge of Innate Potential] (an S-grade Profession skill, evolved immediately at ascension); played in `/noncanon`, promoted by the owner)
 
 - **Does:** Constructs, develops and transforms existential foundations that sustain independently developing existence; incorporates understood physical, magical, conceptual, causal and existential principles into living architectures, including distributed consciousness, collective existence and entities spanning multiple realities. Foundations preserve the identity, capabilities, continuity and Records of willing recipients while changing how those are sustained; creations can develop their own existential principles without their creator's support. (Predecessor: personalised foundations through which willing individuals develop compatible intrinsic capabilities such as original Bloodlines, faculties and adaptations; integrates with [The Forged Origin].)
 - **Limits:** needs willing recipients and genuine understanding; creations owe him nothing.
@@ -605,13 +604,13 @@
 
 ## Race skills
 
-**[Eidolon of Unbound Becoming]** (Divine, level 1,445). Path: Human (to B, levels 350–499) → [Eidolon (A)] (Perfect Evolution, 21 Nov) → [Eidolon of Unbounded Possibility] (S, 3 Dec) → [Eidolon of Unbound Becoming] (Divine, 3 Dec). Nine Race skills: the four Eidolon skills of S-grade and divinity first, then the two A-grade Eidolon skills, then the two Human (B) skills carried over (owner-confirmed 21 Nov) and the Divine counter-identification skill (owner insertion, 10 Nov).
+**[Eidolon of Unbound Becoming]** (Divine, level 1,445). Path: Human (to B, levels 350–499) → [Eidolon (A)] (Perfect Evolution, 21 Nov) → [Eidolon of Unbounded Possibility] (S, 3 Dec) → [Eidolon of Unbound Becoming] (Divine, 3 Dec). Eight Race skills: the four Eidolon skills of S-grade and divinity first, then the remaining A-grade Eidolon skill ([Potential Without Precedent]), then the two Human (B) skills carried over (owner-confirmed 21 Nov) and the Divine counter-identification skill (owner insertion, 10 Nov).
 
-**Open (owner):** the System calls [Existence Without a Final Definition] "an evolution of an existing racial skill" without naming it, and names the predecessor of [One Self Across Infinite Horizons] as [The Self Beyond Singular Existence], a skill never recorded before. Until the owner says which earlier skills they replaced, [Existence of Self-Written Truth] and [Potential Without Precedent] stay listed.
+**Owner ruling (4 Dec):** [Existence Without a Final Definition] **replaced [Existence of Self-Written Truth]** at S-grade. [The Self Beyond Singular Existence] (and, in the other tracks, [The Distinction Between Power and Right] and [The Forge of Innate Potential]) were **S-grade skills that evolved immediately at ascension**; they were never written down while held.
 
 ### Existence Without an Ultimate Form
 
-**Rarity:** Unique · Race (S-grade [Existence Without a Final Definition], 3 Dec, then this at ascension; the source calls the S-grade skill an evolution of an existing racial skill without naming it; [Existence of Self-Written Truth] and [Potential Without Precedent] remain listed above)
+**Rarity:** Unique · Race (S-grade [Existence Without a Final Definition], 3 Dec, evolved from A-grade [Existence of Self-Written Truth] (owner, 4 Dec); then this at ascension)
 
 - **Does:** His existence has no predetermined developmental conclusion. Divine physiology, spiritual architecture, intrinsic capabilities and existential properties keep developing through genuine understanding, experience and adaptation; compatible forms of existence can be incorporated without abandoning earlier forms or losing continuity; his divine nature can itself develop in response to discoveries about divinity. (The S-grade form: physiology and existential architecture develop beyond their definitions without conventional racial evolution; existing forms stay available.)
 - **Limits:** no acquired property is the ultimate limit of what he may become; no limit otherwise stated.
@@ -625,7 +624,7 @@
 
 ### One Self Across Infinite Horizons
 
-**Rarity:** Unique · Race (divine ascension, 3 Dec; evolved from [The Self Beyond Singular Existence])
+**Rarity:** Unique · Race (divine ascension, 3 Dec; evolved from [The Self Beyond Singular Existence], an S-grade racial skill held briefly and evolved immediately at ascension)
 
 - **Does:** His continuing existence can establish and develop compatible manifestations across independent realities, existential substrates and levels of manifestation. Manifestations can have independently specialised physiological, magical and conceptual architectures while remaining expressions of one identity; compatible developments are integrated without every manifestation adopting identical properties; his divine presence need not be concentrated in any one manifestation. Integrates with [The Thousandfold Soul] and [Presence Beyond the Horizon].
 - **Limits:** compatible manifestations only; no further limit stated.
@@ -636,13 +635,6 @@
 
 - **Does:** His divine identity is an expression of chosen principles, not an immutable restriction. He can keep developing his divine nature, incorporating genuinely compatible discoveries, principles and capabilities without external recognition and without abandoning his existing divine identity. His relationship to his divine principles stays one of understanding and choice, and independently acquired knowledge and mastery stay his whatever happens to his divine architecture.
 - **Limits:** compatible discoveries only; no further limit stated.
-
-### Existence of Self-Written Truth
-
-**Rarity:** Unique · Race ([Eidolon (A)])
-
-- **Does:** genuinely established adaptations, principles and capabilities can become foundational characteristics of the Eidolon's existence rather than external abilities; the racial body develops alongside his discoveries instead of waiting for the next evolution.
-- **Limits:** requires genuine understanding, effort and Records; no automatic or arbitrary characteristics.
 
 ### Potential Without Precedent
 
@@ -862,12 +854,12 @@ Only the skills that **no longer exist** (each replaced by the skill on the righ
 | 3 Dec (S-grade) | [The End That Consumes Its Roads] | [The End of Imposed Finality] → (ascension) [Desolation of the Inevitable] | Class |
 | 3 Dec (S-grade) | [The First Stone of a Sovereign Work] | [Foundations Without a Prescribed Horizon] | Profession |
 | 3 Dec (S-grade) | [The Heir Without a Chain] | [Creation Beyond the Creator] → (ascension) [The Creation That Surpasses Its Maker] | Profession |
-| 3 Dec (S-grade) | an unnamed racial skill | [Existence Without a Final Definition] → (ascension) [Existence Without an Ultimate Form] | Race |
+| 3 Dec (S-grade) | [Existence of Self-Written Truth] (owner, 4 Dec) | [Existence Without a Final Definition] → (ascension) [Existence Without an Ultimate Form] | Race |
 | 3 Dec (retrospective) | [Interface Without Assimilation] · [The Shape of the Untouchable] | [Harmony Without Conformity] → (4 Dec) [Unity Without Surrender] · [The Craft of the Immaterial World] | Profession |
 | 3 Dec (ascension) | [Where Choice Cannot Be Taken] | [The Sanctuary No Will May Violate] | Class |
 | 3 Dec (ascension) | [Knowledge Given Independent Form] · [The Architecture of Attainable Possibility] | [Knowledge That Outlives Its Pioneer] · [Foundations of the Unwritten Future] | Profession |
-| 3 Dec (ascension) | [The Self Beyond Singular Existence]\* · [The Distinction Between Power and Right]\* · [The Forge of Innate Potential]\* | [One Self Across Infinite Horizons] · [Before Authority, There Is Choice] · [The Forge of Self-Determined Becoming] | Race · Class · Profession |
+| 3 Dec (ascension) | [The Self Beyond Singular Existence] · [The Distinction Between Power and Right] · [The Forge of Innate Potential] (S-grade skills, evolved immediately) | [One Self Across Infinite Horizons] · [Before Authority, There Is Choice] · [The Forge of Self-Determined Becoming] | Race · Class · Profession |
 | 3 Dec (ascension) | [Sovereignty of Choice] · [Convergence of Unbound Potential] (from [Sovereign Convergence]) | [The Inviolable Freedom of Being] · [Convergence Without Horizons] | Authority · architecture |
 | 4 Dec | [Before Authority, There Is Choice] · [The Forge of Self-Determined Becoming] · [Harmony Without Conformity] | [No Existence Owes Its Freedom] · [The Forge of Unbounded Existence] · [Unity Without Surrender] | Class · Profession |
 
-\* Named as predecessors by the System at ascension (`TX-ASC-20261203-092`) but never recorded as held before; the owner may say which recorded skills they correspond to (`09`).
+Owner (4 Dec): [The Self Beyond Singular Existence], [The Distinction Between Power and Right] and [The Forge of Innate Potential] were **S-grade skills, acquired and then evolved immediately at ascension** (`TX-ASC-20261203-092`); they were never recorded while held.

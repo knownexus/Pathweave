@@ -469,5 +469,4 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Does Phill build an independent, non-conscious progression architecture ("in a few eons")?
 
 ## Additions — skills consolidation (4 Dec)
-- At divine ascension the System named three predecessors never recorded as held: **[The Self Beyond Singular Existence]** (→ [One Self Across Infinite Horizons], Race), **[The Distinction Between Power and Right]** (→ [Before Authority, There Is Choice] → [No Existence Owes Its Freedom], Class) and **[The Forge of Innate Potential]** (→ [The Forge of Self-Determined Becoming] → [The Forge of Unbounded Existence], Profession). Which recorded skills (if any) do they correspond to?
-- At S-grade [Existence Without a Final Definition] was "an evolution of an existing racial skill" (unnamed). Did it replace [Existence of Self-Written Truth], [Potential Without Precedent], or neither? Both stay listed until you say.
+- ~~Unrecorded predecessors and the unnamed racial predecessor~~ **Answered by the owner (4 Dec):** [Existence Without a Final Definition] replaced [Existence of Self-Written Truth]; [The Self Beyond Singular Existence], [The Distinction Between Power and Right] and [The Forge of Innate Potential] were S-grade skills that evolved immediately at ascension.
