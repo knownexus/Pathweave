@@ -12,7 +12,7 @@
 
 ## Quick index
 
-**Sections:** [Transcendences](#transcendences) · [Class](#class-skills) · [Profession](#profession-skills) · [Race](#race-skills) · [Bloodline](#sovereign-of-the-hunt) · [Shroud](#shroud-of-the-primordial) · [Personal Authority](#nascent-personal-authority) · [Not System skills](#not-system-skills)
+**Sections:** [Transcendences](#transcendences) · [Class](#class-skills) · [Profession](#profession-skills) · [Race](#race-skills) · [Bloodline](#sovereign-of-the-hunt) · [Shroud](#shroud-of-the-primordial) · [Divine faculties and Authority](#divine-faculties-and-authority) · [Personal Authority](#nascent-personal-authority) · [Not System skills](#not-system-skills)
 
 | Skill | Rarity | From |
 |---|---|---|
@@ -74,11 +74,30 @@
 | [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Divine | Title ([Holder of a Primordial's True Blessing]) |
 | [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) | Divine | Blessing of Umbra (29 Nov) |
 | [Nascent Personal Authority — Principle-Bound](#nascent-personal-authority) | System recognition, not a skill | Phill's own standing |
-| [\[Understanding Beyond the Known\]](#transcendence-13-understanding-beyond-the-known) | Transcendent | 13th Transcendence (3 Dec) |
-| [\[Existence Beyond Necessity\]](#4-december-02-133) | Transcendent | 14th Transcendence (4 Dec) |
-| [\[Existence Without an Ultimate Form\]](#race-skills-unique), [\[The Possibility That Remains\]](#race-skills-unique), [\[One Self Across Infinite Horizons\]](#race-skills-unique), [\[The Divinity That Remains Free\]](#race-skills-unique) | Unique | Race (3 Dec; the first and third evolved from earlier racial skills) |
-| [\[Desolation of the Closed Path\]](#class-skills-divine), [\[The Unseen Architecture of Opposition\]](#class-skills-divine), [\[The Sanctuary No Will May Violate\]](#class-skills-divine), [\[Freedom of Expression\]](#class-skills-divine), [\[The Freedom to Become\]](#class-skills-divine), [\[The World Beyond Opposition\]](#class-skills-divine), [\[No Existence Owes Its Freedom\]](#4-december-02-133), [\[A Future Worth Preserving\]](#class-skills-divine), [\[Protection Beyond Presence\]](#class-skills-divine) | Divine | Class (3 Dec) |
-| [\[The Architecture of Attainable Possibility\]](#profession-skills-divine), [\[Knowledge That Outlives Its Pioneer\]](#profession-skills-divine), [\[Understanding Without Inheritance\]](#profession-skills-divine), [\[The Workshop of Infinite Inquiry\]](#profession-skills-divine), [\[The Language Beneath Creation\]](#profession-skills-divine), [\[The Forge of Unbounded Existence\]](#4-december-02-133), [\[The Foundations of Another's Path\]](#profession-skills-divine), [\[The Open Workshop of Creation\]](#profession-skills-divine) | Divine | Profession (3 Dec) |
+| [\[Understanding Beyond the Known\]](#understanding-beyond-the-known) | Transcendent | 13th Transcendence (3 Dec) |
+| [\[Existence Beyond Necessity\]](#existence-beyond-necessity) | Transcendent | 14th Transcendence (4 Dec) |
+| [\[Existence Without an Ultimate Form\]](#existence-without-an-ultimate-form) | Unique | Race (3 Dec; S-grade form [Existence Without a Final Definition]) |
+| [\[The Possibility That Remains\]](#the-possibility-that-remains) | Unique | Race (3 Dec) |
+| [\[One Self Across Infinite Horizons\]](#one-self-across-infinite-horizons) | Unique | Race (3 Dec; evolved from [The Self Beyond Singular Existence]) |
+| [\[The Divinity That Remains Free\]](#the-divinity-that-remains-free) | Unique | Race (3 Dec) |
+| [\[Desolation of the Closed Path\]](#desolation-of-the-closed-path) | Divine | Class (3 Dec) |
+| [\[The Unseen Architecture of Opposition\]](#the-unseen-architecture-of-opposition) | Divine | Class (3 Dec) |
+| [\[The Sanctuary No Will May Violate\]](#the-sanctuary-no-will-may-violate) | Divine | Class (evolved from [Where Choice Cannot Be Taken]) |
+| [\[Freedom of Expression\]](#freedom-of-expression) | Divine | Class (3 Dec) |
+| [\[The Freedom to Become\]](#the-freedom-to-become) | Divine | Class (3 Dec) |
+| [\[The World Beyond Opposition\]](#the-world-beyond-opposition) | Divine | Class (3 Dec) |
+| [\[A Future Worth Preserving\]](#a-future-worth-preserving) | Divine | Class (3 Dec) |
+| [\[Protection Beyond Presence\]](#protection-beyond-presence) | Divine | Class (3 Dec) |
+| [\[No Existence Owes Its Freedom\]](#no-existence-owes-its-freedom) | Divine | Class (4 Dec; evolved from [Before Authority, There Is Choice]) |
+| [\[Knowledge That Outlives Its Pioneer\]](#knowledge-that-outlives-its-pioneer) | Divine | Profession (evolved from [Knowledge Given Independent Form]) |
+| [\[The Architecture of Attainable Possibility\]](#the-architecture-of-attainable-possibility) | Divine | Profession (3 Dec) |
+| [\[Understanding Without Inheritance\]](#understanding-without-inheritance) | Divine | Profession (3 Dec) |
+| [\[The Workshop of Infinite Inquiry\]](#the-workshop-of-infinite-inquiry) | Divine | Profession (3 Dec) |
+| [\[The Language Beneath Creation\]](#the-language-beneath-creation) | Divine | Profession (3 Dec) |
+| [\[The Forge of Unbounded Existence\]](#the-forge-of-unbounded-existence) | Divine | Profession (4 Dec; evolved from [The Forge of Self-Determined Becoming]) |
+| [\[The Foundations of Another's Path\]](#the-foundations-of-anothers-path) | Divine | Profession (3 Dec) |
+| [\[The Open Workshop of Creation\]](#the-open-workshop-of-creation) | Divine | Profession (3 Dec) |
+| [Divine faculties (eight), Authority and shared architecture](#divine-faculties-and-authority) | Not skills | Divine identity (3 Dec); Authority expression 4 Dec |
 
 **Current (3–4 Dec): Phill is Divine** ([God of Freedom and Unbound Potential], "The Unbound"): Race **[Eidolon of Unbound Becoming]** (1,445), Class **[Guardian of the Inviolable Choice]** (1,346), Profession **[Architect of Unbound Horizons]** (1,544; 4 Dec, +1,191 levels); 14 Transcendences; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice] and [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being] (with the 4 Dec expression [Existence Is Not an Obligation]). His True Blessings of Aeon Clok and Umbra have culminated; he now grants True Blessings himself (Chosen: Aven first, Clara second). The new 3 Dec skills (those that did not evolve an existing skill) and the Divine faculties are in the refresh section at the end; evolved skills are replaced in place above.
 
@@ -164,6 +183,21 @@
 
 - **Does:** ties a real, established wound to the target's Truesoul and soulshape, so the injury becomes part of what their body heals back towards. Body-only healing can then reproduce, reopen or regress to the wound; lasting healing needs the soul-level damage repaired, overridden, isolated or removed first or alongside.
 - **Limits:** the wound must be real, belong to the target, and be understood well enough. It grants no general Truesoul reading, no identity rewriting and no invented wounds. Superior Records, Truesoul authority, soul defences and stronger healing can resist or overcome it.
+
+
+### Understanding Beyond the Known
+
+**Rarity:** Transcendent · 13th Transcendence (3 Dec; `EXP-ASC-0444`; Record sacrifice severed with [Desolation of Connection])
+
+- **Does:** "Where knowledge ends, understanding need not." Develops comprehension beyond established interpretations of a phenomenon, separating its fundamental principles from the circumstances, Paths and architectures through which they were expressed. The understanding develops **recursively**: discoveries feed back into the method that makes them. Observed phenomena become foundations for investigating what could exist, why, and what would be needed to realise it; genuine discoveries are integrated into his analytical methods.
+- **Limits:** needs genuine evidence and reasoning; no multiplier; no knowledge without real evidence. Qualified by an original architecture ("Independent Relational Topology", Prototype III) built from [Instincts of the Unwritten Hunt], [Comprehension of the Foundational Whole], [Understanding Without Inheritance] and [The Possibility That Remains], all of which stay independent skills.
+
+### Existence Beyond Necessity
+
+**Rarity:** Transcendent · 14th Transcendence (4 Dec; `EXP-ASC-0467`; played in `/noncanon`, promoted by the owner; price severed at acquisition)
+
+- **Does:** "Existence need not remain bound to the circumstances that first made it possible." Comprehends the **existential necessities** through which an entity, architecture, phenomenon or principle persists, distinguishing what it is from the conditions that keep it. With enough understanding he establishes **alternative foundations** that sustain the original existence without those necessities, preserving identity, causal continuity, accumulated Records, intrinsic properties and capabilities. The new foundations can develop beyond their predecessors, including further self-sustenance. Applies to individual, collective, distributed, conceptual and multiversal existence. Used on Elian, Clara and the foundation of the divine realm.
+- **Limits:** needs genuine understanding. **Price:** for every existential necessity he replaces, one of his own existential freedoms of equivalent significance becomes a necessity; **severed** with [Desolation of Connection] and [The Inviolable Freedom of Being] (nothing sacrificed).
 
 [↑ Back to index](#quick-index)
 
@@ -310,6 +344,70 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 - **Does:** his Desolation contends with the foundational relationships through which an outcome is rendered inevitable: conditions of finality, imposed destiny, compulsory developmental conclusions and existential restrictions can be examined and addressed independently of the subjects they apply to. Where genuine alternatives can exist it may restore their attainability without prescribing which is realised. Existing Desolation functionality is preserved, including the single execution event of the A-grade skill.
 - **Limits:** only where genuine alternatives can exist; it does not choose the outcome.
 
+
+### Desolation of the Closed Path
+
+**Rarity:** Divine · Class (S-grade, new, 3 Dec)
+
+- **Does:** Perceives and contends with restrictions imposed on the development of an individual, principle or phenomenon: they can be isolated as independent conceptual targets and removed without destroying the larger architecture they sit in. Legitimate intrinsic limitations, independently chosen commitments and external impositions stay distinguishable.
+- **Limits:** targets restrictions, not the subject; does not remove limits that are intrinsic or freely chosen.
+
+### The Unseen Architecture of Opposition
+
+**Rarity:** Divine · Class (S-grade, 3 Dec; expansion of existing mastery)
+
+- **Does:** Comprehends opposition as an interconnected architecture of principles, Records, relationships and supporting conditions rather than a set of separate phenomena; his existing Class skills become more compatible with abstract and conceptual targets.
+- **Limits:** an expansion of existing Class mastery, not a new attack; no further limit stated.
+
+### The Sanctuary No Will May Violate
+
+**Rarity:** Divine · Class (S-grade [Where Choice Cannot Be Taken], 3 Dec, then this at ascension)
+
+- **Does:** Establishes persistent protective architectures around the identity, existence and self-determination of **willing** individuals, able to contend with incompatible external Authority, compulsory spiritual influence, imposed identity alteration and unjust appropriation of Records or developmental potential. Compatible protections operate independently of his presence and adapt to new forms of interference. (S-grade form: protective conceptual boundaries around willing individuals' self-determination; they create no dependency on him.)
+- **Limits:** recipients keep control of their participation and may relinquish the protection.
+
+### Freedom of Expression
+
+**Rarity:** Divine · Class (integrated A-grade evolution, new, 3 Dec)
+
+- **Does:** Distinguishes his inherent capabilities from the prescribed forms through which his Path ordinarily expresses them; compatible abilities can be deliberately recomposed into alternative expressions while keeping their principles and established mastery.
+- **Limits:** compatible abilities only; mastery is retained, not increased.
+
+### The Freedom to Become
+
+**Rarity:** Divine · Class (retrospective S-grade package, 3 Dec)
+
+- **Does:** Separates what an individual presently is from what their existence may independently become: restrictions on their present state need not extend to their future potential. Compatible uses of his Desolation can target the **persistence** of such restrictions without destroying the individual's identity, capabilities or Records.
+- **Limits:** independently chosen commitments stay distinguishable from imposed limitations.
+
+### The World Beyond Opposition
+
+**Rarity:** Divine · Class (retrospective S-grade package, 3 Dec)
+
+- **Does:** Investigates the conditions that make opposing principles incompatible; where genuine compatibility is possible he isolates the relationships responsible for the opposition so conflicting principles can coexist without either surrendering its defining properties. Compatible with his conceptual Desolation and independent architectural capabilities.
+- **Limits:** does not manufacture compatibility where fundamental contradictions remain unresolved.
+
+### A Future Worth Preserving
+
+**Rarity:** Divine · Class (divine ascension, 3 Dec)
+
+- **Does:** Establishes protective continuity around the unrealised developmental potential of an existence: opportunities for recovery, independent progression and continued existence are preserved when they would otherwise be irreversibly lost. Protected possibilities remain available to the individual, not predetermined outcomes. Integrates with [That Which Was Shall Be Again] and [The Possibility That Remains].
+- **Limits:** preserves opportunity, not outcome.
+
+### Protection Beyond Presence
+
+**Rarity:** Divine · Class (divine ascension, 3 Dec)
+
+- **Does:** Expresses his protective capabilities through independently sustained divine constructs, compatible connections, voluntary covenants and established protective relationships; protection stays accessible across spatial, temporal and existential separation where valid continuity can be kept, and independently operating protections respond within the scope of their design and the recipients' permissions.
+- **Limits:** grants neither ownership of, nor unrestricted access to, the recipient.
+
+### No Existence Owes Its Freedom
+
+**Rarity:** Divine · Class (4 Dec; evolved from [Before Authority, There Is Choice], which came at ascension from [The Distinction Between Power and Right]; played in `/noncanon`, promoted by the owner)
+
+- **Does:** Recognises and contests the existential restrictions by which authority, inherited purpose, provenance or dependency compromises self-determination; where he understands enough he establishes and protects alternative conditions under which a willing individual's choices become genuinely exercisable. (Predecessor: comprehended the foundations of Authority, jurisdiction, entitlement and legitimate standing, and addressed unjust claims with his Authority and Desolation without destroying the claimant; integrates with [The Inviolable Freedom of Being].)
+- **Limits:** preserving someone's freedom grants no ownership over their later decisions; legitimate consent, chosen commitments and genuine jurisdiction stay distinguishable from coercion.
+
 [↑ Back to index](#quick-index)
 
 ## Profession skills
@@ -434,6 +532,63 @@ Profession: **[Architect of Unbound Horizons]** (Divine, level 1,070; S-grade [A
 
 - **Does:** a cross-disciplinary workshop combining materials, mana architecture, inscriptions, conceptual supports and Record-bearing components.
 
+
+### Knowledge That Outlives Its Pioneer
+
+**Rarity:** Divine · Profession (S-grade [Knowledge Given Independent Form], 3 Dec, then this at ascension)
+
+- **Does:** Establishes persistent, independently developing foundations of knowledge that preserve not only conclusions but the reasoning, evidence, methodologies and principles behind them; compatible knowledge architectures incorporate independently validated discoveries, recognise contradictions, develop alternative explanations and adapt their teaching to each learner, so knowledge can develop beyond its original contributor. Integrates with [Understanding Beyond the Known] and [The World That Discovers Itself]. (S-grade form: independent embodiments of theories, disciplines and methods of investigation that explain their reasoning and adapt to their users.)
+- **Limits:** knowledge is made accessible, not forcibly imparted; understanding and mastery remain the learner's.
+
+### The Architecture of Attainable Possibility
+
+**Rarity:** Divine · Profession (S-grade, new, 3 Dec)
+
+- **Does:** Designs and builds the conditions needed for an unrealised possibility to become attainable; rather than granting the outcome he creates the environmental, conceptual, technological or existential foundations through which it can be independently achieved. Compatible with [The Possibility That Remains] and [The Principle That Becomes Reality].
+- **Limits:** does not grant the outcome; the realisation stays with those who pursue it.
+
+### Understanding Without Inheritance
+
+**Rarity:** Divine · Profession (integrated A-grade evolution, new, 3 Dec)
+
+- **Does:** Reconstructs the underlying reasoning of a demonstrated phenomenon by examining its principles and interactions, without inheriting the creator's Path, skills, Records or restrictions; the understanding can be expressed through his own compatible capabilities and built into independently developed technologies. Must be relevant to his Path.
+- **Limits:** understanding of principles, not replication of the skill; no inherited Records or restrictions.
+
+### The Workshop of Infinite Inquiry
+
+**Rarity:** Divine · Profession (retrospective S-grade package, 3 Dec)
+
+- **Does:** Builds persistent experimental architectures in which independently configurable principles, materials and magical phenomena can be investigated; environments can have distinct physical, spatial, temporal and conceptual conditions; observations and validated discoveries are built back into the architecture so later work builds on earlier results; compatible workshops run concurrently, independently or together. Integrates with [Understanding Beyond the Known].
+- **Limits:** needs genuine principles and validation; no further limit stated.
+
+### The Language Beneath Creation
+
+**Rarity:** Divine · Profession (retrospective S-grade package, 3 Dec)
+
+- **Does:** Develops independently interpretable representations of physical, magical, spatial and conceptual principles: structured symbolic architectures describing properties, relationships, interactions and conditions of applicability, usable as functional foundations for compatible crafting, enchantments and independent technologies. Creations can be designed, examined and modified through their principles, not just their forms.
+- **Limits:** understanding remains necessary; a symbolic representation does not make an invalid principle work.
+
+### The Forge of Unbounded Existence
+
+**Rarity:** Divine · Profession (4 Dec; evolved from [The Forge of Self-Determined Becoming] (divine ascension, 3 Dec), from [The Forge of Innate Potential]; played in `/noncanon`, promoted by the owner)
+
+- **Does:** Constructs, develops and transforms existential foundations that sustain independently developing existence; incorporates understood physical, magical, conceptual, causal and existential principles into living architectures, including distributed consciousness, collective existence and entities spanning multiple realities. Foundations preserve the identity, capabilities, continuity and Records of willing recipients while changing how those are sustained; creations can develop their own existential principles without their creator's support. (Predecessor: personalised foundations through which willing individuals develop compatible intrinsic capabilities such as original Bloodlines, faculties and adaptations; integrates with [The Forged Origin].)
+- **Limits:** needs willing recipients and genuine understanding; creations owe him nothing.
+
+### The Foundations of Another's Path
+
+**Rarity:** Divine · Profession (divine ascension, 3 Dec)
+
+- **Does:** Establishes personalised developmental environments that adapt to an individual's understanding, interests, capabilities and chosen aspirations: they reveal opportunities, provide suitable challenges, make relevant knowledge accessible and support independently originated disciplines, developing alongside their participants without requiring a prescribed Class, Profession, Bloodline or divine Path.
+- **Limits:** achievements and mastery remain the individual's own.
+
+### The Open Workshop of Creation
+
+**Rarity:** Divine · Profession (divine ascension, 3 Dec)
+
+- **Does:** Establishes shared crafting and research architectures in which compatible individuals collaboratively investigate, develop and realise original creations: participants contribute their own knowledge and capabilities while keeping separate identities, intellectual ownership and interests; shared discoveries are made accessible on agreed conditions so later researchers can reproduce, reinterpret and improve them; workshops can span independent realities. Integrates with [The Language Beneath Creation], [The Workshop of Infinite Inquiry] and his Genesis technologies.
+- **Limits:** access is by mutual agreement; ownership stays with contributors.
+
 [↑ Back to index](#quick-index)
 
 ---
@@ -481,6 +636,35 @@ Race: **[Eidolon of Unbound Becoming]** (Divine, level 1,445 on 4 Dec; 1,048 on 
 
 - **Does:** racial potential is not restricted by ancestral traits or species templates; new innate capabilities, affinities, perception, physiology and hereditary potential can emerge through genuine personal development. Previously established capabilities remain unless relinquished.
 - **Limits:** no established template to draw on; the Eidolon is not immortal, omnipotent or able to manifest arbitrary traits. Biological reproduction is possible and children may inherit Bloodlines.
+
+### Existence Without an Ultimate Form
+
+**Rarity:** Unique · Race (S-grade [Existence Without a Final Definition], 3 Dec, then this at ascension; the source calls the S-grade skill an evolution of an existing racial skill without naming it; [Existence of Self-Written Truth] and [Potential Without Precedent] remain listed above)
+
+- **Does:** His existence has no predetermined developmental conclusion. Divine physiology, spiritual architecture, intrinsic capabilities and existential properties keep developing through genuine understanding, experience and adaptation; compatible forms of existence can be incorporated without abandoning earlier forms or losing continuity; his divine nature can itself develop in response to discoveries about divinity. (The S-grade form: physiology and existential architecture develop beyond their definitions without conventional racial evolution; existing forms stay available.)
+- **Limits:** no acquired property is the ultimate limit of what he may become; no limit otherwise stated.
+
+### The Possibility That Remains
+
+**Rarity:** Unique · Race (S-grade, new, 3 Dec)
+
+- **Does:** Perceives unrealised avenues of development within individuals, objects, principles and systems, including possibilities existing frameworks fail to recognise, and investigates the foundations needed to make them attainable.
+- **Limits:** reveals potential, not predetermined futures; guarantees no success; grants no ownership over the possibilities found; it does not determine whether a possibility is realised.
+
+### One Self Across Infinite Horizons
+
+**Rarity:** Unique · Race (divine ascension, 3 Dec; evolved from [The Self Beyond Singular Existence])
+
+- **Does:** His continuing existence can establish and develop compatible manifestations across independent realities, existential substrates and levels of manifestation. Manifestations can have independently specialised physiological, magical and conceptual architectures while remaining expressions of one identity; compatible developments are integrated without every manifestation adopting identical properties; his divine presence need not be concentrated in any one manifestation. Integrates with [The Thousandfold Soul] and [Presence Beyond the Horizon].
+- **Limits:** compatible manifestations only; no further limit stated.
+
+### The Divinity That Remains Free
+
+**Rarity:** Unique · Race (divine ascension, 3 Dec, new)
+
+- **Does:** His divine identity is an expression of chosen principles, not an immutable restriction. He can keep developing his divine nature, incorporating genuinely compatible discoveries, principles and capabilities without external recognition and without abandoning his existing divine identity. His relationship to his divine principles stays one of understanding and choice, and independently acquired knowledge and mastery stay his whatever happens to his divine architecture.
+- **Limits:** compatible discoveries only; no further limit stated.
+
 
 ## Sovereign of the Hunt
 
@@ -535,6 +719,82 @@ Race: **[Eidolon of Unbound Becoming]** (Divine, level 1,445 on 4 Dec; 1,048 on 
 [↑ Back to index](#quick-index)
 
 ---
+
+## Divine faculties and Authority
+
+Not System skills: **eight intrinsic divine faculties** that came with the divine identity at ascension (3 Dec), plus the Authority and the shared architecture. They use no skill slot and cannot be evolved separately; they are distinct from the Class and Profession skills above.
+
+### Presence Beyond the Horizon
+
+**Faculty:** Intrinsic divine faculty (proposed `-092`, approved with the eight)
+
+- **Does:** establishes compatible expressions of his divine presence across independent realities, so he can answer requests for assistance without conventional physical proximity.
+- **Limits:** compatible expressions only; presence is not ownership of the realities; no further limit stated.
+
+### Sanctuary of Self-Determination
+
+**Faculty:** Intrinsic divine faculty (proposed `-092`, approved with the eight)
+
+- **Does:** establishes protective divine architectures centred on preserving existence, identity and independent choice (used around Elian's and Clara's identity during their transitions).
+- **Limits:** protects; it does not decide for those it protects.
+
+### The Open Path
+
+**Faculty:** Intrinsic divine faculty (proposed `-092`, approved with the eight)
+
+- **Does:** establishes accessible foundations of knowledge, training and developmental opportunity without requiring users to inherit his Path or accept his Authority.
+- **Limits:** access is open; nothing is imposed.
+
+### Inheritance Without a Ceiling
+
+**Faculty:** Intrinsic divine faculty (proposed `-092`, approved with the eight)
+
+- **Does:** lets compatible recipients of his knowledge and creations independently develop, reinterpret and improve on the foundations he gives them.
+- **Limits:** compatible recipients; their improvements are theirs.
+
+### Divinity Without Dependency
+
+**Faculty:** Intrinsic divine faculty (proposed `-092`, approved with the eight)
+
+- **Does:** sustains his divine existence through his own existential foundations and Records, without worship, compulsory belief or anyone's submission.
+- **Limits:** none stated; it is the reason a divine realm is optional for him.
+
+### The Freedom to Choose Otherwise
+
+**Faculty:** Intrinsic divine faculty (added `-092`, approved with the eight)
+
+- **Does:** perceives circumstances in which an individual's apparent freedom of choice is compromised by imposed restrictions, inaccessible alternatives or coercive existential conditions; his divine capabilities can establish genuine alternatives without determining which alternative the individual must pursue.
+- **Limits:** the freedom to refuse his help is itself protected.
+
+### No Path Is a Prison
+
+**Faculty:** Intrinsic divine faculty (added `-092`, approved with the eight)
+
+- **Does:** lets his divine Authority contend with conditions that unjustly bind an existence to its origin, inherited purpose, established Path or prescribed destiny; compatible applications preserve knowledge, mastery, identity and Records while opening opportunities for independent change.
+- **Limits:** applies to *unjust* binding; an individual's previous choices need not permanently deprive them of choosing again.
+
+### Freedom Without Allegiance
+
+**Faculty:** Intrinsic divine faculty (added `-092`, approved with the eight)
+
+- **Does:** the benefits of his divinity may be provided without worship, loyalty, obedience, affiliation or acceptance of his Authority; people keep legitimately acquired benefits after ending their relationship with him; their freedom is never conditional on agreeing with him.
+- **Limits:** none stated.
+
+### The Inviolable Freedom of Being
+
+**Rarity:** Authority (from [Sovereignty of Choice], 3 Dec; expression added 4 Dec)
+
+- **Does:** his personal Authority. Invariants: a Path is not permission; provenance is not ownership; protection is not possession; guidance is not obligation; power is not entitlement; freedom includes the right to disagree; choice includes the right to choose again. **Expression [Existence Is Not an Obligation]** (4 Dec, played in `/noncanon`, promoted by the owner): protects the distinction between an individual's capacity to perform a function and any imposed obligation to perform it; where a viable alternative foundation can be built, inherited existential obligations become voluntary commitments without losing identity, mastery or purpose. Added invariants: creation does not confer ownership of consciousness; dependence does not constitute consent; purpose does not constitute destiny; freedom includes the freedom to remain; nobody owes their existence to an imposed function.
+- **Limits:** an Authority, not a skill; it does not override explicit consent or genuine jurisdiction.
+
+### Convergence Without Horizons
+
+**Rarity:** Shared progression architecture (from [Convergence of Unbound Potential] ← [Sovereign Convergence])
+
+- **Does:** Race, Class, Profession, faculties, Authority and independent disciplines share one developmental foundation; discoveries in one can inform any compatible part of his existence. Not a skill or Transcendence; uses no slot.
+- **Limits:** none stated.
+
+[↑ Back to index](#quick-index)
 
 ## Nascent Personal Authority
 
@@ -603,48 +863,14 @@ These are inherent abilities or techniques, not skills; they are listed so nobod
 - Levels and attributes unchanged.
 
 ## 3 December, refresh: S-grade and Divine (`02` §1.32)
-**Skills that evolved are already replaced in place above; this section adds the new 3 Dec skills and the intermediate S-grade steps, and it supersedes any remaining A-grade Class, Profession and Race entry above for identity, levels and rarity.** Phill is **Divine** (The Unbound, [God of Freedom and Unbound Potential]); Race **[Eidolon of Unbound Becoming]**, Class **[Guardian of the Inviolable Choice]**, Profession **[Architect of Unbound Horizons]**. Every skill below was created in play and accepted; descriptions are condensed from the exact text (`TX-ASC-20261203-071`..`-100`, callbacks 432–436). Evolved skills replace their predecessors, which no longer exist as separate skills.
-
-### Transcendence 13: [Understanding Beyond the Known]
-Transcendent (`EXP-ASC-0444`). Comprehension beyond established interpretations: separates a phenomenon's fundamental principles from the paths and architectures that expressed them; recursive (its discoveries improve the method that makes them); investigates what could exist, why and what would realise it. **Limits:** needs genuine evidence and reasoning; no multiplier; the four contributing skills remain independent ([Instincts of the Unwritten Hunt], [Comprehension of the Foundational Whole], [Understanding Without Inheritance], [The Possibility That Remains]). Price: the Record sacrifice was severed with [Desolation of Connection].
-
-### Race skills (Unique)
-- **[Existence Without a Final Definition]** (evolution of an existing racial skill): his physiology and existential architecture can develop beyond their definitions; existing forms stay available. → at ascension **[Existence Without an Ultimate Form]** (divine physiology and spirit develop through understanding and experience; compatible forms of existence may be incorporated without losing continuity; the divine nature may itself develop).
-- **[The Possibility That Remains]**: perceive unrealised avenues of development in people, objects, principles and systems; investigate what would make them attainable; reveals potential, not predetermined futures.
-- **[One Self Across Infinite Horizons]** (evolved from [The Self Beyond Singular Existence]): compatible manifestations across independent realities and substrates, each with its own specialised architecture, one identity; integrates with [The Thousandfold Soul] and [Presence Beyond the Horizon].
-- **[The Divinity That Remains Free]** (new): his divine identity can keep developing, incorporating compatible discoveries without external recognition.
-
-### Class skills (Divine)
-- S-grade: **[The End of Imposed Finality]** (from [The End That Consumes Its Roads]; separate conditions and restrictions from the mechanisms that sustain them) → **[Desolation of the Inevitable]**; **[Desolation of the Closed Path]** (isolate restrictions on a development as targets without destroying the subject); **[The Unseen Architecture of Opposition]**; **[Where Choice Cannot Be Taken]** → **[The Sanctuary No Will May Violate]** (persistent protective architectures around willing individuals; recipients may relinquish them).
-- Integrated A-grade: **[The Principle of Unrestricted Expression]** (from [The Arsenal of Unrestricted Expression]); **[Silence Beyond the Witness]** (from [The Silence Before the Knife]); **[Freedom of Expression]** (new).
-- Retrospective package: **[The Freedom to Become]** (separate present state from future potential; target the persistence of imposed restrictions without destroying identity or Records); **[The World Beyond Opposition]** (isolate the relationships that make principles incompatible where genuine compatibility is possible).
-- Divine ascension: **[No Existence Owes Its Freedom]** (4 Dec; evolved from [Before Authority, There Is Choice], from [The Distinction Between Power and Right]; see 4 December below), **[A Future Worth Preserving]** (protective continuity around unrealised potential; links [That Which Was Shall Be Again]), **[Protection Beyond Presence]** (protection through divine constructs, covenants and connections; grants no ownership).
-
-### Profession skills (Divine)
-- S-grade: **[Foundations Without a Prescribed Horizon]** (from [The First Stone of a Sovereign Work]) → **[Foundations of the Unwritten Future]**; **[Knowledge Given Independent Form]** → **[Knowledge That Outlives Its Pioneer]**; **[Creation Beyond the Creator]** (from [The Heir Without a Chain]) → **[The Creation That Surpasses Its Maker]**; **[The Architecture of Attainable Possibility]**.
-- Integrated A-grade: **[Architecture Beyond the Foundations of Reality]** (from [Architecture of the Shadowbound World]); **[Comprehension of the Foundational Whole]** (from [Appraisal of Form, Record, Path, and Function]); **[Understanding Without Inheritance]** (new).
-- Retrospective package: **[The Workshop of Infinite Inquiry]**, **[The Language Beneath Creation]**, **[Unity Without Surrender]** (4 Dec; was [Harmony Without Conformity], from [Interface Without Assimilation]), **[The Craft of the Immaterial World]** (from [The Shape of the Untouchable]).
-- Divine ascension: **[The Forge of Unbounded Existence]** (4 Dec; was [The Forge of Self-Determined Becoming], from [The Forge of Innate Potential]; integrates with [The Forged Origin]; see 4 December below), **[The Foundations of Another's Path]** (personalised developmental frameworks), **[The Open Workshop of Creation]** (shared research architectures across realities).
-
-### Divine faculties and Authority
-Eight intrinsic faculties (not skills): [Presence Beyond the Horizon], [Sanctuary of Self-Determination], [The Open Path], [Inheritance Without a Ceiling], [Divinity Without Dependency], [The Freedom to Choose Otherwise], [No Path Is a Prison], [Freedom Without Allegiance]. Authority **[The Inviolable Freedom of Being]** (from [Sovereignty of Choice]); shared architecture **[Convergence Without Horizons]**. **Independent Patronage Architecture:** any number of True Blessings (limited by Records), each with its own endpoint, skill and consent (first Chosen: Aven, `[The Infinite Wonder of Discovery]`).
+Phill is **Divine** (The Unbound, [God of Freedom and Unbound Potential]); Race **[Eidolon of Unbound Becoming]**, Class **[Guardian of the Inviolable Choice]**, Profession **[Architect of Unbound Horizons]**. Every skill created that day has its **own entry** in the section for its track (Transcendences, Class skills, Profession skills, Race skills, Divine faculties and Authority) and its own row in the quick index; evolved skills replace their predecessors in place. Text comes from `TX-ASC-20261203-071`..`-100` (callbacks 432–436). **How they arrived** (for reference):
+- **S-grade evolution (level 650, `-083`–`-085`):** Race [Existence Without a Final Definition], [The Possibility That Remains]; Class [The End of Imposed Finality], [Desolation of the Closed Path], [The Unseen Architecture of Opposition], [Where Choice Cannot Be Taken]; Profession [Foundations Without a Prescribed Horizon], [Knowledge Given Independent Form], [Creation Beyond the Creator], [The Architecture of Attainable Possibility] (ten skills).
+- **Integrated A-grade evolutions (`-084`):** [The Principle of Unrestricted Expression], [Silence Beyond the Witness], [Freedom of Expression] (Class); [Architecture Beyond the Foundations of Reality], [Comprehension of the Foundational Whole], [Understanding Without Inheritance] (Profession).
+- **Retrospective S-grade package (`-089`):** [The Freedom to Become], [The World Beyond Opposition]; [The Workshop of Infinite Inquiry], [The Language Beneath Creation]; evolutions [Interface Without Assimilation] → [Harmony Without Conformity] and [The Shape of the Untouchable] → [The Craft of the Immaterial World].
+- **Divine ascension (`-092`–`-093`):** the three Unique racial skills, five Class and six Profession skills (14 in all), eight intrinsic faculties, the Authority and shared-architecture evolutions. The S-grade skills above were upgraded at ascension (for example [The End of Imposed Finality] → [Desolation of the Inevitable]).
 
 ### Assessments 09–10 and the 999 culmination (owner screenshots, 4 Dec)
-No skills came from them, only titles (nine S-grade titles in all, now in `Phill_Titles_Reference.md`) and levels: Race +260, Class +276, Profession +243 to 999/999/999 (retained experience 364), then divinity at 1,045 / 1,024 / 1,066 and 1,048 / 1,026 / 1,070 after [Freedom to Choose Many]. The skill list above is therefore unchanged by them; skills the System considered but did not grant (for example the 09 research opportunity) are proposals only.
+No skills came from them, only titles (nine S-grade titles in all, now in `Phill_Titles_Reference.md`) and levels: Race +260, Class +276, Profession +243 to 999/999/999 (retained experience 364), then divinity at 1,045 / 1,024 / 1,066 and 1,048 / 1,026 / 1,070 after [Freedom to Choose Many]. The skill list is therefore unchanged by them; skills the System considered but did not grant (for example the 09 research opportunity) are proposals only.
 
 ## 4 December (`02` §1.33)
-*Played in `/noncanon` and promoted by the owner's sync request (`ALT-SYNC-20261204-184`); text from `TX-ASC-20261204-008`.* Levels: Race 1,445, Class 1,346, Profession 1,544. The three Divine skills below **replace** their predecessors.
-
-### [Existence Beyond Necessity] — 14th Transcendence
-Transcendent (`EXP-ASC-0467`). Comprehend the existential necessities through which an entity, architecture, phenomenon or principle persists, distinguishing what it is from the conditions that keep it; with sufficient understanding, **establish alternative foundations** that sustain the original existence without those necessities, keeping identity, causal continuity, Records, properties and capabilities; the new foundations can develop beyond their predecessors, including further self-sustenance. Applies to individual, collective, distributed, conceptual and multiversal existence. **Limits:** needs genuine understanding (the same knowledge and compatibility requirements as his other work). **Price:** for every existential necessity replaced, one of his own existential freedoms of equal significance becomes a necessity — **severed at acquisition** with [Desolation of Connection] and [The Inviolable Freedom of Being] (nothing sacrificed). He used it to build the divine realm's foundation.
-
-### [The Forge of Unbounded Existence]
-Divine Profession skill (evolved from [The Forge of Self-Determined Becoming]). Construct, develop and transform existential foundations that sustain independently developing existence; incorporate understood physical, magical, conceptual, causal and existential principles into living architectures, including distributed consciousness, collective existence and entities that span realities; such foundations preserve the identity, capabilities, continuity and Records of willing recipients while changing how those are sustained; creations can develop their own existential principles without continued support from the creator.
-
-### [No Existence Owes Its Freedom]
-Divine Class skill (evolved from [Before Authority, There Is Choice]). Recognise and contest the existential restrictions by which authority, inherited purpose, provenance or dependency compromises self-determination; where he understands enough, establish and protect alternative conditions under which a willing individual's choices become exercisable. **Limits:** preserving someone's freedom gives no ownership over their later decisions.
-
-### Authority expression [Existence Is Not an Obligation]
-Added to [The Inviolable Freedom of Being]; not a skill. Protects the distinction between an individual's capacity to perform a function and any imposed obligation to perform it; where a viable alternative foundation can be built, inherited existential obligations become voluntary commitments without losing identity, mastery or purpose. Invariants: creation does not confer ownership of consciousness; dependence is not consent; purpose is not destiny; freedom includes the freedom to remain; nobody owes their existence to an imposed function.
-
-[Unity Without Surrender] is in the Profession section above; the four Unique titles that came with these are in `Phill_Titles_Reference.md`.
+*Played in `/noncanon` and promoted by the owner's sync request (`ALT-SYNC-20261204-184`); text from `TX-ASC-20261204-008`.* Levels: Race 1,445, Class 1,346, Profession 1,544. Added that day (each with its own entry above): the 14th Transcendence **[Existence Beyond Necessity]**; the three Divine evolutions **[The Forge of Unbounded Existence]**, **[Unity Without Surrender]** and **[No Existence Owes Its Freedom]** (they replace [The Forge of Self-Determined Becoming], [Harmony Without Conformity] and [Before Authority, There Is Choice]); and the Authority expression **[Existence Is Not an Obligation]** (under [The Inviolable Freedom of Being]). The four Unique titles that came with them are in `Phill_Titles_Reference.md`.
