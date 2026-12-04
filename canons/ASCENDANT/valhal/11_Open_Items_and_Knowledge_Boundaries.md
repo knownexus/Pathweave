@@ -70,3 +70,6 @@ Record actual story developments through the normal transcript/checkpoint/sync p
 - **Valhal Training Reality:** Valdemar and Gudrun designed an S-grade, ecology-free reality with restoration on request (20 trillion MC for 100 km² is the reference price; their 10 km² design has an individual quotation, not ordered). Gudrun settled 30% mountains.
 - **Restoration insurance:** the Restoration Trust covers those who cannot pay (coverage declines with grade); **Valdemar's own restoration costs nothing** (Phill waives it); an ordinary mortal about 10m MC. **Consent rule** (Phill to Gudrun): a warrior who says "if you kill me, I'll stay dead" will not be offered resurrection; the last explicit statement counts; ambiguity calls Phill. Gudrun will add it to Valhal's warrior education.
 - **Gudrun** declined to sell Valhal for 10 quadrillion MC (invited investment instead). The Rock of Valdemar and the flagstone joke are unchanged.
+
+## Addition — 4 Dec 2026
+Valdemar approved **Valdemar's Regrettable Playground** as the working title of the sparring cosmos in Phill's divine realm (`divine_realm/02`): an isolated, restoring world for consensual divine contests, with mountain ranges hundreds of kilometres high; he volunteered for durability testing and asks for the rematch with Phill. Not a Valhal institution; no Valhal rule applies to it.

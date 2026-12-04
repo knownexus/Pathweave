@@ -75,3 +75,6 @@ The tenth Transcendence [The Forged Origin] now uses nonconsumed knowledge-borne
 
 ## ALT-SYNC-20261203-179 — the thirteenth Transcendence
 **[Understanding Beyond the Known]** (3 Dec refresh; Record sacrifice severed with [Desolation of Connection]): recursive comprehension beyond established interpretations. The confirmed count is **13**, superseding 12. Full entry in `Phill_Skills_Reference.md` (S-grade and Divine section) and `02` §1.32.
+
+## ALT-SYNC-20261204-184 — the fourteenth Transcendence
+**[Existence Beyond Necessity]** (4 Dec; played in `/noncanon`, promoted by the owner; price severed with [Desolation of Connection] and [The Inviolable Freedom of Being]): comprehend the necessities that keep an existence going and build alternative foundations that sustain it without them, preserving identity, continuity, Records and capabilities. The confirmed count is **14**. Details: `Phill_Skills_Reference.md` ("4 December"), `02` §1.33.

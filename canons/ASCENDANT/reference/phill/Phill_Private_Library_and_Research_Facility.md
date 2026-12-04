@@ -226,3 +226,6 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 
 ## Realm plan — ALT-SYNC-20261121-153 (21 Nov)
 - Phill wants to build a realm with [The First Stone of a Sovereign Work] and **move the whole facility into it** (`TX-ASC-20261121-021` 0010, `-022` 0001: relocating a thing's causal location is "kind of my thing"). Villy and the Wyrmgod distinguish constructing a realm from creating a Divine Realm. Not started.
+
+## Addition — 4 Dec 2026
+Phill built his own divine realm, **The Unbound Horizons** (`../../divine_realm/00_UNBOUND_HORIZONS_INDEX.md`); the Forge Constellation and the Infinite Athenaeum are the natural homes for his workshops and research. **The facility has not been moved** into it (open, `divine_realm/06`).

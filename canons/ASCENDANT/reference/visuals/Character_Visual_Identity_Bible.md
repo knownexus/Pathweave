@@ -466,3 +466,6 @@ When Phill approves a permanent visual change:
 5. verify all changed files from live GitHub before claiming success.
 
 Temporary scene states do **not** require permanent lock changes unless Phill explicitly makes them durable canon.
+
+## Addition — Clara (the System; 4 Dec 2026, `ALT-SYNC-20261204-184`)
+**Clara** (manifestation; played in `/noncanon`, promoted by the owner): a woman in her late twenties, **shoulder-length dark brown hair, warm amber eyes**, a gently expressive face; cream knitted jumper, dark trousers, comfortable shoes; "nothing particularly imposing". Height not stated (assume mid-height, below Phill). Status: LOCKED to those details; everything else is open. No Vex icon.
