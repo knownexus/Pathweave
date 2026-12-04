@@ -35,7 +35,7 @@ Pre-fork material may be common ancestry, but post-fork writable records remain 
 
 Inside the selected story canon, use this fact priority:
 
-1. `02_Phill_Stat_Sheet.md` / `02b_Mira_Stat_Sheet.md` — current mechanics. Never recalculate or override explicit values.
+1. `02_Phill_Stat_Sheet.md` / Mira's `character_sheets/system_profiles/Mira_System_Profile.md` — current mechanics. Never recalculate or override explicit values.
 2. `01_Character_Bible.md` — personality, voice, status, motivations and character-knowledge boundaries.
 3. `03_Relationship_Map.md`.
 4. `04_Timeline.md`.

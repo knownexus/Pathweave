@@ -269,7 +269,7 @@ if "ASCENDANT" in branches:
     _, asc_sync = extract_state_ids(asc_state, "ASCENDANT")
 
     authority_files = [
-        "01_Character_Bible.md", "02_Phill_Stat_Sheet.md", "02b_Mira_Stat_Sheet.md",
+        "01_Character_Bible.md", "02_Phill_Stat_Sheet.md",
         "03_Relationship_Map.md", "04_Timeline.md", "05_Open_Threads_and_Unfinished_Business.md",
         "06_Resolved_Threads.md", "07_Rules_and_System_Mechanics.md", "07b_Mechanics_Reference.md",
         "08_Retcons_and_Corrections.md",
@@ -283,7 +283,7 @@ if "ASCENDANT" in branches:
             error(f"{path} lacks current ASCENDANT branch guard")
         if "ALT persistent canon only" in head or "update MAIN" in head:
             error(f"{path} reintroduced legacy ALT/MAIN branch-guard wording")
-        if filename in {"02_Phill_Stat_Sheet.md", "02b_Mira_Stat_Sheet.md"} and asc_sync:
+        if filename == "02_Phill_Stat_Sheet.md" and asc_sync:
             if asc_sync not in text[:5000]:
                 error(f"{path} top currentization metadata does not mention latest safe sync {asc_sync}")
 
@@ -296,7 +296,7 @@ if "ASCENDANT" in branches:
         error("ASCENDANT skill-sheet index lacks ASCENDANT branch guard")
     if "canons/ALT/" in skill_index:
         error("ASCENDANT skill-sheet index still routes mechanics through obsolete canons/ALT paths")
-    for expected in ("canons/ASCENDANT/02_Phill_Stat_Sheet.md", "canons/ASCENDANT/02b_Mira_Stat_Sheet.md"):
+    for expected in ("canons/ASCENDANT/02_Phill_Stat_Sheet.md", "canons/ASCENDANT/character_sheets/system_profiles/Mira_System_Profile.md"):
         if expected not in skill_index:
             error(f"ASCENDANT skill-sheet index missing authority path {expected}")
     if "BRANCH GUARD: ASCENDANT persistent canon only" not in char_index[:300]:

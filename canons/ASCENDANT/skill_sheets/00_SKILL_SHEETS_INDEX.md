@@ -6,9 +6,9 @@
 
 These files are **fast-reference mirrors**, not a new mechanics authority tier.
 
-For Phill mechanics, `canons/ASCENDANT/02_Phill_Stat_Sheet.md` is authoritative. For Mira mechanics, `canons/ASCENDANT/02b_Mira_Stat_Sheet.md` is authoritative. Never recalculate, “correct,” or override an explicit value from File 02/02b because a skill sheet looks stale.
+For Phill mechanics, `canons/ASCENDANT/02_Phill_Stat_Sheet.md` is authoritative. For Mira mechanics, `canons/ASCENDANT/character_sheets/system_profiles/Mira_System_Profile.md` is authoritative. Never recalculate, “correct,” or override an explicit value from File 02 or Mira's profile because a skill sheet looks stale.
 
-If a skill sheet conflicts with File 02/02b, a newer PENDING ledger entry, or an explicit correction/retcon, the skill sheet loses and must be repaired.
+If a skill sheet conflicts with File 02 or Mira's profile, a newer PENDING ledger entry, or an explicit correction/retcon, the skill sheet loses and must be repaired.
 
 ## Files
 

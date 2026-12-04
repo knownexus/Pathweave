@@ -6,7 +6,7 @@
 
 ## Authority and sourcing
 
-This folder is a **reference layer**, not a new canon-authority tier. If it conflicts with ASCENDANT domain authority, use the normal project priority: File 02/02b mechanics → Character Bible → Relationship Map → Timeline → Open/Resolved Threads → Retcons/Corrections → Rules/System Mechanics → Glossary → archival source.
+This folder is a **reference layer**, not a new canon-authority tier. If it conflicts with ASCENDANT domain authority, use the normal project priority: File 02 and the character stat sheets (`character_sheets/system_profiles/`) → Character Bible → Relationship Map → Timeline → Open/Resolved Threads → Retcons/Corrections → Rules/System Mechanics → Glossary → archival source.
 
 For Vex Inc-specific exact wording, the supplied clean transcript covering turns 0000–1184 is the principal archival source for the formation/interview/hiring arc. Current-state facts safely merged through `ALT-SYNC-20261011-011` remain authoritative where later than a source scene. The `ALT-` prefix is retained because it is the historical durable sync identifier from before the story-canon rename.
 

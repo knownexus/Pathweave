@@ -36,7 +36,7 @@ The transcript-tail monitor is mandatory project-wide runtime behavior. At rough
 
 ## 3. Canon authority inside a selected story canon
 
-1. `02_Phill_Stat_Sheet.md` / `02b_Mira_Stat_Sheet.md` — current mechanics; explicit values win and are never recalculated away.
+1. `02_Phill_Stat_Sheet.md` / Mira's `character_sheets/system_profiles/Mira_System_Profile.md` — current mechanics; explicit values win and are never recalculated away.
 2. `01_Character_Bible.md` — personality, voice, status, motivations, character-knowledge boundaries.
 3. `03_Relationship_Map.md`.
 4. `04_Timeline.md`.
