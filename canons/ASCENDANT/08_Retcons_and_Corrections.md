@@ -832,9 +832,9 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Formatting:** "avoid diagrams and special formatting, it doesn't transcribe well" (`-010` 0001).
 - **Superseded by earlier owner rulings:** the opening assistant plan (`-001` 0002) says Umbra's Covenant acceptance "remains pending" (owner: **implicit**) and reconstructs levels and assessments (the owner's screenshots, `ALT-SYNC-20261204-180`, settled them). It gives fixed growth as 194,400; the Divine schedule gives **252,000**, and the replay's own attribute reconciliation (`-008` 0008) reproduces exactly from the 252,000 method (`02` §1.2 Rec. 8).
 **Drift and ambiguities found in review (for the owner; not corrected on page):**
-- **Umbra says "my husband"** four times (`-006` 0002, 0018, 0030; `-009` 0002); canon has Phill and Umbra engaged, not married. Treated as affectionate shorthand; flagged.
-- **Persona labels in a private setting:** Umbra calls Jake "Pew" (`-006` 0002) and Jake says "It's Make Make" (`-010` 0014); the characters are at Willowmere or in the realm, where real names apply.
-- **Elian's pronouns** alternate ("it", "they", "he"); not fixed.
+- **Umbra's "my husband"** (four times: `-006` 0002, 0018, 0030; `-009` 0002) — **owner ruling (4 Dec): not an error.** **Make Make and Stab Stab (the Order personas) are pretending to be married**; **Phill and Umbra are engaged**. She is speaking in the cover joke; their real status is unchanged.
+- **Persona labels in a private setting** (Umbra calls Jake "Pew", `-006` 0002; Jake says "It's Make Make", `-010` 0014) — **owner ruling (4 Dec): a mistake.** Real names apply at Willowmere and in the realm; "Pew" and "Make Make" there are drift, not canon.
+- **Elian's pronouns** — **owner ruling (4 Dec): "he" and "they" are both valid** (use either); "it" in the export is not endorsed.
 - **Clara's "ninety-three eras":** the System observed the multiverse for ninety-three eras; Villy has been a god for the same count (owner-directed level scale, `02` §1.32). Not reconciled with the registry's 48 eras reached by restoration.
 - **RU accounting** (gross 267.96tn etc.), the **Blessing costs** (80bn–1.68tn RU), the **quest costs** (22 RU) and the **23× comparison with Villy** are assistant models; flagged "newly proposed sandbox mechanics" in the source.
 - **The realm's cost:** none stated (`divine_realm/04`).

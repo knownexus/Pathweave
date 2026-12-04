@@ -205,4 +205,4 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 ## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
 - Learned that **Clara is the System** and Phill's second Chosen (Clara sent him a private notification inviting "feedback"); "Please tell me your second Chosen isn't the fucking System." Accepted **[Sandwiches]** and holds the Common title **[Appreciator of Sandwiches]** ("I'm going to have that in my fucking Records forever"). Clara joined Jakeism as an **Unfollower**; Jake: "I'm making a sandwich. I'm not dealing with this."
 - Wants the afternoon tea Villy now owes him; calls Phill "brother"; Phill reminds him Villy once locked him in an alchemy lab and poisoned him (he was just an archer before).
-- Persona drift: Umbra addresses him as "Pew" in a private setting (`08`).
+- Persona slip (owner: a mistake, 4 Dec): Umbra calls him "Pew" and he says "It's Make Make" at Willowmere and in the realm; real names apply in private settings (`08`).

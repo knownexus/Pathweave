@@ -462,8 +462,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Confirm that the whole 4 Dec `/noncanon` export is canon as played (the sync request was read as the explicit canon action; the assistant's sandbox labels were kept as provisional where they concern the RU accounting).
 - Are the **RU (Record Unit) figures** to stand (gross 267.96tn, available 172.108tn, Blessing costs 80bn–1.68tn), or should Records stay unquantified?
 - **Names:** are *The Unbound Horizons* and the seven region names final? **Governance** of the realm; **Sanctuary** admissions and capacity; does the realm cost Records; when does the facility move into it?
-- **Clara and Elian:** their Paths; Elian's form and pronouns; whether the joint investigation continues; compensation for Phill from the System (none negotiated).
-- **Umbra's "my husband"** (four times) and the **persona names** ("Pew", "Make Make") in private: drift to fix, or intentional?
+- **Clara and Elian:** their Paths; Elian's form; whether the joint investigation continues; compensation for Phill from the System (none negotiated).
+- ~~Umbra's "my husband", the persona names in private, Elian's pronouns~~ **Answered by the owner (4 Dec):** Make Make and Stab Stab pretend to be married and Phill and Umbra are engaged; "Pew"/"Make Make" in private were a mistake; "he" and "they" are both valid for Elian.
 - Should Mira, Art, Artemis and Eve (and later Hilda, Saelira, Aeon) be told Clara is the System, and who tells them?
 - The progression assessments Clara deferred "until tomorrow": run and when?
 - Does Phill build an independent, non-conscious progression architecture ("in a few eons")?

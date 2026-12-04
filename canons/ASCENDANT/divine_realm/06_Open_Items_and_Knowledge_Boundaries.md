@@ -29,3 +29,4 @@
 - Do not let automatons become sapient without the recognition safeguard applying.
 - Do not treat the RU figures as published Primal Hunter mechanics; they are assistant-modelled and provisional (`09`).
 - The scene's day and hour: the same in-story day, late afternoon into evening after the earlier tea; Phill asked for the rest of the evening "without gaining another level" (Clara deferred progression assessments until the next day).
+- **Umbra's "my husband"** in these scenes is the Make Make / Stab Stab cover joke (the personas pretend to be married); **Phill and Umbra are engaged** (owner, 4 Dec). Real names, not personas, apply in the realm. **Elian:** "he" and "they" are both valid.
