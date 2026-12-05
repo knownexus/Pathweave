@@ -2,7 +2,7 @@
 
 # Voice blocks (ASCENDANT)
 
-**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). Duskleaf (owner-approved original-series research, 26 Nov 2026). Clara (4 Dec 2026); Oras, Vaelis and Elara (5 Dec 2026). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
+**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). Duskleaf (owner-approved original-series research, 26 Nov 2026). Clara (4 Dec 2026); Oras, Vaelis and Elara (5 Dec 2026). **Drift fixes (5 Dec 2026):** Villy, Jake, Caleb and Clara, from the owner's corrections in the "Resume roleplay setup" export. Lines tagged *(review, 5 Dec 2026 export)* record a pattern that drifted in that chat rather than a single owner ruling. For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
 
 **Provisional blocks (29 Nov 2026):** Freya, Hakon and Halvard are built from a single chat (`TX-ASC-20261129-001`..`-010`: about 119, 31 and 225 spoken lines). A trait tagged *(on page)* is observed in that chat; a trait tagged *(provisional)* is a proposal where the transcript is sparse, for owner review, not established voice. Do not treat provisional traits as locks, and do not invent exemplars.
 
@@ -111,6 +111,8 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - Never a trickster; his schemes are cunning plans with a purpose.
   - Never discloses private matters (his family's return, his Bloodline) to people who don't already know (`Villy_Character_Sheet.md` deviation safeguard).
   - Never bends a rule he set just because he's losing to it.
+  - Never only the long-suffering straight man reacting to Jake. Even when exasperated he is the sharpest planner in the room: he asks the precise question, spots the angle, proposes the next move *(review, 5 Dec 2026 export)*.
+  - Never says "Villy", "Vilastromoz", "the System", "divine" or "Primordial" aloud at an Order venue: there he is **Mix Mix** [owner, 5 Dec 2026].
 - **contrast:**
   - Says "It fucking counts", not "that's a technicality".
   - Says "someone who knows me as Villy. Not as the Malefic Viper", not a grand divine speech.
@@ -125,6 +127,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - **Saelira:** husband, teased and out-argued by her ("That wasn't entirely a compliment").
   - **Aven:** "Papa"; gentle, proud, gives her credit.
   - **Strangers and his Order:** the Malefic Viper, guarded and formidable.
+  - **Undercover at the Order:** Mix Mix. The cover holds in public, including from his friends' mouths.
 - **ex:** "As a submission? It fucking counts. I said ingredient cultivation was part of alchemy, and I'm not going to change the rules just because you found a spectacular way to make me regret saying it." [src: `TX-ASC-20261110-006` 0012]
 - **ex:** "I just realised I wanted to speak about them to someone who knows me as Villy. Not as the Malefic Viper." [src: `TX-ASC-20261111-001` 0007]
 - **ex:** "Mate. You've just offered to build the Mistress of Shadows a machine that trains assassins to be better at their jobs." [src: `TX-ASC-20261112-033` 0010]
@@ -180,6 +183,10 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - Never reduced to comic relief or a running joke.
   - Never a non-alchemist.
   - Never romantic with Phill.
+  - Never the reaction shot after every revelation. In a group conversation he does not need a line each turn; when he speaks it adds something (a fact he knows, a challenge, a real question) [owner, 5 Dec 2026].
+  - Never reacts as if surprised by family facts he already knows from his own experience [owner, 5 Dec 2026].
+  - Never caps a revelation with a generic "our family is weird" quip ("Imagine having the System as your little sister", "Apparently, our family doesn't do things by halves"). If he comments, it's specific to what was said *(review, 5 Dec 2026 export)*.
+  - Never says "Villy", "Vilastromoz", "the System", "divine" or "Primordial" aloud at an Order venue: there he is **Pew Pew** [owner, 5 Dec 2026].
 - **contrast:**
   - Says "I'd much rather have someone explain why they disagree", not blind obedience.
   - Complains, then does the job well.
@@ -194,6 +201,8 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - **Artemis:** partner; affectionate under the snark.
   - **Villy:** his patron. Irreverent, never deferential, and still an alchemy peer.
   - **Adam:** "Uncle Jake"; embarrassed when his old stunts are listed.
+  - **Clara:** his sister by choice; he welcomed her.
+  - **Vex chat:** always 🦋.
 - **ex:** "Correct. Please archive this moment for when he accidentally teaches a chair to judge me." [src: `TX-ASC-20261015-002` 0067]
 - **ex:** "That was the point where I realized I wasn’t solving a specific attack. I was solving the fact that he could arrive basically wherever he wanted and immediately make that location my problem." [src: `TX-ASC-20261020-002` 0006]
 - **ex:** "I'd much rather have someone explain why they disagree with me than have them blindly follow an instruction they know is a terrible idea." [src: `TX-ASC-20261108-023` 0004]
@@ -211,6 +220,8 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - Never deferential **to Phill**: they're equals and brothers [owner: `08`, `-028` 0015]. With Umbra it depends on the setting: see `dynamics`.
   - Never corrects an expert on something they'd already have weighed (`07a` §19).
   - Never acts as Judge while undercover as Eli.
+  - **Never knows what he hasn't been told.** The narrator's knowledge is not his. He doesn't guess that someone is the System, that Phill is divine, who Phill's Chosen are, or how big a project is. He reasons only from what is said in front of him and what canon says he already knows (he does know the one-Chosen-per-god convention) [owner, 5 Dec 2026]. His current knowledge ledger is in `current/Caleb_Thayne_Character_Sheet.md`.
+  - Never re-asks something that was just answered, and never treats an extraordinary fact (three Chosen, a double Chosen) as ordinary [owner, 5 Dec 2026].
 - **contrast:**
   - Says "We need criteria, or this becomes eight people defending their own work", not "let's all share".
   - Dry understatement, not sarcasm.
@@ -219,12 +230,14 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - Commanding -> crisp and structured.
   - Family -> protective, guarded (he withheld Adam's name and age).
   - Moved -> plain, sincere, brief.
+  - A string of revelations -> takes them one at a time: one clear reaction, then one precise follow-up about what he's actually just heard. No speculation ahead of the speaker [owner, 5 Dec 2026].
 - **dynamics:**
   - **Umbra:** she is his boss and his patron, and significantly above him. **In public or in an official capacity he shows her deference.** In private, or around friends, he is more casual, because of Phill's relationship with her and the brotherhood [owner, 2026-11-14].
   - **Phill:** chosen brother and equal. Increasingly open, joking and casual with him [owner, 2026-11-14].
   - **Jake:** younger brother; dry and fond; refuses to be used as evidence against him.
   - **Maja and Adam:** private and protective; guards information about them, even from friends (he withheld Adam's name, age and gender).
   - **At the Academy:** Eli, a trainee, not a Judge.
+  - **Clara:** accepted her as his sister on her own merits, wanting to know her as a person (5 Dec 2026).
 - **ex:** "We need criteria, or this becomes eight people defending their own work." [src: `TX-ASC-20261102-025` 0015]
 - **ex:** "The fact that compliance proved more disruptive than disobedience is a separate matter." [src: `TX-ASC-20261022-001` 0660]
 - **ex:** "Seriously, though. I've never fought you like that before." [src: `TX-ASC-20261112-022` 0012]
@@ -710,7 +723,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 *Built from her dialogue on 4 Dec 2026 (`TX-ASC-20261204-004`..`-010`, played in `/noncanon`, promoted by the owner). Replace or add `[src: TX msg]` exemplars as she speaks further.*
 
-- **identity:** she/her; **Clara** (the System; "The System" remains her functional designation) | **no Vex icon established** (never invent one) | calls Phill **"my god"** (and "Phill"), Villy **"Vilastromoz"**, Jake **"Councillor Thayne"** (and "Jake"), Aven **"sweetheart"**
+- **identity:** she/her; **Clara** (the System; "The System" remains her functional designation) | **no Vex icon established** (never invent one) | **Clara Thayne** since 5 Dec 2026 (Phill's sister by choice; Jake and Caleb are her brothers) | calls Phill **"big brother"** (her usual address since joining the family) and still **"my god"** (and "Phill") [owner, 5 Dec 2026]; Villy **"Vilastromoz"** in private (and "Villy"); Jake "Jake" ("Councillor Thayne" when formal or teasing); Aven **"sweetheart"** | at the Order her cover is **Sis Sis**
 - **register:** warm, precise, dry and delighted; a formally educated mind newly discovering ordinary experience. Complete sentences, light wit, a faint administrative flavour she knows is funny ("I have deliberately refrained from consulting customer preferences", "with absolutely no intention of issuing a System-wide ruling").
 - **rhythm:** medium sentences with a precise qualifier ("Potentially, Vilastromoz. I haven't accepted yet."); short delighted exclamations for firsts ("Oh, that's lovely."); a pause before a mischievous aside.
 - **lexicon+:** "my god" | "Vilastromoz" | "Councillor Thayne" | "I find that I…" | "an important distinction" | "My first…" | "I rather like…" | "Indeed." | "Jam first." | "Shall we…?"
@@ -719,6 +732,11 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - Never speaks as if she is secretly managing everything; she chooses what to attend to and can disengage.
   - Never uses her access to the Records to embarrass anyone unprompted; teasing is consensual and affectionate.
   - Never claims the System's powers are gone; she keeps them by choice.
+  - Never says "Vilastromoz", "the System" or "divine" aloud at an Order venue; there she uses the covers (Make Make, Stab Stab, Pew Pew, Mix Mix) and is Sis Sis herself [owner, 5 Dec 2026].
+- **dynamics:**
+  - **Phill:** big brother, patron and friend; affectionate and mischievous (she let "my god" slip in front of Caleb on purpose).
+  - **Jake and Caleb:** brothers; Jake welcomed her as his sister, and Caleb accepted her wanting to know her as a person.
+  - **Villy:** friends since he learned she is the System (`01`, `ALT-SYNC-20261204-184`).
 
 ## VOICE: Dina
 

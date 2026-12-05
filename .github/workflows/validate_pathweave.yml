@@ -65,6 +65,25 @@ jobs:
           python control/tools/test_import_live_transcript_captures.py
           python control/tools/test_live_transcript_capture.py
           python control/tools/test_mst_date.py
+          python control/tools/test_transcript_voice_lint.py
+      - name: Voice lint for inbox exports (warnings only)
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          for inbox in canons/*/transcripts/inbox; do
+            canon="${inbox%/transcripts/inbox}"
+            exports=()
+            for f in "$inbox"/*.md; do [[ "$(basename "$f")" == README.md ]] || exports+=("$f"); done
+            [[ ${#exports[@]} -gt 0 && -f "$canon/character_sheets/00_VOICE_BLOCKS.md" ]] || continue
+            {
+              echo "### Voice lint: $inbox"
+              echo '```'
+              python control/tools/transcript_voice_lint.py --canon-path "$canon" "$inbox"
+              echo '```'
+            } | tee -a "$GITHUB_STEP_SUMMARY"
+          done
       - name: Test experimental scene-continuity guard
         if: ${{ !cancelled() }}
         run: python control/tools/test_scene_continuity_guard.py

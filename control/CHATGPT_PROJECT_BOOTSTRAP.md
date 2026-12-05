@@ -20,7 +20,7 @@ If live GitHub cannot be verified, do **not** resume or mutate persistent Pathwe
 2. Read `control/00_README_INDEX.md` first at that SHA.
 3. At the same SHA, read `control/00b_Project_Instructions_and_Session_Rules.md` and `control/branch_registry.yaml`.
 4. Resolve the selected canon from the registry (`primary` unless Phill explicitly selected another registered canon).
-5. At the same SHA, read that canon's current state, live ledger, rules, and relevant authority/reference files.
+5. At the same SHA, read that canon's current state, live ledger, rules, and relevant authority/reference files. In ASCENDANT this includes the voice block (`character_sheets/00_VOICE_BLOCKS.md`) of everyone on the `**Present:**` line, before anyone speaks.
 6. Check PENDING ledger entries before relying on stale long-term prose for facts they changed.
 
 Never assemble startup state from multiple moving revisions of `main`.

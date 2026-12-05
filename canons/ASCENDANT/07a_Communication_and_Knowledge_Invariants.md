@@ -222,7 +222,7 @@ Phill strongly advocates autonomy and choice; it is central to his Path. That do
 - Rules 15–16 still govern scope where consent *is* needed.
 
 ### 26. Voices come from the voice blocks (`ALT-SYNC-20261114-133`)
-Before writing dialogue for a character who has a block in `character_sheets/00_VOICE_BLOCKS.md`, load it, at `[[start]]` for everyone on the Present line and whenever they join a scene. Follow its `lexicon-`, `never` and `contrast` lines over any habit picked up in the current chat. Exemplars show the voice; don't recycle them as dialogue.
+Before writing dialogue for a character who has a block in `character_sheets/00_VOICE_BLOCKS.md`, load it, at `[[start]]` for everyone on the Present line and whenever they join a scene. Follow its `lexicon-`, `never` and `contrast` lines over any habit picked up in the current chat. Exemplars show the voice; don't recycle them as dialogue. Re-read the main speakers' blocks at the 15–20-exchange re-grounding cadence (`00d` §10): long chats drift even when facts don't.
 
 ## Established address terms — Villy (ALT-SYNC-20261112-119)
 

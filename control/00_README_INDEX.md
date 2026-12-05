@@ -18,7 +18,7 @@ Before the first in-character reply:
 4. Check PENDING ledger entries before trusting long-term prose for the facts they change.
 5. Start the transcript-tail monitor (`00f`) in every chat, RP or OOC.
 
-Run the fail-closed gate in `00b` (`control/tools/startup_check.py --emit-content`, or the equivalent live GitHub reads). It emits the core set; the larger authority files and `control/00g_Transcript_Capture_Architecture.md` are verified and listed as `on_demand`, to be read at the same SHA when needed (`control/00d_Runtime_Fast_Path.md`). A passing receipt does not replace interpreting PENDING entries or scene-relevant canon.
+Run the fail-closed gate in `00b` (`control/tools/startup_check.py --emit-content`, or the equivalent live GitHub reads). It emits the core set, plus the voice blocks of everyone on the `**Present:**` line (`voices`); the larger authority files and `control/00g_Transcript_Capture_Architecture.md` are verified and listed as `on_demand`, to be read at the same SHA when needed (`control/00d_Runtime_Fast_Path.md`). A passing receipt does not replace interpreting PENDING entries or scene-relevant canon.
 
 ## 3. Authority inside a canon (highest first)
 
@@ -40,6 +40,7 @@ Routing comes from the registry and the canon's `12_TRANSCRIPT_INDEX.md`: packag
 
 - `control/` live operating docs; `canons/ROOT/` and `canons/ASCENDANT/` persistent canons (with their `transcripts/` and legacy `transcript_archive/`); `chapters/`, `history/`, `reference/` evidence and reference; `transcripts/` shared non-canon.
 - `00b` operating procedure · `00c` command reference · `00d_Runtime_Fast_Path.md` speed aid · `00f` tail monitor · `00g` capture architecture (on demand).
+- `control/tools/transcript_voice_lint.py <export or package>` warns about voice drift in a transcript (wrong Vex emoji, Order covers broken aloud, forbidden phrases, heavy swearing, repeated lines, `((…))` corrections); CI runs it on inbox exports as warnings only.
 - `00_CANON_BRANCHES.md` is a deprecated compatibility note, not a router; `00e_GitHub_Runtime_Override.md` is retired (folded into `00b`).
 
 Writes use one verified base, one commit per logical operation, an expected-head lease and a reread before reporting success (`00b` §10).

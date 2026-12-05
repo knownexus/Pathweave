@@ -40,6 +40,17 @@
 ## Knowledge safeguard
 - Caleb **does not know** the later private banana-contract joke. An assistant line implying otherwise was corrected immediately and is not story knowledge.
 
+## What Caleb has been told — 5 Dec 2026 lunch (pending `[[sync]]` of the "Resume roleplay setup" export)
+Phill briefed him at the Order restaurant, easiest news first. He knows **only** these, plus what earlier canon says he knows. Anything else from the last few days, assume he hasn't heard (owner corrections, 5 Dec 2026; voice block `never` rule).
+- **Wedding:** Phill and Umbra have a date. It is **30 days from 5 Dec 2026**; he will keep it clear and expects invitations.
+- **Wedding reality:** Phill is making a custom reality for it, **from scratch**, concept developed with the System. It isn't finished; **Novi and Umbra** are designing it together.
+- **Wealth:** Phill is extremely wealthy, partly from selling realities and planets to the System. About **18 sextillion credits** liquid; net worth possibly much higher. He was **not** there for the jet-ski episode.
+- **Resurrection:** now available multiversally. The dead can choose to return, delay, return elsewhere or decline. There's a cost, covered in most cases by a trust fund Phill set up with the System; Phill can waive it personally, and will turn up himself if coercion is suspected.
+- **Clara:** one of the beings Phill helped become an individual. She **is the System**. She is now his sister; he accepted her on her own merits.
+- **Phill is a god:** shown his title and moniker (The Unbound, God of Freedom and Unbound Potential). Recently ascended; "still me, still a menace".
+- **Three Chosen**, past the one-Chosen-per-god convention (which Caleb already knew). Multiple Chosen are part of Phill's nature, each link legitimate and undiminished. In order: **Aven** (Caleb knows Phill's relationship with her), **Clara** (Phill is the System's patron), and **Novi**, who is Chosen by **both Phill and Umbra**. Caleb had not known a double Chosen was possible.
+- **Not told** (as of the end of lunch): how Phill ascended, his divine level or Circle, the Void and Oras, Covenant or System-personhood mechanics, or anything about the other Chosen beyond the above.
+
 ## Currentization — ALT-SYNC-20261022-030
 - Until Jake told him, did not know Phill can give people skills.
 - Accepted the cover name **Elias/Eli** and read the Academy agreement; asked for one restoration clause to be tightened before signing (signing not on-page). Now active in the Academy as Eli (see the undercover-exercise reference).

@@ -157,7 +157,7 @@ Aliases, disguises, memory restrictions, projections, avatars, capacities, tempo
 
 ## 7. Roleplay portrayal and player agency
 
-`07_Rules_and_System_Mechanics.md` defines the mandatory scene format and Vex-chat display rules. In ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md` adds mandatory channel, knowledge and portrayal (anti-drift) safeguards. Follow both before writing in-character.
+`07_Rules_and_System_Mechanics.md` defines the mandatory scene format and Vex-chat display rules. In ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md` adds mandatory channel, knowledge and portrayal (anti-drift) safeguards, and `character_sheets/00_VOICE_BLOCKS.md` holds each character's voice (`07a` §26). Follow all three before writing in-character.
 
 Adult intimacy, romance and kink: `control/00j_Adult_Intimacy_and_Romance.md` (all canons).
 

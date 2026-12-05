@@ -56,4 +56,23 @@ class StartupCheckTests(unittest.TestCase):
         self.files['control/branch_registry.yaml'] = 'primary: ASCENDANT\nbranches:\n  ASCENDANT:\n    path: ../escape\n'
         with self.assertRaises(startup.StartupError): startup.inspect_snapshot(self.read, None)
 
+    def test_voice_blocks_for_present_cast(self):
+        self.files['canons/ASCENDANT/00_CURRENT_STATE.md'] = '# State\n**Present:** Phill, Jake, Gudrun and Clara.\n'
+        self.files['canons/ASCENDANT/character_sheets/00_VOICE_BLOCKS.md'] = (
+            '# Voice blocks\n\n## VOICE: Jake\n- **identity:** Vex 🦋\n\n---\n\n## VOICE: Villy\n- x\n\n'
+            '# Added later\n\n## VOICE: Clara\n- **identity:** she/her\n')
+        voices = startup.inspect_snapshot(self.read, None)['voices']
+        self.assertEqual(voices['present'], ['Phill', 'Jake', 'Gudrun', 'Clara'])
+        self.assertEqual(voices['loaded'], ['Jake', 'Clara'])
+        self.assertEqual(voices['missing'], ['Phill', 'Gudrun'])
+        self.assertIn('🦋', voices['blocks']['Jake'])
+        self.assertNotIn('Villy', voices['blocks']['Jake'])
+        self.assertTrue(voices['blocks']['Clara'].startswith('## VOICE: Clara'))
+    def test_live_voice_blocks_cover_the_main_cast(self):
+        root = Path(__file__).resolve().parents[2] / 'canons/ASCENDANT/character_sheets/00_VOICE_BLOCKS.md'
+        blocks = startup.voice_blocks(root.read_text(encoding='utf-8'))
+        for name in ('Villy', 'Jake', 'Caleb', 'Clara', 'Novi', 'Umbra'):
+            self.assertIn(name, blocks)
+            self.assertIn('**identity:**', blocks[name])
+
 if __name__ == '__main__': unittest.main()

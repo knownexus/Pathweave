@@ -27,6 +27,8 @@ ON_DEMAND = ['01_Character_Bible.md', '02_Phill_Stat_Sheet.md',
              '03_Relationship_Map.md', '05_Open_Threads_and_Unfinished_Business.md']
 # Mira's stat sheet: legacy canons keep 02b; ASCENDANT folded it into her system profile.
 MIRA_SHEET = {'ASCENDANT': 'character_sheets/system_profiles/Mira_System_Profile.md'}
+# Voice blocks (07a §26): the blocks for everyone on the current **Present:** line are loaded at startup.
+VOICE_BLOCKS = {'ASCENDANT': 'character_sheets/00_VOICE_BLOCKS.md'}
 
 class StartupError(Exception):
     pass
@@ -42,7 +44,32 @@ def on_demand_paths(canon, path):
     result.append(path + '/' + MIRA_SHEET.get(canon, '02b_Mira_Stat_Sheet.md'))
     if canon == 'ASCENDANT':
         result.append(path + '/07b_Mechanics_Reference.md')
+    if canon in VOICE_BLOCKS:
+        result.append(path + '/' + VOICE_BLOCKS[canon])
     return result
+
+def present_cast(state):
+    """Names on the first **Present:** line of the current state, in order."""
+    m = re.search(r'^\*\*Present:\*\*\s*(.+?)\s*$', state, re.M)
+    if not m: return []
+    names = re.split(r',\s*|\s+and\s+', m.group(1).rstrip('.'))
+    return [n.strip() for n in names if n.strip()]
+
+def voice_blocks(text):
+    """Map each '## VOICE: Name' heading to its block, up to the next heading or rule."""
+    blocks = {}
+    for m in re.finditer(r'^## VOICE: (.+?)\s*$(.*?)(?=^#{1,2} |^---\s*$|\Z)', text, re.M | re.S):
+        blocks[m.group(1).strip()] = ('## VOICE: ' + m.group(1).strip() + m.group(2)).rstrip() + '\n'
+    return blocks
+
+def present_voices(canon, path, files, on_demand):
+    if canon not in VOICE_BLOCKS: return None
+    present = present_cast(files[path + '/00_CURRENT_STATE.md'])
+    blocks = voice_blocks(on_demand[path + '/' + VOICE_BLOCKS[canon]])
+    return {'present': present,
+            'loaded': [n for n in present if n in blocks],
+            'missing': [n for n in present if n not in blocks],
+            'blocks': {n: blocks[n] for n in present if n in blocks}}
 
 def inspect_snapshot(read, requested):
     registry = read('control/branch_registry.yaml')
@@ -77,7 +104,8 @@ def inspect_snapshot(read, requested):
     manual = contents['control/00b_Project_Instructions_and_Session_Rules.md']
     if any(not re.search(r'^## ' + str(i) + r'\.', manual, re.M) for i in range(1, 17)):
         raise StartupError('Operating manual is incomplete: expected sections 1–16')
-    return {'canon': canon, 'canon_path': branches[canon], 'status': 'legacy_frozen' if frozen[canon] else 'active', 'files': contents, 'on_demand': on_demand}
+    voices = present_voices(canon, branches[canon], contents, on_demand)
+    return {'canon': canon, 'canon_path': branches[canon], 'status': 'legacy_frozen' if frozen[canon] else 'active', 'files': contents, 'on_demand': on_demand, 'voices': voices}
 
 def git(repo, *args):
     env = os.environ.copy()
@@ -121,8 +149,14 @@ def main():
                        'files': [{'path': p, 'sha256': hashlib.sha256(c.encode('utf-8')).hexdigest()} for p,c in data['files'].items()],
                        'on_demand': [{'path': p, 'sha256': hashlib.sha256(c.encode('utf-8')).hexdigest()} for p,c in data['on_demand'].items()],
                        'scope': 'Structural check only; read and interpret the pinned files, then load on_demand files at the same SHA when the scene needs them.'}
+            if data['voices'] is not None:
+                receipt['voices'] = {k: data['voices'][k] for k in ('present', 'loaded', 'missing')}
+                receipt['voices']['rule'] = ('07a §26: read the voice block of everyone in voices.loaded before writing their dialogue, '
+                                             'and again whenever a character joins the scene. voices.missing have no block: use their sheet.')
             if args.emit_content:
                 receipt['contents'] = dict(data['files'], **data['on_demand']) if args.full else data['files']
+                if data['voices'] is not None:
+                    receipt['voice_blocks'] = data['voices']['blocks']
             print(json.dumps(receipt, ensure_ascii=True))
             return 0
     except StartupError as exc:

@@ -13,7 +13,8 @@ A normal ASCENDANT startup therefore uses one pinned SHA for:
 3. `canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md`
 4. `canons/ASCENDANT/07_Rules_and_System_Mechanics.md`
 5. `canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md`
-6. only the relevant authority/mirror files needed by the opening scene, including `canons/ASCENDANT/07b_Mechanics_Reference.md` when a specific mechanic matters
+6. the `canons/ASCENDANT/character_sheets/00_VOICE_BLOCKS.md` block of everyone on the `**Present:**` line (`07a` §26; `control/tools/startup_check.py` lists them under `voices` and emits them with `--emit-content`)
+7. only the relevant authority/mirror files needed by the opening scene, including `canons/ASCENDANT/07b_Mechanics_Reference.md` when a specific mechanic matters
 
 `control/00_README_INDEX.md` remains the entrypoint, but once its routing rules are known it does not need to be repeatedly reopened during the same pinned transaction.
 
@@ -142,8 +143,9 @@ Re-read or re-ground when:
 - a concrete needed fact was not previously grounded or the relevant mutable file may have changed;
 - a contradiction, ambiguity or integrity problem appears;
 - the scene crosses a major location, cast, character, relationship or continuity boundary;
+- a character with a voice block joins the scene and their block hasn't been read this session (`07a` §26);
 - an older callback, exact quote, hidden-knowledge issue, consent/boundary issue, mechanic/equipment claim or other continuity-sensitive fact requires fresh evidence;
-- the normal 15–20-exchange re-grounding cadence calls for it.
+- the normal 15–20-exchange re-grounding cadence calls for it. Re-read the voice blocks of the main speakers at the same cadence: voices drift over a long chat even when facts don't.
 
 A speculative “maybe I should check again” is not a re-ground trigger. Retrieval must answer a concrete unresolved question.
 
@@ -167,4 +169,4 @@ If a fast route fails, fall back safely:
 
 For a reply involving established knowledge, preference, relationship or prior event, search the smallest relevant passage at the pinned `GROUNDING_SHA` before drafting. Check current conversation and PENDING ledger changes first; use character/relationship authority and dedicated sheets, then callback index and exact source when necessary. Avoid rereading whole giant files when a targeted excerpt resolves the question. A recent refresh or file fetch alone does not establish that the specific fact was examined.
 
-Before sending, reject drafts that unknowingly re-ask answered questions, borrow someone else's defining preference, erase a shared event, flatten a character to a trope, or give them inaccessible knowledge. Preserve unknowns rather than inventing a canonical answer. Do not add repetitive dialogue explaining checks. Test with Phill's fox association, the four Academy identities, Umbra's established relationship knowledge, Novi's independence, and Jake/Caleb's distinct voices.
+Before sending, reject drafts that unknowingly re-ask answered questions, borrow someone else's defining preference, erase a shared event, flatten a character to a trope, or give them inaccessible knowledge. Preserve unknowns rather than inventing a canonical answer. Do not add repetitive dialogue explaining checks. Test with Phill's fox association, the four Academy identities, Umbra's established relationship knowledge, Novi's independence, and Jake/Caleb's distinct voices. Check each speaker's line against their voice block's `never` lines; in particular, a character reacts only to what they have been told on page, and not everyone present needs a line.
