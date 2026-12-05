@@ -14,7 +14,7 @@
 
 **Location:** the Order's garden-terrace restaurant (a restaurant with an outdoor terrace overlooking one of the Order's ornamental gardens; its name is not given, so the registry name is descriptive; from the 5 Dec export, pending sync).
 
-**Time:** 93rd era, Year 18, Day 110, lunchtime (the morning after CP090; exact clock time unknown).
+**Time:** 93rd era, Year 18, Day 110, 12:00 MST (lunch, the day after CP090; clock time from the owner, 5 Dec 2026).
 
 **Privacy and covers:** Phill's focus manifestation is his D-grade avatar using **Make Make**. Clara is **Sis Sis**, Jake **Pew Pew**, Villy **Mix Mix**, and Umbra **Stab Stab**. These are Order cover identities; Clara's accepted surname Thayne is a private family choice, not evidence that Order staff know it.
 
