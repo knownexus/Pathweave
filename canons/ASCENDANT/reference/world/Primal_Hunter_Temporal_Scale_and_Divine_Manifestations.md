@@ -64,3 +64,27 @@ Secondary references only for era-index tables where primary chapter anchors do 
 Pathweave local sources: canons/ASCENDANT/transcripts/sessions/2026-11-04/TX-ASC-20261104-003/shard-001_messages-0001-0100.md ; canons/ASCENDANT/reference/transcript_callback_index/148_ASCENDANT_20261104_Quartermaster_Katie_Mantle_Trousers_and_Noodle.md ; canons/ASCENDANT/04_Timeline.md (Morenaga); canons/ASCENDANT/01_Character_Bible.md and 03_Relationship_Map.md (Art, Eve, relationship and knowledge boundaries).
 
 **Knowledge firewall:** This document describes GM/source-backed setting facts, not necessarily information a character in a scene has learned. Narrative callbacks and disclosures still require proper audience evidence.
+
+## ASCENDANT's place in the 93rd era — owner rulings, 5 Dec 2026 (`ALT-SYNC-20261205-187`)
+
+**Calendar — Multiversal Standard Time (MST), owner ruling 5 Dec 2026.** Dates are written **"93rd era, Year 18, Day 109, 20:00 MST"** (time optional). A year has **360 days** of 24 hours; **Year 1, Day 1 is the day of Earth's integration** (elapsed day 0), so Year = ⌊elapsed ÷ 360⌋ + 1 and Day = (elapsed mod 360) + 1. The System's own "years" (event timers, Nevermore's 50 years) are MST years of 360 days. Convert and check with `control/tools/mst_date.py`.
+
+**Owner ruling:** the ASCENDANT story **started at the end of *The Primal Hunter* Book 15**, about 15½–16 years after the integration (owner-supplied fandom timeline, checked against the book text below).
+
+| Elapsed days | MST date | Span | Event | Book evidence |
+|---:|---|---|---|---|
+| 0 | Year 1, Day 1 | — | Integration | — |
+| ~1,080 | ~Year 4, Day 1 | 3 years | Three World Congress meetings a year apart; the vote sets the Prima Guardian "in five years" | 8.72.45–47 |
+| ~2,880 | ~Year 9, Day 1 | 5 years | Waiting for the Prima Guardian (3 of the 5 years were Jake's C-grade Nevermore: "just about three years in Realtime", ×16, 50 years inside) | 8.72.47; 12.59.16 |
+| ~3,880 | ~Year 11, Day 281 | 1,000 days | Prima Guardians sealed "for the first 1000 days after arrival" (Earth's freed early by Jake; the galaxy clock still ran) | 13.25.30, 13.25.37, 13.38.70 |
+| ~5,680 | ~Year 16, Day 281 | 5 years | The event's "natural expiration 5 years after all Prima Guardians have been released"; it ends in Book 15 | 13.25.38; 15.15.53–54; 15.22.26 |
+| ~5,770 | ~Year 17, Day 11 | ~3 months | End of Book 15 (Simivita and the B-grade hunt, 15.58.12): **ASCENDANT begins** | 15.58.12 |
+
+**Known tension:** Adam (Maja was pregnant at the integration, 15.19.18) is a "prepubescent boy" in Book 15 (15.17.53); the event mechanics are taken as decisive.
+
+**Current date (owner-approved derivation, 5 Dec 2026): `ALT-CP-20261205-090` is 93rd era, Year 18, Day 109, about 20:00 MST** (elapsed day ~6,228; uncertainty about ±90 days, all within Year 18). Components after the start of ASCENDANT (~5,770):
+- **Phill's Nevermore run:** about 17 dungeon years by Floor 95 (`04`), Floor 100 after a further timeskip (the source also says "thirty-plus years remaining", unreconciled); taken as ~19 dungeon years × 360 ÷ 16 ≈ **428 days** (assumption: the novel's ~×16 dilation).
+- **Outside Nevermore:** about **30 story days** before the run and since leaving it. Anchor: at the 5 Dec dinner Phill met Elara's party (sessions of 22 Nov) "about 4 days ago" (`TX-ASC-20261205-026` 0009). Dilated work (the 300:1 Library, the Valhal training) adds subjective time only.
+- **Time of day:** the owner set about 14:40 for the end of the 3 Dec export (after the ascension); at `TX-ASC-20261205-041` Phill has "only been a god for like 6 hours", so dinner at the endpoint is about **20:00 MST**.
+- **From now on the date is exact:** advance it by the story days that pass (one story day = one MST day; dilated time does not advance it).
+- **Subjective time is far longer** for Phill, Jake and the party; Sylphie was "around sixty" in Book 15 (15.24.33).

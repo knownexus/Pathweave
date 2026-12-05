@@ -64,6 +64,7 @@ jobs:
           python control/tools/test_import_transcripts.py
           python control/tools/test_import_live_transcript_captures.py
           python control/tools/test_live_transcript_capture.py
+          python control/tools/test_mst_date.py
       - name: Test experimental scene-continuity guard
         if: ${{ !cancelled() }}
         run: python control/tools/test_scene_continuity_guard.py
