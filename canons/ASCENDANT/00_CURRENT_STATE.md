@@ -14,7 +14,7 @@
 
 **Location:** Umbra's private dining room (an exclusive restaurant Umbra reserved as "Lady Umbra"; a circular table overlooking a garden of floating lanterns; no other guests; its world is not stated)
 
-**Time:** the same story day as his ascension, evening (dinner; Phill has been a god "about six hours"). Tomorrow (6 Dec): Clara's assessment, Gudrun's duel and Valdemar's spar.
+**Time:** 93rd era, Year 18, Day 109, about 20:00 MST (derived, `07b`; the same story day as his ascension; dinner; Phill has been a god "about six hours"). Tomorrow (Day 110): Clara's assessment, Gudrun's duel and Valdemar's spar.
 
 **Privacy:** Real names in this private room. At the Order the party uses personas (Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan, Maze Maze; new: Tech Tech for Eve, Elf Elf for Art, Stalk Stalk for Mira, Bow Bow for Artemis); the Order's staff and students know only those, and Phill's tiny divine form there is "Professor Squeaky".
 

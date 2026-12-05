@@ -10,7 +10,7 @@
 
 ## Deep-time and divine manifestation lore — 2026-11-05
 
-**Era:** Billions-of-years interval between universe integrations, varying in length (Ch. 120). **ASCENDANT began at the end of *The Primal Hunter* Book 15** (owner, 5 Dec 2026), about 15½ years into the 93rd era; about 16½–17½ years have passed by `ALT-CP-20261205-090` (estimate; `07b`). First-Era Primordials have 92+ eras; Umbra is Second-Universe (91+); Minaga originates in the Third Era (~90); Artemis spent more than four eras at Ninth Circle. Exact individual ages are not thereby known.
+**Era:** Billions-of-years interval between universe integrations, varying in length (Ch. 120). **ASCENDANT began at the end of *The Primal Hunter* Book 15** (owner, 5 Dec 2026), about Year 17, Day 11 of the 93rd era. **Multiversal Standard Time (MST):** dates as "93rd era, Year 18, Day 109, 20:00 MST"; 360-day years; Year 1, Day 1 = Earth's integration (`07b`). First-Era Primordials have 92+ eras; Umbra is Second-Universe (91+); Minaga originates in the Third Era (~90); Artemis spent more than four eras at Ninth Circle. Exact individual ages are not thereby known.
 
 **High-grade biological needs / subjective time:** At D-grade+ ordinary food and sleep are unnecessary, though voluntary meals, rest and mental exhaustion remain possible. Time-dilated subjective work duration is real to the worker even when outside elapsed time is short. Suitability for high-end crafting cannot be assumed.
 

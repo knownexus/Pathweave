@@ -518,6 +518,16 @@ if "**Body roster**" in _state:
     if "Phill –" in _present or "Phill -" in _present:
         error("Body roster: a body label appears in the saved scene's Present line")
 
+# MST date: the state's Time line must carry a Multiversal Standard Time date ----
+_mst_tool = ROOT / "control/tools/mst_date.py"
+if _mst_tool.exists():
+    _proc = subprocess.run([sys.executable, str(_mst_tool), "--check"], capture_output=True, text=True)
+    for _line in _proc.stdout.splitlines():
+        if _line.startswith("ERROR: "):
+            error("MST date: " + _line[7:])
+    if _proc.returncode not in (0, 1):
+        error("MST date check crashed: " + (_proc.stderr.strip().splitlines() or ["unknown error"])[-1])
+
 # Scene registry: location, character and body IDs must agree with the state ----
 _scene_tool = ROOT / "control/tools/scene_registry.py"
 if _scene_tool.exists():
