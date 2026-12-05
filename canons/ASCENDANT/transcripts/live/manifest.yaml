@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 186
-total_captures: 149
-total_messages: 2640
+next_sequence: 187
+total_captures: 150
+total_messages: 2656
 last_capture:
-  id: CAP-ASC-20261205-000185
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261205-000185.md
-  sha256: c72a787108b422f8a546d333365cfced54886a50f61b5d79bba8db4c64fdf844
-  message_count: 3
+  id: CAP-ASC-20261205-000186
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261205-000186.md
+  sha256: 998f6494eb5e617adacaa2d717ad17fe1dc7ca37986e5bc2e04984674bf996d3
+  message_count: 16
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "/transcribe"
-  ends: "/transcribe"
+  starts: "oh yeah the plan is custom designs within specifications"
+  ends: "oh yeah the plan is custom designs within specifications"
