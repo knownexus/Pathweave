@@ -5110,7 +5110,8 @@ active_spool:
 gaps:
   - id: GAP-ASC-20261205-001
     path: transcripts/gaps/GAP-ASC-20261205-001.yaml
-    status: unresolved
+    status: resolved
+    resolved_by: TX-ASC-20261205-054..TX-ASC-20261205-073
   - id: GAP-ASC-20261007-001
     path: transcripts/gaps/GAP-ASC-20261007-001.yaml
     status: unresolved

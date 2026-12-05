@@ -8,11 +8,11 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 5 Dec 2026 (new Class skill [Sanctuary Beyond the Reach of Harm]; two evolutions with details deferred to the 6 Dec assessment, see [Awaiting the 6 Dec assessment](#awaiting-the-6-dec-assessment)); **fully consolidated** from A-grade to divinity on 4 Dec: every track lists only skills he holds now; evolved skills are gone from the lists and recorded in [History of skill changes](#history-of-skill-changes).
+**Current through:** 5 Dec 2026, Day 110 (`ALT-SYNC-20261205-189`: the three evolutions of that morning, [Archery Beyond the Foundations of Existence], [The Answer Beyond Possibility] and [Covenants Beyond the Foundations of Existence], are written out below; the new Class skill [Sanctuary Beyond the Reach of Harm] came on 5 Dec); **fully consolidated** from A-grade to divinity on 4 Dec: every track lists only skills he holds now; evolved skills are gone from the lists and recorded in [History of skill changes](#history-of-skill-changes).
 
 ## Quick index
 
-**Sections:** [Transcendences](#transcendences) · [Class](#class-skills) · [Profession](#profession-skills) · [Race](#race-skills) · [Awaiting the 6 Dec assessment](#awaiting-the-6-dec-assessment) · [Bloodlines and Blessing skills](#sovereign-of-the-hunt) · [Divine faculties and Authority](#divine-faculties-and-authority) · [Not System skills](#not-system-skills) · [History of skill changes](#history-of-skill-changes)
+**Sections:** [Transcendences](#transcendences) · [Class](#class-skills) · [Profession](#profession-skills) · [Race](#race-skills) · [Bloodlines and Blessing skills](#sovereign-of-the-hunt) · [Divine faculties and Authority](#divine-faculties-and-authority) · [Not System skills](#not-system-skills) · [History of skill changes](#history-of-skill-changes)
 
 | Skill | Rarity | Track |
 |---|---|---|
@@ -24,13 +24,13 @@
 | [\[Stride Through Cause and Connection\]](#stride-through-cause-and-connection) | Transcendent | Transcendence (Class) |
 | [\[The Hunt Answers All Opposition\]](#the-hunt-answers-all-opposition) | Transcendent | Transcendence (Class) |
 | [\[The Forged Origin\]](#the-forged-origin) | Transcendent | Transcendence (own) |
-| [\[The Hunter's Answer\]](#the-hunters-answer) | Transcendent | Transcendence (own) |
+| [\[The Answer Beyond Possibility\]](#the-answer-beyond-possibility) | Transcendent | Transcendence (evolved from The Hunter's Answer, 5 Dec) |
 | [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) | Transcendent | Transcendence (Class) |
 | [\[That Which Was Shall Be Again\]](#that-which-was-shall-be-again) | Transcendent | Transcendence (Profession) |
 | [\[The Principle That Becomes Reality\]](#the-principle-that-becomes-reality) | Transcendent | Transcendence (Profession) |
 | [\[Understanding Beyond the Known\]](#understanding-beyond-the-known) | Transcendent | Transcendence (own (13th)) |
 | [\[Existence Beyond Necessity\]](#existence-beyond-necessity) | Transcendent | Transcendence (own (14th)) |
-| [\[Archery of the Unwritten Hunt\]](#archery-of-the-unwritten-hunt) | Mythical | Class |
+| [\[Archery Beyond the Foundations of Existence\]](#archery-beyond-the-foundations-of-existence) | Divine | Class (evolved from Archery of the Unwritten Hunt, 5 Dec) |
 | [\[Arrows of the Unmaking Horizon\]](#arrows-of-the-unmaking-horizon) | Sacred | Class |
 | [\[The Arsenal That Has Not Chosen\]](#the-arsenal-that-has-not-chosen) | Sacred | Class |
 | [\[Avatars of the Unbroken Self\]](#avatars-of-the-unbroken-self) | Divine | Class |
@@ -62,7 +62,7 @@
 | [\[The World Beyond Opposition\]](#the-world-beyond-opposition) | Divine | Class |
 | [\[Architecture Beyond the Foundations of Reality\]](#architecture-beyond-the-foundations-of-reality) | Divine | Profession |
 | [\[Comprehension of the Foundational Whole\]](#comprehension-of-the-foundational-whole) | Divine | Profession |
-| [\[Covenants of Living Connection\]](#covenants-of-living-connection) | Sacred | Profession |
+| [\[Covenants Beyond the Foundations of Existence\]](#covenants-beyond-the-foundations-of-existence) | Divine | Profession (evolved from Covenants of Living Connection, 5 Dec) |
 | [\[The Craft of the Immaterial World\]](#the-craft-of-the-immaterial-world) | Divine | Profession |
 | [\[The Creation That Surpasses Its Maker\]](#the-creation-that-surpasses-its-maker) | Divine | Profession |
 | [\[Equipment That Walks Beside the Path\]](#equipment-that-walks-beside-the-path) | Sacred | Profession |
@@ -108,7 +108,7 @@
 | [\[Convergence Without Horizons\]](#convergence-without-horizons) | Shared progression architecture | Shared architecture |
 
 
-**Phill now (4 Dec 2026): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (1,445), Class **[Guardian of the Inviolable Choice]** (1,346), Profession **[Architect of Unbound Horizons]** (1,544); **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. Chosen: Aven, Clara.
+**Phill now (5 Dec 2026, Day 110): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (1,874; Unique Lifeform, ×6.0), Class **[Guardian of the Inviolable Choice]** (1,752), Profession **[Architect of Unbound Horizons]** (1,996); **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. Chosen: Aven, Clara, Novi.
 
 **How this sheet is organised:** each track lists **every skill he holds now**, whatever grade it was gained at. Skills gained at A-grade, S-grade and divinity are all simply his Class, Profession or Race skills. When a skill evolved, the new skill **replaces** the old entry and names its predecessor; the old skill no longer exists (the full chain is in [History of skill changes](#history-of-skill-changes)). The System confirmed at each evolution that existing skills not evolved are kept (`TX-ASC-20261203-082`, `-084`, `-092`).
 
@@ -182,13 +182,14 @@
 - **Does:** establishes a genuine, independently originated Bloodline through deliberate reconstruction of its underlying principles. An artificially developed capability, made by understanding and manual reproduction, becomes an innate expression of a **compatible Truesoul**, with its own identity, Records and potential. The bearer's own Records, not the source's, are its foundation.
 - **Limits:** does not transfer another's Bloodline, identity or Records. **Current price (22 Nov owner ruling):** actually earned knowledge is both prerequisite and price; inherent Records in that knowledge serve as a nonconsumed forging foundation. The old prospective Bloodline-potential sacrifice was severed/redirected; the first [The Self-Sown Voice] payment remains historically paid, not refunded. [The Thousandfold Soul] was the second forged Unique Bloodline. Compatibility, consent and the recipient's independent identity are real constraints. Not public; no Vex Inc programme.
 
-### The Hunter's Answer
+### The Answer Beyond Possibility
 
-**Rarity:** Transcendent
+**Rarity:** Transcendent · *evolved 5 Dec 2026 (Day 110) from [The Hunter's Answer]* (`TX-ASC-20261205-058` #176, `02` §1.36; the System's wording, newly adjudicated from the original Transcendence and the forty-second experiment of 4 Dec; the Transcendence total stays 14)
 
-- **Does:** Phill declares an intended outcome for a hunt (historically Victory or Escape). The skill finds a possible self for whom that outcome happens and gives him that self's Bloodline adaptations plus an instinctive pull in the right direction. It can be invoked before a fight, resolving adaptations from a successful future, including how the opponent will react to them: real recursive strategy, not fixed prophecy.
-- **Limits:** not future memory and not precognition. Since he altered it with [Desolation of Connection], borrowed adaptations are no longer stripped afterwards: compatible ones may stay, unsupported ones fade. The trade-off is that it no longer protects him from adaptations his body or soul cannot safely tolerate; those simply fail, at real risk to him.
-- **Evolved (5 Dec, details deferred):** he layered causality, Aeon's temporal magic, causal-state manipulation and his expanded cognition into it; "one architecture finally achieves meaningful coherence" and the evolution was acknowledged (**DING**, `TX-ASC-20261205-019` 0024). Existing functionality is kept; the new text comes with the 6 Dec assessment.
+- **Does:** where once the hunter sought a possible self who had achieved his intended outcome, he may now explore the foundations on which such a possibility could exist. On declaring an intended outcome it examines possible causal histories, alternative temporal developments and compatible states of his own existence; possibilities need not arise naturally from the present and may come through changes to causality, temporal relationships and existential foundations he is genuinely capable of bringing about. **Bloodline adaptations may be drawn from several compatible successful possibilities**, with their interactions and consequences examined recursively; through causal continuity he may preserve, revisit and refine earlier answers without surrendering his present identity. "He may seek the possibility in which an answer can exist."
+- **Inherited:** all previous functionality; compatible Bloodline adaptations may persist; previously severed activation costs remain severed.
+- **Limits:** an intended outcome is not a guaranteed outcome; possible states must be attainable through genuine capabilities; adaptations remain subject to existential compatibility; no automatic acquisition of foreign skills, Bloodlines or Authority; no acquisition of future memories.
+- **Predecessor [The Hunter's Answer]:** Phill declared an intended outcome (historically Victory or Escape); the skill found a possible self for whom it happened and gave him that self's Bloodline adaptations plus an instinctive pull; not future memory and not precognition. Since he altered it with [Desolation of Connection], borrowed adaptations are no longer stripped afterwards: compatible ones may stay, unsupported ones fade, and it no longer protects him from adaptations his body or soul cannot safely tolerate.
 
 ### Wounds the Soul Remembers
 
@@ -238,13 +239,14 @@
 
 **[Guardian of the Inviolable Choice]** (Divine, level 1,346). Path of the Class: Relentless Hunter (Ch. 1) → … → [Relentless Hunter of the Living Principle] (B) → [Assassin of the Unseen Conclusion] (A, 21 Nov) → [Assassin of the Unwritten Future] (S, 3 Dec) → [Guardian of the Inviolable Choice] (Divine, 3 Dec). Thirty Class skills, alphabetical ([Sanctuary Beyond the Reach of Harm] added 5 Dec). The Class-born Transcendences ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Wounds the Soul Remembers]) are under Transcendences.
 
-### Archery of the Unwritten Hunt
+### Archery Beyond the Foundations of Existence
 
-**Rarity:** Mythical
+**Rarity:** Divine · Class Skill · *evolved 5 Dec 2026 (Day 110) from the Mythical [Archery of the Unwritten Hunt]* (`TX-ASC-20261205-058` #168, `02` §1.36; the evolution began in the Oras fight and was shown on Day 110; Clara: it passed Sacred rarity while he waited for his ding)
 
-- **Does:** arrows carry bounded hunting intent and conditional behaviour (acceleration, deceleration, curve, timing, orientation can stay unresolved until flight conditions occur). **Relational Pathing:** an arrow's route may run through connections he can legitimately reach, so it can leave one relationship line and arrive from another.
-- **Limits:** arrows have no intelligence of their own. Arrows inside Jake's soulbound quiver cannot be pulled or taxed.
-- **Evolving (5 Dec):** its architecture **changed significantly** during the fight with Oras (Clara, `TX-ASC-20261205-019` 0014); the new name, rarity and text are deferred to the 6 Dec assessment. Until then this entry stays as written. See [Awaiting the 6 Dec assessment](#awaiting-the-6-dec-assessment).
+- **Does:** "An arrow need not travel. A bow need not possess form. A target need not exist within the same reality as the archer." Having surpassed the conventional foundations of archery, the archer may express its principles through any medium capable of sustaining his intent, including mana, space, time, causality, concepts and existential relationships. It can construct **entirely new frameworks of archery**, establishing the relationships between archer, projectile, trajectory and target independently of the natural laws around them; frameworks may be layered, combined and adapted during execution. The limits of the arrow are no longer inherited from its medium but determined by the archer's understanding, Records, Authority and ability to sustain the expression.
+- **Scaling:** Perception, Wisdom, Intelligence, Willpower and relevant Records. Previous functionality retained (including Relational Pathing; a conventional bow still works).
+- **Not part of the skill:** his Transcendences complement it but are not what makes it Divine; Artemis asked for the combat recordings to separate its effects from theirs. No further levels or Transcendences came with it (they were assessed collectively in DPA-000002).
+- **Predecessor [Archery of the Unwritten Hunt]** (Mythical): arrows carried bounded hunting intent and conditional behaviour (acceleration, deceleration, curve, timing, orientation could stay unresolved until flight conditions occurred); **Relational Pathing**: an arrow's route could run through connections he can legitimately reach. Arrows have no intelligence of their own; arrows inside Jake's soulbound quiver cannot be pulled or taxed.
 
 ### Arrows of the Unmaking Horizon
 
@@ -469,12 +471,15 @@
 - **Does:** examines creations, skills, technologies and systems as complete functional architectures; reveals the relationships between intended purpose, actual functionality, underlying principles, accumulated Records and developmental potential; may identify inconsistencies, unnecessary dependencies, unrealised capabilities and discrepancies between stated and actual behaviour. Particularly compatible with independent auditing, technological research and informed progression.
 - **Limits:** still evidence-based; no unknown recipes, inaccessible Records or unsupported properties.
 
-### Covenants of Living Connection
+### Covenants Beyond the Foundations of Existence
 
-**Rarity:** Sacred
+**Rarity:** Divine · Profession Skill · *evolved 5 Dec 2026 (Day 110) from the Sacred [Covenants of Living Connection]* (`TX-ASC-20261205-062` #238, DING; `02` §1.36; newly adjudicated by the System)
 
-- **Does:** builds lasting relational architectures with distributed authority, consent, revocation, privacy and disclosure, withdrawal and dissolution. **Directional Authority:** legitimately changeable one-way functions can be inspected, redirected, suspended, made reciprocal or reversed. Current instance: the non-divine Phill↔Artemis Chooser↔Chosen Covenant (`[Chosen by Phill]`), revocable by either party, with a consent-gated "knock", a temporary deliberate-word message window, and request-specific travel permission.
-- **Limits:** creates no authority that did not already exist; maker provenance does not override Covenant authority. The Artemis Covenant carries no Blessing, ownership, hierarchy, partner rights, passive sharing, tracking or standing invitation. Third-party Covenants that carry titles are untested. Evolved from [Sigils of Living Connection].
+- **Does:** "Connection need not demand common origin, shared nature or mutual dependence." Creates independently sustained relational architectures between individuals, objects, principles, systems and realities, even where their underlying forms of existence are fundamentally incompatible. Covenants may embody understood principles as intrinsic functions, supporting information exchange, delegated Authority, cooperation, independent development and the fulfilment of mutually established purposes; individual relationships may evolve without rebuilding the greater architecture; the creator may establish the foundations of a connection without becoming its necessary intermediary, ultimate authority or permanent source of sustenance. "Through connection, existence may become greater without becoming less independent."
+- **Inherited and expanded:** consent, privacy, revocation and directional Authority; cross-existential compatibility; integration of understood foundational principles; independent maintenance and development; distributed, explicitly bounded permissions; preservation of established covenants through changes in participants' existential nature.
+- **Limits:** existing covenants keep their original terms; it cannot manufacture consent or confer Authority its participants do not legitimately possess.
+- **Demonstrated (5 Dec):** integrating the [Principle of Independent Subjecthood] into his auditor interface (a shared architecture where authorised participants contribute information, receive findings and control their own participation, with no common existential foundation); the voluntary Covenant of the Candidate 03 individual to its responsibilities; and the **audible-communication Covenant between the Order instructor and the hanging vine Willow** (two-way; independent interface on each side to send or receive; private thoughts inaccessible; either may end it).
+- **Predecessor [Covenants of Living Connection]** (Sacred, evolved from [Sigils of Living Connection]): lasting relational architectures with distributed authority, consent, revocation, privacy and disclosure, withdrawal and dissolution; **Directional Authority** over legitimately changeable one-way functions; current instance the non-divine Phill↔Artemis Chooser↔Chosen Covenant (`[Chosen by Phill]`), revocable by either party. Creates no authority that did not already exist; the Artemis Covenant carries no Blessing, ownership, hierarchy, partner rights, passive sharing, tracking or standing invitation.
 
 ### The Craft of the Immaterial World
 
@@ -682,19 +687,6 @@
 
 ---
 
-## Awaiting the 6 Dec assessment
-
-Clara deferred all detailed notifications and assessments on 5 Dec at Phill's request ("details deferred until tomorrow"); only an audible acknowledgement of successful skill evolutions was restored (`TX-ASC-20261205-019` 0022). These entries are replaced in place when the assessment is played (owner, 5 Dec: the assessment will be **played** in session).
-
-### Evolutions acknowledged, text deferred
-
-- **[Archery of the Unwritten Hunt]** (Mythical, Class): changed significantly during the fight with Oras; Clara shared a *provisional* description with Artemis and Jake (not shown on page). The final classification is part of the 6 Dec assessment.
-- **[The Hunter's Answer]** (Transcendence): evolved on 5 Dec (**DING**); details deferred.
-
-[↑ Back to index](#quick-index)
-
----
-
 ## Sovereign of the Hunt
 
 **Bloodline** · **Rarity:** Unique
@@ -887,5 +879,6 @@ Only the skills that **no longer exist** (each replaced by the skill on the righ
 | 3 Dec (ascension) | [The Self Beyond Singular Existence] · [The Distinction Between Power and Right] · [The Forge of Innate Potential] (S-grade skills, evolved immediately) | [One Self Across Infinite Horizons] · [Before Authority, There Is Choice] · [The Forge of Self-Determined Becoming] | Race · Class · Profession |
 | 3 Dec (ascension) | [Sovereignty of Choice] · [Convergence of Unbound Potential] (from [Sovereign Convergence]) | [The Inviolable Freedom of Being] · [Convergence Without Horizons] | Authority · architecture |
 | 4 Dec | [Before Authority, There Is Choice] · [The Forge of Self-Determined Becoming] · [Harmony Without Conformity] | [No Existence Owes Its Freedom] · [The Forge of Unbounded Existence] · [Unity Without Surrender] | Class · Profession |
+| 5 Dec (Day 110) | [Archery of the Unwritten Hunt] (Mythical) · [The Hunter's Answer] · [Covenants of Living Connection] (Sacred) | [Archery Beyond the Foundations of Existence] (Divine) · [The Answer Beyond Possibility] · [Covenants Beyond the Foundations of Existence] (Divine) | Class · Transcendence · Profession |
 
 Owner (4 Dec): [The Self Beyond Singular Existence], [The Distinction Between Power and Right] and [The Forge of Innate Potential] were **S-grade skills, acquired and then evolved immediately at ascension** (`TX-ASC-20261203-092`); they were never recorded while held.

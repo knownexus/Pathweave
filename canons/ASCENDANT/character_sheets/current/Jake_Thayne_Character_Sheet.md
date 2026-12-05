@@ -207,5 +207,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Wants the afternoon tea Villy now owes him; calls Phill "brother"; Phill reminds him Villy once locked him in an alchemy lab and poisoned him (he was just an archer before).
 - Persona slip (owner: a mistake, 4 Dec): Umbra calls him "Pew" and he says "It's Make Make" at Willowmere and in the realm; real names apply in private settings (`08`).
 
+## 5 December 2026, Day 110 — `ALT-SYNC-20261205-189`
+- At the morning tea he reads Clara's progression assessment; takes Order restorative magic as **Pew Pew** while the others attend soul magic; declines an independent Record reserve of his own ("figuring out how to get stronger is half the fucking fun"); lunches on the terrace; summons Caleb by Vex; calls Clara his sister and Caleb "little brother". Source: `TX-ASC-20261205-054`..`-073`.
+
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - A "void tadpole" under [Sanctuary Beyond the Reach of Harm]; walked Professor Squeaky through the Order ("Found him in the Void. Likes sandwiches"); speaks to Vaelis through the revised [Endless Tongues of the Myriad Races]; read Phill's evolved archery with Artemis ("Brother, what the fuck were you doing out there?"). Builds Terra with Phill (Minecraft redstone background). Received a **divine wooden spoon** (Divine–Divine materials, enchanted to stay a spoon) via Genesis. Sensed Phill's Villy impression through his bloodline. **Owner: Jake is Jake;** "Jacob" is only Villy's nickname.

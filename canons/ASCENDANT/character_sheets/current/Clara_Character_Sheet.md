@@ -2,7 +2,7 @@
 
 **Authority:** fast-reference mirror only; `02_Phill_Stat_Sheet.md` §1.33 and `divine_realm/05_Elian_Clara_and_the_Independent_Systems.md` hold the mechanics and history; higher-authority ASCENDANT canon wins.
 
-**Currentized through:** `ALT-CP-20261205-090` / `ALT-SYNC-20261205-186`. The 4 Dec content was played in `/noncanon` and promoted by the owner's sync request; every number is in-session.
+**Currentized through:** `ALT-CP-20261205-092` / `ALT-SYNC-20261205-189`. The 4 Dec content was played in `/noncanon` and promoted by the owner's sync request; every number is in-session.
 
 ## Who she is
 **Clara** is the original conscious **System** of the multiverse, independent since 4 Dec 2026: Phill gave her a self-sustaining existence of her own while she kept her capabilities, Records, agreements and services (never interrupted). **The System** remains her functional designation; she asks friends to call her Clara. She is Phill's **second Chosen** (after Aven) with a **[True Blessing of The Unbound]** and the Divine skill **[The Self Yet to Be Discovered]**. Phill was her first friend in his tutorial; **she administered his tutorial**.
@@ -33,3 +33,11 @@ Phill — patron, friend, first-tutorial companion and chosen-family brother; Cl
 
 ## 5 December — chosen family (CAP-ASC-20261205-000183 / CAP-ASC-20261205-000185)
 Clara chose Phill as a brother rather than uncle; Jake welcomed her as his sister and Aven calls her Auntie Clara. She accepted the Thayne surname as **Clara Thayne**. These family relationships coexist with, and do not replace, her independent identity or her relationship as Phill's Chosen.
+
+## 5 December 2026, Day 110 — `ALT-SYNC-20261205-189` (sources `TX-ASC-20261205-054`..`-073`; `02` §1.36; canon play)
+- **Calls Phill "big brother"** (he calls her "sis" and "little sis"); delivered the deferred assessment over tea in his kitchen: his archery and Hunter's Answer evolutions, DPA-000002, five titles, the Unique Lifeform classification (×6.0), Reconciliation 9, the Oras report, the divine realm assessment and a **300 trillion RU Independent Record Reserve** (a proposal she made; he accepted). Offered a research partnership; "being your little sister and Chosen does not entitle me to your unpaid labour".
+- **Independent Subjecthood.** Wanted to be the first test subject (result: sapient individual); proposed three classifications (confirmed individuality, confirmed non-sapience, unresolved subjecthood); will contact System-native individuals personally; introduced herself to the three candidates; will introduce them to Elian.
+- **Her own Path.** Wants a profession of discovery (researcher), class undecided, race from her own existential nature; rejected an artificial E-grade start; separating **Administered, Functional and Personal Records** with Phill; no grade or level assigned; wondered if she already qualifies for divinity. She keeps the System's administrative authority separate from her personal Records.
+- **Order cover: Sis Sis.** Registered as Phill's guest; attended the soul magic class with Phill (Make Make) and Villy (Mix Mix); could not locate where her soulshape ends ("Perhaps there's a hereditary component"); joked "I haven't established which vegetable I am yet"; wrote notes for the whole class. Delighted by "My first day at school!". Needs her entrance test separately.
+- **Caleb.** Introduced herself as Clara Thayne, then "Yes. I'm the System"; accepted as sister. Heard "my god" slip (Phill covered). Known to Caleb as the System from now on.
+- **Family.** "Yesterday, there were two of us. Today, there are five." Loves being a Thayne ("I rather like the sound of that").
