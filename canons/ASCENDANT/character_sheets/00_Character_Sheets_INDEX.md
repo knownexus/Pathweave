@@ -20,6 +20,8 @@ The `current/` directory is the **single fast-reference route for present portra
 
 **Academy covers:** `covers/` holds one record per Court of Shadows Academy cover identity (Jake = Phill, Vi = Umbra, Charlie = Jake Thayne, Eli = Caleb Thayne, Nessa = Art — independent cover known only to Phill and Art), separate from the real characters' sheets to prevent bleedover. Start at `covers/00_COVER_IDENTITIES.md`.
 
+**Order personas:** the names used at the Order (Make Make = Phill, Stab Stab = Umbra, Pew Pew = Jake Thayne, Mix Mix = Villy, Sis Sis = Clara and others) and the rules for Order scenes are in `covers/00_ORDER_PERSONAS.md`. They have no separate records: persona facts sit on the real people's records, marked as cover facts.
+
 - `current/Phill_Character_Sheet.md`
 - `current/Villy_Character_Sheet.md`
 - `current/Jake_Thayne_Character_Sheet.md`

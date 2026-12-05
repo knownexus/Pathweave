@@ -36,6 +36,7 @@
 ## Related
 
 - Exercise rules and status: `reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md` (§14 is the current status).
+- Order personas (Make Make, Stab Stab, Pew Pew, Mix Mix, Sis Sis and others) are not Academy covers: see [00_ORDER_PERSONAS.md](00_ORDER_PERSONAS.md).
 - Live endpoint: `00_CURRENT_STATE.md`.
 
 ## Cross-relationship continuity guard (current)
