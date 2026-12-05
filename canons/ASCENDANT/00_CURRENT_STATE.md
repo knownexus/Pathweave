@@ -3,26 +3,39 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261205-091` — unnamed lunch venue after the Order's Fundamentals of Soul Magic lesson; Make Make (Phill's D-grade avatar), Clara, Jake, Villy and Umbra.
+**Current checkpoint:** `ALT-CP-20261205-091` — the Order's garden-terrace restaurant (the active scene): lunch after the Order's Fundamentals of Soul Magic lesson; Make Make (Phill's D-grade avatar), Clara, Jake, Villy and Umbra.
 **Latest sync attempt:** `ALT-SYNC-20261205-188` — PARTIAL. Safe facts from CAP-183 and CAP-185 merged; intervening local-session source gap remains unresolved as `GAP-ASC-20261205-001`.
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261205-053` msg 2 (CAP-ASC-20261205-000185): Clara accepts the Thayne family surname as Clara Thayne and thanks Phill.
+**Saved endpoint:** `TX-ASC-20261205-053` msg 2, **the Order's garden-terrace restaurant** (CAP-ASC-20261205-000185): Clara accepts the Thayne family surname as Clara Thayne and thanks Phill.
 **Provenance:** exact earlier family source CAP-ASC-20261205-000183 (packaged TX-ASC-20261205-051); OOC refresh report CAP-ASC-20261205-000184 (TX-ASC-20261205-052) is not a story transcript; exact Clara Thayne exchange CAP-ASC-20261205-000185 (TX-ASC-20261205-053). Coverage before CAP-185 is UNKNOWN; see GAP-ASC-20261205-001. Earlier 5 Dec canon play remains TX-ASC-20261205-001..050.
 **Rotation note:** the exact previous state is `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261204-089.md` (Git blob `52352e951cb43089689d2a763b0d37ca578eaa64`); earlier: `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261203-088.md` (blob `1396d1441acc769f580eac8df4734615edf99ae9`). **The only resume point is the current Resume instruction below.**
 
 ## Resume instruction — ALT-CP-20261205-091
 
-**Location:** an unnamed lunch venue. The venue name and exact wider location were not established.
+**Location:** the Order's garden-terrace restaurant (a restaurant with an outdoor terrace overlooking one of the Order's ornamental gardens; its name is not given, so the registry name is descriptive; from the 5 Dec export, pending sync).
 
 **Time:** 93rd era, Year 18, Day 110, lunchtime (the morning after CP090; exact clock time unknown).
 
 **Privacy and covers:** Phill's focus manifestation is his D-grade avatar using **Make Make**. Clara is **Sis Sis**, Jake **Pew Pew**, Villy **Mix Mix**, and Umbra **Stab Stab**. These are Order cover identities; Clara's accepted surname Thayne is a private family choice, not evidence that Order staff know it.
 
-**Present in the immediate lunch exchange:** Phill (Make Make avatar), Clara Thayne, Jake, Villy and Umbra. Other people are not assumed present.
+**Present:** Phill, Clara, Jake, Villy and Umbra.
 
-**Exact endpoint:** TX-ASC-20261205-053 msg 2 / CAP-ASC-20261205-000185: Clara accepts the Thayne family surname, Jake welcomes her as his sister, Villy toasts her, and Clara thanks her big brother. The following user message was the transcript command. The next RP turn follows this family moment.
+Phill is here as his Make Make avatar (`Phill – Make Make`); Clara is Clara Thayne. Other people are not assumed present.
 
-**Unresolved continuity:** the avatar's exact body/thread allocation has not been reconciled into the registered body roster. The full intervening local sequence after CAP-183 and before CAP-185 is not preserved as exact transcript; CAP-184 is a refresh report, not a transcript. Do not invent exact assessment figures, notifications, skill text/evolutions, independent-System-candidate identities/details or Order-classroom outcomes. GAP-ASC-20261205-001 must remain open until an exact export is imported.
+**Scene IDs** (generated from `registry/bodies.yaml` by `control/tools/scene_registry.py --write`; edit the registry, not this block):
+
+```yaml
+scene:
+  checkpoint: ALT-CP-20261205-091
+  location_id: LOC-order-garden-terrace-restaurant
+  focus_body: BODY-make-make
+  present: [CHR-phill, CHR-clara, CHR-jake, CHR-villy, CHR-umbra]
+  endpoint: TX-ASC-20261205-053#2
+```
+
+**Exact endpoint** `TX-ASC-20261205-053` msg 2 (the Order's garden-terrace restaurant), CAP-ASC-20261205-000185: Clara accepts the Thayne family surname, Jake welcomes her as his sister, Villy toasts her, and Clara thanks her big brother. The following user message was the transcript command. The next RP turn follows this family moment.
+
+**Unresolved continuity:** the avatar is now registered as `Phill – Make Make` with 1,024 threads (owner, 5 Dec 2026); Phill's divine body stayed at the Order residence (Willowmere). The full intervening local sequence after CAP-183 and before CAP-185 is not preserved as exact transcript; CAP-184 is a refresh report, not a transcript. Do not invent exact assessment figures, notifications, skill text/evolutions, independent-System-candidate identities/details or Order-classroom outcomes. GAP-ASC-20261205-001 must remain open until an exact export is imported.
 
 ## Earlier resume instruction — ALT-SYNC-20261205-186 (historical; superseded by ALT-CP-20261205-091)
 
@@ -36,11 +49,12 @@
 
 **Also nearby (not in Present):** Phill's **miniature winged manifestation** (grown from a dropped filament) is in Aven's hands; it is Phill, not a separate person. **Oras and Vaelis** stayed in the Void (no known way for them to survive in the bounded; Void Base Camp stands there). Elara's party is in Nevermore (Minaga's labyrinth). Aeon and Hilda are not present. Duskleaf is at his laboratory; Bill and Team Anxiety are at Courtyard Twelve; Phill – Halvard is at Halvard's shop; Phill – Gate 1 and 2 are at the Great Gate.
 
-**Body roster** (one Phill; labels and rules `07a` §27; at least 120 octillion comfortable threads since 5 Dec, of which the roster allocates 491,520; at least 4 per body; 413 bodies):
+**Body roster** (one Phill; labels and rules `07a` §27; at least 120 octillion comfortable threads since 5 Dec, of which the roster allocates 492,544; at least 4 per body; 414 bodies):
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Umbra | 2,048 | 1 | Umbra's private dining room | 1:1 | Umbra, Novi, Villy, Saelira, Aven, Jake, Mira, Art, Eve, Artemis, Clara, Minaga, Valdemar, Gudrun, Elara, Viridia | dinner at the exclusive restaurant Umbra reserved; Aven is holding his miniature winged manifestation | focus | `TX-ASC-20261205-050 0022` |
+| Phill – Make Make | 1,024 | 1 | the Order's garden-terrace restaurant | 1:1 | Clara, Jake, Villy, Umbra | lunch after the Fundamentals of Soul Magic lesson (D-grade avatar; cover Make Make) | focus | `TX-ASC-20261205-053 0002` |
+| Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | — | divine body at the Order residence while the Make Make avatar is out | paused | `TX-ASC-20261205-050 0022` |
 | Phill – Bill | 2,048 | 1 | Courtyard Twelve | 1:1 | Ingrid, Erik, Lyrien | at home with Team Anxiety after the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
 | Phill – Halvard | 1,024 | 1 | Halvard's shop | 1:1 | Halvard | the equipment commission discussion in a proper workspace | automated | `TX-ASC-20261130-002 0006` |
@@ -54,7 +68,7 @@
 | Phill – Library | 200,000 | 400 | the Library | 300:1 | — | alchemy research (Vanguard paused) | automated | `TX-ASC-20261203-011 0052` |
 | Phill – Tonken and Wardens | 79,232 | 1 | The Hearth Between Worlds | 1:1 | Tonken, Novi | domain ecology | automated | `TX-ASC-20261125-037 0002` |
 
-**Thread total:** 491,520 allocated to the roster above; his comfortable capacity is now **at least 120 octillion** (`EXP-ASC-0485`, `02` §1.34; ceiling not found), so the rest is unallocated. A D-grade avatar of Phill (for the Make Make cover) exists; its allocation is unresolved (owner OOC). The two gate bodies' 4,096 threads and the 1,024-thread Phill – Halvard body are taken from Phill – Valhal (inferred). Short-lived bodies (each girlfriend's cuddle, the hummingbird on Jake, Professor Squeaky, Phill – Nevermore on Derek) merged back; **the body with Umbra is the original** and stays unchanged. The miniature winged manifestation's threads are not stated. **Phill – Bill is a deliberately separate life**; he and Hilda are open to Team Anxiety.
+**Thread total:** 492,544 allocated to the roster above; his comfortable capacity is now **at least 120 octillion** (`EXP-ASC-0485`, `02` §1.34; ceiling not found), so the rest is unallocated. The D-grade avatar of Phill for the Make Make cover is `Phill – Make Make`, 1,024 threads (owner, 5 Dec 2026). The two gate bodies' 4,096 threads and the 1,024-thread Phill – Halvard body are taken from Phill – Valhal (inferred). Short-lived bodies (each girlfriend's cuddle, the hummingbird on Jake, Professor Squeaky, Phill – Nevermore on Derek) merged back; **the body with Umbra is the original** and stays unchanged. The miniature winged manifestation's threads are not stated. **Phill – Bill is a deliberately separate life**; he and Hilda are open to Team Anxiety.
 
 **Just happened (callbacks 443–454, `EXP-ASC-0471`..`0495`, `FIGHT-ASC-0238`, `0239`; canon play):**
 - **The reveal:** at the Gentle Vast café Phill named the Order personas (Tech Tech, Elf Elf, Stalk Stalk, Bow Bow), then showed Mira, Art, Artemis and Eve his divinity, the realm and his two Chosen ("impossible"), and that **Clara is the System**; "Clara and I solved death" (the restoration programme; a 1 nonillion trust; independent board). Artemis's levels and the **Circles of Divinity** (assistant framework); a **divine Minaga** body (ascended three days ago).

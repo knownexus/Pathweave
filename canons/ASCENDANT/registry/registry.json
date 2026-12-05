@@ -2,29 +2,17 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261205-090",
-    "location_id": "LOC-umbras-private-dining-room",
-    "focus_body": "BODY-umbra",
+    "checkpoint": "ALT-CP-20261205-091",
+    "location_id": "LOC-order-garden-terrace-restaurant",
+    "focus_body": "BODY-make-make",
     "present": [
       "CHR-phill",
-      "CHR-umbra",
-      "CHR-novi",
-      "CHR-villy",
-      "CHR-saelira",
-      "CHR-aven",
-      "CHR-jake",
-      "CHR-mira",
-      "CHR-art",
-      "CHR-eve",
-      "CHR-artemis",
       "CHR-clara",
-      "CHR-minaga",
-      "CHR-valdemar",
-      "CHR-gudrun",
-      "CHR-elara",
-      "CHR-viridia"
+      "CHR-jake",
+      "CHR-villy",
+      "CHR-umbra"
     ],
-    "endpoint": "TX-ASC-20261205-050#0022"
+    "endpoint": "TX-ASC-20261205-053#2"
   },
   "locations": [
     {
@@ -1143,6 +1131,21 @@
       "path": "the hillside lake café"
     },
     {
+      "id": "LOC-order-garden-terrace-restaurant",
+      "name": "the Order's garden-terrace restaurant",
+      "aliases": [
+        "the garden-terrace restaurant",
+        "the Order terrace restaurant",
+        "the restaurant overlooking the Order's ornamental gardens"
+      ],
+      "parent": "LOC-order-of-the-malefic-viper",
+      "kind": "venue",
+      "status": "inferred",
+      "source": "5 Dec 2026 export \"Resume roleplay setup\" (transcripts/inbox, pending sync)",
+      "note": "A pleasant restaurant with an outdoor terrace overlooking one of the Order's ornamental gardens; lunch after the Fundamentals of Soul Magic lesson (CP091). Its name is not given; the registry name is descriptive (owner, 5 Dec 2026).",
+      "path": "the Order of the Malefic Viper > the Order's garden-terrace restaurant"
+    },
+    {
       "id": "LOC-order-tavern",
       "name": "the Order's tavern",
       "aliases": [
@@ -1447,6 +1450,7 @@
       "name": "Clara (the System)",
       "aliases": [
         "Clara",
+        "Clara Thayne",
         "The System",
         "the System",
         "System"
@@ -1841,26 +1845,25 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-umbras-private-dining-room",
-      "mode": "focus",
+      "location": "LOC-willowmere-estate",
+      "mode": "paused",
       "last_message": "TX-ASC-20261205-050 0022",
+      "with": []
+    },
+    {
+      "id": "BODY-make-make",
+      "label": "Phill – Make Make",
+      "threads": 1024,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-order-garden-terrace-restaurant",
+      "mode": "focus",
+      "last_message": "TX-ASC-20261205-053 0002",
       "with": [
-        "CHR-umbra",
-        "CHR-novi",
-        "CHR-villy",
-        "CHR-saelira",
-        "CHR-aven",
-        "CHR-jake",
-        "CHR-mira",
-        "CHR-art",
-        "CHR-eve",
-        "CHR-artemis",
         "CHR-clara",
-        "CHR-minaga",
-        "CHR-valdemar",
-        "CHR-gudrun",
-        "CHR-elara",
-        "CHR-viridia"
+        "CHR-jake",
+        "CHR-villy",
+        "CHR-umbra"
       ]
     },
     {

@@ -110,11 +110,10 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-umbras-private-dining-room
-    mode: focus
+    location: LOC-willowmere-estate
+    mode: paused
     last_message: TX-ASC-20261205-050 0022
-    with: [CHR-umbra, CHR-novi, CHR-villy, CHR-saelira, CHR-aven, CHR-jake, CHR-mira, CHR-art, CHR-eve, CHR-artemis, CHR-clara, CHR-minaga, CHR-valdemar, CHR-gudrun, CHR-elara, CHR-viridia]
-    present: [CHR-phill, CHR-umbra, CHR-novi, CHR-villy, CHR-saelira, CHR-aven, CHR-jake, CHR-mira, CHR-art, CHR-eve, CHR-artemis, CHR-clara, CHR-minaga, CHR-valdemar, CHR-gudrun, CHR-elara, CHR-viridia]
+    with: []
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
       - {cp: ALT-CP-20261127-075, location: LOC-hearth-between-worlds, note: "the lounge after the engagement reception was interrupted"}
@@ -132,6 +131,18 @@ bodies:
       - {cp: ALT-CP-20261203-088, location: LOC-villys-family-home, note: "teleported with Villy from Willowmere to tell Saelira and Aven; granted Aven the True Blessing; pancakes in the kitchen; explaining Jakeism at the table"}
       - {cp: ALT-CP-20261204-089, location: LOC-gentle-vast-cafe, note: "after Elian's and Clara's independence, Clara's True Blessing, the sandwiches quest, the Record reconciliation, the fourteenth Transcendence (+1,191 levels) and the construction of The Unbound Horizons; tea at the Gentle Vast café with everyone; Mira, Art, Artemis and Eve have just arrived"}
       - {cp: ALT-CP-20261205-090, location: LOC-umbras-private-dining-room, note: "after telling Mira, Art, Artemis and Eve, the Void field trip (Void Base Camp, Vaelis, Oras; Phill beat Oras), 120 octillion threads, Elara's Divine Blessing, telling Novi and Terra: dinner in Umbra's private dining room with family, friends, Elara and Viridia; Aven holds the miniature winged Phill"}
+      - {cp: ALT-CP-20261205-091, location: LOC-willowmere-estate, note: "the morning after the dinner Phill's divine body stayed at the Order residence while his D-grade avatar (Phill – Make Make) went to the soul magic lesson and lunch (5 Dec export); paused, allocation unchanged"}
+  - id: BODY-make-make
+    label: Phill – Make Make
+    threads: 1024
+    count: 1
+    time_rate: "1:1"
+    location: LOC-order-garden-terrace-restaurant
+    mode: focus
+    last_message: TX-ASC-20261205-053 0002
+    with: [CHR-clara, CHR-jake, CHR-villy, CHR-umbra]
+    history:
+      - {cp: ALT-CP-20261205-091, location: LOC-order-garden-terrace-restaurant, note: "Phill's D-grade avatar for the Make Make cover: the Fundamentals of Soul Magic lesson with Clara (Sis Sis) and Villy (Mix Mix), then lunch with Jake and Umbra; 1,024 threads (owner, 5 Dec 2026)"}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048
