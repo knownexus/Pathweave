@@ -46,7 +46,7 @@ Recent source-supported operating principles:
 Transcendent-grade connection severance/current exact classification remains governed by File 02. Phill targets genuine relationships/functions with sufficient conceptual understanding and initial Authority. **Owner correction (5 Nov): a successfully severed connection/function is absolutely absent until Phill restores it, requiring no maintenance and admitting no post-cut pressure or repair.** The scope, direction and chosen endpoint matter: cutting the ball's own `Ball → can be influenced by Villy` is distinct from constraining Villy's agency, and a grounded broad recipient-side cut includes mediated effects. This is not ownership or unlimited alteration of the larger system. The specific broad ball-side attempt remains paused, not yet tested.
 
 ### `[Covenants of Living Connection]`
-Current Sacred evolution of the prior connection skill chain. Directional functions within a living connection can be independently oriented where legitimate authority/consent permits; direction does not itself manufacture authority.
+**Evolved 5 Dec 2026 (Day 110) into the Divine [Covenants Beyond the Foundations of Existence]** (`Phill_Skills_Reference.md`, `02` §1.36); the paragraph below describes the predecessor. Sacred evolution of the prior connection skill chain. Directional functions within a living connection can be independently oriented where legitimate authority/consent permits; direction does not itself manufacture authority.
 
 ## Interpretation safeguards from the transcript
 

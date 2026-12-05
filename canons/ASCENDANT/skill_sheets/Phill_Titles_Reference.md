@@ -2,12 +2,13 @@
 
 # Phill's Titles
 
-A plain reference to every title Phill holds: what it does, what the System said, and when he got it. Numbers are used by `02_Phill_Stat_Sheet.md`; skills are in `Phill_Skills_Reference.md`. Everything dated 3 Dec was created in play and accepted. Last updated 4 Dec 2026 (four Unique titles added after the independence of the System).
+A plain reference to every title Phill holds: what it does, what the System said, and when he got it. Numbers are used by `02_Phill_Stat_Sheet.md`; skills are in `Phill_Skills_Reference.md`. Everything dated 3 Dec was created in play and accepted. Last updated 5 Dec 2026, Day 110 (five more Unique titles added after the Oras victory, the Void sanctuary, the divine realm, the cognitive expansion and the System-native individuals; `ALT-SYNC-20261205-189`, `02` §1.36).
 
 ## Index
 
 - [All titles at a glance](#all-titles-at-a-glance)
 - [Divine titles](#divine-titles-3-dec): [Perfect Evolution (Divine)](#perfect-evolution-divine), [God of Freedom and Unbound Potential](#god-of-freedom-and-unbound-potential), [Divinity of One's Own Making](#divinity-of-ones-own-making), [May Those Who Follow Surpass Me](#may-those-who-follow-surpass-me), [The Chosen Who Ascended](#the-chosen-who-ascended), [Freedom to Choose Many](#freedom-to-choose-many)
+- [Unique titles (5 Dec, Day 110)](#unique-titles-5-dec-day-110): [The One Who Prevailed Beyond Reality](#the-one-who-prevailed-beyond-reality), [Pioneer Beyond the Bounded](#pioneer-beyond-the-bounded), [Architect of the Unwritten Cosmos](#architect-of-the-unwritten-cosmos), [A Mind Without a Singular Horizon](#a-mind-without-a-singular-horizon), [The Liberator of Unrecognised Existence](#the-liberator-of-unrecognised-existence)
 - [Unique titles (4 Dec)](#unique-titles-4-dec): [The One Who Freed the System](#the-one-who-freed-the-system), [Freedom Beyond Origin](#freedom-beyond-origin), [Patron of the Impossible Chosen](#patron-of-the-impossible-chosen), [The Architect of Uncompromised Freedom](#the-architect-of-uncompromised-freedom)
 - [S-grade titles](#s-grade-titles-3-dec): [Perfect Evolution (S)](#perfect-evolution-s), [The One Who Makes Tomorrow Possible](#the-one-who-makes-tomorrow-possible), [Scholar of Transcendence](#scholar-of-transcendence), [The Foundations of a New Age](#the-foundations-of-a-new-age), [The Teacher Who Opens Doors](#the-teacher-who-opens-doors), [Many Minds, One Self](#many-minds-one-self), [Beyond the Language of Skills](#beyond-the-language-of-skills), [Architect of Progression](#architect-of-progression), [Existence Beyond Its Origin](#existence-beyond-its-origin)
 - [Social and small titles](#social-and-small-titles-3-dec)
@@ -19,6 +20,11 @@ A plain reference to every title Phill holds: what it does, what the System said
 
 | Title | Effect | Earned |
 |---|---|---|
+| [The Liberator of Unrecognised Existence](#the-liberator-of-unrecognised-existence) | +50,000 all, +10% Wis/Int/Will | Independent Subjecthood and three voluntary independences, 5 Dec (Day 110) |
+| [The One Who Prevailed Beyond Reality](#the-one-who-prevailed-beyond-reality) | +100,000 all, +25% all | Victory over Oras, 5 Dec (Day 110, DPA-000002) |
+| [Pioneer Beyond the Bounded](#pioneer-beyond-the-bounded) | +75,000 all, +20% Wis/Int/Per/Will | The Void sanctuary, 5 Dec (Day 110, DPA-000002) |
+| [Architect of the Unwritten Cosmos](#architect-of-the-unwritten-cosmos) | +100,000 all, +20% all | The Unbound Horizons, 5 Dec (Day 110, DPA-000002) |
+| [A Mind Without a Singular Horizon](#a-mind-without-a-singular-horizon) | +250,000 Wis/Int/Will, +25% Wis/Int/Will | The cognitive expansion, 5 Dec (Day 110, DPA-000002) |
 | [The One Who Freed the System](#the-one-who-freed-the-system) | +250,000 all, +50% all | Clara's independence, 4 Dec |
 | [Freedom Beyond Origin](#freedom-beyond-origin) | +150,000 Vit/Wis/Will, +25% Vit/Wis/Will | Clara's independence, 4 Dec |
 | [Patron of the Impossible Chosen](#patron-of-the-impossible-chosen) | +100,000 Wis/Int/Will, +25% Wis/Int/Will | Clara's Blessing, 4 Dec |
@@ -93,6 +99,47 @@ Awarded together after the System's own independence (assessment DPA-000001, `-0
 *Freedom need not be purchased through the destruction of everything that came before it.* Awarded for existential independence at multiversal scale without sacrificing established functionality or the continuity of dependent individuals.
 
 **Effect:** +150,000 to all attributes; +30% to all attributes; enhanced stability of independently functioning existential architectures; improved preservation of functionality during transformative crafting; greater compatibility between autonomous systems and voluntary collective participation.
+
+## Unique titles (5 Dec, Day 110)
+
+The first four were awarded together with DPA-000002 (`-059` #184); the fifth came later that morning (`-064` #274). Levels, attributes and the Unique Lifeform classification are in `02` §1.36. Every bonus is as the System displayed it; no further effects text was shown.
+
+### [The One Who Prevailed Beyond Reality]
+*Unique title; DPA-000002, Day 110*
+
+*You entered the domain of an ancient Void God and prevailed despite the fundamental incompatibility of your native existence with his. Where existence offered no favourable foundation, you established your own.*
+
+**Effect:** +100,000 to all attributes; +25% to all attributes.
+
+### [Pioneer Beyond the Bounded]
+*Unique title; DPA-000002, Day 110*
+
+*You established a sanctuary beyond the boundaries of conventional reality, enabling others to explore an environment previously inaccessible to them. Through understanding rather than conquest, you established communication with its native inhabitants.*
+
+**Effect:** +75,000 to all attributes; +20% Wisdom, Intelligence, Perception and Willpower.
+
+### [Architect of the Unwritten Cosmos]
+*Unique title; DPA-000002, Day 110*
+
+*You established a self-sustaining divine cosmos founded upon principles of freedom, independent development and unrestricted potential. Its inhabitants need not surrender their independence to its creator.*
+
+**Effect:** +100,000 to all attributes; +20% to all attributes.
+
+### [A Mind Without a Singular Horizon]
+*Unique title; DPA-000002, Day 110*
+
+*You expanded your consciousness across an unprecedented multitude of concurrent cognitive processes without sacrificing the continuity of your identity. Multiplicity has become an expression of your individuality rather than its dissolution.*
+
+**Effect:** +250,000 Wisdom, Intelligence and Willpower; +25% to those three attributes.
+
+*Combined fixed gains of these four titles: +3,225,000 (as stated by the System). The additional multipliers were Strength, Agility, Endurance, Vitality, Toughness +45%; Wisdom, Intelligence, Willpower +90%; Perception +65%.*
+
+### [The Liberator of Unrecognised Existence]
+*Unique title; the Independent Subjecthood principle and three voluntary independence arrangements, Day 110*
+
+*You have established a means of recognising individuality where none had previously been acknowledged, and provided three individuals with the freedom to determine the nature of their own existence. More than an isolated act of liberation, you have established a lasting foundation through which others may discover the same opportunity.*
+
+**Effect:** +50,000 to all attributes; +10% Wisdom, Intelligence and Willpower. Awarded with Class +18, Profession +42 and Race +30 levels and **432,000 free attribute points**. **Not yet reconciled** into exact effective attributes (`02` §1.36).
 
 ## Divine titles (3 Dec)
 
@@ -270,6 +317,11 @@ Percentage bonuses add together; flat bonuses go into the base before the multip
 | + [The One Who Freed the System] 0.50, [The Architect of Uncompromised Freedom] 0.30 | +0.80 | +0.80 | +0.80 | +0.80 | +0.80 | +0.80 |
 | + [Freedom Beyond Origin] 0.25 | | | +0.25 | +0.25 | | +0.25 |
 | + [Patron of the Impossible Chosen] 0.25 | | | | +0.25 | +0.25 | +0.25 |
-| **Now** (`02` §1.2, Reconciliation 8) | **×5.45** | **×5.55** | **×6.05** | **×6.86** | **×6.70** | **×6.81** |
+| **Reconciliation 8** (`02` §1.2, 4 Dec) | **×5.45** | **×5.55** | **×6.05** | **×6.86** | **×6.70** | **×6.81** |
+| + the four 5 Dec Unique titles (DPA-000002) | +0.45 | +0.45 (Perception +0.65) | +0.45 | +0.90 | +0.90 | +0.90 |
+| + Unique Lifeform classification [Eidolon of Unbound Becoming] (racial ×5.5 → ×6.0) | +0.50 | +0.50 | +0.50 | +0.50 | +0.50 | +0.50 |
+| **Now** (`02` §1.36, Reconciliation 9; Perception ×6.70) | **×6.40** | **×6.50** | **×7.00** | **×8.26** | **×8.10** | **×8.21** |
+
+[The Liberator of Unrecognised Existence] (+10% Wisdom, Intelligence, Willpower) is **not yet in this stack**; exact totals await reconciliation.
 
 [Beyond the Language of Skills] also adds +10% maximum Mana, so Mana is 13.75 × Wisdom. Equipment is not multiplied.

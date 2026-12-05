@@ -196,5 +196,8 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 - Owes Jake an **afternoon tea** (says "my treat"); keeps teasing Phill ("corrupted the System"). Cannot extend Clara's deferral of Phill's progression ("I've had ninety-three eras, Clara. He's had a fucking afternoon"). Tells Phill his divine realm question: "Why did you give him that last option?"
 - Vex icon 🐍. Villy's compared attribute total (8.72bn) is now about 23× Phill's (373,408,545).
 
+## 5 December 2026, Day 110 — `ALT-SYNC-20261205-189`
+- Attends the Fundamentals of Soul Magic class as **Mix Mix** with Phill (Make Make) and Clara (Sis Sis); the instructor makes him Make's practice partner; breaks two pencils; asks for a transfer "to a different family". Calls Jake "mortal" now that Phill is a god; Phill's Record Reserve comparison models Villy at about level 28,000 Empyrean and about 40tn RU per level (assistant model, `02` §1.36). He still has no horns. Source: `TX-ASC-20261205-054`..`-073`.
+
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - Opened the passage to the Void and led there; "no fucking imagination" at Void Base Camp; conceded Vaelis is sapient ("a recovering boundist"); shared Oras's signature; issued the Professor Squeaky **Visiting Research Fellow** token; Duskleaf asked him about "the Void god in the Order" ("Among other things"). Invited **Viridia** to dinner personally. Agreed to deconstructed-alchemy experiments with Phill (Derek stays outside); wants filament samples. Phill impersonated him (owner: Villy has no horns).

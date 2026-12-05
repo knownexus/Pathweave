@@ -1,12 +1,17 @@
 schema: pathweave-transcript-gap/v1
 gap_id: GAP-ASC-20261205-001
 canon: ASCENDANT
-status: unresolved
+status: resolved
 date_recorded: 2026-12-05
 coverage_repair: ALT-COVERAGE-REPAIR-20261205-017
 meaning: |
   Story continuity advanced after the CP090 dinner endpoint and the exact CAP-183 family-evening capture, but the intervening local conversation is not preserved as an exact transcript. CAP-ASC-20261205-000184 contains only an OOC refresh report summarising local changes; it is not the missing story transcript. CAP-ASC-20261205-000185 preserves only the later Clara Thayne naming exchange. The exact intervening narrative, including detailed progression/assessment decisions, System-native personhood work, Covenant skill evolution and Order soul-magic lesson, is not available in the immutable captures. The refresh report is a routing summary only and must not be treated as exact source evidence.
 source_receipt: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261205-000185.md
 source_supplied: |
-  2026-12-05: the owner supplied the export Resume_roleplay_setup_2026-12-05T15-50-12-323Z (20 parts) via transcripts/inbox/, edited at the owner's request (610 -> 602 messages: bad replies replaced, related corrections removed). Original #66-#516 (now #66-#512) cover this gap. Status stays unresolved until the next [[sync]] verifies the packaged TX ids and promotes the material.
+  2026-12-05: the owner supplied the export Resume_roleplay_setup_2026-12-05T15-50-12-323Z (20 parts) via transcripts/inbox/, edited at the owner's request (610 -> 602 messages: bad replies replaced, related corrections removed). Original #66-#516 (now #66-#512) cover this gap. The 5 Dec ALT-SYNC-20261205-189 verified the packaged TX ids and promoted the material.
 repair_rule: Import only an exact original chat export or owner-supplied copy. Never reconstruct missing dialogue, narration, notifications, calculations or character decisions from the refresh report or model memory.
+resolved_by: TX-ASC-20261205-054..TX-ASC-20261205-073
+resolved_source: canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-054/manifest.yaml
+resolved_sync: ALT-SYNC-20261205-189
+resolution_note: |
+  The owner-supplied export (20 parts, 602 messages) is packaged as TX-ASC-20261205-054..-073 and covers the formerly missing sequence: the rollback to ALT-CP-20261205-090, the family evening, the wedding plans, the progression assessment (DPA-000002), the Independent Subjecthood work and System-native individuals, the Order soul-magic lesson, Willow, lunch and the briefing of Caleb. ALT-SYNC-20261205-189 promoted that material into the stat sheets, Character Bible, Relationship Map, timeline, threads and mirrors. The CAP-184 refresh report remains a routing summary only. The export's OOC [[sync]] request and report (messages 513-514) are not story evidence. Historical receipts remain valid as records of what was unavailable before this source was supplied.

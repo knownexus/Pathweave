@@ -1340,7 +1340,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Quests:** more divine quests are possible; [Sandwiches] is complete for its recipients.
 
 ## Additions — ALT-SYNC-20261205-186
-- **Clara's assessment package (PENDING exact source):** the local session records that assessment and progression work was played, but its exact notifications, calculations, evolved-skill text, title awards, Unique Lifeform review and Oras report are not preserved in the available exact captures. Do not update stats or skill sheets from the OOC refresh summary; obtain the original chat export under GAP-ASC-20261205-001.
+- **Clara's assessment package (RESOLVED Day 110 by `ALT-SYNC-20261205-189`; the text below is historical):** the local session records that assessment and progression work was played, but its exact notifications, calculations, evolved-skill text, title awards, Unique Lifeform review and Oras report are not preserved in the available exact captures. Do not update stats or skill sheets from the OOC refresh summary; obtain the original chat export under GAP-ASC-20261205-001.
 - **6 Dec fights:** **Gudrun's purely martial armed duel** (equalised attributes; processing speed stays) and **Valdemar's spar**; Valdemar vs. Oras is **left unfinished** (owner, 5 Dec; `FIGHT-ASC-0239`); not an open item.
 
 - **The Void:** Vaelis and Oras stay in the Void; Void Base Camp stands; more Void Gods; whether Phill could bless a Void Dweller; Oras's red velvet and void icing.
@@ -1352,5 +1352,19 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Elara:** her Divine Blessing's development; her party (the mage "Professor Colours", rogue, warrior); access to resources.
 
 
-## Source-incomplete local session — 5 December (GAP-ASC-20261205-001)
-The current chat's Clara assessment/personhood/Order lesson sequence is locally present but not fully preserved in immutable transcript captures. Exact details remain PENDING. An exact original export or owner-supplied copy is required before promoting progression, title, skill, candidate-independence or classroom mechanics.
+## Source-incomplete local session — 5 December (GAP-ASC-20261205-001) — RESOLVED in `ALT-SYNC-20261205-189`
+The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara assessment, the personhood work and the Order lesson, and was promoted in `02` §1.36. GAP-ASC-20261205-001 is resolved (see its file).
+
+## Additions — ALT-SYNC-20261205-189 (Day 110)
+- **Attribute reconciliation after the Liberator title:** [The Liberator of Unrecognised Existence] (+50,000 all; +10% Wisdom, Intelligence, Willpower) and 432,000 free points were allocated without totals; Clara deferred exact numbers (`02` §1.36).
+- **Clara's Path:** profession researcher, class and race undecided; personal-Records assessment is preliminary; **starting grade requires further assessment**; she wondered whether she already qualifies for divinity.
+- **The three System-native individuals** (Candidates 01, 02, 03): choose names and physical forms, introduce them to Elian, give them tea; the passive sweep may find others (several indeterminate architectures, unsurveyed System portions).
+- **Elian's development** and **Clara's sabbatical / System-administration arrangements** (remain on Clara's agenda).
+- **Research partnership:** why forbidden knowledge is restricted; whether the original justification still holds for him.
+- **Independent Record Reserve:** 300tn RU; first withdrawal (Clara gives an attribute projection and a ding beforehand); no authoritative RU-to-level curve; optionally a similar reserve for Jake (declined for now).
+- **The Unbound Horizons:** admission criteria for the Sanctuary Expanse, governance and dispute resolution, duties of service automatons, resident-Authority relations, visitor access; separate the creator's Authority from community administration.
+- **Wedding:** Day 140 evening ("January fifth"); ceremony time undecided; a daytime **paintball tournament** (identical customisable equipment, an equipment workshop, individual and team events, non-combat games, Phill and Umbra competing, black and Eidolic paint colours, a sniper marker for Umbra); the **vows written separately** (no peeking, Records, Clara or assassins); Umbra's and Phill's attire kept apart until the ceremony; Novi and Umbra designing the reality, Novi and Aven designing arenas and a trophy for whoever eliminates Jake; Umbra and Novi choosing the dress; Villy has not been told what paintball is; Jake's jet ski.
+- **Villy's family and Aven's world:** the open choice (stay, or move to Aven's own world in the divine realm); Aven may start building there; Clara stays at her Chosen home.
+- **Classes:** Make Make's instructor timetable (Day 111 and Day 112); Clara's entrance examination; Willow (stories, communication); Phill's alternative soul-magic exercises; Gudrun's martial duel; Valdemar's spar; wedding planning that evening.
+- **Caleb:** not told how Phill ascended, his Circle, the Void and Oras, or Covenant and System-personhood mechanics; invitations to follow.
+- **Oras report research avenues** (hypotheses only): existential portability, Void-native Records, independent reality formation in the Void, cross-existential communication.

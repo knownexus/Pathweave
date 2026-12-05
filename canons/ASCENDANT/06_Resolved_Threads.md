@@ -396,3 +396,10 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 
 - **Novi's two parental True Blessings:** resolved 5 Dec evening. Novi reviewed and voluntarily accepted both Phill's [True Blessing of The Unbound] (title [Chosen of The Unbound], skill [The Freedom to Become]) and Umbra's True Blessing (skill [Shadows of Endless Expression]); she chose both parents as her Chosen while affirming that being their daughter remains her favourite title. No Court membership follows by implication. Source: CAP-ASC-20261205-000183.
 - **Clara's chosen-family relationship and surname:** Clara chose to be Phill's sister rather than niece, Jake welcomed her as his sister, and Aven called her Auntie Clara. Clara accepted the Thayne surname as **Clara Thayne**. Sources: CAP-ASC-20261205-000183 and CAP-ASC-20261205-000185.
+
+- **The deferred 5 Dec progression assessment, evolutions and titles (resolved Day 110, `ALT-SYNC-20261205-189`):** played over tea; DPA-000002, the five Unique titles, [Archery Beyond the Foundations of Existence], [The Answer Beyond Possibility], and the Unique Lifeform review (accepted, ×6.0, children preserved). Source: `TX-ASC-20261205-058`..`-064`; `02` §1.36.
+- **Clara's Oras report and the divine realm assessment (resolved Day 110):** delivered; no deferred level awards for the realm. `02` §1.36.
+- **System compensation (resolved Day 110):** a 300 trillion RU Independent Record Reserve plus a research partnership; owner Phill; no RU withdrawn. `02` §1.36.
+- **Investigating other potentially conscious System-native individuals (resolved Day 110 in part):** the Principle of Independent Subjecthood was built and tested, three candidates were found, helped and made independent; a permanent passive sweep continues. `02` §1.36.
+- **Clara told Caleb (resolved Day 110):** Phill introduced Clara, then told him she is the System. Source: `TX-ASC-20261205-072`.
+- **Phill told Caleb he is a god, about his Chosen, resurrection, wealth and the wedding (resolved Day 110).** Source: `TX-ASC-20261205-071`..`-073`.

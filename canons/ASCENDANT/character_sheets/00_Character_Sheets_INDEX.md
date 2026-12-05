@@ -55,6 +55,7 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Aven_Character_Sheet.md` — Aven (Villy and Saelira's daughter) (27 Nov 2026).
 - `current/Clara_Character_Sheet.md` — **Clara**, the System (independent since 4 Dec 2026; Phill's second Chosen). `current/System_Entity_Character_Sheet.md` is now **Elian**, the independent System entity (4 Dec 2026).
 - **New 5 Dec 2026 (`ALT-SYNC-20261205-186`):** `current/Oras_Character_Sheet.md` (Oras the All-Seeing, a Void God; friend); `current/Vaelis_Character_Sheet.md` (the first other sapient Void Dweller); `current/Elara_Character_Sheet.md` (Nevermore ranger; Phill's Divine Blessing); `current/Liora_Order_Student_Character_Sheet.md` (an Order student, **not** the Nevermore ranger Liora); `current/Viridia_Character_Sheet.md` (Hall Master of the Order).
+- **New 5 Dec 2026, Day 110 (`ALT-SYNC-20261205-189`):** `current/Willow_Character_Sheet.md` (the Order instructor's conscious hanging vine; Covenant of audible communication); `current/System_Native_Candidates_Character_Sheet.md` (the three System-native individuals made independent, Candidates 01, 02, 03).
 - `current/Saelira_Character_Sheet.md` — Saelira (Villy's wife) (27 Nov 2026).
 - `current/Maja_Character_Sheet.md` — Maja (Caleb's wife) (27 Nov 2026).
 - `current/Adam_Character_Sheet.md` — Adam (Caleb and Maja's child) (27 Nov 2026).

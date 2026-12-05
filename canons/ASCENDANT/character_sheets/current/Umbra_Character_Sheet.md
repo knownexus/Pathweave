@@ -301,6 +301,9 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 - Wants Phill's **home kept separate** from either divinity ("somewhere that belongs to us as people, not as gods"), and a place for Phill to make things without filling their home with experimental magic.
 - **"My husband" (owner ruling, 4 Dec):** she says it four times (`-006` 0002, 0018, 0030; `-009` 0002) in the cover joke: **Make Make and Stab Stab are pretending to be married; Phill and Umbra are engaged** (unchanged). Calling Jake "Pew" in a private setting was a **mistake** (drift; real names apply at Willowmere and in the realm).
 
+## 5 December 2026, Day 110 — `ALT-SYNC-20261205-189`
+- Browses the Order catalogue (array formation) at the morning; at lunch hears the soul magic story as **Stab Stab**; tells Caleb the wedding will be a family event in a custom reality, not a Court function; it is Phill's to share the divine news. Source: `TX-ASC-20261205-054`..`-073`.
+
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - Took his hand into the Void; "Hello, beautiful" to his divine form; keeps the **original** body ("this one proposed to you"); asked Clara to give him his dings back; stayed cuddled with him through the Oras aftermath.
 - Reserved an exclusive restaurant's **private dining room** as "Lady Umbra" (unlimited portions for Valdemar); his "agent" for the labyrinth reality (paid in kisses).
