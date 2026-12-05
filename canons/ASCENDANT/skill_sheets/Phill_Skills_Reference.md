@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 5 Dec 2026 (new skill [Sanctuary Beyond the Reach of Harm]; two evolutions with details deferred to the 6 Dec assessment, see [Awaiting the 6 Dec assessment](#awaiting-the-6-dec-assessment)); **fully consolidated** from A-grade to divinity on 4 Dec: every track lists only skills he holds now; evolved skills are gone from the lists and recorded in [History of skill changes](#history-of-skill-changes).
+**Current through:** 5 Dec 2026 (new Class skill [Sanctuary Beyond the Reach of Harm]; two evolutions with details deferred to the 6 Dec assessment, see [Awaiting the 6 Dec assessment](#awaiting-the-6-dec-assessment)); **fully consolidated** from A-grade to divinity on 4 Dec: every track lists only skills he holds now; evolved skills are gone from the lists and recorded in [History of skill changes](#history-of-skill-changes).
 
 ## Quick index
 
@@ -38,7 +38,7 @@
 | [\[Desolate Horizon\]](#desolate-horizon) | Mythical | Class |
 | [\[Desolation of the Closed Path\]](#desolation-of-the-closed-path) | Divine | Class |
 | [\[Desolation of the Inevitable\]](#desolation-of-the-inevitable) | Divine | Class |
-| [\[Sanctuary Beyond the Reach of Harm\]](#sanctuary-beyond-the-reach-of-harm) | Divine | Not yet stated (5 Dec) |
+| [\[Sanctuary Beyond the Reach of Harm\]](#sanctuary-beyond-the-reach-of-harm) | Divine | Class |
 | [\[Desolation of the Supporting Link\]](#desolation-of-the-supporting-link) | Mythical | Class |
 | [\[Fangs of the Ruined Foundation\]](#fangs-of-the-ruined-foundation) | Sacred | Class |
 | [\[Freedom of Expression\]](#freedom-of-expression) | Divine | Class |
@@ -236,7 +236,7 @@
 
 ## Class skills
 
-**[Guardian of the Inviolable Choice]** (Divine, level 1,346). Path of the Class: Relentless Hunter (Ch. 1) → … → [Relentless Hunter of the Living Principle] (B) → [Assassin of the Unseen Conclusion] (A, 21 Nov) → [Assassin of the Unwritten Future] (S, 3 Dec) → [Guardian of the Inviolable Choice] (Divine, 3 Dec). Twenty-nine Class skills, alphabetical. The Class-born Transcendences ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Wounds the Soul Remembers]) are under Transcendences.
+**[Guardian of the Inviolable Choice]** (Divine, level 1,346). Path of the Class: Relentless Hunter (Ch. 1) → … → [Relentless Hunter of the Living Principle] (B) → [Assassin of the Unseen Conclusion] (A, 21 Nov) → [Assassin of the Unwritten Future] (S, 3 Dec) → [Guardian of the Inviolable Choice] (Divine, 3 Dec). Thirty Class skills, alphabetical ([Sanctuary Beyond the Reach of Harm] added 5 Dec). The Class-born Transcendences ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Wounds the Soul Remembers]) are under Transcendences.
 
 ### Archery of the Unwritten Hunt
 
@@ -395,6 +395,16 @@
 
 - **Does:** reinforces his body along active load paths, shifting smoothly between efficient sustained output and extreme bursts; can turn force he endures into repositioning or attacks.
 - **Limits:** does not negate damage or create force.
+
+### Sanctuary Beyond the Reach of Harm
+
+**Rarity:** Divine · Class (acquired 5 Dec, `TX-ASC-20261205-005` 0012, registered without a progression notification; **Class by owner ruling, 5 Dec**)
+
+*"Existence should not be constrained by the dangers of experiencing it."*
+
+- **Does:** creates an individually maintained sanctuary around a **willing** recipient, protecting their physical, spiritual, cognitive, conceptual and existential integrity while keeping them free to interact with their surroundings. **Environmental sovereignty** (keeps conditions compatible with the recipient's existence, including within the Void); **severance of consequence** (disconnects harmful effects from otherwise permissible interactions); **cognitive sanctuary** (against mental corruption, hostile information and damaging perceptual phenomena); **adaptive perception** (safe observation of entities whose unfiltered presence would harm); **continuity preservation** (detects and repairs unwanted alterations); **distributed protection** (many recipients independently, no proximity needed); **adaptive defence** (develops new responses by analysing unfamiliar phenomena).
+- **Built from:** his threads with [Desolation of Connection], [The Sanctuary No Will May Violate], [Protection Beyond Presence], [Architecture Beyond the Foundations of Reality], [The Principle That Becomes Reality] and [Understanding Beyond the Known], plus Void knowledge.
+- **Limits:** bounded by his available power and understanding and by opposing principles. Recipients keep their independence and may relinquish it. First applied with consent to Jake, Mira, Art, Eve, Aven and Minaga's D-grade body for the Void field trip (`-005` 0014).
 
 ### The Sanctuary No Will May Violate
 
@@ -674,17 +684,7 @@
 
 ## Awaiting the 6 Dec assessment
 
-Clara deferred all detailed notifications and assessments on 5 Dec at Phill's request ("details deferred until tomorrow"); only an audible acknowledgement of successful skill evolutions was restored (`TX-ASC-20261205-019` 0022). These entries move into their tracks when the assessment names them.
-
-### Sanctuary Beyond the Reach of Harm
-
-**Rarity:** Divine · **Track not yet stated** (acquired 5 Dec, `TX-ASC-20261205-005` 0012; registered without a progression notification)
-
-*"Existence should not be constrained by the dangers of experiencing it."*
-
-- **Does:** creates an individually maintained sanctuary around a **willing** recipient, protecting their physical, spiritual, cognitive, conceptual and existential integrity while keeping them free to interact with their surroundings. **Environmental sovereignty** (keeps conditions compatible with the recipient's existence, including within the Void); **severance of consequence** (disconnects harmful effects from otherwise permissible interactions); **cognitive sanctuary** (against mental corruption, hostile information and damaging perceptual phenomena); **adaptive perception** (safe observation of entities whose unfiltered presence would harm); **continuity preservation** (detects and repairs unwanted alterations); **distributed protection** (many recipients independently, no proximity needed); **adaptive defence** (develops new responses by analysing unfamiliar phenomena).
-- **Built from:** his threads with [Desolation of Connection], [The Sanctuary No Will May Violate], [Protection Beyond Presence], [Architecture Beyond the Foundations of Reality], [The Principle That Becomes Reality] and [Understanding Beyond the Known], plus Void knowledge.
-- **Limits:** bounded by his available power and understanding and by opposing principles. Recipients keep their independence and may relinquish it. First applied with consent to Jake, Mira, Art, Eve, Aven and Minaga's D-grade body for the Void field trip (`-005` 0014).
+Clara deferred all detailed notifications and assessments on 5 Dec at Phill's request ("details deferred until tomorrow"); only an audible acknowledgement of successful skill evolutions was restored (`TX-ASC-20261205-019` 0022). These entries are replaced in place when the assessment is played (owner, 5 Dec: the assessment will be **played** in session).
 
 ### Evolutions acknowledged, text deferred
 

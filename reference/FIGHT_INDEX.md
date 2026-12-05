@@ -2389,8 +2389,8 @@ Source: callback 448.
 ## FIGHT-ASC-0239 — Valdemar vs. Oras
 Start: TX-ASC-20261205-018 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-018/shard-001_messages-0001-0040.md msg 0027 — "((valdemar finishes his cake))"
 End:   TX-ASC-20261205-029 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-029/shard-001_messages-0001-0022.md msg 0014 — "*An enormous luminous countdown appears against "
-Kind: duel · Status: in-progress · Who: Valdemar vs. Oras · Watching: Gudrun, Villy, Artemis, Jake, Umbra and the rest; Phill asleep for most of it
+Kind: duel · Status: unfinished · Who: Valdemar vs. Oras · Watching: Gudrun, Villy, Artemis, Jake, Umbra and the rest; Phill asleep for most of it
 Location: the Void outside Void Base Camp
-Outcome: Unfinished: Oras leads in the Void, both wounded; stopped by Phill's dinner countdown for Gudrun.
+Outcome: Unfinished: Oras leads in the Void, both wounded; stopped by Phill's dinner countdown for Gudrun. **Left unfinished by owner ruling (5 Dec).**
 Tags: #valdemar #oras #void-god
 Source: callback 449.

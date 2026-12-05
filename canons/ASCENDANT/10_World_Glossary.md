@@ -765,7 +765,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **[Existence Beyond Necessity]** — the 14th Transcendence. **[Existence Is Not an Obligation]** — Authority expression. **[Sandwiches]** / **[Appreciator of Sandwiches]** — the first divine quest and its Common title. **RU (Normalised Record Unit)** — the provisional Record accounting unit. **Record Management** — Phill's personal Record interface.
 
 ## Additions — 5 December 2026
-- **Circles of Divinity** — tiers of divine race level (assistant framework, provisional): First to Ninth Circle per thousand levels from 1,000; **Tenth Circle — Godking/Godqueen** 10,000–11,999; **Empyrean Steps** of 4,000 levels from 12,000 (`07b`).
+- **Circles of Divinity** — tiers of divine race level (owner-adopted, 5 Dec): First to Ninth Circle per thousand levels from 1,000; **Tenth Circle — Godking/Godqueen** 10,000–11,999; **Empyrean Steps** of 4,000 levels from 12,000 (`07b`).
 - **Void Dweller** — a native of the Void; **Void Gods** — the seven sapient, ancient Void Dwellers (none ever killed), including **Oras the All-Seeing**. **Vaelis** — the first other sapient Void Dweller confirmed (named 5 Dec). **The bounded** — the multiverse inside its boundaries, as the Void-born see it; "boundist" — Phill's word for prejudice against the Void-born.
 - **Void Base Camp** — Phill's constructed camp in the Void (with a sign and a stall selling black "you are here?" maps).
 - **[Sanctuary Beyond the Reach of Harm]** — Phill's Divine protection for willing recipients (5 Dec).

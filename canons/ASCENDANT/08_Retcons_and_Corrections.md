@@ -859,9 +859,11 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **The earlier "independent Minaga" was Phill** impersonating a disconnected Minaga (`-048` 0019, re-grounded on the resurrection experiment).
 - **Re-grounds the owner asked for:** the faculty lounge (3 Dec School packages); Liora's lesson without speaking (`-007` 0027); Oras's lore persona (`-013` 0021); Elara's scene (`TX-ASC-20261122-016`..`-017`); who had seen the design interface (`-032` 0013); why the dinner (`-035` 0003); who did not know Clara is the System (only Novi and Saelira, `-035` 0008); Derek (Ch. 14) and the last labyrinth section Phill completed (321); who knows he is the System auditor (`-044` 0001); what he told the System at ascension (`TX-ASC-20261203-092`).
 **Drift and assistant inventions (for the owner; not corrected on page):**
-- **Circles of Divinity numbers** (First Circle 1,000 … Tenth 10,000–11,999; Empyrean Steps of 4,000) are an **assistant framework**; the novels give no numbers (`07b`, `09`).
-- **Artemis's levels** (10,426 / 11,284 / 9,568; ~3.24 billion attributes; ascended after the Seventh Era) and the **divine Minaga body** (1,003 / 1,000 / 1,006; 34,782,640) are assistant-generated at the owner's request.
+- **Circles of Divinity numbers** (First Circle 1,000 … Tenth 10,000–11,999; Empyrean Steps of 4,000) are an assistant framework (the novels give no numbers) — **adopted by the owner, 5 Dec**.
+- **Artemis's levels** (10,426 / 11,284 / 9,568; ~3.24 billion attributes; ascended after the Seventh Era) — **confirmed by the owner, 5 Dec** — and the **divine Minaga body** (1,003 / 1,000 / 1,006; 34,782,640) are assistant-generated at the owner's request.
 - **Minaga's labyrinth hobby** has no canon reason; flagged by the assistant as invention.
 - **Planet count:** no source was found for an 18.8 quadrillion figure (OOC, `-023`).
 - **Liora:** the Order student Liora (mana theory and alchemy) is **not** the Nevermore elf ranger Liora (`Liora_Character_Sheet.md`); same name, different people.
 - **"Make" at the restaurant:** "Instructor Make and student Clara" was a role-play with Viridia, not a persona slip.
+
+**Owner rulings after the sync (5 Dec, answers to `09`):** [Sanctuary Beyond the Reach of Harm] is a **Class** skill; the 6 Dec assessment is to be **played** in session (not supplied); the Circles of Divinity numbers are **adopted**; Artemis's numbers are **confirmed**; Valdemar vs. Oras is **left unfinished**; Novi's True Blessings are correctly recorded as not yet given; the Order student Liora is a **new person**.

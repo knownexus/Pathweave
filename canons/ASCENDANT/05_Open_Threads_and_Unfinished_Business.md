@@ -1340,8 +1340,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Quests:** more divine quests are possible; [Sandwiches] is complete for its recipients.
 
 ## Additions — ALT-SYNC-20261205-186
-- **6 Dec assessment (Clara):** the deferred progression; names and text of the evolved [Archery of the Unwritten Hunt] and [The Hunter's Answer]; the track of [Sanctuary Beyond the Reach of Harm]; the **Unique Lifeform review** (children preserved); level reconciliation; Clara's report on the Oras exchange "with a table of contents".
-- **6 Dec fights:** **Gudrun's purely martial armed duel** (equalised attributes; processing speed stays) and **Valdemar's spar**; Valdemar vs. Oras is unfinished (`FIGHT-ASC-0239`).
+- **6 Dec assessment (Clara; to be played in session, owner):** the deferred progression; names and text of the evolved [Archery of the Unwritten Hunt] and [The Hunter's Answer]; the **Unique Lifeform review** (children preserved); level reconciliation; Clara's report on the Oras exchange "with a table of contents".
+- **6 Dec fights:** **Gudrun's purely martial armed duel** (equalised attributes; processing speed stays) and **Valdemar's spar**; Valdemar vs. Oras is **left unfinished** (owner, 5 Dec; `FIGHT-ASC-0239`); not an open item.
 - **Novi's True Blessings** (Phill's [True Blessing of The Unbound] with [The Freedom to Become] for her; Umbra's [Shadows of Endless Expression]) planned for "tonight… after dinner, tea at home"; not granted yet. Being Umbra's Chosen must not pressure her to join the Court.
 - **The Void:** Vaelis and Oras stay in the Void; Void Base Camp stands; more Void Gods; whether Phill could bless a Void Dweller; Oras's red velvet and void icing.
 - **Vex Inc:** staffing with Phill bodies (retired as hires arrive; Art and Mira's conditions); **Primordial-5** headquarters (Eve, Art and Mira design; residential communities); **Vex DMA kits**; Terra (simulated world-builder, distributed through Vex) and the multiversal programming language.
