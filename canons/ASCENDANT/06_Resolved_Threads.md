@@ -392,3 +392,7 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 - **"Does any other sapient Void Dweller exist?":** Vaelis (callback 447).
 - **Minaga's knowledge of the Valdemar death match:** he did not know (owner); Phill replayed it (callback 444).
 - **"Phill's thread count needs reassessing" (recommended 3 Dec):** at least 120 octillion; ceiling not found (callback 450).
+
+
+- **Novi's two parental True Blessings:** resolved 5 Dec evening. Novi reviewed and voluntarily accepted both Phill's [True Blessing of The Unbound] (title [Chosen of The Unbound], skill [The Freedom to Become]) and Umbra's True Blessing (skill [Shadows of Endless Expression]); she chose both parents as her Chosen while affirming that being their daughter remains her favourite title. No Court membership follows by implication. Source: CAP-ASC-20261205-000183.
+- **Clara's chosen-family relationship and surname:** Clara chose to be Phill's sister rather than niece, Jake welcomed her as his sister, and Aven called her Auntie Clara. Clara accepted the Thayne surname as **Clara Thayne**. Sources: CAP-ASC-20261205-000183 and CAP-ASC-20261205-000185.

@@ -23,9 +23,13 @@ Her True Blessing cost Phill **1.68tn RU** (`02` §1.33, assistant-modelled). Sh
 Known to be the System by Phill, Villy, Aven, Umbra, Jake, Valdemar, Gudrun and Minaga (4 Dec), **Mira, Art, Artemis and Eve** (the café, 5 Dec) and **Novi and Saelira** (dinner, 5 Dec). Viridia heard jokes implying it; Elara is not stated to know. Nobody else knows.
 
 ## Relationships (current)
-Phill — patron, friend, first-tutorial companion; Villy — newly friends (she teases him); Aven — Chosen sister, student; Jake — fellow Jakeist-in-name (Unfollower), quest recipient; Minaga — research companion; Elian — a fellow independent System individual she recognises.
+Phill — patron, friend, first-tutorial companion and chosen-family brother; Clara accepted the Thayne surname and is **Clara Thayne**. Jake — chosen-family brother (he welcomed her as his sister); Aven — Chosen sister and chosen-family niece (Auntie Clara); Villy — friend (she teases him); Minaga — research companion; Elian — fellow independent System individual.
 
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - Revealed as the System to Mira, Art, Artemis and Eve at the café and to **Novi and Saelira** at dinner ("I am the System"); explained the restoration programme ("solving death, not abolishing it").
 - Deferred every detailed notification and assessment to **6 Dec**; restored a **"ding"** for successful skill evolutions; administered the Oras restoration terms; will give a report on the Oras exchange "with a table of contents".
 - Revised **[Endless Tongues of the Myriad Races]** System-wide at Phill's request. Modelled Phill as a level-3,355 Minaga. Will review Phill's **Unique Lifeform** classification (children preserved). Joked about a sabbatical with Phill as **[Administrator]**; got her first grade "as Clara" in Phill's reasoning test; role-played "student Clara" for Instructor Make.
+
+
+## 5 December — chosen family (CAP-ASC-20261205-000183 / CAP-ASC-20261205-000185)
+Clara chose Phill as a brother rather than uncle; Jake welcomed her as his sister and Aven calls her Auntie Clara. She accepted the Thayne surname as **Clara Thayne**. These family relationships coexist with, and do not replace, her independent identity or her relationship as Phill's Chosen.

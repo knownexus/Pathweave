@@ -1356,3 +1356,9 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill – Viridia:** she joined the dinner by Villy's invitation; she asks him not to found a rival order before her timetables are done.
 - **Phill – Liora (Order student):** taught without words as "Professor Squeaky"; she does not know who he is.
 - **Phill – Minaga:** the divine Minaga body ascended three days ago; Minaga declined to fight ("Nah, I'm good"); Elara's guide to his labyrinth was signed into a Divine artefact.
+
+
+## Currentization — ALT-SYNC-20261205-188 (5 Dec; CAP-ASC-20261205-000183 and CAP-ASC-20261205-000185)
+- **Phill ↔ Clara:** the chosen-family relationship is now explicitly sibling rather than niece/uncle. Clara chose to be Phill's sister; she accepted the Thayne surname and is now **Clara Thayne**. This coexists with her independent identity and her True-Blessing/Chosen relationship to Phill; neither relationship creates dependence or hierarchy.
+- **Clara ↔ Jake:** Jake welcomed Clara as his sister. **Clara ↔ Aven:** Aven calls her Auntie Clara, and Clara accepted the family role.
+- **Phill & Umbra ↔ Novi:** Novi freely accepted both parents' prepared True Blessings and chose both as her Chosen. Her relationship as their daughter remains primary; the blessings do not imply Court membership or any obligation to join. Phill's skill is [The Freedom to Become]; Umbra's prepared skill is [Shadows of Endless Expression] (no further mechanics recorded in the exact source).

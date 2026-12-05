@@ -3,14 +3,28 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261205-090` — Umbra's private dining room (the active scene); dinner at an exclusive restaurant with family, friends, Elara and Viridia, after the Void field trip, Oras and the reveal to Phill's partners and Novi
-**Latest sync attempt:** `ALT-SYNC-20261205-186` — PARTIAL (owner export "Refresh Blocked" of 5 Dec, `TX-ASC-20261205-001`..`-050`, canon play; one uncaptured reply noted per part; `GAP-ASC-20261201-001` and earlier source gaps remain unresolved).
+**Current checkpoint:** `ALT-CP-20261205-091` — unnamed lunch venue after the Order's Fundamentals of Soul Magic lesson; Make Make (Phill's D-grade avatar), Clara, Jake, Villy and Umbra.
+**Latest sync attempt:** `ALT-SYNC-20261205-188` — PARTIAL. Safe facts from CAP-183 and CAP-185 merged; intervening local-session source gap remains unresolved as `GAP-ASC-20261205-001`.
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261205-050` msg 0022, **Umbra's private dining room** (the exclusive restaurant). Aven holds Phill's miniature winged manifestation ("Love you, Uncle Phill") and has just asked Clara whether Uncle Phill is her uncle too. The next turn is Phill's.
-**Provenance:** exact indexed transcripts `TX-ASC-20261205-001`..`-050` (callbacks 443–454; canon play; they continue `TX-ASC-20261204-010` msg 0014 directly), preceded by `TX-ASC-20261204-001`..`-010` (callbacks 437–442, `/noncanon` promoted) and `TX-ASC-20261203-001`..`-100` (callbacks 400–436).
-**Rotation note:** the exact previous state is `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261204-089.md` (Git blob `52352e951cb43089689d2a763b0d37ca578eaa64`); earlier: `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261203-088.md` (blob `1396d1441acc769f580eac8df4734615edf99ae9`). **The only resume point is the Resume instruction below.**
+**Saved endpoint:** `TX-ASC-20261205-053` msg 2 (CAP-ASC-20261205-000185): Clara accepts the Thayne family surname as Clara Thayne and thanks Phill.
+**Provenance:** exact earlier family source CAP-ASC-20261205-000183 (packaged TX-ASC-20261205-051); OOC refresh report CAP-ASC-20261205-000184 (TX-ASC-20261205-052) is not a story transcript; exact Clara Thayne exchange CAP-ASC-20261205-000185 (TX-ASC-20261205-053). Coverage before CAP-185 is UNKNOWN; see GAP-ASC-20261205-001. Earlier 5 Dec canon play remains TX-ASC-20261205-001..050.
+**Rotation note:** the exact previous state is `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261204-089.md` (Git blob `52352e951cb43089689d2a763b0d37ca578eaa64`); earlier: `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261203-088.md` (blob `1396d1441acc769f580eac8df4734615edf99ae9`). **The only resume point is the current Resume instruction below.**
 
-## Resume instruction — ALT-SYNC-20261205-186
+## Resume instruction — ALT-CP-20261205-091
+
+**Location:** an unnamed lunch venue. The venue name and exact wider location were not established.
+
+**Time:** 93rd era, Year 18, Day 110, lunchtime (the morning after CP090; exact clock time unknown).
+
+**Privacy and covers:** Phill's focus manifestation is his D-grade avatar using **Make Make**. Clara is **Sis Sis**, Jake **Pew Pew**, Villy **Mix Mix**, and Umbra **Stab Stab**. These are Order cover identities; Clara's accepted surname Thayne is a private family choice, not evidence that Order staff know it.
+
+**Present in the immediate lunch exchange:** Phill (Make Make avatar), Clara Thayne, Jake, Villy and Umbra. Other people are not assumed present.
+
+**Exact endpoint:** TX-ASC-20261205-053 msg 2 / CAP-ASC-20261205-000185: Clara accepts the Thayne family surname, Jake welcomes her as his sister, Villy toasts her, and Clara thanks her big brother. The following user message was the transcript command. The next RP turn follows this family moment.
+
+**Unresolved continuity:** the avatar's exact body/thread allocation has not been reconciled into the registered body roster. The full intervening local sequence after CAP-183 and before CAP-185 is not preserved as exact transcript; CAP-184 is a refresh report, not a transcript. Do not invent exact assessment figures, notifications, skill text/evolutions, independent-System-candidate identities/details or Order-classroom outcomes. GAP-ASC-20261205-001 must remain open until an exact export is imported.
+
+## Earlier resume instruction — ALT-SYNC-20261205-186 (historical; superseded by ALT-CP-20261205-091)
 
 **Location:** Umbra's private dining room (an exclusive restaurant Umbra reserved as "Lady Umbra"; a circular table overlooking a garden of floating lanterns; no other guests; its world is not stated)
 
@@ -48,7 +62,7 @@
 - **Fights:** **Phill beat Oras** (Oras's causal restoration trigger fired; `FIGHT-ASC-0238`); **Valdemar vs. Oras unfinished** (Oras leading) at the dinner bell and **left unfinished** (owner, 5 Dec; `FIGHT-ASC-0239`).
 - **Progression deferred to 6 Dec:** [Archery of the Unwritten Hunt] and [The Hunter's Answer] evolved (details withheld; only a "ding" restored); levels unchanged; **at least 120 octillion threads**; Unique Lifeform review requested (children must be preserved).
 - **Elara:** the Nevermore ranger (The Unwritten Atlas) reached Minaga's labyrinth; Phill gave her a **[Divine Blessing of The Unbound]** with [The Possibilities Yet Unseen]; her guide became a Divine artefact by its signatures.
-- **Home and the estate:** **Novi learned he is a god**; True Blessings for her from Phill and Umbra designed (**not yet given**; planned for tea at home after dinner). Terra and logic gates; System rewards and the auditor role explained.
+- **Home and the estate:** **Novi learned he is a god**; she later accepted both parents' True Blessings at home (CAP-183; see `02` §1.35). Terra and logic gates; System rewards and the auditor role explained.
 - **Dinner:** Novi and Saelira learned Clara is the System; the [Administrator] joke; Elara visited (Vex the fox); a **divine wooden spoon** for Jake; Vex DMA kits; **Viridia** joined by Villy's invitation; filament regrowth and the miniature winged Phill; impressions of Villy, Viridia, Aven, Valdemar and Minaga.
 **Earlier (callbacks 437–442, 4 Dec, `/noncanon` promoted):** Elian's and Clara's independence; Clara the second Chosen; [Sandwiches]; DPA-000001 (+1,191 levels to 1,445 / 1,346 / 1,544; the 14th Transcendence; 373,408,545); The Unbound Horizons. **Earlier (callbacks 426–436):** the CN-V043 reunion; restoration insurance; Genesis Holdings and the System licences (PT-MC **17,859,330,026,297,999,987,518** after PAY-010); S-grade and divine ascension; Aven's True Blessing. Previous snapshots: `state_archive/`.
 
@@ -56,9 +70,9 @@
 
 **Out-of-scene owner-approved mechanics:** Beneficial Authority changes to another willing person without active resistance are permitted. Vex-chat icons are individual (Umbra 🌑, Villy 🐍, Morenaga 🪙). **Bill's skills are not restricted; he restricts his use of them.** Eidolon physiology immune to conventional poisons. Authority [Sovereignty of Choice] (26 Nov); external authority over himself severed (27 Nov). **5 Dec:** the Void Gods stay in the Void (owner); Umbra loves him as an assassin (her hesitation was drift); "Jacob" is only Villy's nickname for Jake; Villy has no horns; everyone knowing code was drift.
 
-**Continuing context:** **Phill is a god: Divine, "The Unbound", [God of Freedom and Unbound Potential]; Eidolon of Unbound Becoming 1,445 / Guardian of the Inviolable Choice 1,346 / Architect of Unbound Horizons 1,544; 14 Transcendences; effective attributes 373,408,545; at least 120 octillion threads** (`02` §1.34 wins); Chosen: Aven, Clara; Divine Blessing: Elara. Mira remains **349/349/349**. Outstanding: **6 Dec** — Clara's assessment, **to be played** (evolved archery and Hunter's Answer, the Unique Lifeform review, Clara's Oras report), Gudrun's martial duel and Valdemar's spar; **tonight** — Novi's True Blessings over tea at home; Eve's independence project talk; Vex staffing, Primordial-5, DMA kits and Terra; Professor Squeaky's lessons; Viridia's entrance test; a wedding in a custom reality; Clara's and Elian's Paths; the realm's naming, governance and admissions (`divine_realm/06`); Minaga's Blessing decision; Vex's review of GH-VEX-SP001; Jake's reality and alchemy lessons; the Valhal training reality; the earlier items (Duskleaf's dossier, Halvard's commission, Kael's budget, Edric's sessions, Altmar visit, the Vanguard field trial, VASC, the court break-in contest, the Dreamwalker bedding). Prior memory seals, relationships, covenants, known names and privacy remain unchanged. Make Make and Stab Stab pretend to be married; Phill and Umbra are engaged (`08`). Umbra says "darling"/"love" only to Phill; Villy is cunning Vilastromoz, Jake's patron; Valdemar is human; Jake means Jake Thayne.
+**Continuing context:** **Phill is a god: Divine, "The Unbound", [God of Freedom and Unbound Potential]; Eidolon of Unbound Becoming 1,445 / Guardian of the Inviolable Choice 1,346 / Architect of Unbound Horizons 1,544; 14 Transcendences; effective attributes 373,408,545; at least 120 octillion threads** (`02` §1.34 wins); Chosen: Aven, Clara; Divine Blessing: Elara. Mira remains **349/349/349**. Outstanding: **6 Dec** — Clara's assessment, **to be played** (evolved archery and Hunter's Answer, the Unique Lifeform review, Clara's Oras report), Gudrun's martial duel and Valdemar's spar; **completed 5 Dec evening** — Novi accepted both parents' True Blessings over tea at home; Eve's independence project talk; Vex staffing, Primordial-5, DMA kits and Terra; Professor Squeaky's lessons; Viridia's entrance test; a wedding in a custom reality; Clara's and Elian's Paths; the realm's naming, governance and admissions (`divine_realm/06`); Minaga's Blessing decision; Vex's review of GH-VEX-SP001; Jake's reality and alchemy lessons; the Valhal training reality; the earlier items (Duskleaf's dossier, Halvard's commission, Kael's budget, Edric's sessions, Altmar visit, the Vanguard field trial, VASC, the court break-in contest, the Dreamwalker bedding). Prior memory seals, relationships, covenants, known names and privacy remain unchanged. Make Make and Stab Stab pretend to be married; Phill and Umbra are engaged (`08`). Umbra says "darling"/"love" only to Phill; Villy is cunning Vilastromoz, Jake's patron; Valdemar is human; Jake means Jake Thayne.
 
-**Scene IDs** (generated from `registry/bodies.yaml` by `control/tools/scene_registry.py --write`; edit the registry, not this block):
+**Previous scene IDs at ALT-CP-20261205-090 (historical; not the current Make Make focus body).** Generated from `registry/bodies.yaml` by `control/tools/scene_registry.py --write`; edit the registry, not this block.
 
 ```yaml
 scene:

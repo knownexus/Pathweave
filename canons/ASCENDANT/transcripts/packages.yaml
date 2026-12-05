@@ -5008,6 +5008,9 @@ active_spool:
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md
   status: legacy_frozen
 gaps:
+  - id: GAP-ASC-20261205-001
+    path: transcripts/gaps/GAP-ASC-20261205-001.yaml
+    status: unresolved
   - id: GAP-ASC-20261007-001
     path: transcripts/gaps/GAP-ASC-20261007-001.yaml
     status: unresolved

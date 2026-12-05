@@ -9,13 +9,13 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261205-090`
+- Last checkpoint ID: `ALT-CP-20261205-091`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261205-187` (owner ruling: the story starts at the end of Book 15), after `ALT-SYNC-20261205-186` (5 Dec "Refresh Blocked" export, canon play; see below), after `ALT-SYNC-20261204-185` (skills consolidation), `ALT-SYNC-20261204-184` (4 Dec `/noncanon` export promoted by the owner), `ALT-SYNC-20261204-180` (owner screenshots) and `ALT-SYNC-20261203-179` (`PARTIAL — TX-ASC-20261203-071..100 promoted; the 103 lost replies (GAP-ASC-20261201-001) and older provenance remain unresolved`)
-- Next checkpoint sequence: `091`
-- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261205-090` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
+- Latest sync attempt: `ALT-SYNC-20261205-188` (PARTIAL: exact family/True Blessing facts from CAP-183 and Clara Thayne naming from CAP-185 merged; intervening local-session provenance remains open as GAP-ASC-20261205-001).
+- Next checkpoint sequence: `092`
+- Pending/PARTIAL ASCENDANT checkpoints: the earlier source-incomplete late-evening entry remains PENDING; new coverage GAP-ASC-20261205-001 and older source gaps remain unresolved. Safe exact-capture facts from CAP-183/CAP-185 are merged. Only resume point: ALT-CP-20261205-091 in 00_CURRENT_STATE.md.
 - Pending named coverage-repair items tracked here: `10`
-- Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
+- Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`, `ALT-COVERAGE-REPAIR-20261205-017`.
 
 ## Durable prior boundary
 - **Verbatim ledger through ALT-SYNC-20261203-178:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261203-178.md` (Git blob `ce62e735cb0677f3ab2d56d2d2515c3bbbb08d29`); it holds the full `ALT-INDEX-20261202-052` .. `ALT-SYNC-20261203-178` entries.
@@ -177,3 +177,15 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 ## ALT-SYNC-20261205-187 — Owner ruling: ASCENDANT starts at the end of Book 15 (5 Dec)
 **Status:** MERGED. The owner ruled that the story started at the end of *The Primal Hunter* Book 15. Recorded in `07b`, `08`, `10` and `reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md`, with elapsed real time since the integration (about 15½ years at the start, per the owner's timeline and the Prima Guardian event mechanics; about 16½–17½ years at `ALT-CP-20261205-090`, estimate). No scene, checkpoint or mechanics change.
 - **Multiversal Standard Time (owner, 5 Dec):** dates as "93rd era, Year N, Day N, HH:MM MST", 360-day years, Year 1, Day 1 = the integration. `ALT-CP-20261205-090` = **Year 18, Day 109, about 20:00 MST** (derived). Added `control/tools/mst_date.py` (convert; `--check` the state's Time line) with tests, run by `validate_pathweave.py` and CI; `07a` §27 gives the narrator rule.
+
+
+## ALT-CP-20261205-091 — Lunch after the Order soul-magic lesson
+**Status:** PARTIAL save-state endpoint; transcript coverage before CAP-185 remains UNKNOWN. Endpoint: TX-ASC-20261205-053 msg 2, Clara accepts the Thayne family surname. The exact lunch venue and D-grade avatar body/thread allocation are not established.
+
+## ALT-SYNC-20261205-188 — Family developments supported by exact live captures (5 Dec)
+**Status:** PARTIAL. Safe facts promoted from CAP-ASC-20261205-000183 (family evening and Novi's two True Blessings) and CAP-ASC-20261205-000185 (Clara Thayne naming exchange). Targets updated: 02_Phill_Stat_Sheet.md (§1.35 and Part A), 01_Character_Bible.md, 03_Relationship_Map.md, 04_Timeline.md, 05_Open_Threads_and_Unfinished_Business.md, 06_Resolved_Threads.md, Clara and Novi character mirrors, 00_CURRENT_STATE.md, 11_LIVE_SESSION_LEDGER.md, transcripts/packages.yaml and the new GAP record.
+
+- **Family facts:** Clara chose to be Phill's sister rather than niece; Jake welcomed her as his sister; Aven calls her Auntie Clara; Clara accepted the Thayne surname as Clara Thayne.
+- **Novi's blessings:** Novi voluntarily accepted both parents' prepared True Blessings and chose both as her Chosen; she affirmed that being their daughter remains her favourite title. Phill's skill and title and its five named components are recorded in 02 §1.35. Umbra's prepared skill is named [Shadows of Endless Expression]; no further title/mechanics are inferred.
+- **PENDING / source gap:** the exact intervening session after CAP-183 and before CAP-185 is not present. The OOC refresh report CAP-184 is not exact story evidence. The listed local work (Clara's detailed progression assessment, Independent Subjecthood principle and System-native candidates, Covenant skill evolution, title/level calculations, soul-magic lesson and Willow communication) remains unmerged until an exact original chat export or owner-supplied copy is available. Track as GAP-ASC-20261205-001 / ALT-COVERAGE-REPAIR-20261205-017.
+- **Transcript indexing:** TX-ASC-20261205-051, -052 and -053 remain semantic_index: pending; sync did not drain the indexing queue. Earlier pending source-incomplete items and ten older named coverage repairs remain unchanged.

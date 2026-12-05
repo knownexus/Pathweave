@@ -2132,3 +2132,8 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Villy:** leads in the Void; "no fucking imagination"; a "recovering boundist" after Vaelis; issues the Professor Squeaky token; experiments with deconstructed alchemy.
 - **Jake:** a "void tadpole"; walks Professor Squeaky around the Order; gets a divine wooden spoon; reads Phill's evolved archery with Artemis.
 - **New:** **Vaelis** (sapient Void Dweller), **Oras the All-Seeing** (Void God; friend), **Elara** (Nevermore ranger; Divine Blessing), **Liora** (Order student; not the Nevermore ranger). Sheets in `character_sheets/current/`.
+
+
+## Currentization — ALT-SYNC-20261205-188 (5 Dec; exact family events CAP-183 and CAP-185)
+- **Clara:** Phill offered niece or sister without imposing a younger/dependent role. Clara chose sister; Jake welcomed her as his sister, and Aven called her Auntie Clara. Phill then offered the family surname Thayne; Clara accepted **Clara Thayne**. This is a chosen-family identity, not a change to her System origin, independent existence, Records, administrative authority or existing patron/Chosen relationship.
+- **Novi:** after reviewing both parents' prepared True Blessings, she accepted both and chose both Phill and Umbra as her Chosen. Her daughter relationship remains primary and she says it is her favourite title. See 02 §1.35 and the Novi character mirror. No Court membership is implied.

@@ -1,0 +1,10 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261205-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-12-05
+coverage_repair: ALT-COVERAGE-REPAIR-20261205-017
+meaning: |
+  Story continuity advanced after the CP090 dinner endpoint and the exact CAP-183 family-evening capture, but the intervening local conversation is not preserved as an exact transcript. CAP-ASC-20261205-000184 contains only an OOC refresh report summarising local changes; it is not the missing story transcript. CAP-ASC-20261205-000185 preserves only the later Clara Thayne naming exchange. The exact intervening narrative, including detailed progression/assessment decisions, System-native personhood work, Covenant skill evolution and Order soul-magic lesson, is not available in the immutable captures. The refresh report is a routing summary only and must not be treated as exact source evidence.
+source_receipt: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261205-000185.md
+repair_rule: Import only an exact original chat export or owner-supplied copy. Never reconstruct missing dialogue, narration, notifications, calculations or character decisions from the refresh report or model memory.

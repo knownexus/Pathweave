@@ -2132,3 +2132,9 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 9. **Home and Novi:** Novi learns he is a god; True Blessings for her from Phill and Umbra are designed for after dinner.
 10. **The Order estate and the restaurant:** the auditor, Genesis, System rewards; **Terra** and logic gates with Jake and Aven; dinner in Umbra's private dining room; Novi and Saelira learn Clara is the System; Elara joins; the **divine spoon** for Jake.
 11. **Dinner continues:** deconstructed alchemy with Villy (Vex DMA kits); the guide signed into a Divine artefact; **Viridia** joins; filament regrowth and a miniature winged Phill; impressions of Villy, Viridia, Aven, Valdemar and Minaga; the saved endpoint is Aven hugging the miniature Phill.
+
+
+## 5 December — family evening after the restaurant (ALT-SYNC-20261205-188; exact CAP-183 and CAP-185)
+- After the family returned home, Clara chose to be Phill's sister rather than niece. Jake welcomed her as his sister; Aven called her Auntie Clara. Phill offered her the Thayne family surname, and Clara accepted **Clara Thayne**.
+- At tea, Novi reviewed both parents' prepared True Blessings. She chose to accept both: Phill's [True Blessing of The Unbound] (title [Chosen of The Unbound], personalised skill [The Freedom to Become]) and Umbra's True Blessing (prepared skill [Shadows of Endless Expression]). Novi chose both parents as her Chosen and affirmed that being their daughter remained her favourite title. No Court membership was implied.
+- Sources: CAP-ASC-20261205-000183 (family evening and blessing acceptance) and CAP-ASC-20261205-000185 (Clara's chosen Thayne surname). The intervening local-session sequence is not fully captured; see GAP-ASC-20261205-001.
