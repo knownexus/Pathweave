@@ -76,11 +76,9 @@ class VoiceLintTests(unittest.TestCase):
         self.assertEqual([x['speaker'] for x in self.checks(f, 'lexicon')], ['Jake', 'Villy'])
         self.assertEqual([x['speaker'] for x in self.checks(f, 'profanity')], ['Clara'])
 
-    def test_profanity_ratio(self):
-        lines = '\n'.join(['Jake: fucking great idea there'] * 5 + ['Jake: a perfectly clean line number %d' % i for i in range(7)])
-        f = self.checks(self.run_lint(export(('a', lines)), swear_ratio=0.25), 'profanity')
-        self.assertEqual(len(f), 1)
-        self.assertIn('5 of 12', f[0]['detail'])
+    def test_frequent_swearing_is_not_flagged(self):
+        lines = '\n'.join(['Jake: fucking great idea there'] * 12)
+        self.assertEqual(self.checks(self.run_lint(export(('a', lines))), 'profanity'), [])
 
     def test_repeat_and_ooc(self):
         text = export(('a', 'Jake: Imagine having the System as your little sister.'),

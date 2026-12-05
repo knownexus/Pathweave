@@ -40,7 +40,7 @@ Routing comes from the registry and the canon's `12_TRANSCRIPT_INDEX.md`: packag
 
 - `control/` live operating docs; `canons/ROOT/` and `canons/ASCENDANT/` persistent canons (with their `transcripts/` and legacy `transcript_archive/`); `chapters/`, `history/`, `reference/` evidence and reference; `transcripts/` shared non-canon.
 - `00b` operating procedure · `00c` command reference · `00d_Runtime_Fast_Path.md` speed aid · `00f` tail monitor · `00g` capture architecture (on demand).
-- `control/tools/transcript_voice_lint.py <export or package>` warns about voice drift in a transcript (wrong Vex emoji, Order covers broken aloud, forbidden phrases, heavy swearing, repeated lines, `((…))` corrections); CI runs it on inbox exports as warnings only.
+- `control/tools/transcript_voice_lint.py <export or package>` warns about voice drift in a transcript (wrong Vex emoji, Order covers broken aloud, forbidden phrases, swearing by characters whose voice block says they don't swear, repeated lines, `((…))` corrections); CI runs it on inbox exports as warnings only.
 - `00_CANON_BRANCHES.md` is a deprecated compatibility note, not a router; `00e_GitHub_Runtime_Override.md` is retired (folded into `00b`).
 
 Writes use one verified base, one commit per logical operation, an expected-head lease and a reread before reporting success (`00b` §10).

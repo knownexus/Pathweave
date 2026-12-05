@@ -9,7 +9,7 @@ patterns the owner has had to correct by hand:
 * ``cover``      a real name or divine term said aloud in an Order scene (a message
                  within ``--window`` messages of one that uses an Order persona);
 * ``lexicon``    a speaker using a phrase their voice block forbids;
-* ``profanity``  a speaker who swears too often, or at all when their block says they don't;
+* ``profanity``  a speaker who swears when their voice block says they don't;
 * ``repeat``     the same line spoken more than once;
 * ``ooc``        owner turns carrying ((...)) corrections (a quality signal).
 
@@ -119,7 +119,7 @@ def dialogue(messages: list[tuple[int, bool, str]]) -> list[Line]:
     return lines
 
 
-def lint(messages, voices, *, swear_ratio=0.25, min_lines=10, window=16, repeat_words=6):
+def lint(messages, voices, *, window=16, repeat_words=6):
     findings: list[dict] = []
     def add(kind, msg, speaker, detail):
         findings.append({'check': kind, 'msg': msg, 'speaker': speaker, 'detail': detail})
@@ -147,18 +147,6 @@ def lint(messages, voices, *, swear_ratio=0.25, min_lines=10, window=16, repeat_
                     add('lexicon', ln.msg, ln.speaker, f'uses "{phrase}" (voice block lexicon-)')
             if not voice.swears and SWEAR.search(ln.text):
                 add('profanity', ln.msg, ln.speaker, f'swears ("{SWEAR.search(ln.text).group(0)}"); voice block says no profanity')
-
-    per_speaker: dict[str, list[Line]] = defaultdict(list)
-    for ln in lines:
-        per_speaker[ln.speaker].append(ln)
-    for speaker, said in sorted(per_speaker.items()):
-        voice = voices.get(speaker)
-        if voice and not voice.swears:
-            continue
-        sworn = [ln for ln in said if SWEAR.search(ln.text)]
-        if len(said) >= min_lines and len(sworn) / len(said) > swear_ratio:
-            add('profanity', sworn[0].msg, speaker,
-                f'{len(sworn)} of {len(said)} lines swear ({len(sworn) / len(said):.0%}; threshold {swear_ratio:.0%})')
 
     seen: dict[tuple[str, str], list[int]] = defaultdict(list)
     for ln in lines:
@@ -202,7 +190,6 @@ def main(argv=None) -> int:
     parser.add_argument('paths', nargs='+', help='transcript files or directories, read in order as one chat')
     parser.add_argument('--canon-path', default='canons/ASCENDANT', help='canon folder holding the voice blocks')
     parser.add_argument('--root', default='.', help='repository root')
-    parser.add_argument('--swear-ratio', type=float, default=0.25)
     parser.add_argument('--window', type=int, default=16, help='messages an Order scene lasts after a persona is used')
     parser.add_argument('--json', action='store_true')
     parser.add_argument('--strict', action='store_true', help='exit 1 when anything other than ooc is found')
@@ -211,7 +198,7 @@ def main(argv=None) -> int:
     voices = parse_voices((Path(args.root) / args.canon_path / VOICE_BLOCKS).read_text(encoding='utf-8'))
     report, failed = [], False
     for name, files in groups(collect(args.paths)).items():
-        findings, counts = lint(read_messages(files), voices, swear_ratio=args.swear_ratio, window=args.window)
+        findings, counts = lint(read_messages(files), voices, window=args.window)
         failed |= any(f['check'] != 'ooc' for f in findings)
         report.append({'chat': name, 'files': [str(f) for f in files], 'findings': findings, 'lines': dict(counts)})
     if args.json:
