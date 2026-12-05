@@ -67,10 +67,20 @@ Pathweave local sources: canons/ASCENDANT/transcripts/sessions/2026-11-04/TX-ASC
 
 ## ASCENDANT's place in the 93rd era — owner ruling, 5 Dec 2026 (`ALT-SYNC-20261205-187`)
 
-**Owner ruling:** the ASCENDANT story **started at the end of *The Primal Hunter* Book 15**.
+**Owner ruling:** the ASCENDANT story **started at the end of *The Primal Hunter* Book 15**, about **15½ years of real time after the integration** (owner-supplied fandom timeline, checked against the book text below).
 
-**Estimated position now (`ALT-CP-20261205-090`; an estimate, not a ruling):** about **8 to 8½ years of real time since the integration** (range roughly 7½–9½). Built from:
-- **Start of ASCENDANT (owner ruling): the end of *The Primal Hunter* Book 15**, about **7 years** after the integration (range 6–8). Evidence: under a year at Book 4 (4.45.30); Adam (Maja was pregnant at the integration, 15.19.18) is "solidly out of the toddler years" at the end of Book 12 (12.74.4); the novel's C-grade Nevermore took about 3 years of Realtime, a dilation of about ×16 (12.59.16); Book 13's Prima Guardian event and Book 14's war took months; "well over a year" passed after Ell'Hakan's true death (15.14.47), then the Earth visit (Adam "prepubescent", 15.17.53) and two more months (15.58.12). The novel never states the total.
-- **Phill's Nevermore run:** about 17 years of dungeon time by Floor 95 (`04`), Floor 100 after a further timeskip (the source also says "thirty-plus years remaining", unreconciled). At the novel's ~×16 that is roughly **1–1¼ years** of real time (assumption: ASCENDANT's Nevermore runs at the novel's dilation).
-- **Outside Nevermore:** weeks of story days before the run and since leaving it. Anchor: Phill met Elara's party (sessions of 22 Nov) "about 4 days ago" at the 5 Dec dinner (`TX-ASC-20261205-026` 0009), so recent play covers few story days. Dilated work (the 300:1 Library, the Valhal training) adds subjective time, not real time.
+| Year (real time since the integration) | Span | Event | Book evidence |
+|---|---|---|---|
+| 0 | — | Integration | — |
+| ~3 | 3 years | Three World Congress meetings, a year apart; the second vote sets the Prima Guardian "in five years" | 8.72.45–47 |
+| ~8 | 5 years | Waiting for the Prima Guardian (3 of the 5 years were Jake's C-grade Nevermore: "just about three years in Realtime", ×16 dilation, 50 years inside) | 8.72.47; 12.59.16 |
+| ~10½ | 1,000 days (~2½ years) | Prima Guardians sealed in their Vessels "for the first 1000 days after arrival" (Earth's was freed early by Jake; the galaxy-wide clock still ran) | 13.25.30, 13.25.37, 13.38.70 |
+| ~15½ | 5 years | The event's "natural expiration 5 years after all Prima Guardians have been released"; it ends in Book 15 ("the system event would end soon") | 13.25.38; 15.15.53–54; 15.22.26 |
+
+The end of Book 15 follows the event's end by a few months (the Simivita island stay and the B-grade hunt, 15.58.12), so **about 15½–16 years**. **Known tension:** Adam (Maja was pregnant at the integration, 15.19.18) is described as a "prepubescent boy" in Book 15 (15.17.53); the event mechanics above are taken as decisive.
+
+**Estimated position now (`ALT-CP-20261205-090`; an estimate, not a ruling):** about **16½–17½ years since the integration**.
+- Start of ASCENDANT: ~15½–16 years (above).
+- Phill's Nevermore run: about 17 years of dungeon time by Floor 95 (`04`), Floor 100 after a further timeskip (the source also says "thirty-plus years remaining", unreconciled). At the novel's ~×16 that is roughly **1–1¼ years** of real time (assumption: ASCENDANT's Nevermore runs at the novel's dilation).
+- Outside Nevermore: weeks of story days before the run and since leaving it. Anchor: at the 5 Dec dinner Phill says he met Elara's party (sessions of 22 Nov) "about 4 days ago" (`TX-ASC-20261205-026` 0009). Dilated work (the 300:1 Library, the Valhal training) adds subjective time, not real time.
 - **Subjective time is far longer** for Phill, Jake and the party (Nevermore decades, dilated chambers); Sylphie was "around sixty" in Book 15 (15.24.33).

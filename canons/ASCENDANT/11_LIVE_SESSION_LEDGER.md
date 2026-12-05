@@ -175,4 +175,4 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 **Resume:** Umbra's private dining room; see `00_CURRENT_STATE.md`.
 
 ## ALT-SYNC-20261205-187 — Owner ruling: ASCENDANT starts at the end of Book 15 (5 Dec)
-**Status:** MERGED. The owner ruled that the story started at the end of *The Primal Hunter* Book 15. Recorded in `07b`, `08`, `10` and `reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md`, with an estimate of elapsed real time since the integration (about 7 years at the start; about 8 to 8½ years at `ALT-CP-20261205-090`). No scene, checkpoint or mechanics change.
+**Status:** MERGED. The owner ruled that the story started at the end of *The Primal Hunter* Book 15. Recorded in `07b`, `08`, `10` and `reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md`, with elapsed real time since the integration (about 15½ years at the start, per the owner's timeline and the Prima Guardian event mechanics; about 16½–17½ years at `ALT-CP-20261205-090`, estimate). No scene, checkpoint or mechanics change.
