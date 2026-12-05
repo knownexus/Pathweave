@@ -13,3 +13,6 @@
 
 ## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
 - Heard Phill's day and his divinity; with Villy explained the Blessing to Aven herself (conditions: Aven can relinquish it and keep what she earned; it should grow with her). Reserved her right to disagree before considering Jakeism (not joined). Her Vex icon is reserved.
+
+## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
+- At the dinner in Umbra's private dining room; learned that **Clara is the System** ("Well. That explains rather a lot"). Laughed at Phill's Villy impression; Phill-as-Aven asked her for a sister.

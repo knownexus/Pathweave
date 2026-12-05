@@ -146,3 +146,12 @@ Phill established a future personal choice conversation with the conscious Syste
 
 ## Addition — 4 Dec 2026
 The System is now independent (**Clara**, `divine_realm/05`); the open item about a System exception to Vex Inc's exclusivity and the capital envelope is **unchanged** (no corporate action was taken; services were uninterrupted). The service automatons in Phill's divine realm are not Vex or Genesis products.
+
+## Addition — 5 Dec 2026 (`ALT-SYNC-20261205-186`, callbacks 450, 453, 454)
+Proposals only; no corporate action, contract or payment.
+- **Staffing:** Phill would fill open posts with **thousands of distinct-looking Phill bodies**, each retired when a capable hire is found (`-023` 0009–0014). Art (Head of HR) and Mira (marketing) set conditions; Art asked him to file "a formal query".
+- **Headquarters: "Primordial-5"** — a Great Planet Phill would build (after the Order's Primordial-4) in a gravitationally stable place, with a central HQ city and genuine residential communities (families welcome; leaving the company does not cost a home); **Eve, Art and Mira design it**; houses can be built and temporally locked until needed (`-023` 0015–0038).
+- **Vex DMA kits** — deconstructed alchemy: intermediate concepts stored and combined later; unmixed acids and incomplete poisons inert until combined (`-041`; Mira's marketing; Aven appointed herself).
+- **Terra** — a simulated world-builder ("multiversal Spore", for ethical reasons simulated, with review for promotion to a real world) to be distributed through Vex and updatable independently of Phill; built on his planned multiversal programming language (`-032`..`-034`).
+- **The black "you are here?" map** sold at Void Base Camp (one sale, to Oras; no price stated).
+- **System rewards:** Phill told Novi his contract supplies System reward and System shop content, so a reward someone receives can be ordered from Vex (`-032`); unchanged from the Genesis licences.

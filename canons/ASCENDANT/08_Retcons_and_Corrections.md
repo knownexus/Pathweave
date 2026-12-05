@@ -843,3 +843,25 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **[Foundations of the Unwritten Future]** evolved at ascension from **[The Architecture of Attainable Possibility]**, not from [Foundations Without a Prescribed Horizon] (`TX-ASC-20261203-092`). Earlier summaries had the wrong chain. [Foundations Without a Prescribed Horizon] (from [The First Stone of a Sovereign Work]) is still held; [The Architecture of Attainable Possibility] no longer exists.
 - `02` §1.4/§1.5 still listed outdated skills ([The Hunt Takes What Is Given], [The End That Consumes Its Roads], [The Silence Before the Knife], [The Arsenal of Unrestricted Expression], [Appraisal of Form, Record, Path, and Function], [The Heir Without a Chain], [A Principle Given Form], [The Shape of the Untouchable], [The First Stone of a Sovereign Work], [Interface Without Assimilation], [Architecture of the Shadowbound World]); they are now replaced by their successors.
 - **Owner rulings (4 Dec):** [Existence Without a Final Definition] replaced **[Existence of Self-Written Truth]** (removed from the Race list; 8 Race skills). [The Self Beyond Singular Existence], [The Distinction Between Power and Right] and [The Forge of Innate Potential] were **S-grade skills that evolved immediately at ascension**.
+
+## Corrections and drift — ALT-SYNC-20261205-186 (`TX-ASC-20261205-001`..`-050`, canon play)
+**Owner directions and rulings in play (all followed on page):**
+- **Chosen are exceptional:** Artemis and Eve must know that more than one Chosen is "impossible" (`-002` 0009); Phill: his existence and his kind of divinity "made the rules a bit more flexible". Two Chosen and a Divine Blessing is not normal (`-030` 0015).
+- **Minaga did not know** of the A-grade death match with Valdemar (`-004` 0011); he saw it replayed.
+- **Calculate properly** (`-003` 0021): compare Phill with a Minaga using Minaga's own growth rates; Clara's model gives level 3,355.
+- **Divine form:** use the generated image as Phill's ongoing divine form and determine a voice (`-006` 0007); locked in `reference/phill/Phill_Pure_Eidolon_Form.md`.
+- **The Oras fight:** Oras was too passive (`-015` 0017); [Avatars of the Unbroken Self] are not expendable summons and each has his abilities (`-016` 0001); the assistant skipped half his actions (`-016` 0007). Corrected in play; `FIGHT-ASC-0238` records the corrected fight.
+- **Umbra loved him as an assassin** (`-024` 0031): her hesitation in this export was **character drift** (the assistant agreed: she remains the Mistress of Shadows with her professional interests; being his fiancée does not supersede them). No in-world explanation.
+- **The Void Gods stay in the Void** (`-029` 0017): no known method lets them survive outside it, Phill has not invented one, and it would cause mass panic.
+- **Novi did not know he is a god** (`-030` 0009).
+- **"Everyone suddenly knowing code" was drift** (`-034` 0001); Phill (a former software engineer) and Jake (Minecraft redstone) have the background; Aven learns.
+- **Jake is Jake** (`-047` 0019): "Jacob" is only Villy's occasional nickname. **Villy has no horns** (`-049` 0001).
+- **The earlier "independent Minaga" was Phill** impersonating a disconnected Minaga (`-048` 0019, re-grounded on the resurrection experiment).
+- **Re-grounds the owner asked for:** the faculty lounge (3 Dec School packages); Liora's lesson without speaking (`-007` 0027); Oras's lore persona (`-013` 0021); Elara's scene (`TX-ASC-20261122-016`..`-017`); who had seen the design interface (`-032` 0013); why the dinner (`-035` 0003); who did not know Clara is the System (only Novi and Saelira, `-035` 0008); Derek (Ch. 14) and the last labyrinth section Phill completed (321); who knows he is the System auditor (`-044` 0001); what he told the System at ascension (`TX-ASC-20261203-092`).
+**Drift and assistant inventions (for the owner; not corrected on page):**
+- **Circles of Divinity numbers** (First Circle 1,000 … Tenth 10,000–11,999; Empyrean Steps of 4,000) are an **assistant framework**; the novels give no numbers (`07b`, `09`).
+- **Artemis's levels** (10,426 / 11,284 / 9,568; ~3.24 billion attributes; ascended after the Seventh Era) and the **divine Minaga body** (1,003 / 1,000 / 1,006; 34,782,640) are assistant-generated at the owner's request.
+- **Minaga's labyrinth hobby** has no canon reason; flagged by the assistant as invention.
+- **Planet count:** no source was found for an 18.8 quadrillion figure (OOC, `-023`).
+- **Liora:** the Order student Liora (mana theory and alchemy) is **not** the Nevermore elf ranger Liora (`Liora_Character_Sheet.md`); same name, different people.
+- **"Make" at the restaurant:** "Instructor Make and student Clara" was a role-play with Viridia, not a persona slip.

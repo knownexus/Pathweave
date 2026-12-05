@@ -300,3 +300,9 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 - Welcomed Clara and Aven at Willowmere; met Clara "in a personal capacity"; helped with sandwiches; "Darling, I think you've given Clara something rather more valuable than a title." Asked whether he'd "genuinely" granted the System a True Blessing. Accepted **[Sandwiches]** ("My husband's first public contribution to divine questing").
 - Wants Phill's **home kept separate** from either divinity ("somewhere that belongs to us as people, not as gods"), and a place for Phill to make things without filling their home with experimental magic.
 - **"My husband" (owner ruling, 4 Dec):** she says it four times (`-006` 0002, 0018, 0030; `-009` 0002) in the cover joke: **Make Make and Stab Stab are pretending to be married; Phill and Umbra are engaged** (unchanged). Calling Jake "Pew" in a private setting was a **mistake** (drift; real names apply at Willowmere and in the realm).
+
+## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
+- Took his hand into the Void; "Hello, beautiful" to his divine form; keeps the **original** body ("this one proposed to you"); asked Clara to give him his dings back; stayed cuddled with him through the Oras aftermath.
+- Reserved an exclusive restaurant's **private dining room** as "Lady Umbra" (unlimited portions for Valdemar); his "agent" for the labyrinth reality (paid in kisses).
+- Wants a **wedding in a custom reality**; children with Phill; may keep a "backup Phill" filament. Designed **[Shadows of Endless Expression]** for Novi's blessing (not yet given); being her Chosen must not pressure Novi to join the Court.
+- **Owner correction:** she loved him as an assassin; her hesitation this session was drift. She remains the Mistress of Shadows.

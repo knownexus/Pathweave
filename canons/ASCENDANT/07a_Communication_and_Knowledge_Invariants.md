@@ -244,7 +244,7 @@ Applies to [The Thousandfold Soul] (`02` §1.7). One Phill, many bodies; none is
 
 **Roster.** `00_CURRENT_STATE.md` keeps a **Body roster** table: label, threads, bodies, where, time rate, with, doing, mode (focus, active, automated, paused) and last message. Update it at every checkpoint and when bodies split or merge. The loader reads only the focus scene's Location and Present.
 
-**Threads.** Every split states its threads; merges return them. The narrator states the remaining pool after each split. Total ≤ **491,520**; each body ≥ **4**. If the page is inconsistent, use the lower figure and flag it.
+**Threads.** Every split states its threads; merges return them. The narrator states the remaining pool after each split. Total ≤ his comfortable count (**at least 120 octillion** since 5 Dec, `02` §1.34; 491,520 before); each body ≥ **4**. If the page is inconsistent, use the lower figure and flag it.
 
 **Time rates: buffered digest (owner ruling).** Bodies in the **same** time rate share awareness live. Across **different** rates (for example 300:1 vs normal time) awareness is not live: each side receives a **digest** (what happened, decisions taken, how he feels, anything urgent) instead of the moment-to-moment stream. Default cadence: one digest per subjective day of the faster frame (about every five outside minutes at 300:1), plus at once for anything urgent (danger, a partner needing him, a body lost). Full memories integrate when the rates match again or the bodies merge. A body acts on its live experience plus the digests it has received, so it can be briefly out of date about another frame.
 

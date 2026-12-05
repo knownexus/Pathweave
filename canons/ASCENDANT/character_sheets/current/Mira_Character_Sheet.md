@@ -100,3 +100,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
 - Phill sent her a tea invitation and a teleport crystal to the Gentle Vast café in his new divine realm, without saying where. She arrived ("Hello, love. Where have you taken us this time?"), kissed him, took the chair beside him and met **Clara** as "Clara" (she has not been told Clara is the System). Asked: "What have you been up to?" Still 349 / 349 / 349; mechanics in `system_profiles/Mira_System_Profile.md`.
+
+## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
+- Learned the realm, Phill's divinity, his Chosen and that Clara is the System. Order persona **Stalk Stalk** (an aspiring stalker who thinks she is stealthy; her first "BOO!" lands). Protected by [Sanctuary Beyond the Reach of Harm] in the Void. Marketing for Vex staffing (conditions) and DMA kits; will help design **Primordial-5**.

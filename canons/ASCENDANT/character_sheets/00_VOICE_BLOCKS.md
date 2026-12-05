@@ -2,7 +2,7 @@
 
 # Voice blocks (ASCENDANT)
 
-**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). Duskleaf (owner-approved original-series research, 26 Nov 2026). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
+**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). Duskleaf (owner-approved original-series research, 26 Nov 2026). Clara (4 Dec 2026); Oras, Vaelis and Elara (5 Dec 2026). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
 
 **Provisional blocks (29 Nov 2026):** Freya, Hakon and Halvard are built from a single chat (`TX-ASC-20261129-001`..`-010`: about 119, 31 and 225 spoken lines). A trait tagged *(on page)* is observed in that chat; a trait tagged *(provisional)* is a proposal where the transcript is sparse, for owner review, not established voice. Do not treat provisional traits as locks, and do not invent exemplars.
 
@@ -891,3 +891,36 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 - **ex:** "Well. That's certainly outside my usual fitting requirements." [src: `TX-ASC-20261129-006` 0034]
 - **ex:** "The breakthrough came when I stopped treating incompatibility as a flaw that needed correcting." [src: `TX-ASC-20261129-008` 0004]
 - **ex:** "I wouldn't want somebody else to simply upgrade it for me." [src: `TX-ASC-20261129-008` 0012]
+
+## VOICE: Oras
+
+*Built from his dialogue on 5 Dec 2026 (`TX-ASC-20261205-013`..`-019`) and the lore check in play (`-013` 0022). Replace or add exemplars as he speaks further.*
+
+- **identity:** he/him (as written on page); **Oras the All-Seeing**, a Void God | no Vex icon | calls Phill by descriptions of his nature ("A seeker of understanding. A maker of unfamiliar things.") and, once introduced, "Phill".
+- **register:** ancient, measured, inquisitive; terse and conceptually dense; several layers of meaning at once (translated by Phill's language architecture).
+- **rhythm:** short declarative fragments; lists of attributes in place of names; rare, dry appreciation.
+- **lexicon+:** "the bounded" | "the veil" | "This alone warrants observation." | "genuinely new" | "more questions than I came with".
+- **never:**
+  - Never humanoid or chatty; never servile; never passive in a contest (owner correction).
+  - Never leaves the Void into the bounded (owner, `-029` 0017).
+- **ex:** "Phill. The Unbound. Born within existence bounded by the veil, yet bearing a form unfamiliar to either side." [src: `TX-ASC-20261205-013` 0022]
+
+## VOICE: Vaelis
+
+*Built from its dialogue on 5 Dec 2026 (`TX-ASC-20261205-011`..`-014`).*
+
+- **identity:** "it" on page (no owner ruling); **Vaelis**, a Void Dweller (named 5 Dec) | calls Phill "friend Phill".
+- **register:** new to Common; simple, sincere, literal; delighted by names, games and cake.
+- **rhythm:** short phrases; concept pairs ("born within the bounded, now unbound, explore").
+- **never:** never fluent in idiom yet; never hostile to Phill's friends.
+- **ex:** "Thank you, friend Phill." [src: `TX-ASC-20261205-011` 0024]
+
+## VOICE: Elara
+
+*Built from her dialogue on 5 Dec 2026 (`TX-ASC-20261205-027`..`-042`).*
+
+- **identity:** she/her; **Elara**, a Nevermore ranger; calls Phill by name; leads a party of five.
+- **register:** bright, curious, quick-witted, cheerfully irreverent with a god; warm about her team.
+- **rhythm:** quick exclamations, then a thoughtful question.
+- **never:** never awed into silence; never treats the Blessing as servitude.
+- **ex:** "I KNEW IT!" [src: `TX-ASC-20261205-027` 0016] · "Thank you. I really, really like this." [src: `TX-ASC-20261205-028` 0018]

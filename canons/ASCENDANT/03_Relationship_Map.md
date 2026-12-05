@@ -1344,3 +1344,15 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Clara – Aven:** Chosen sisters ("my senior in matters of divine patronage"); Aven will teach her to be a person (biscuits). **Clara – Villy:** friends; she teases him; he is "my favourite Primordial so far" (she has met one). **Clara – Jake:** Unfollower of Jakeism; quest giver; he calls her "the fucking System" fondly. **Clara – Minaga:** research companions. **Clara – Umbra:** warm, mutual curiosity.
 - **Umbra – Phill:** unchanged (engaged); she wants the home separate from the divinities; she says "my husband" in the export as part of the Make Make / Stab Stab cover (the personas pretend to be married; owner, 4 Dec).
 - **Mira, Art, Artemis, Eve – Phill:** invited together to tea; no change in relationship status; they do not yet know what the realm is.
+
+## Currentization — (ALT-SYNC-20261205-186; sources `TX-ASC-20261205-001`–`-050`, the 5 Dec "Refresh Blocked" export, canon play, callbacks 443–454)
+- **Phill – Oras the All-Seeing:** friends after a knowledge exchange and a consensual contest Phill won; cake recipes; Clara will report on the exchange.
+- **Phill – Vaelis:** friends ("Thank you, friend Phill"); Phill gave the language, the name and Common; Vaelis learned games from Aven.
+- **Phill – Elara:** patron and **Divine Blessing** holder (not Chosen); no worship, control or preaching; he sat on Derek in Nevermore to meet her; she declared herself independent of Jakeism.
+- **Phill – Novi:** she knows he is a god; True Blessings from him and Umbra are planned; Clara is now known to her as the System and her father's employer (auditor) and second Chosen.
+- **Phill – Umbra:** engaged; she keeps the original body; wedding in a custom reality and children discussed; Umbra may keep a "backup Phill" filament.
+- **Phill – Aven:** "Love you, Uncle Phill"; he kneels to her in pride; she holds the miniature winged Phill; the crystalline polyhedron from the language principles is hers.
+- **Phill – Gudrun / Valdemar:** a purely martial armed duel (Gudrun) and a spar (Valdemar) set for 6 Dec.
+- **Phill – Viridia:** she joined the dinner by Villy's invitation; she asks him not to found a rival order before her timetables are done.
+- **Phill – Liora (Order student):** taught without words as "Professor Squeaky"; she does not know who he is.
+- **Phill – Minaga:** the divine Minaga body ascended three days ago; Minaga declined to fight ("Nah, I'm good"); Elara's guide to his labyrinth was signed into a Divine artefact.

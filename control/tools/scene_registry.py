@@ -36,7 +36,7 @@ BUNDLE = REG / "registry.json"
 BLOCK_LABEL = "**Scene IDs**"
 MODES = {"focus", "active", "automated", "paused", "independent"}
 STATUSES = {"established", "design", "inferred", "unstated"}
-THREAD_CAP = 491_520
+THREAD_CAP = 120 * 10**27  # at least 120 octillion comfortable threads (5 Dec 2026, 02 §1.34); was 491,520
 
 
 def norm(text: str) -> str:

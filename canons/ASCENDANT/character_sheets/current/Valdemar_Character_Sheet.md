@@ -86,3 +86,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
 - Accepted **[Sandwiches]** ("Finally, a quest worthy of my talents!"); ordered one of every cake (twelve) at the Gentle Vast café. Asked for "mountains. Proper mountains." and approved **Valdemar's Regrettable Playground** as the working title of the sparring cosmos; volunteered for environmental durability testing; asks for the rematch with Phill.
+
+## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
+- Wanted the next turn after Phill; **fought Oras** outside Void Base Camp after finishing his cake (Oras leading, both wounded) and left it **unfinished** for dinner ("YOU WILL BE WHEN WE SPAR TOMORROW!"). Unlimited portions at the restaurant. **Spar with Phill on 6 Dec.**

@@ -126,3 +126,6 @@ Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
 
 ## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
 - Invited to tea by crystal; on arrival noticed at once "This is an independent reality… the architecture doesn't feel quite like any independent reality I've encountered before". Accepted tea from Clara; has not been told Clara is the System or that the realm is Phill's.
+
+## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
+- Learned the realm, Phill's divinity, his Chosen and that Clara is the System. Phill has made **headway on her independence project** (a talk is promised). Order persona **Tech Tech** (distrusts magical automation; every formation needs a manual override, ideally a huge lever). Holds GH-VEX-SP001 from Genesis Holdings (separate review). Told the Elara story; allowed Elara a dinner visit from Nevermore. Will help design **Primordial-5**.

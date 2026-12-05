@@ -47,3 +47,6 @@ At an introduction, he may be impatient or curious depending on what Villy says 
 
 ## 1 December (evening) — ALT-SYNC-20261201-173
 - Reached an Inferior mana potion in his inverse-alchemy challenge, observed Valdemar's accidents and will write the formal research dossier. Callbacks 381–382.
+
+## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
+- Messaged Villy on Vex-chat about Jake and "the Void god in the Order" and wants to meet the creature (owner-directed).

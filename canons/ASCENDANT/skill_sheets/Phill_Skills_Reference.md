@@ -8,11 +8,11 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 4 Dec 2026, **fully consolidated** from A-grade to divinity: every track lists only skills he holds now; evolved skills are gone from the lists and recorded in [History of skill changes](#history-of-skill-changes).
+**Current through:** 5 Dec 2026 (new skill [Sanctuary Beyond the Reach of Harm]; two evolutions with details deferred to the 6 Dec assessment, see [Awaiting the 6 Dec assessment](#awaiting-the-6-dec-assessment)); **fully consolidated** from A-grade to divinity on 4 Dec: every track lists only skills he holds now; evolved skills are gone from the lists and recorded in [History of skill changes](#history-of-skill-changes).
 
 ## Quick index
 
-**Sections:** [Transcendences](#transcendences) · [Class](#class-skills) · [Profession](#profession-skills) · [Race](#race-skills) · [Bloodlines and Blessing skills](#sovereign-of-the-hunt) · [Divine faculties and Authority](#divine-faculties-and-authority) · [Not System skills](#not-system-skills) · [History of skill changes](#history-of-skill-changes)
+**Sections:** [Transcendences](#transcendences) · [Class](#class-skills) · [Profession](#profession-skills) · [Race](#race-skills) · [Awaiting the 6 Dec assessment](#awaiting-the-6-dec-assessment) · [Bloodlines and Blessing skills](#sovereign-of-the-hunt) · [Divine faculties and Authority](#divine-faculties-and-authority) · [Not System skills](#not-system-skills) · [History of skill changes](#history-of-skill-changes)
 
 | Skill | Rarity | Track |
 |---|---|---|
@@ -38,6 +38,7 @@
 | [\[Desolate Horizon\]](#desolate-horizon) | Mythical | Class |
 | [\[Desolation of the Closed Path\]](#desolation-of-the-closed-path) | Divine | Class |
 | [\[Desolation of the Inevitable\]](#desolation-of-the-inevitable) | Divine | Class |
+| [\[Sanctuary Beyond the Reach of Harm\]](#sanctuary-beyond-the-reach-of-harm) | Divine | Not yet stated (5 Dec) |
 | [\[Desolation of the Supporting Link\]](#desolation-of-the-supporting-link) | Mythical | Class |
 | [\[Fangs of the Ruined Foundation\]](#fangs-of-the-ruined-foundation) | Sacred | Class |
 | [\[Freedom of Expression\]](#freedom-of-expression) | Divine | Class |
@@ -187,6 +188,7 @@
 
 - **Does:** Phill declares an intended outcome for a hunt (historically Victory or Escape). The skill finds a possible self for whom that outcome happens and gives him that self's Bloodline adaptations plus an instinctive pull in the right direction. It can be invoked before a fight, resolving adaptations from a successful future, including how the opponent will react to them: real recursive strategy, not fixed prophecy.
 - **Limits:** not future memory and not precognition. Since he altered it with [Desolation of Connection], borrowed adaptations are no longer stripped afterwards: compatible ones may stay, unsupported ones fade. The trade-off is that it no longer protects him from adaptations his body or soul cannot safely tolerate; those simply fail, at real risk to him.
+- **Evolved (5 Dec, details deferred):** he layered causality, Aeon's temporal magic, causal-state manipulation and his expanded cognition into it; "one architecture finally achieves meaningful coherence" and the evolution was acknowledged (**DING**, `TX-ASC-20261205-019` 0024). Existing functionality is kept; the new text comes with the 6 Dec assessment.
 
 ### Wounds the Soul Remembers
 
@@ -242,6 +244,7 @@
 
 - **Does:** arrows carry bounded hunting intent and conditional behaviour (acceleration, deceleration, curve, timing, orientation can stay unresolved until flight conditions occur). **Relational Pathing:** an arrow's route may run through connections he can legitimately reach, so it can leave one relationship line and arrive from another.
 - **Limits:** arrows have no intelligence of their own. Arrows inside Jake's soulbound quiver cannot be pulled or taxed.
+- **Evolving (5 Dec):** its architecture **changed significantly** during the fight with Oras (Clara, `TX-ASC-20261205-019` 0014); the new name, rarity and text are deferred to the 6 Dec assessment. Until then this entry stays as written. See [Awaiting the 6 Dec assessment](#awaiting-the-6-dec-assessment).
 
 ### Arrows of the Unmaking Horizon
 
@@ -664,6 +667,29 @@
 - **Limits:** never reveals Phill's real hidden identity, and never shows the observer accurate information about him. It does not force anyone to keep looking. Its strength depends on Phill's capability, the observer's resistance and the identification method. Separate from the Shroud's own Identify substitution. Whether a "collector" stays in an observer afterwards is unresolved. Added by owner ruling, 10 Nov.
 
 (Human racial skills are exempt from the B-grade rarity reduction.)
+
+[↑ Back to index](#quick-index)
+
+---
+
+## Awaiting the 6 Dec assessment
+
+Clara deferred all detailed notifications and assessments on 5 Dec at Phill's request ("details deferred until tomorrow"); only an audible acknowledgement of successful skill evolutions was restored (`TX-ASC-20261205-019` 0022). These entries move into their tracks when the assessment names them.
+
+### Sanctuary Beyond the Reach of Harm
+
+**Rarity:** Divine · **Track not yet stated** (acquired 5 Dec, `TX-ASC-20261205-005` 0012; registered without a progression notification)
+
+*"Existence should not be constrained by the dangers of experiencing it."*
+
+- **Does:** creates an individually maintained sanctuary around a **willing** recipient, protecting their physical, spiritual, cognitive, conceptual and existential integrity while keeping them free to interact with their surroundings. **Environmental sovereignty** (keeps conditions compatible with the recipient's existence, including within the Void); **severance of consequence** (disconnects harmful effects from otherwise permissible interactions); **cognitive sanctuary** (against mental corruption, hostile information and damaging perceptual phenomena); **adaptive perception** (safe observation of entities whose unfiltered presence would harm); **continuity preservation** (detects and repairs unwanted alterations); **distributed protection** (many recipients independently, no proximity needed); **adaptive defence** (develops new responses by analysing unfamiliar phenomena).
+- **Built from:** his threads with [Desolation of Connection], [The Sanctuary No Will May Violate], [Protection Beyond Presence], [Architecture Beyond the Foundations of Reality], [The Principle That Becomes Reality] and [Understanding Beyond the Known], plus Void knowledge.
+- **Limits:** bounded by his available power and understanding and by opposing principles. Recipients keep their independence and may relinquish it. First applied with consent to Jake, Mira, Art, Eve, Aven and Minaga's D-grade body for the Void field trip (`-005` 0014).
+
+### Evolutions acknowledged, text deferred
+
+- **[Archery of the Unwritten Hunt]** (Mythical, Class): changed significantly during the fight with Oras; Clara shared a *provisional* description with Artemis and Jake (not shown on page). The final classification is part of the 6 Dec assessment.
+- **[The Hunter's Answer]** (Transcendence): evolved on 5 Dec (**DING**); details deferred.
 
 [↑ Back to index](#quick-index)
 
