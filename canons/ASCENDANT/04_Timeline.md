@@ -2119,3 +2119,16 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 4. Villy and Saelira's home (the tutorial reveal); Clara's **True Blessing**; Willowmere (Umbra, Jake, Valdemar, Gudrun, Minaga) and the **[Sandwiches]** divine quest; Record Management and RU assessments.
 5. **DPA-000001:** +1,191 levels (to 1,445 / 1,346 / 1,544), four Unique titles, three skill evolutions, the Authority expression and the **fourteenth Transcendence**; attributes 373,408,545; Clara defers further assessments.
 6. "I need a divine realm now": **The Unbound Horizons** is designed and built with Clara and Minaga; the group visits the Gentle Vast café; Phill invites Mira, Art, Artemis and Eve; the saved endpoint is Mira's question at the café.
+
+## 5 December (the "Refresh Blocked" session) — (ALT-SYNC-20261205-186; sources `TX-ASC-20261205-001`–`-050`, the 5 Dec "Refresh Blocked" export, canon play, callbacks 443–454)
+1. **The Gentle Vast café:** Phill names the Order personas for Eve (Tech Tech), Art (Elf Elf), Mira (Stalk Stalk) and Artemis (Bow Bow), then reveals the realm, his divinity, his two Chosen and that **Clara is the System**; "Clara and I solved death" (the restoration programme and trust).
+2. **Fellow gods:** Artemis's levels and the **Circles of Divinity**; a divine Minaga body (ascended three days ago); Void lore; Minaga learns of the Valdemar death match by replay.
+3. **The Void field trip:** [Sanctuary Beyond the Reach of Harm] for the non-divine; **Void Base Camp**; the black-map stall.
+4. **The divine form** (owner-locked) and **"Professor Squeaky"**: Jake walks Phill's tiny form through the Order; he teaches Liora (an Order student) and solves faculty problems for chocolate cake; Villy issues the **Visiting Research Fellow** token.
+5. **Vaelis:** a sapient Void Dweller learns Common and takes a name; Clara revises **[Endless Tongues of the Myriad Races]** System-wide.
+6. **Oras the All-Seeing:** friendship, a knowledge exchange and a contest; **Phill wins** (Oras's restoration trigger fires, `FIGHT-ASC-0238`); [Archery of the Unwritten Hunt] and [The Hunter's Answer] evolve (details deferred). **Valdemar vs. Oras** is left unfinished for dinner (`FIGHT-ASC-0239`).
+7. **Rest:** the original body with Umbra; Gudrun agrees a martial duel and Valdemar a spar for 6 Dec; the Unique Lifeform question; **120 octillion threads**; Vex staffing and **Primordial-5**.
+8. **Minaga's labyrinth and Elara:** the All-God Legion; stopping magic on a consenting Minaga body; "Reality warping 101"; Phill gives the ranger **Elara** a **Divine Blessing**.
+9. **Home and Novi:** Novi learns he is a god; True Blessings for her from Phill and Umbra are designed for after dinner.
+10. **The Order estate and the restaurant:** the auditor, Genesis, System rewards; **Terra** and logic gates with Jake and Aven; dinner in Umbra's private dining room; Novi and Saelira learn Clara is the System; Elara joins; the **divine spoon** for Jake.
+11. **Dinner continues:** deconstructed alchemy with Villy (Vex DMA kits); the guide signed into a Divine artefact; **Viridia** joins; filament regrowth and a miniature winged Phill; impressions of Villy, Viridia, Aven, Valdemar and Minaga; the saved endpoint is Aven hugging the miniature Phill.

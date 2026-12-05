@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261204-089`
+- Last checkpoint ID: `ALT-CP-20261205-090`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261204-184` (4 Dec `/noncanon` export promoted by the owner; see below), after `ALT-SYNC-20261204-180` (owner screenshots) and `ALT-SYNC-20261203-179` (`PARTIAL — TX-ASC-20261203-071..100 promoted; the 103 lost replies (GAP-ASC-20261201-001) and older provenance remain unresolved`)
-- Next checkpoint sequence: `090`
-- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261204-089` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
+- Latest sync attempt: `ALT-SYNC-20261205-186` (5 Dec "Refresh Blocked" export, canon play; see below), after `ALT-SYNC-20261204-185` (skills consolidation), `ALT-SYNC-20261204-184` (4 Dec `/noncanon` export promoted by the owner), `ALT-SYNC-20261204-180` (owner screenshots) and `ALT-SYNC-20261203-179` (`PARTIAL — TX-ASC-20261203-071..100 promoted; the 103 lost replies (GAP-ASC-20261201-001) and older provenance remain unresolved`)
+- Next checkpoint sequence: `091`
+- Pending/PARTIAL ASCENDANT checkpoints: 1 source-incomplete late-evening entry remains PENDING; safe sourced deltas promoted. Earlier partial provenance remains open. **Only resume point: `ALT-CP-20261205-090` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`); 103 more are missing from the 1 Dec evening export (`GAP-ASC-20261201-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -144,7 +144,7 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 - [limits] All figures are in-session, assistant-modelled, owner-accepted figures; the RU accounting, quest mechanics and realm design were labelled "sandbox" by the assistant. No Record cost for the realm is stated.
 
 ## ALT-CP-20261204-089 — the Gentle Vast café, The Unbound Horizons
-**Status:** MERGED by `ALT-SYNC-20261204-184`. Endpoint: `TX-ASC-20261204-010` msg 0014 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261203-088` is historical.
+**Status:** MERGED by `ALT-SYNC-20261204-184`. Endpoint: `TX-ASC-20261204-010` msg 0014 (Phill – Umbra's turn). **Historical, not a resume point** (superseded by `ALT-CP-20261205-090`).
 **Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261204-010` 0014 (focus; moved to the Gentle Vast café with everyone); all other bodies unchanged. 413 bodies, 491,520 threads.
 **Merges and losses:** none recorded.
 
@@ -155,3 +155,21 @@ All sections below were moved verbatim to `ledger_archive/`; checkpoint entries 
 
 ## ALT-SYNC-20261204-185 — Skills consolidated from A-grade to divinity (4 Dec)
 **Status:** MERGED. `02` §1.3–§1.5b and A4 and `skill_sheets/Phill_Skills_Reference.md` now list only skills held now, by track (14 Transcendences; Class 29; Profession 23; Race 9); divine skills sit in their tracks; outdated skills removed; the chain is in the Skills Reference "History of skill changes". Correction: [Foundations of the Unwritten Future] came from [The Architecture of Attainable Possibility] (`08`). Owner rulings: [Existence Without a Final Definition] replaced [Existence of Self-Written Truth] (Race now 8); the three unrecorded predecessors were S-grade skills evolved immediately at ascension.
+
+## ALT-INDEX-20261205-057 — "Refresh Blocked" (5 Dec): the Void, Oras, 120 octillion threads, Elara's Blessing and dinner (exact source, canon play)
+**Status:** MERGED by `ALT-SYNC-20261205-186`.
+**Source:** `TX-ASC-20261205-001`..`-050` (1,434 msgs, 50 parts; callbacks 443–454; `EXP-ASC-0471`..`0495`; `FIGHT-ASC-0238`, `0239`). Continues `TX-ASC-20261204-010` msg 0014 directly. The export notes one uncaptured reply per part (a question followed directly by another question).
+- [owner OOC] Artemis and Eve know more than one Chosen is "impossible" (`-002` 0009); Minaga did not know of the death match (`-004` 0011); the divine form and voice locked (`-006` 0007); the Oras fight corrections (`-015` 0017, `-016` 0001, 0007); Umbra loves him as an assassin, her hesitation was drift (`-024` 0031); Void Gods stay in the Void (`-029` 0017); Novi did not know he is a god (`-030` 0009); everyone knowing code was drift (`-034` 0001); Jake is not "Jacob" (`-047` 0019); Villy has no horns (`-049` 0001); the earlier "independent Minaga" was Phill (`-048` 0019).
+- [facts] See callbacks 443–454 and `02` §1.34: the reveal to Mira, Art, Artemis and Eve (and Clara is the System); Circles of Divinity (assistant framework); the divine Minaga body; [Sanctuary Beyond the Reach of Harm]; Void Base Camp; Professor Squeaky and the Visiting Research Fellow token; Vaelis; the System-wide revision of [Endless Tongues of the Myriad Races]; Oras; **Phill beat Oras** (`FIGHT-ASC-0238`); Valdemar vs. Oras unfinished (`FIGHT-ASC-0239`); archery and [The Hunter's Answer] evolved (details deferred); **at least 120 octillion threads**; Elara's [Divine Blessing of The Unbound]; Novi told; Novi's True Blessings designed (not given); Terra; dinner in Umbra's private dining room; the divine spoon; Viridia; filament regrowth.
+- [owner rulings after the sync, 5 Dec] [Sanctuary Beyond the Reach of Harm] is **Class**; the 6 Dec assessment is to be **played**; the Circles of Divinity numbers are **adopted**; Artemis's numbers **confirmed**; Valdemar vs. Oras **left unfinished**; Novi's Blessings not yet given (correct); the Order student Liora is a **new person**.
+- [limits] No progression applied (Clara deferred all assessments to 6 Dec). The divine Minaga's figures are assistant-generated (`08`). No money moved (the 1 nonillion trust and contract projections are restatements).
+
+## ALT-CP-20261205-090 — Umbra's private dining room, the exclusive restaurant
+**Status:** MERGED by `ALT-SYNC-20261205-186`. Endpoint: `TX-ASC-20261205-050` msg 0022 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261204-089` is historical.
+**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261205-050` 0022 (focus; via the Void, home and the Order estate to Umbra's private dining room); his miniature winged manifestation is with Aven (threads unstated); all other bodies unchanged. 413 bodies, 491,520 threads allocated of at least 120 octillion.
+**Merges and losses:** temporary bodies (cuddles, the hummingbird, Professor Squeaky, Phill – Nevermore) merged back; none lost.
+
+## ALT-SYNC-20261205-186 — Export "Refresh Blocked" (5 Dec, canon play)
+**Status:** PARTIAL. Next sequence `091`. Promoted into `00` (rotated; old state archived at `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261204-089.md`), the registry (`LOC-the-void`, `LOC-void-base-camp`, `LOC-umbras-restaurant`, `LOC-umbras-private-dining-room`; `CHR-oras`, `CHR-vaelis`, `CHR-elara`, `CHR-liora-order`, `CHR-viridia`; thread cap raised in `scene_registry.py` and `validate_pathweave.py`), `02` (§1.34, Part A), `skill_sheets/Phill_Skills_Reference.md`, `reference/phill/Phill_Pure_Eidolon_Form.md` (the divine form), the character sheets (new: Oras, Vaelis, Elara, Liora (Order student), Viridia; updated: Phill, Umbra, Artemis, Mira, Art, Eve, Novi, Aven, Villy, Jake, Minaga, Valdemar, Gudrun, Clara, Saelira, Duskleaf), voice blocks, `01`, `03`, `04`, `05`, `06`, `07a`, `07b`, `08`, `09`, `10`, `vex_inc/`, `genesis/` and the reference maps.
+**Present:** Phill, Umbra, Novi, Villy, Saelira, Aven, Jake, Mira, Art, Eve, Artemis, Clara, Minaga, Valdemar, Gudrun, Elara and Viridia (Umbra's private dining room).
+**Resume:** Umbra's private dining room; see `00_CURRENT_STATE.md`.

@@ -499,7 +499,7 @@ for line in read("SHA256SUMS.txt").splitlines():
 # each body at least the minimum. Rows with an unstated thread count are skipped.
 _state = (ROOT / "canons/ASCENDANT/00_CURRENT_STATE.md").read_text(encoding="utf-8")
 if "**Body roster**" in _state:
-    _cap, _minimum, _total = 491_520, 4, 0
+    _cap, _minimum, _total = 120 * 10**27, 4, 0  # 120 octillion (5 Dec 2026); was 491,520
     _section = _state.split("**Body roster**", 1)[1].split("\n\n**", 1)[0]
     for _line in _section.splitlines():
         _cells = [c.strip() for c in _line.strip().strip("|").split("|")]

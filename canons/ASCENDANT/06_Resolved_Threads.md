@@ -384,3 +384,11 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 - **Phill's second Chosen:** Clara (callback 439).
 - **The System's own freedom (a possible future in earlier notes):** done on 4 Dec (callback 438).
 - **Assessments the System left open on 3 Dec:** done earlier by the owner's screenshots (`ALT-SYNC-20261204-180`); a further round (DPA-000001) was run and applied on 4 Dec.
+
+## Resolved — (ALT-SYNC-20261205-186; sources `TX-ASC-20261205-001`–`-050`, the 5 Dec "Refresh Blocked" export, canon play, callbacks 443–454)
+- **Telling Mira, Art, Artemis and Eve (open since `ALT-SYNC-20261204-184`):** they learned of the realm, his divinity, his Chosen and that Clara is the System at the Gentle Vast café (callback 443); **Novi and Saelira** learned at dinner (callback 453).
+- **Novi did not know he is a god (owner OOC):** told at home (callback 452).
+- **"Whether Phill can fight a Void God":** he did, and won a consensual contest (`FIGHT-ASC-0238`).
+- **"Does any other sapient Void Dweller exist?":** Vaelis (callback 447).
+- **Minaga's knowledge of the Valdemar death match:** he did not know (owner); Phill replayed it (callback 444).
+- **"Phill's thread count needs reassessing" (recommended 3 Dec):** at least 120 octillion; ceiling not found (callback 450).

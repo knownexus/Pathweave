@@ -277,3 +277,23 @@ characters:
     name: Einar
     aliases: []
     sheet: character_sheets/current/Hadriks_Party_Character_Sheet.md
+  - id: CHR-oras
+    name: Oras
+    aliases: [Oras the All-Seeing]
+    sheet: character_sheets/current/Oras_Character_Sheet.md
+  - id: CHR-vaelis
+    name: Vaelis
+    aliases: []
+    sheet: character_sheets/current/Vaelis_Character_Sheet.md
+  - id: CHR-elara
+    name: Elara
+    aliases: []
+    sheet: character_sheets/current/Elara_Character_Sheet.md
+  - id: CHR-liora-order
+    name: Liora (Order student)
+    aliases: []
+    sheet: character_sheets/current/Liora_Order_Student_Character_Sheet.md
+  - id: CHR-viridia
+    name: Viridia
+    aliases: []
+    sheet: character_sheets/current/Viridia_Character_Sheet.md

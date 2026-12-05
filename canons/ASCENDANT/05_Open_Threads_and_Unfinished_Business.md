@@ -1338,3 +1338,15 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Progression:** the assessments Clara deferred to "tomorrow"; whether Phill builds a non-conscious System of his own ("a few eons"); the RU accounting (`09`).
 - **Telling the partners:** Mira, Art, Artemis and Eve at the café do not know Clara is the System or what the realm is; Hilda is deliberately not told yet (her relationship with Bill is separate); Saelira and Aeon have not heard.
 - **Quests:** more divine quests are possible; [Sandwiches] is complete for its recipients.
+
+## Additions — ALT-SYNC-20261205-186
+- **6 Dec assessment (Clara; to be played in session, owner):** the deferred progression; names and text of the evolved [Archery of the Unwritten Hunt] and [The Hunter's Answer]; the **Unique Lifeform review** (children preserved); level reconciliation; Clara's report on the Oras exchange "with a table of contents".
+- **6 Dec fights:** **Gudrun's purely martial armed duel** (equalised attributes; processing speed stays) and **Valdemar's spar**; Valdemar vs. Oras is **left unfinished** (owner, 5 Dec; `FIGHT-ASC-0239`); not an open item.
+- **Novi's True Blessings** (Phill's [True Blessing of The Unbound] with [The Freedom to Become] for her; Umbra's [Shadows of Endless Expression]) planned for "tonight… after dinner, tea at home"; not granted yet. Being Umbra's Chosen must not pressure her to join the Court.
+- **The Void:** Vaelis and Oras stay in the Void; Void Base Camp stands; more Void Gods; whether Phill could bless a Void Dweller; Oras's red velvet and void icing.
+- **Vex Inc:** staffing with Phill bodies (retired as hires arrive; Art and Mira's conditions); **Primordial-5** headquarters (Eve, Art and Mira design; residential communities); **Vex DMA kits**; Terra (simulated world-builder, distributed through Vex) and the multiversal programming language.
+- **Eve's independence project:** "headway"; a talk is promised.
+- **The Order:** Professor Squeaky's token; Liora's tutoring; Viridia's timetables and a test of fundamental reasoning for entrance applications; Duskleaf wants to meet "the Void god in the Order".
+- **Umbra and Phill:** a wedding in a custom reality; children ("a cross between them for Aven to mentor"); the "backup Phill" filament.
+- **Clara:** a possible sabbatical with Phill covering as **[Administrator]** (joking; not agreed); giving Clara a day off.
+- **Elara:** her Divine Blessing's development; her party (the mage "Professor Colours", rogue, warrior); access to resources.

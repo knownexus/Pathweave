@@ -476,5 +476,30 @@
 | EXP-ASC-0468 | The divine realm concept | proposal | completed | Phill; Clara; Umbra; Minaga; Valdemar; Aven | TX-ASC-20261204-008 #0015 |
 | EXP-ASC-0469 | Construction of The Unbound Horizons and its automatons | demonstration | completed | Phill; Clara; Minaga; Aven; Valdemar | TX-ASC-20261204-009 #0007 |
 | EXP-ASC-0470 | Could Phill become a System? | research | completed | Phill; Clara | TX-ASC-20261204-010 #0007 |
+| EXP-ASC-0471 | The four new Order personas | proposal | completed | Phill; Eve, Art, Mira, Artemis | TX-ASC-20261205-001 #0007 |
+| EXP-ASC-0472 | A divine Minaga and Phill's equivalent level | assessment | completed | Phill; Minaga (two bodies); Clara | TX-ASC-20261205-003 #0013 |
+| EXP-ASC-0473 | Circles of Divinity and Artemis's levels | assessment | completed | Phill; Artemis; Clara | TX-ASC-20261205-003 #0011 |
+| EXP-ASC-0474 | [Sanctuary Beyond the Reach of Harm] | ability-test | completed | Phill; Jake, Mira, Art, Eve, Aven, Minaga (recipients) | TX-ASC-20261205-005 #0007 |
+| EXP-ASC-0475 | Void Base Camp | demonstration | completed | Phill; the group | TX-ASC-20261205-005 #0017 |
+| EXP-ASC-0476 | The divine true form and its voice | demonstration | completed | Phill; Umbra, Art, Mira, Artemis, Jake, Minaga, Clara, Villy | TX-ASC-20261205-006 #0005 |
+| EXP-ASC-0477 | Professor Squeaky at the Order | demonstration | completed | Phill (tiny form); Jake; Liora; Order faculty; Villy, Umbra (Vex) | TX-ASC-20261205-006 #0019 |
+| EXP-ASC-0478 | The dark-green token for Professor Squeaky | proposal | completed | Phill; Villy | TX-ASC-20261205-010 #0015 |
+| EXP-ASC-0479 | Talking to Vaelis | research | completed | Phill; Vaelis; Villy; Aven | TX-ASC-20261205-010 #0023 |
+| EXP-ASC-0480 | System-wide revision of [Endless Tongues of the Myriad Races] | proposal | completed | Phill; Clara; Jake | TX-ASC-20261205-013 #0001 |
+| EXP-ASC-0481 | Meeting Oras the All-Seeing | research | completed | Phill; Oras; Vaelis; Villy; Clara | TX-ASC-20261205-013 #0009 |
+| EXP-ASC-0482 | Causal restoration triggers for a Void God | experiment | completed | Phill; Oras; Clara | TX-ASC-20261205-015 #0001 |
+| EXP-ASC-0483 | The evolution 'ding' and [The Hunter's Answer] | ability-test | completed | Phill; Clara; Umbra; Artemis; Jake; Villy | TX-ASC-20261205-019 #0013 |
+| EXP-ASC-0484 | Unique Lifeform classification question | proposal | completed | Phill; Clara; Umbra; Villy | TX-ASC-20261205-021 #0005 |
+| EXP-ASC-0485 | The thread ceiling search | experiment | completed | Phill; Clara; Umbra; Villy; Eve | TX-ASC-20261205-022 #0005 |
+| EXP-ASC-0486 | Cutting Minaga off from magic and reality | demonstration | completed | Phill; one Minaga body (consenting) | TX-ASC-20261205-024 #0009 |
+| EXP-ASC-0487 | 'Reality Warping 101' locked in place | demonstration | completed | Phill; Minaga; Umbra | TX-ASC-20261205-025 #0023 |
+| EXP-ASC-0488 | Elara's Divine Blessing | demonstration | completed | Phill; Elara and her party; Eve | TX-ASC-20261205-028 #0007 |
+| EXP-ASC-0489 | Novi's blessing designs | proposal | completed | Phill; Umbra | TX-ASC-20261205-030 #0023 |
+| EXP-ASC-0490 | Terra and the multiversal programming language | research | in-progress | Phill; Jake; Aven; Minaga; Umbra | TX-ASC-20261205-032 #0017 |
+| EXP-ASC-0491 | The Divine wooden spoon | demonstration | completed | Phill; Jake | TX-ASC-20261205-038 #0013 |
+| EXP-ASC-0492 | Deconstructed modular alchemy (DMA) | proposal | completed | Phill; Villy; Mira; Aven | TX-ASC-20261205-040 #0011 |
+| EXP-ASC-0493 | An entrance test of fundamental reasoning | proposal | completed | Phill; Viridia; Minaga; Clara | TX-ASC-20261205-044 #0003 |
+| EXP-ASC-0494 | Regrowing from a filament | demonstration | completed | Phill; Villy; Umbra; Clara | TX-ASC-20261205-045 #0017 |
+| EXP-ASC-0495 | Impressions with personality filters | demonstration | completed | Phill; Villy; Viridia; Aven; Valdemar; Minaga | TX-ASC-20261205-046 #0017 |
 
-470 entries.
+495 entries.

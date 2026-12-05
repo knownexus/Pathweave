@@ -243,5 +243,7 @@
 | FIGHT-ASC-0235 | Bill vs. Erik: chair against quarterstaff | spar | Bill vs. Erik | TX-ASC-20261130-021 #0035 |
 | FIGHT-ASC-0236 | Bill vs. Lyrien: the war fan | spar | Bill vs. Lyrien | TX-ASC-20261130-022 #0017 |
 | FIGHT-ASC-0237 | Phill vs. Valdemar: the death match | duel | Phill vs. Valdemar | TX-ASC-20261201-014 #0024 |
+| FIGHT-ASC-0238 | Phill vs. Oras the All-Seeing | duel | Phill vs. Oras | TX-ASC-20261205-015 #0011 |
+| FIGHT-ASC-0239 | Valdemar vs. Oras | duel | Valdemar vs. Oras | TX-ASC-20261205-018 #0027 |
 
-237 fights.
+239 fights.

@@ -739,3 +739,13 @@ See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pr
 - **Independent foundations** for Elian and Clara (self-sustaining existence built alongside the old one; not products or sales).
 - **[Sandwiches]** — a divine quest, not a crafted item.
 - The book *Divine Realms — A Mortal's Guide to a Personal Domain* (above): Phill now owns a personal domain; the book's status is unchanged (unverified).
+
+## 5 Dec 2026 (`ALT-SYNC-20261205-186`, callbacks 445–454)
+- **Void Base Camp** (built in the Void with [Architecture Beyond the Foundations of Reality]; a sign; genuine protections; causally reinforced for the Oras fight) and a stall selling **black "you are here?" maps** (one sold to Oras).
+- **Crystalline polyhedron** made with [The Principle That Becomes Reality] from the language principles shared with Vaelis; given to **Aven**.
+- **Records gem** crystallised from a chocolate cake's pure Records, an inscribed array on a plate, Records severed from a scribing tool and a ring (the Order faculty lounge, as Professor Squeaky).
+- **"Reality warping 101 — By Phill"** (a book locked with Authority in non-Euclidean space in a labyrinth reality; Minaga solved it).
+- **Logic gates in crystals** (binary logic for a planned multiversal programming language; Aven built XOR/XNOR and a T flip-flop) and **Terra** (simulated world-builder, with Jake).
+- **Divine wooden spoon** for Jake (Divine–Divine materials, enchanted to remain a spoon; manufactured through Genesis).
+- **Filament samples** for Villy (test tube); a dropped filament grew into a **miniature winged Phill** (it is Phill, not a creation).
+- **Test of fundamental reasoning** (four crystalline objects) for Viridia's entrance applications.

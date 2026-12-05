@@ -469,3 +469,12 @@ Temporary scene states do **not** require permanent lock changes unless Phill ex
 
 ## Addition — Clara (the System; 4 Dec 2026, `ALT-SYNC-20261204-184`)
 **Clara** (manifestation; played in `/noncanon`, promoted by the owner): a woman in her late twenties, **shoulder-length dark brown hair, warm amber eyes**, a gently expressive face; cream knitted jumper, dark trousers, comfortable shoes; "nothing particularly imposing". Height not stated (assume mid-height, below Phill). Status: LOCKED to those details; everything else is open. No Vex icon.
+
+## Addition — Phill's divine form (5 Dec 2026, `ALT-SYNC-20261205-186`)
+Owner-locked (`TX-ASC-20261205-006` 0007): a humanoid central mass inside a vast haloed, many-branching structure of ordered ribbon limbs; starfield interiors, orbit rings, luminous nodes; void-black, silver-white edges, violet radiance; a radiant chest nexus ringed by circles; a narrow crowned head with antler-like projections and bright eyes. Full lock and voice: `reference/phill/Phill_Pure_Eidolon_Form.md` § The Divine Form.
+
+## Addition — new faces (5 Dec 2026)
+- **Oras the All-Seeing:** an immense congregation of eyes in overlapping structures; appearance varies with the observer (`character_sheets/current/Oras_Character_Sheet.md`).
+- **Vaelis:** dark folded structures around softly luminous internal nexuses; can take a humanoid form.
+- **Viridia:** green hair, yellow eyes; at dinner an elegant dark-green dress.
+- **Elara** and **Liora (Order student):** appearance not described on page.

@@ -4589,3 +4589,253 @@ Question: What separates Phill from a System?
 Result: Little functionally; he could build an independent, possibly non-conscious equivalent, not a competitor; Phill: perhaps in a few eons.
 Tags: #system #divine-realm #research
 Source: callback 442.
+
+## EXP-ASC-0471 — The four new Order personas
+Start: TX-ASC-20261205-001 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-001/shard-001_messages-0001-0030.md msg 0007 — "you're all welcome to apply to the order *I smil"
+End:   TX-ASC-20261205-001 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-001/shard-001_messages-0001-0030.md msg 0028 — "*Art adopts an expression of profound scholarly "
+Kind: proposal · Status: completed · Who: Phill; Eve, Art, Mira, Artemis · Watching: —
+Location: the Gentle Vast café
+Question: What personas will the girlfriends use at the Order?
+Result: Tech Tech (Eve, distrusts automation, giant levers), Elf Elf (Art, elven culture from bad romance novels), Stalk Stalk (Mira, a self-convinced stealthy stalker), Bow Bow (Artemis, archery for every problem). They may apply to the Order; Jake offers his Willowmere place.
+Tags: #order #personas #cover
+Source: callback 443.
+
+## EXP-ASC-0472 — A divine Minaga and Phill's equivalent level
+Start: TX-ASC-20261205-003 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-003/shard-001_messages-0001-0022.md msg 0013 — "Thank you darling *I smile at artemis*"
+End:   TX-ASC-20261205-004 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-004/shard-001_messages-0001-0030.md msg 0004 — "*Clara considers the attribute figures.*"
+Kind: assessment · Status: completed · Who: Phill; Minaga (two bodies); Clara · Watching: —
+Location: the Gentle Vast café
+Question: How does Phill compare with a freshly ascended divine Minaga?
+Result: Divine Minaga 1,003/1,000/1,006, 34,782,640 effective (Phill ~10.74×). With Minaga's own growth model, Phill equals a level-3,355 Minaga by effective attributes (owner required a real calculation).
+Tags: #minaga #divinity #levels
+Source: callback 444.
+
+## EXP-ASC-0473 — Circles of Divinity and Artemis's levels
+Start: TX-ASC-20261205-003 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-003/shard-001_messages-0001-0022.md msg 0011 — "((look up how long artemis has been a god compar"
+End:   TX-ASC-20261205-003 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-003/shard-001_messages-0001-0022.md msg 0012 — "*Artemis looks at the levels you share.*"
+Kind: assessment · Status: completed · Who: Phill; Artemis; Clara · Watching: —
+Location: the Gentle Vast café
+Question: How do divine levels map to the Circles of Divinity, and where are Artemis and the old gods?
+Result: ASCENDANT framework: First–Ninth Circle by thousands from 1,000; Tenth (Godking/queen) 10,000–11,999; Empyrean Steps 1–5 from 12,000 to 31,999 (eligibility, not automatic). Artemis 10,426/11,284/9,568, Tenth Circle Godqueen, ~3.24bn effective.
+Tags: #divinity #circles #artemis #mechanics
+Source: callback 444.
+
+## EXP-ASC-0474 — [Sanctuary Beyond the Reach of Harm]
+Start: TX-ASC-20261205-005 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-005/shard-001_messages-0001-0022.md msg 0007 — "*I apply threads to several of my creation skill"
+End:   TX-ASC-20261205-005 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-005/shard-001_messages-0001-0022.md msg 0014 — "*With their consent, you apply [Sanctuary Beyond"
+Kind: ability-test · Status: completed · Who: Phill; Jake, Mira, Art, Eve, Aven, Minaga (recipients) · Watching: —
+Location: Villy's passage to the Void
+Question: Can Phill make a skill that protects mortals in the Void?
+Result: A new Divine skill from six of his skills and his Void knowledge: individual sanctuaries (environment, severed consequences, cognitive protection, safe perception, continuity, distributed, adaptive); applied with consent; acquired without a notification.
+Tags: #skill #void #protection
+Source: callback 445.
+
+## EXP-ASC-0475 — Void Base Camp
+Start: TX-ASC-20261205-005 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-005/shard-001_messages-0001-0022.md msg 0017 — "*I use [architecture beyond the foundations of r"
+End:   TX-ASC-20261205-005 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-005/shard-001_messages-0001-0022.md msg 0022 — "*Remaining comfortably seated beside Umbra, you "
+Kind: demonstration · Status: completed · Who: Phill; the group · Watching: —
+Location: the Void
+Question: Can he build a genuinely safe camp in the Void?
+Result: Built with [Architecture Beyond the Foundations of Reality] and woven protections; a map stall (a black map, 'you are here?').
+Tags: #void #architecture
+Source: callback 445.
+
+## EXP-ASC-0476 — The divine true form and its voice
+Start: TX-ASC-20261205-006 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-006/shard-001_messages-0001-0026.md msg 0005 — "oh oh oh"
+End:   TX-ASC-20261205-006 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-006/shard-001_messages-0001-0026.md msg 0012 — "*Your divine form divides gracefully into multip"
+Kind: demonstration · Status: completed · Who: Phill; Umbra, Art, Mira, Artemis, Jake, Minaga, Clara, Villy · Watching: —
+Location: Void Base Camp
+Question: What is Phill's divine form?
+Result: A vast void-black, silver-white and violet cosmic Eidolon with a humanoid core, ribbon limbs, a chest nexus and a crowned head; owner fixed it (and the image) as his ongoing divine form; voice deeper with crystalline harmonics.
+Tags: #divine-form #eidolon #visual
+Source: callback 446.
+
+## EXP-ASC-0477 — Professor Squeaky at the Order
+Start: TX-ASC-20261205-006 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-006/shard-001_messages-0001-0026.md msg 0019 — "*i take it and eat it*"
+End:   TX-ASC-20261205-009 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-009/shard-001_messages-0001-0026.md msg 0024 — "*You glide gracefully from Jake's shoulder into "
+Kind: demonstration · Status: completed · Who: Phill (tiny form); Jake; Liora; Order faculty; Villy, Umbra (Vex) · Watching: —
+Location: the Order of the Malefic Viper
+Question: How does the Order react to a tiny divine 'void pet'?
+Result: Unidentifiable; teaches Liora two-affinity stability wordlessly; crystallises pure Records from cake and objects; solves faculty research problems (one stuck eleven centuries) for chocolate cake.
+Tags: #order #tiny-form #records #teaching
+Source: callback 446.
+
+## EXP-ASC-0478 — The dark-green token for Professor Squeaky
+Start: TX-ASC-20261205-010 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-010/shard-001_messages-0001-0028.md msg 0015 — "can i have a dark green token?"
+End:   TX-ASC-20261205-010 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-010/shard-001_messages-0001-0028.md msg 0016 — "*Villy stares at you.*"
+Kind: proposal · Status: completed · Who: Phill; Villy · Watching: —
+Location: Void Base Camp
+Question: Can the tiny form have its own faculty status?
+Result: Villy issues a dark-green token: Visiting Research Fellow — Independent Academic Consultant.
+Tags: #order #token
+Source: callback 446.
+
+## EXP-ASC-0479 — Talking to Vaelis
+Start: TX-ASC-20261205-010 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-010/shard-001_messages-0001-0028.md msg 0023 — "*I glide along side him, analysing the void with"
+End:   TX-ASC-20261205-012 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-012/shard-001_messages-0001-0030.md msg 0024 — "*Villy goes quiet, considering your argument.*"
+Kind: research · Status: completed · Who: Phill; Vaelis; Villy; Aven · Watching: —
+Location: the Void
+Question: Can Phill communicate with a Void Dweller?
+Result: He builds a language architecture with his Authority and [The Language Beneath Creation], teaches Common, names Vaelis; Identify: [Void Dweller — Divine]; Villy accepts it is sapient.
+Tags: #void #language #vaelis
+Source: callback 447.
+
+## EXP-ASC-0480 — System-wide revision of [Endless Tongues of the Myriad Races]
+Start: TX-ASC-20261205-013 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-013/shard-001_messages-0001-0024.md msg 0001 — "wonderful"
+End:   TX-ASC-20261205-013 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-013/shard-001_messages-0001-0024.md msg 0008 — "*Jake glances towards Vaelis.*"
+Kind: proposal · Status: completed · Who: Phill; Clara; Jake · Watching: —
+Location: the Void
+Question: Can his language architecture become part of a System skill?
+Result: Clara revises the skill for every holder retrospectively at no cost (relational, conceptual, existential languages; reciprocal communication with undocumented species; privacy kept). Jake speaks with Vaelis.
+Tags: #system #skill-revision #language
+Source: callback 447.
+
+## EXP-ASC-0481 — Meeting Oras the All-Seeing
+Start: TX-ASC-20261205-013 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-013/shard-001_messages-0001-0024.md msg 0009 — "Oras is going to have a field day with this chan"
+End:   TX-ASC-20261205-014 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-014/shard-001_messages-0001-0024.md msg 0024 — "*Several of Oras's eyes brighten with unmistakab"
+Kind: research · Status: completed · Who: Phill; Oras; Vaelis; Villy; Clara · Watching: —
+Location: the Void
+Question: Can he contact a Void God and exchange knowledge?
+Result: Vaelis teaches entity-specific signalling; Oras answers; knowledge catalogues exchanged; cake and recipes; friendship.
+Tags: #void #oras #knowledge
+Source: callback 447.
+
+## EXP-ASC-0482 — Causal restoration triggers for a Void God
+Start: TX-ASC-20261205-015 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-015/shard-001_messages-0001-0020.md msg 0001 — "I could establish a causal trigger on us both th"
+End:   TX-ASC-20261205-015 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-015/shard-001_messages-0001-0020.md msg 0010 — "*Oras extends several appendages to meet your ri"
+Kind: experiment · Status: completed · Who: Phill; Oras; Clara · Watching: —
+Location: the Void
+Question: Can his restoration architecture work on Oras's Void-native physiology?
+Result: Verified locally; keeps memories and Records; either trigger ends the round; unprecedented damage untested.
+Tags: #causality #restoration #oras
+Source: callback 448.
+
+## EXP-ASC-0483 — The evolution 'ding' and [The Hunter's Answer]
+Start: TX-ASC-20261205-019 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-019/shard-001_messages-0001-0046.md msg 0013 — "oh clara, did my skill not evolve because you we"
+End:   TX-ASC-20261205-019 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-019/shard-001_messages-0001-0046.md msg 0036 — "*Artemis smiles and forwards Clara's provisional"
+Kind: ability-test · Status: completed · Who: Phill; Clara; Umbra; Artemis; Jake; Villy · Watching: —
+Location: Void Base Camp
+Question: Did his skills evolve while notifications were suppressed?
+Result: [Archery of the Unwritten Hunt] evolved during the Oras fight (details deferred); Clara restores audible acknowledgements; [The Hunter's Answer] evolves in forty seconds (details deferred).
+Tags: #skill-evolution #archery #transcendence
+Source: callback 449.
+
+## EXP-ASC-0484 — Unique Lifeform classification question
+Start: TX-ASC-20261205-021 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-021/shard-001_messages-0001-0048.md msg 0005 — "actually Clara, can you confirm that?"
+End:   TX-ASC-20261205-021 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-021/shard-001_messages-0001-0048.md msg 0014 — "*Clara nods.*"
+Kind: proposal · Status: completed · Who: Phill; Clara; Umbra; Villy · Watching: —
+Location: Void Base Camp
+Question: Should the only [Eidolon of Unbound Becoming] be classified a Unique Lifeform?
+Result: Sole member of a race is not the same; Clara will review it in tomorrow's assessment with his ability to have children an explicit requirement and no change without his approval.
+Tags: #unique-lifeform #classification
+Source: callback 450.
+
+## EXP-ASC-0485 — The thread ceiling search
+Start: TX-ASC-20261205-022 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-022/shard-001_messages-0001-0040.md msg 0005 — "i actually need to update my thread count... gim"
+End:   TX-ASC-20261205-023 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-023/shard-001_messages-0001-0038.md msg 0002 — "*Umbra positively beams, wrapping you in her arm"
+Kind: experiment · Status: completed · Who: Phill; Clara; Umbra; Villy; Eve · Watching: —
+Location: Void Base Camp
+Question: How many cognitive threads can Phill hold?
+Result: From 491,520 to a billion, trillions, a septillion (no difficulty maintaining), and 120 octillion; ceiling not found (he stopped for cuddles).
+Tags: #threads #cognition
+Source: callback 450.
+
+## EXP-ASC-0486 — Cutting Minaga off from magic and reality
+Start: TX-ASC-20261205-024 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-024/shard-001_messages-0001-0036.md msg 0009 — "im curious minaga, can i test if i can stop your"
+End:   TX-ASC-20261205-024 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-024/shard-001_messages-0001-0036.md msg 0024 — "*Minaga's affected manifestation immediately fle"
+Kind: demonstration · Status: completed · Who: Phill; one Minaga body (consenting) · Watching: —
+Location: Void Base Camp
+Question: Can he make Minaga's magic irrelevant without hurting him?
+Result: Severs magic responding to him, his Authority's effect on reality, physical response and intent leaving his body; all restored. What he did to the Lodestar Matron.
+Tags: #desolation #minaga #severance
+Source: callback 451.
+
+## EXP-ASC-0487 — 'Reality Warping 101' locked in place
+Start: TX-ASC-20261205-025 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-025/shard-001_messages-0001-0056.md msg 0023 — "*i manifest a book titled"
+End:   TX-ASC-20261205-025 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-025/shard-001_messages-0001-0056.md msg 0046 — "*Minaga makes another careful adjustment, and th"
+Kind: demonstration · Status: completed · Who: Phill; Minaga; Umbra · Watching: —
+Location: Void Base Camp
+Question: Can Minaga free a book held by an authoritative 'No' in non-Euclidean space?
+Result: Yes, after a hint: 'pick it up where it isn't'.
+Tags: #authority #minaga #puzzle
+Source: callback 451.
+
+## EXP-ASC-0488 — Elara's Divine Blessing
+Start: TX-ASC-20261205-028 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-028/shard-001_messages-0001-0018.md msg 0007 — "i agree, but no, i have no intention of changing"
+End:   TX-ASC-20261205-028 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-028/shard-001_messages-0001-0018.md msg 0018 — "*The divine connection settles into place as you"
+Kind: demonstration · Status: completed · Who: Phill; Elara and her party; Eve · Watching: —
+Location: Minaga's labyrinth in Nevermore
+Question: Can he bless an adventurer without strings?
+Result: [Divine Blessing of The Unbound] with title [Holder of the Unbound's Divine Blessing] (+5 all, +5%) and Legendary skill [The Possibilities Yet Unseen].
+Tags: #blessing #elara #nevermore
+Source: callback 452.
+
+## EXP-ASC-0489 — Novi's blessing designs
+Start: TX-ASC-20261205-030 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-030/shard-001_messages-0001-0028.md msg 0023 — "Have you considered both of us blessing Novi?"
+End:   TX-ASC-20261205-031 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-031/shard-001_messages-0001-0028.md msg 0008 — "*Umbra smiles and kisses you gently.*"
+Kind: proposal · Status: completed · Who: Phill; Umbra · Watching: —
+Location: Phill and Umbra's family home
+Question: What would True Blessings for Novi from both parents look like?
+Result: Phill's [True Blessing of The Unbound] with [The Freedom to Become] for her; Umbra's [Shadows of Endless Expression]; to be offered after dinner; not granted.
+Tags: #blessing #novi #family
+Source: callback 453.
+
+## EXP-ASC-0490 — Terra and the multiversal programming language
+Start: TX-ASC-20261205-032 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-032/shard-001_messages-0001-0018.md msg 0017 — "I could potentially design something that let pe"
+End:   TX-ASC-20261205-034 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-034/shard-001_messages-0001-0026.md msg 0026 — "*Jake struggles to maintain a straight face.*"
+Kind: research · Status: in-progress · Who: Phill; Jake; Aven; Minaga; Umbra · Watching: —
+Location: the Order estate (Willowmere)
+Question: Can magic be programmed from the assembly level up?
+Result: Terra (a simulated world creator distributed by Vex) designed; binary logic and logic gates built in crystals; Aven builds XOR/XNOR and a T flip-flop.
+Tags: #programming #terra #magic
+Source: callback 453.
+
+## EXP-ASC-0491 — The Divine wooden spoon
+Start: TX-ASC-20261205-038 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-038/shard-001_messages-0001-0028.md msg 0013 — "Alright, for clarity is legendary the upper limi"
+End:   TX-ASC-20261205-038 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-038/shard-001_messages-0001-0028.md msg 0018 — "*Jake turns the spoon over in his hands, grinnin"
+Kind: demonstration · Status: completed · Who: Phill; Jake · Watching: —
+Location: the restaurant
+Question: Is Legendary the upper limit of a reward?
+Result: No: a wooden spoon of Divine–Divine materials, enchanted to stay a spoon, made through Genesis for Jake.
+Tags: #genesis #reward #jake
+Source: callback 453.
+
+## EXP-ASC-0492 — Deconstructed modular alchemy (DMA)
+Start: TX-ASC-20261205-040 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-040/shard-001_messages-0001-0022.md msg 0011 — "That's because most people do a villy..."
+End:   TX-ASC-20261205-041 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-041/shard-001_messages-0001-0032.md msg 0014 — "*Villy's amusement gives way to professional int"
+Kind: proposal · Status: completed · Who: Phill; Villy; Mira; Aven · Watching: —
+Location: the restaurant
+Question: Does the order in which ingredients are added matter?
+Result: Pre-mix reactions and store intermediate concepts to combine later; joint experiments with Villy planned; 'Vex's DMA kits'.
+Tags: #alchemy #villy #vex
+Source: callback 454.
+
+## EXP-ASC-0493 — An entrance test of fundamental reasoning
+Start: TX-ASC-20261205-044 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-044/shard-001_messages-0001-0016.md msg 0003 — "How do i apply to assess entrance applications?"
+End:   TX-ASC-20261205-044 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-044/shard-001_messages-0001-0016.md msg 0016 — "*Clara looks down at her assessment sheet again."
+Kind: proposal · Status: completed · Who: Phill; Viridia; Minaga; Clara · Watching: —
+Location: the restaurant
+Question: How should Order applicants' reasoning be tested?
+Result: A four-object reasoning test run by Minaga; Clara sits it and gets her first grade as Clara.
+Tags: #order #exam #viridia
+Source: callback 454.
+
+## EXP-ASC-0494 — Regrowing from a filament
+Start: TX-ASC-20261205-045 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-045/shard-001_messages-0001-0030.md msg 0017 — "*i produce a few filaments and sever them, befor"
+End:   TX-ASC-20261205-046 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-046/shard-001_messages-0001-0022.md msg 0016 — "*Umbra raises her palm closer to her face, admir"
+Kind: demonstration · Status: completed · Who: Phill; Villy; Umbra; Clara · Watching: —
+Location: the restaurant
+Question: Can any surviving part of Phill regrow him?
+Result: Yes: filaments are him; a dropped filament grows into a miniature winged Phill (awareness, then perception); smaller parts take more effort; fragments cannot think; Umbra may keep a backup.
+Tags: #eidolon #survival #filaments
+Source: callback 454.
+
+## EXP-ASC-0495 — Impressions with personality filters
+Start: TX-ASC-20261205-046 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-046/shard-001_messages-0001-0022.md msg 0017 — "Want me to go to a meeting on your behalf viridi"
+End:   TX-ASC-20261205-050 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-050/shard-001_messages-0001-0022.md msg 0004 — "*Minaga looks towards Villy with an expression o"
+Kind: demonstration · Status: completed · Who: Phill; Villy; Viridia; Aven; Valdemar; Minaga · Watching: —
+Location: the restaurant
+Question: How convincing can Phill be as someone else?
+Result: Models applied as a personality filter; for Villy he duplicates the room's connections to Villy and intercepts causal responses; Jake's bloodline senses something; Viridia, Aven, Valdemar and Minaga follow.
+Tags: #impersonation #models #connections
+Source: callback 454.

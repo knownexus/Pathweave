@@ -32,3 +32,6 @@
 
 ## 4 December 2026 — `ALT-SYNC-20261204-184` (sources `TX-ASC-20261204-001`..`-010`, callbacks 437–442; played in `/noncanon`, promoted by the owner)
 - Took the [Sandwiches] quest ("I suppose there's no harm in acquiring another title"); dry commentary on Valdemar's mountains ("Try not to become emotionally attached to them"); present at Willowmere and the café.
+
+## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
+- At the dinner bell for Valdemar's fight ("THAT'S NOT WHAT I MEANT!" / "MY WONDERFUL, BEAUTIFUL WIFE!"). Agreed a **purely martial armed duel with Phill on 6 Dec** (equalised attributes; his processing speed is not a skill, so it stays).

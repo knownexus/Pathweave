@@ -2375,3 +2375,22 @@ Outcome: (Only the redo counts, from `-014` 0024; the owner told us to skip the 
 Related: EXP-ASC-0328
 Tags: #phill #valdemar #death-match
 Source: callback 377.
+
+## FIGHT-ASC-0238 — Phill vs. Oras the All-Seeing
+Start: TX-ASC-20261205-015 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-015/shard-001_messages-0001-0020.md msg 0011 — "3,2,1, begin."
+End:   TX-ASC-20261205-017 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-017/shard-001_messages-0001-0036.md msg 0008 — "*Oras inclines his immense manifestation towards"
+Kind: duel · Status: completed · Who: Phill vs. Oras · Watching: Umbra, Artemis, Villy, Jake, Mira, Art, Eve, Aven, Clara, Minaga, Valdemar, Gudrun, Vaelis
+Location: the Void outside Void Base Camp (Phill's constructed domain)
+Outcome: Consensual, both under causal restoration triggers (EXP-ASC-0482). Phill turns the arena into his own reality, uses avatars, causal dislocation of blocked attacks, reversion of Oras's split, and severs the Void around the domain so Oras cannot leave; Oras's trigger fires: Phill wins; Oras restored with his memories and Records. Owner corrections on Oras's passivity, the avatars and skipped actions apply.
+Related: EXP-ASC-0482
+Tags: #phill #oras #void-god
+Source: callback 448.
+
+## FIGHT-ASC-0239 — Valdemar vs. Oras
+Start: TX-ASC-20261205-018 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-018/shard-001_messages-0001-0040.md msg 0027 — "((valdemar finishes his cake))"
+End:   TX-ASC-20261205-029 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-029/shard-001_messages-0001-0022.md msg 0014 — "*An enormous luminous countdown appears against "
+Kind: duel · Status: unfinished · Who: Valdemar vs. Oras · Watching: Gudrun, Villy, Artemis, Jake, Umbra and the rest; Phill asleep for most of it
+Location: the Void outside Void Base Camp
+Outcome: Unfinished: Oras leads in the Void, both wounded; stopped by Phill's dinner countdown for Gudrun. **Left unfinished by owner ruling (5 Dec).**
+Tags: #valdemar #oras #void-god
+Source: callback 449.

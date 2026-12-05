@@ -470,3 +470,14 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 
 ## Additions — skills consolidation (4 Dec)
 - ~~Unrecorded predecessors and the unnamed racial predecessor~~ **Answered by the owner (4 Dec):** [Existence Without a Final Definition] replaced [Existence of Self-Written Truth]; [The Self Beyond Singular Existence], [The Distinction Between Power and Right] and [The Forge of Innate Potential] were S-grade skills that evolved immediately at ascension.
+
+## Additions — ALT-SYNC-20261205-186 (for the owner)
+- ~~**[Sanctuary Beyond the Reach of Harm]:** which track (Class, Profession or Race)? The System registered it without a notification.~~ **Answered by the owner (5 Dec): Class.**
+- ~~**The evolved [Archery of the Unwritten Hunt] and [The Hunter's Answer]:** names, rarity and text come with the 6 Dec assessment; play that assessment, or supply them?~~ **Answered by the owner (5 Dec): play the 6 Dec assessment in session.**
+- ~~**Circles of Divinity:** adopt the assistant's numbers (First Circle from 1,000; Tenth Circle Godking 10,000–11,999; Empyrean Steps of 4,000 levels), or keep the Circles unquantified?~~ **Answered by the owner (5 Dec): adopted.**
+- ~~**Artemis's numbers** (Race 10,426, Tenth Circle Godqueen; ascended after the Seventh Era) sit far below Aeon, Villy and Umbra's owner-directed ~28,000; confirm.~~ **Answered by the owner (5 Dec): confirmed.**
+- ~~**Valdemar vs. Oras:** left unfinished at the dinner bell (Oras leading); resolve, replay or leave?~~ **Answered by the owner (5 Dec): leave it unfinished.**
+- ~~**Novi's True Blessings:** planned for after dinner; not granted in the export.~~ **Answered by the owner (5 Dec): correct; not yet given.**
+- **Unique Lifeform review:** will Phill be reclassified, and with what multiplier change?
+- ~~**Liora:** confirm the Order student is a new person (not the Nevermore ranger Liora).~~ **Answered by the owner (5 Dec): yes, a new person.**
+- **Elara:** her party's names (only "Professor Colours", the mage, is a nickname).

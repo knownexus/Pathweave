@@ -264,7 +264,7 @@ Plays back a past event beat by beat from the exact transcript (`00i`), not from
 [[bodies]]
 ```
 
-Prints the Body roster from `00_CURRENT_STATE.md` (labels, threads, places, time rates, modes, last messages) and the thread total against 491,520, with the pending digests. Read-only; no story advancement.
+Prints the Body roster from `00_CURRENT_STATE.md` (labels, threads, places, time rates, modes, last messages) and the thread total against the comfortable count (at least 120 octillion since 5 Dec 2026; 491,520 before), with the pending digests. Read-only; no story advancement.
 
 ### Speak and act as a body
 
