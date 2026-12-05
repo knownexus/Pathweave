@@ -1308,3 +1308,6 @@ In-session figures are the assistant's, accepted by the owner's play; the Circle
 - **Unique Lifeform:** being the only member of a race is **not** the same as being a Unique Lifeform (existences that fit no conventional racial category, e.g. Art, Blue). Phill's classification is under review (6 Dec).
 - **Notifications:** suppressing notifications does not stop progression or evolution; Clara can separate a simple acknowledgement ("ding") of successful skill evolutions from the detailed notifications.
 - **Copies vs. bodies:** Minaga's copies restart at level 1 and share one mind (the All-God Legion, earned on his ascension, has many divine bodies); Phill's bodies are all him.
+
+## ASCENDANT in the 93rd era — owner ruling, 5 Dec 2026 (`ALT-SYNC-20261205-187`)
+- **The story started at the end of *The Primal Hunter* Book 15** (owner), about 7 years of real time after the integration (estimate from the novel; it never states a total). At `ALT-CP-20261205-090` the estimate is **about 8 to 8½ years since the integration**, adding Phill's Nevermore run (~17–20 dungeon years ≈ 1–1¼ real years at the novel's ~×16 dilation) and some weeks of outside story days. Derivation and caveats: `reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md`.

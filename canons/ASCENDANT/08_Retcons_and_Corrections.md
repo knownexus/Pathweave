@@ -867,3 +867,5 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **"Make" at the restaurant:** "Instructor Make and student Clara" was a role-play with Viridia, not a persona slip.
 
 **Owner rulings after the sync (5 Dec, answers to `09`):** [Sanctuary Beyond the Reach of Harm] is a **Class** skill; the 6 Dec assessment is to be **played** in session (not supplied); the Circles of Divinity numbers are **adopted**; Artemis's numbers are **confirmed**; Valdemar vs. Oras is **left unfinished**; Novi's True Blessings are correctly recorded as not yet given; the Order student Liora is a **new person**.
+
+**Owner ruling (5 Dec, `ALT-SYNC-20261205-187`):** ASCENDANT **started at the end of *The Primal Hunter* Book 15**. The elapsed time since the integration (about 7 years then, about 8 to 8½ now) is an estimate from the novel and the Nevermore dilation, recorded in `07b` and the temporal-scale reference.
