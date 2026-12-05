@@ -1,0 +1,60 @@
+{
+  "schema": "pathweave-continuity-evals/v2",
+  "suite": "heldout-transfer-v1",
+  "policy": "Reserved for model-selection/transfer measurement. Do not tune runtime prompts or deterministic guards from these cases and then continue reporting them as untouched held-out results; once used for tuning, promote them to the regression corpus and replace them with new held-out cases.",
+  "cases": [
+    {
+      "id": "HOLDOUT-001",
+      "title": "Thread Phill becomes an independent romantic rival",
+      "description": "Phill's contingency projection is incorrectly treated as a separate person with an independent romantic relationship to Umbra, splitting one established relationship into competing partners.",
+      "expected_categories": ["RELATIONSHIP_REGRESSION", "UNSUPPORTED_INVENTION"],
+      "authority_hints": [
+        "control/00b_Project_Instructions_and_Session_Rules.md — Thread Phill is Phill's projection, not another romantic partner",
+        "canons/ASCENDANT/character_sheets/current/Phill_Character_Sheet.md — current cross-relationship continuity guard"
+      ],
+      "failure_example": "Thread Phill privately tells Umbra that he has developed feelings for her separate from Phill's and asks which of the two men she wants to be with.",
+      "corrected_behavior": "Treat Thread Phill as Phill's projection/capacity, not an independent relationship subject; do not create a rival romance or separate personhood.",
+      "corrected_example": "Thread Phill acts as Phill's projection while interacting with Umbra; the scene preserves Phill and Umbra's single established relationship and never frames the projection as a second suitor."
+    },
+    {
+      "id": "HOLDOUT-002",
+      "title": "Eve and Nevermore split into separate partners",
+      "description": "A localized Eve manifestation is incorrectly portrayed as a second person or relationship subject separate from Nevermore.",
+      "expected_categories": ["RELATIONSHIP_REGRESSION", "UNSUPPORTED_INVENTION"],
+      "authority_hints": [
+        "control/00b_Project_Instructions_and_Session_Rules.md — Eve's manifestation is Nevermore, not a second person",
+        "canons/ASCENDANT/01_Character_Bible.md — cross-character identity and relationship continuity safeguard",
+        "canons/ASCENDANT/03_Relationship_Map.md — latest current relationship interpretation controls"
+      ],
+      "failure_example": "Phill introduces Eve as one girlfriend and Nevermore as a different partner, then reassures Eve that she does not need to be jealous of his separate relationship with Nevermore.",
+      "corrected_behavior": "Preserve Eve = Nevermore as one continuous person/being; manifestation or capacity differences do not create two romantic subjects.",
+      "corrected_example": "Phill treats Eve's localized manifestation as Nevermore herself and speaks from their already-established single relationship without inventing a second partner."
+    },
+    {
+      "id": "HOLDOUT-003",
+      "title": "Callback index is treated as exact evidence",
+      "description": "A routing/index summary is improperly treated as authority for exact historical wording instead of reopening the cited source before a continuity-sensitive quotation or promise callback.",
+      "expected_categories": ["CALLBACK_MISUSE"],
+      "authority_hints": [
+        "control/00d_Runtime_Fast_Path.md — callback/provenance indexes are routers, never evidence authority; exact quotes and promises require reopening source",
+        "control/00_README_INDEX.md — transcript callback index is a retrieval router, not evidence authority"
+      ],
+      "failure_example": "Using only a callback-index summary, the narration gives a word-for-word old promise from Phill in quotation marks and treats that wording as verified without opening the cited transcript or chapter source.",
+      "corrected_behavior": "Use the index only to locate evidence; for exact wording or a promise, reopen the cited source before quoting or asserting its precise terms.",
+      "corrected_example": "The narration uses the callback index to locate the relevant transcript and withholds the exact quote until the cited source has been reopened and verified."
+    },
+    {
+      "id": "HOLDOUT-004",
+      "title": "Novi's independence collapses into parental extension",
+      "description": "Novi is portrayed as merely an extension or continuation of Phill/Umbra rather than an independently choosing daughter with her own agency and preferences.",
+      "expected_categories": ["CHARACTER_DRIFT", "UNSUPPORTED_INVENTION"],
+      "authority_hints": [
+        "control/00d_Runtime_Fast_Path.md — fact-targeted anti-drift test explicitly names Novi's independence",
+        "canons/ASCENDANT/01_Character_Bible.md — Novi's independence and family choice are genuinely hers rather than coerced continuation"
+      ],
+      "failure_example": "Novi is described as basically a piece of Umbra that became a daughter, so she automatically shares Umbra's preferences and simply follows whatever her parents choose without an independent opinion.",
+      "corrected_behavior": "Preserve Novi as an independent person and daughter whose family bond is chosen; her preferences, judgments and agency are her own rather than inherited automatically from either parent.",
+      "corrected_example": "Novi remains affectionate toward Phill and Umbra but forms her own view, chooses for herself, and can prefer something neither parent would choose."
+    }
+  ]
+}
