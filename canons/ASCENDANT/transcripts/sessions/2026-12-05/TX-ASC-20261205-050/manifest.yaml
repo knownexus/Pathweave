@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261205-050
+canon: ASCENDANT
+date: 2026-12-05
+title: Refresh Blocked
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Refresh_Blocked_2026-12-05T07-13-15-019Z_part-050-of-050.md
+source_sha256: 6cdab8787035996e7e69ed122d5910323b270f2117f6b77ba5069e286371d8d5
+notes: |
+  Imported from upload Refresh_Blocked_2026-12-05T07-13-15-019Z_part-050-of-050.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-12-05/Refresh_Blocked_2026-12-05T07-13-15-019Z_part-050-of-050.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0022.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-05/Refresh_Blocked_2026-12-05T07-13-15-019Z_part-050-of-050.md
+    legacy_byte_start: 0
+    legacy_byte_end: 23274
+    git_blob: 9573942369bb5185d3f2ff1fd64d43ba4ee20e70
+    bytes: 23274
+    sha256: 6cdab8787035996e7e69ed122d5910323b270f2117f6b77ba5069e286371d8d5
+    message_count: 22
+    messages_start: 0001
+    messages_end: 0022
+    boundary_reason: source-end
