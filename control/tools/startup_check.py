@@ -49,10 +49,20 @@ def on_demand_paths(canon, path):
     return result
 
 def present_cast(state):
-    """Names on the first **Present:** line of the current state, in order."""
-    m = re.search(r'^\*\*Present:\*\*\s*(.+?)\s*$', state, re.M)
+    """Names present in the active scene: the first `## Resume instruction` section that is not
+    labelled earlier/historical, falling back to the first **Present…:** line in the file."""
+    present = re.compile(r'^\*\*Present\b[^*\n]*:\*\*\s*(.+?)\s*$', re.M)
+    m = None
+    for sec in re.finditer(r'^## (?!Earlier)Resume instruction\b[^\n]*\n(.*?)(?=^## |\Z)', state, re.M | re.S):
+        if 'historical' in sec.group(0).split('\n', 1)[0].lower():
+            continue
+        m = present.search(sec.group(1))
+        if m: break
+    m = m or present.search(state)
     if not m: return []
-    names = re.split(r',\s*|\s+and\s+', m.group(1).rstrip('.'))
+    text = re.sub(r'\s*\([^)]*\)', '', m.group(1))
+    text = re.split(r'\.(?:\s|$)', text, maxsplit=1)[0]  # the roster ends at its sentence
+    names = re.split(r',\s*|\s+and\s+', text)
     return [n.strip() for n in names if n.strip()]
 
 def voice_blocks(text):
@@ -66,10 +76,13 @@ def present_voices(canon, path, files, on_demand):
     if canon not in VOICE_BLOCKS: return None
     present = present_cast(files[path + '/00_CURRENT_STATE.md'])
     blocks = voice_blocks(on_demand[path + '/' + VOICE_BLOCKS[canon]])
+    def block_name(name):  # "Clara Thayne" -> "Clara" when only the first name has a block
+        return name if name in blocks else name.split()[0] if name.split()[0] in blocks else None
+    found = {n: block_name(n) for n in present}
     return {'present': present,
-            'loaded': [n for n in present if n in blocks],
-            'missing': [n for n in present if n not in blocks],
-            'blocks': {n: blocks[n] for n in present if n in blocks}}
+            'loaded': [n for n in present if found[n]],
+            'missing': [n for n in present if not found[n]],
+            'blocks': {n: blocks[found[n]] for n in present if found[n]}}
 
 def inspect_snapshot(read, requested):
     registry = read('control/branch_registry.yaml')

@@ -68,6 +68,16 @@ class StartupCheckTests(unittest.TestCase):
         self.assertIn('🦋', voices['blocks']['Jake'])
         self.assertNotIn('Villy', voices['blocks']['Jake'])
         self.assertTrue(voices['blocks']['Clara'].startswith('## VOICE: Clara'))
+    def test_present_cast_uses_active_resume_section(self):
+        state = ('# State\n**Current checkpoint:** `CP-2`\n\n## Resume instruction — CP-2\n\n'
+                 '**Present in the immediate lunch exchange:** Phill (Make Make avatar), Clara Thayne, Jake and Umbra. Others are not assumed present.\n\n'
+                 '## Earlier resume instruction — CP-1 (historical)\n\n**Present:** Phill, Novi, Gudrun.\n')
+        self.assertEqual(startup.present_cast(state), ['Phill', 'Clara Thayne', 'Jake', 'Umbra'])
+        self.files['canons/ASCENDANT/00_CURRENT_STATE.md'] = state
+        self.files['canons/ASCENDANT/character_sheets/00_VOICE_BLOCKS.md'] = '## VOICE: Clara\n- x\n\n## VOICE: Jake\n- y\n'
+        voices = startup.inspect_snapshot(self.read, None)['voices']
+        self.assertEqual(voices['loaded'], ['Clara Thayne', 'Jake'])
+        self.assertTrue(voices['blocks']['Clara Thayne'].startswith('## VOICE: Clara'))
     def test_live_voice_blocks_cover_the_main_cast(self):
         root = Path(__file__).resolve().parents[2] / 'canons/ASCENDANT/character_sheets/00_VOICE_BLOCKS.md'
         blocks = startup.voice_blocks(root.read_text(encoding='utf-8'))
