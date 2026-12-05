@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 188
-total_captures: 151
-total_messages: 2671
+next_sequence: 189
+total_captures: 152
+total_messages: 2736
 last_capture:
-  id: CAP-ASC-20261205-000187
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261205-000187.md
-  sha256: 8bae212e48dc929d524d5adde07174cd4b809605bf8e203eadfc6ff5bff253d6
-  message_count: 15
+  id: CAP-ASC-20261205-000188
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261205-000188.md
+  sha256: b55d275a25c752a5d6eb8cef02bffdd6cea70cc2759e00a0866b265cf2c82fc2
+  message_count: 65
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "thank you love *i smile softly* *I turn to Clara* I don't blame you for what happened in my tutorial Little sis, incase you're worried that i do."
-  ends: "thank you love *i smile softly* *I turn to Clara* I don't blame you for what happened in my tutorial Little sis, incase you're worried that i do."
+  starts: "Clara, i'm curious How many of my record units would it cost to recreate something like the path of myriad choices, to see what would have happened if i'd joine"
+  ends: "ething like the path of myriad choices, to see what would have happened if i'd joined the court after my tutorial If someone from there found me instead of mira"
