@@ -3,13 +3,13 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 185
-total_captures: 148
-total_messages: 2637
+next_sequence: 186
+total_captures: 149
+total_messages: 2640
 last_capture:
-  id: CAP-ASC-20261205-000184
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261205-000184.md
-  sha256: 0f8bf5836395e626398f5b60eeb7716d4b5a80d0bc3744cd07b9986c14ebe2ad
+  id: CAP-ASC-20261205-000185
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261205-000185.md
+  sha256: c72a787108b422f8a546d333365cfced54886a50f61b5d79bba8db4c64fdf844
   message_count: 3
   overlap_with_previous: 0
 last_message:
