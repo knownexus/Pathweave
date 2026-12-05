@@ -100,6 +100,14 @@ Maintenance only (may run in a separate chat): semantically indexes the oldest `
 
 Captures the visible tail first (its own commit). Then, in **one** commit (`<CANON> sync SYNCnnn: [CPnnn] <summary>`): the checkpoint for any unsaved live changes, indexing of pending transcript packages, every safe PENDING delta merged into its authority files, mirrors after their higher-authority sources, and sync metadata (a complete sync also names its SYNC ID at the top of both stat sheets). Marks only verified items MERGED and keeps uncertain/failed items PENDING/PARTIAL. A ledger/state rotation, when due, is one extra commit right after. The import bot adds its own packaging commit a few minutes later.
 
+**Scene registry and time (before the sync commit).** When a sync or checkpoint changes the active scene (the `**Current checkpoint:**` line, Saved endpoint, Location, `**Present:**` or Exact endpoint), the scene registry must change with it, or the Pathweave plugin refuses to load the scene (CP091 reached `main` this way):
+
+1. In `canons/<CANON>/registry/bodies.yaml`, move the focus body (`location`, `last_message`, `with`). A place not yet registered goes into `locations.yaml` first, as `status: inferred`, using the story's own name.
+2. Run `python3 control/tools/scene_registry.py --write`, then `--check` (0 errors), and `python3 control/tools/mst_date.py --check`. The state's `**Time:**` line needs `93rd era, Year N, Day N, HH:MM MST`; ask Phill for the clock time rather than writing "lunchtime".
+3. Put the regenerated `registry.json`, `LOCATION_LOOKUP.md` and Scene IDs block in the same commit.
+
+Where Python cannot run (a chat without a shell), save the scene change with the plugin's `prepare_checkpoint` / `save_checkpoint` first (they keep the registry in step and refuse a missing clock time), then sync without touching the active-scene lines.
+
 ### Full handoff
 
 ```text
