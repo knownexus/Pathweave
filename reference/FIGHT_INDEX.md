@@ -2421,3 +2421,42 @@ Location: Nevermore Floor 100, Jake's route
 Outcome: Phill folds its defensive response into his shots ("the Valdemar special"), layers Desolation and [Wounds the Soul Remembers], then punches through its charge with [The Hunt Takes What Is Returned]. Given one chance to leave, the beast retreats: "Target surpassed without destruction."
 Tags: #floor-100 #jakes-path #apex #redirection
 Source: callback 455.
+
+## FIGHT-ASC-0243 — Goddess Artemis's arrow challenge: "Prey"
+Start: TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-011_messages-1001-1094.md msg 1039 — "*i stand in the middle of the clearing* here works"
+End:   TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-011_messages-1001-1094.md msg 1048 — "*Phill keeps walking.* *No pause. No feint. No las"
+Kind: test · Status: completed · Who: Phill vs. Goddess Artemis (real body) · Watching: Jake, Mira, Art, Villy
+Location: forest-based Nevermore training area
+Outcome: Phill narrowly dodges the first shot. On a voluntary second attempt he walks at her, dodges after release, closes, and taps her forehead: "Prey."
+Tags: #artemis #prey #archery #pre-fork
+Source: callback 456.
+
+## FIGHT-ASC-0244 — Phill vs. Goddess Artemis: the Floor 48 Dharma Monkey date hunt
+Start: TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-011_messages-1001-1094.md msg 1051 — "*i smile* 48th floor. *Artemis moves us both to th"
+End:   TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-011_messages-1001-1094.md msg 1070 — "*Artemis straightens as Phill releases her, one ha"
+Kind: duel · Status: completed · Who: Phill vs. Goddess Artemis (with a [Dharma Monkey] as the other win condition) · Watching: —
+Location: Nevermore Floor 48
+Outcome: Phill hunts Artemis's hunt of the monkey, uses a ~0.01-second sensory delay to make her miss the grab, steps through the predator↔prey connection with [Stride Along the Paths Between] and wins with a knife at her carotid. Artemis concedes; the monkey escapes.
+Related: FIGHT-ASC-0243
+Tags: #artemis #date #floor-48 #dharma-monkey #pre-fork
+Source: callback 456.
+
+## FIGHT-ASC-0245 — Jake vs. Goddess Artemis: distraction trial, baseline round
+Start: TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-001_messages-0001-0100.md msg 0057 — "Begin! ---"
+End:   TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-001_messages-0001-0100.md msg 0058 — "*The arena barrier sealed with a low pulse of mana"
+Kind: spar · Status: completed · Who: Jake vs. Goddess Artemis (normal gear) · Watching: Phill, Mira, Art, Villy, Blue, Billy, Morenaga
+Location: the arena Phill and Jake used for their baseline match (City Floor 16)
+Outcome: Two extremely close mutual-lethal-line exchanges: a tie, twice.
+Related: FIGHT-ASC-0246
+Tags: #jake #artemis #distraction-trial #pre-fork
+Source: callback 458.
+
+## FIGHT-ASC-0246 — Jake vs. Goddess Artemis: distraction trial, outfit round
+Start: TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-001_messages-0001-0100.md msg 0069 — "Begin! ---"
+End:   TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-001_messages-0001-0100.md msg 0070 — "*The signal flashed.* Artemis moved first. Not sid"
+Kind: spar · Status: completed · Who: Jake ("Unfairly Formal") vs. Goddess Artemis ("The Misdirection") · Watching: Phill, Mira, Art, Villy, Blue, Billy, Morenaga
+Location: the same arena
+Outcome: Jake finds Artemis's hidden Flutters mid-fight, then kicks Hubris across the stone instead of catching it; Artemis tracks the bow and Jake lands his lethal line first by about 0.2 s (Morenaga). Jake wins the fight, and Phill rules the kick the decisive distraction.
+Related: FIGHT-ASC-0245
+Tags: #jake #artemis #distraction-trial #hubris #pre-fork
+Source: callback 458.

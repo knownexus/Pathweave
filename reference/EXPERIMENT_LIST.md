@@ -505,5 +505,13 @@
 | EXP-ASC-0497 | Poison tracers across morphology (Vex and Flutter) | experiment | partial | Phill; Villy; Jake | TX-ASC-20261003-001 #1189 |
 | EXP-ASC-0498 | Finding Minimum Viable Jake | experiment | completed | Phill; Jake | TX-ASC-20261003-001 #1213 |
 | EXP-ASC-0499 | Hubris at MVJ scale and the supported firing platform | experiment | completed | Phill; Jake | TX-ASC-20261003-001 #1243 |
+| EXP-ASC-0500 | Unworn equipment: binding sets without wearing them | ability-test | completed | Phill | TX-ROOT-20260930-001 #0013 |
+| EXP-ASC-0501 | Solving Go: the Silly Silly Snake Theorem | research | completed | Phill; Villy; Jake | TX-ROOT-20260930-001 #0303 |
+| EXP-ASC-0502 | Correcting Goddess Artemis's bow | experiment | completed | Phill; Goddess Artemis | TX-ROOT-20260930-001 #0791 |
+| EXP-ASC-0503 | Hiding tattoos through the living connection | ability-test | completed | Phill; Goddess Artemis (consenting) | TX-ROOT-20261001-001 #0313 |
+| EXP-ASC-0504 | Eric, who does not exist (perception test) | experiment | completed | Phill; Jake | TX-ROOT-20261001-001 #0337 |
+| EXP-ASC-0505 | Ear-stroking study with Mira and Art | experiment | partial | Phill; Mira; Art | TX-ROOT-20261001-001 #0475 |
+| EXP-ASC-0506 | Forming the non-divine Chooser↔Chosen Covenant | demonstration | completed | Phill; Goddess Artemis | TX-ROOT-20261001-002 #0131 |
+| EXP-ASC-0507 | The first Covenant knock: "Clap once" | ability-test | completed | Phill; Goddess Artemis | TX-ROOT-20261001-002 #0177 |
 
-499 entries.
+507 entries.

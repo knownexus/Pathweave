@@ -107,6 +107,9 @@
 | [060](060_ASCENDANT_20261022_Teleport_Boo_Tour_Mistress_Of_Cuddles.md) | `TX-ASC-20261022-001` msgs 0599–0798 | Teleport "BOO" tour, Mistress of Cuddles, Movement class and the thread restraint | indexed |
 | [061](061_ASCENDANT_20261022_Movement_Class_Aftermath_The_Restoration_Question.md) | `TX-ASC-20261022-001` msgs 0799–1004 | Movement-class aftermath, the restoration question, Thread Phill, Operation Haunted Duck and House Duckington | indexed |
 | [455](455_ASCENDANT_20261003_Floor100_Fen_Confession_Prey_MVJ.md) | `TX-ASC-20261003-001`, messages 0001–1295 | pre-fork Sim-Jake, skill sharing and tiny siege (0001–0332); `/noncanon` 0333; Floor 100 The Last Hunt; Fen; Artemis's confession (0575–0584); "prey"; Covenant love; [Elves]; MVJ and Hubris (exact source of ALT-SYNC-20261003-001/-002) | indexed |
+| [456](456_ROOT_20260930_Shopping_Trip_Unworn_Go_Arts_Bow_Floor48.md) | `TX-ROOT-20260930-001`, messages 0001–1094 | pre-fork Shopping Trip: unworn equipment, bells, Scarlett, squirrel diplomacy, Go and the Silly Silly Snake Theorem, Art's bow, the date swap, "Prey", the Floor 48 Dharma Monkey hunt | indexed |
+| [457](457_ROOT_20261001_Refresh_Plates_Dancing_Tattoos_Eric_Morning.md) | `TX-ROOT-20261001-001`, messages 0001–0792 | pre-fork: Phill/Jake date (plates, dancing), Flutter tattoos, Eric, Vex Inc, Mira/Art morning, roleplay, lounge, pancake | indexed |
+| [458](458_ROOT_20261001_Pancake_Defense_Trial_Covenant.md) | `TX-ROOT-20261001-002`, messages 0001–0205 | pre-fork: breakfast, Jake/Artemis distraction trial, Section 44.5, the Chooser↔Chosen Covenant, "clap once" | indexed |
 
 ## Retrieval categories
 

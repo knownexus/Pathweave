@@ -10,15 +10,20 @@
 - Last successful safe-canon sync ID: `SYNC-20261002-003`
 - Next checkpoint sequence: `005`
 - Pending ROOT story checkpoints: `0`
-- Pending coverage-repair items: `2`
-- Pending coverage repairs: `COVERAGE-REPAIR-20261001-003`, `COVERAGE-REPAIR-20261002-001`
+- Pending coverage-repair items: `1`
+- Pending coverage repairs: `COVERAGE-REPAIR-20261002-001`
+- Closed 2026-12-06: `COVERAGE-REPAIR-20261001-003` (SOURCE VERIFIED from `TX-ROOT-20261001-002`)
 - Durable story endpoint: Nevermore Floor 95 arrival/start; CP004/SYNC003 did not advance story.
 
 ## Active pending coverage repairs
 
-### COVERAGE-REPAIR-20261001-003 — PENDING
+### COVERAGE-REPAIR-20261001-003 — CLOSED — SOURCE VERIFIED (2026-12-06)
 
-Older source-completeness repair retained from the pre-Phase-0 ledger. Consult `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_CP004_PRE_PHASE0.md` for its original scope, reason and source-boundary details. Do not infer missing material or close it without the required source evidence.
+**Source:** the owner uploaded the original chat "Pancake Defense Dialogue" (re-exported 2026-12-06), dated by its own `[[sync]]` reply (SYNC-20261001-004) and imported as `TX-ROOT-20261001-002`. It runs from the CP-20261001-003 pancake endpoint to the SYNC-20261001-004 command (messages 0001–0194), which is exactly the affected span. Four uncaptured replies all fall after the sync, in out-of-story drawing requests.
+**Audit:** the whole ordered span was checked against CP-20261001-005 / SYNC-20261001-004. All merged facts are confirmed. Seven small omitted details were appended to `04_Timeline.md` under SYNC-20261001-004 ("Coverage repair — exact source `TX-ROOT-20261001-002`"), with message locators. No contradiction was found, and nothing was reconstructed.
+**Result:** SYNC-20261001-004 coverage complete. No new checkpoint ID; story not advanced.
+
+The two neighbouring sources are now also held exactly: `TX-ROOT-20260930-001` (Shopping Trip, the source already audited for `COVERAGE-REPAIR-20260930-001`) and `TX-ROOT-20261001-001` (Refresh status update, the source already audited for `COVERAGE-REPAIR-20261001-001` / `-002`).
 
 ### COVERAGE-REPAIR-20261002-001 — PENDING
 

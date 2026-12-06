@@ -4882,3 +4882,86 @@ Result: Hubris shrinks with Jake. An unsupported full-Arcane shot launched him a
 Related: EXP-ASC-0498, EXP-ASC-0057
 Tags: #hubris #tiny-jake #recoil #shoulder-mounted-jake
 Source: callback 455.
+
+## EXP-ASC-0500 — Unworn equipment: binding sets without wearing them
+Start: TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-001_messages-0001-0100.md msg 0013 — "*I look at my hand, and focus on 2 seperate gloves"
+End:   TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-001_messages-0001-0100.md msg 0047 — "I still like you *I deactivate the effects, the pr"
+Kind: ability-test · Status: completed · Who: Phill · Watching: Jake, Mira, Art, Villy, Valdemar, the equipment clerk
+Location: Nevermore market, equipment shop
+Question: Can equipment stats and set synergies apply while the items stay in storage?
+Result: Yes. Seven hunting/concealment sets keep their stat and set relations while stored; Phill hits the equipment-stat cap (+60,217) and gains [Bearer of the Unworn]. Native stats unchanged.
+Tags: #equipment #bearer-of-the-unworn #set-bonuses #pre-fork
+Source: callback 456.
+
+## EXP-ASC-0501 — Solving Go: the Silly Silly Snake Theorem
+Start: TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-004_messages-0301-0400.md msg 0303 — "*i open a game of 'go'* ---"
+End:   TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-004_messages-0301-0400.md msg 0393 — "-Villy: phill: 5.7, Jake: 0.3, Villy: 0 ---"
+Kind: research · Status: completed · Who: Phill; Villy; Jake · Watching: (Vex-chat, while Art's bow is made)
+Location: the bowyer's waiting area, over Vex-chat boards
+Question: What is the true value of the first move in Go?
+Result: In-world value **6.3** (story canon only, not a real-world claim), named the Silly Silly Snake Theorem. Final game with Jake alternating moves: "phill: 5.7, Jake: 0.3, Villy: 0", and Jake plays the winning stone.
+Tags: #go #villy #theorem #threads #pre-fork
+Source: callback 456.
+
+## EXP-ASC-0502 — Correcting Goddess Artemis's bow
+Start: TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-008_messages-0701-0800.md msg 0791 — "-Artemis: your bow makes you over tension your sho"
+End:   TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-010_messages-0901-1000.md msg 0985 — "*i transfer just over the retail price of the repl"
+Kind: experiment · Status: completed · Who: Phill; Goddess Artemis · Watching: Jake, Mira, Villy, the bowyer
+Location: the bowyer's workshop
+Question: Is the 3-degree shoulder overcorrection Phill saw coming from Artemis's Mythical bow, and can he fix it safely?
+Result: A minute grip/riser bias. Phill takes small passes and stops when Artemis says it feels right; reinforcement is restored and the correction holds. He pays the bowyer for materials.
+Tags: #artemis #bowcraft #mythical-bow #pre-fork
+Source: callback 456.
+
+## EXP-ASC-0503 — Hiding tattoos through the living connection
+Start: TX-ROOT-20261001-001 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-001/shard-004_messages-0301-0400.md msg 0313 — "I'll admit that is a good question *i look deep in"
+End:   TX-ROOT-20261001-001 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-001/shard-004_messages-0301-0400.md msg 0316 — "*Phill touched the same relational structure again"
+Kind: ability-test · Status: completed · Who: Phill; Goddess Artemis (consenting) · Watching: Jake, Mira, Art, Villy
+Location: the group's Nevermore lodging
+Question: Can Phill temporarily move his tattoos off Artemis so he can answer Jake's yes/no question truthfully?
+Result: Yes. With Artemis's consent he redirects every Phill-made tattoo except the collarbone Flutter onto himself, truthfully answers "No", then flips them back to their exact places. The others do not know the mechanism.
+Tags: #tattoos #artemis #connections #pre-fork
+Source: callback 457.
+
+## EXP-ASC-0504 — Eric, who does not exist (perception test)
+Start: TX-ROOT-20261001-001 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-001/shard-004_messages-0301-0400.md msg 0337 — "I mean it already works in principle... Jake can't"
+End:   TX-ROOT-20261001-001 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-001/shard-004_messages-0301-0400.md msg 0346 — "*Jake froze.* *The room went quiet for exactly lon"
+Kind: experiment · Status: completed · Who: Phill; Jake · Watching: Mira, Art, Villy, Goddess Artemis
+Location: the group's Nevermore lodging
+Question: Will Jake doubt his perception if told he cannot perceive someone?
+Result: Jake searches for "Eric" and is shaken until he realises he could disprove him at any time. Eric was invented. Jake asks for a control in future perception tests.
+Tags: #perception #jake #prank #pre-fork
+Source: callback 457.
+
+## EXP-ASC-0505 — Ear-stroking study with Mira and Art
+Start: TX-ROOT-20261001-001 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-001/shard-005_messages-0401-0500.md msg 0475 — "Approved *i continue the headpats* I also have ext"
+End:   TX-ROOT-20261001-001 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-001/shard-005_messages-0401-0500.md msg 0498 — "*Mira’s smile widened immediately.* Mira: “Headpat"
+Kind: experiment · Status: partial · Who: Phill; Mira; Art · Watching: —
+Location: the group's Nevermore lodging, bed
+Question: How do paired ear-stroking patterns feel to Mira and Art?
+Result: Several paired patterns tested under their direction, with pauses and resets between stronger trials; one is the favourite because it is comforting. No threshold combination or new mechanic established.
+Related: EXP-ASC-0044
+Tags: #ears #mira #art #consent #pre-fork
+Source: callback 457.
+
+## EXP-ASC-0506 — Forming the non-divine Chooser↔Chosen Covenant
+Start: TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-002_messages-0101-0205.md msg 0131 — "*i start examining Jakes chosen bond, trying to fi"
+End:   TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-002_messages-0101-0205.md msg 0144 — "*The Covenant accepted Phill’s agreement immediate"
+Kind: demonstration · Status: completed · Who: Phill; Goddess Artemis · Watching: Jake, Mira, Art, Villy, Blue, Billy, Morenaga
+Location: the arena, after the distraction trial
+Question: Can Phill build a C-grade, non-divine analogue of a Chosen bond?
+Result: Yes, under [Covenants of Living Connection]: indefinite, revocable by either party at once, no inherent permissions, a consent-gated knock channel and destination request. Artemis gains [Chosen by Phill]; he may say "my chosen" but must answer truthfully if asked about divinity.
+Related: EXP-ASC-0507
+Tags: #covenant #artemis #chosen #pre-fork
+Source: callback 458.
+
+## EXP-ASC-0507 — The first Covenant knock: "Clap once"
+Start: TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-002_messages-0101-0205.md msg 0177 — "*i send a chosen door knock to Artemis. In as divi"
+End:   TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-002_messages-0101-0205.md msg 0184 — "*Artemis’s expression softened just a fraction.* A"
+Kind: ability-test · Status: completed · Who: Phill; Goddess Artemis · Watching: Jake, Mira, Art, Villy
+Location: the arena
+Question: Does the knock channel deliver a deliberate message?
+Result: Yes. Artemis accepts the knock, hears the over-grand request and claps once at Jake without explanation.
+Related: EXP-ASC-0506
+Tags: #covenant #knock #artemis #pre-fork
+Source: callback 458.

@@ -569,6 +569,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 - The exact numbered Nevermore floor/city checkpoint is not stated by this continuation and remains unresolved  
 ---  
 ## Live Continuation — SYNC-20260930-001 (CP-20260929-002 through CP-20260930-002)  
+**Exact source now held (2026-12-06):** `TX-ROOT-20260930-001` ("Shopping Trip", dated by its own sync SYNC-20260930-002). Messages 0001–1090 run from the CP-20260929-002 endpoint ("Then don't use all of it") through the post-date recap. CP-20260930-001 is at 0717–0718, CP-20260930-003 at 1091–1092 and SYNC-20260930-002 at 1093–1094. Key locators: equipment sets and [Bearer of the Unworn] 0003–0047; the bell bet and hand-holding contest 0049–0073 and 0603–0681; Go and the Silly Silly Snake Theorem 0303–0393; the bowyer and Art's bow 0727–0999; Artemis's bow correction 0791–0811 and 0963–0985; the Aeon clone prank 0879–0913; the date-swap rules 1007–1031; the arrow challenge and "prey" 1039–1049; **the Floor 48 Dharma Monkey date 1051–1076**; "zoop" 1079–1088. Callback chunk 456.  
 ### Equipment market / unworn-equipment breakthrough  
 - Phill bought seven high-grade hunting/concealment sets and preserved valid set-synergy and equipment-stat relationships while the physical items remained stored.  
 - He reached the System equipment-stat cap (+60,217 at native total 401,447) and gained `[Bearer of the Unworn]`; native stats did not change.  
@@ -608,6 +609,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 ---
 
 ## Live Continuation — SYNC-20261001-001 (CP-20261001-001 through CP-20261001-002)
+**Exact source now held (2026-12-06):** `TX-ROOT-20261001-001` ("Refresh status update", dated by its own syncs SYNC-20261001-001/-002), messages 0001–0560. The `[[refresh]]` from CP-20260930-003 is at 0001, CP-20261001-001 at 0549–0550 and this sync at 0559–0560. Callback chunk 457.  
 
 ### Artemis disclosure and social follow-up  
 - Artemis disclosed the post-Floor-48 handholding shudder and her uncertainty about its cause to Jake, Mira and Art under the date-swap framework.  
@@ -666,6 +668,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 - The Thursday Jake/Artemis outfit-distraction trial remains later that day unless changed
 
 ## Live Continuation — SYNC-20261001-002 (CP-20261001-003)
+**Exact source now held (2026-12-06):** `TX-ROOT-20261001-001` messages 0561–0792; this sync is at 0791–0792. Callback chunk 457.  
 
 ### Private morning roleplay and relationship beats  
 - Mira and Phill continued the new-hunter / experienced-instructor fantasy while still in bed. Mira explicitly rejected blind obedience and framed good instruction around attention, thought, earned trust, questioning when needed and learning from mistakes. They discussed both eager/shy and talented/bratty student variants, with Mira preferring earned praise and slow professional-boundary erosion over arbitrary control.  
@@ -692,7 +695,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 
 ---  
 ## Coverage Repair Timeline — SYNC-20261001-003  
-**Recovered from the ordered Shopping Trip source span (CP-20260929-002 → CP-20260930-002):**  
+**Recovered from the ordered Shopping Trip source span (CP-20260929-002 → CP-20260930-002), now held exactly as `TX-ROOT-20260930-001`:**  
 - Phill and Villy's extended Go analysis settled on an **in-world** first-move/tempo value of **6.3**. Phill named the result the **Silly Silly Snake Theorem**; Villy objected to the name but accepted the result and joking co-authorship. This is story canon only and must not be presented as a real-world mathematical/Go claim.  
 - Phill explicitly said he wants to **join the Order of the Malefic Viper**. The proposed application is intentionally comedic: arrive with Jake and Villy and reduce the interaction to demanding a "badge." No membership, credential, badge type, registration rule or completed application is established yet.  
 - Phill offered to run **free bowcraft/bow-maintenance courses** when he has time, aimed especially at the Pantheon of Life's unusually archer-heavy population. A possible format is a consenting client's discounted commission used as a teaching piece, plus a "bring your own project" session for analysing students' technique. Nothing is scheduled or formally organized.  
@@ -702,6 +705,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 
 ---  
 ## Live Timeline Sync — SYNC-20261001-004
+**Exact source now held (2026-12-06):** `TX-ROOT-20261001-002` ("Pancake Defense Dialogue", dated by its own sync), messages 0001–0194; this sync is at 0193–0194. Callback chunk 458.  
 
 ### Thursday — Floor 80 city break / City Floor 16  
 - Stronger chapter chronology was reconciled into the live state: **Floor 80 is complete** and the party is on **City Floor 16**. Broad older timing descriptions are treated as approximate; the working run duration is about **nine, nearly ten, years**, leaving roughly forty-one years of the fifty-year Nevermore allowance. Explicit local durations still outrank this broad estimate.  
@@ -736,7 +740,19 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 - Artemis confirmed she currently has no divine Chosen.  
 - Phill stated that he is happy with the current Phill↔Artemis relationship and is not requesting a Blessing; his curiosity was prompted partly by prior discussion with Aeon that multiple Blessings might theoretically be possible for someone with Phill's unusual architecture.  
 - Artemis described her own criteria: she would care less about existing strength/talent than about respecting how someone walks their Path; they must learn without becoming her imitation, retain the ability to refuse/disagree, pursue something genuinely their own, adapt honestly when the hunt changes, and remain independent.  
-- Her strongest criterion: she would need to want the relationship even if the Blessing gave the person no power, prestige or other mechanical benefit. The conversation ended with neither offer nor rejection.  
+- Her strongest criterion: she would need to want the relationship even if the Blessing gave the person no power, prestige or other mechanical benefit. The conversation ended with neither offer nor rejection.
+
+### Coverage repair — exact source `TX-ROOT-20261001-002` (Pancake Defense Dialogue)
+The full ordered source for CP-20261001-003 → CP-20261001-005 is now held as `TX-ROOT-20261001-002` (205 messages; the four uncaptured replies are after the sync, in the out-of-story drawing requests). Audited against this section on 2026-12-06: every fact above is confirmed. Recovered details the compacted record left out:  
+- At breakfast Phill rang Jake's bell while patting his shoulder, then called him "Jakey-poo." He said he never weaponises genuine affection, and Jake agreed that genuine hugs are sacred (0003–0008).  
+- Villy adopted the joke tagline **"Vilastramoz: I'm Character Building"**. Phill offered the Order a slogan: **"The Order of the Malefic Viper — we build alchemical labs and character"** (0015–0020).  
+- Phill does consultancy pro bono for friends. He will accept payment from Villy in alchemical ingredients that are interesting rather than rare, and Villy approved of that (0023, 0039–0040).  
+- Invocation etiquette: Jake avoids swearing to Artemis because it would cause problems. Artemis approved Phill invoking her name when a prey dodges a good shot by luck, as long as he takes the lesson about complacency and entropy (0027–0034). Villy promised that if Phill blows up a potion with the wrong leaves, he will leave him sitting there smoking first (0035–0036).  
+- Jake conditionally agreed that if Schedule J Option 17 ever happens, Phill may say Jake is temporarily his chosen, lowercase (0126). Option 17 itself remains unaccepted.  
+- The "relational ouroboros": a hypothetical chain (if Villy were Phill's chosen) running Villy → Snappy → Sandy → Jake → Meira → Duskleaf → back to Villy. Phill could ask a Malefic Order hall master to direct him to "my chosen's companion's Chosen's best friend's Order-home housemate's patron's master." Villy wants to be standing beside the hall master when they work it out. Villy confirmed Duskleaf is his direct disciple (0159–0168). Comedy only; no new bond or right.  
+- Phill's first Covenant knock task: in an over-grand mental voice he asked Artemis to clap once and give Jake no explanation. She did; Phill praised her ("Excellent work my chosen", "I'm proud") and she accepted it (0177–0184).  
+- **Coverage result:** `COVERAGE-REPAIR-20261001-003` is closed as SOURCE VERIFIED, and SYNC-20261001-004's coverage is complete.
+  
 ## Live Timeline Sync — SYNC-20261002-001  
 ### Betting settlement and tattoo cleanup  
 - After the Thursday trial, Phill explicitly paid the winning-side monetary stakes: 14 Vex Coins to Jake, 7 Vex Coins to Art, 14,000 credits to Billy and 7,000 credits to Morenaga.  

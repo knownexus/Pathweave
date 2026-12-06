@@ -8,7 +8,7 @@
 - Last canon sync ID: `SYNC-20261002-003`
 - Source-recovery maintenance only; no story advance.
 - Pending story checkpoints: `0`.
-- PENDING coverage: `COVERAGE-REPAIR-20261001-003`, `COVERAGE-REPAIR-20261002-001`.
+- PENDING coverage: `COVERAGE-REPAIR-20261002-001`. (`COVERAGE-REPAIR-20261001-003` closed 2026-12-06, SOURCE VERIFIED from `TX-ROOT-20261001-002`.)
 - Current span SOURCE VERIFIED; `COVERAGE-REPAIR-20261002-002` resolved by CP004/SYNC003.
 
 ## Current Snapshot
