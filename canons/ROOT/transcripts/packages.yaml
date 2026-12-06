@@ -30,6 +30,21 @@ packages:
     date: 2026-10-20
     manifest: transcripts/sessions/2026-10-20/TX-ROOT-20261020-004/manifest.yaml
     semantic_index: done
+  - order: 007
+    id: TX-ROOT-20260930-001
+    date: 2026-09-30
+    manifest: transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/manifest.yaml
+    semantic_index: pending
+  - order: 008
+    id: TX-ROOT-20261001-001
+    date: 2026-10-01
+    manifest: transcripts/sessions/2026-10-01/TX-ROOT-20261001-001/manifest.yaml
+    semantic_index: pending
+  - order: 009
+    id: TX-ROOT-20261001-002
+    date: 2026-10-01
+    manifest: transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/manifest.yaml
+    semantic_index: pending
 active_spool:
   id: TX-ROOT-LIVE-001
   path: canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT.md

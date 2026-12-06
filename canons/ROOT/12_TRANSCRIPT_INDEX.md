@@ -14,6 +14,9 @@
 | 004 | `TX-ROOT-20261020-002` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART2.md | 27 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
 | 005 | `TX-ROOT-20261020-003` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART3.md | 3 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
 | 006 | `TX-ROOT-20261020-004` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT.md | 5 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
+| 007 | `TX-ROOT-20260930-001` | 2026-09-30 | Shopping Trip | 1094 retained messages in 11 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 008 | `TX-ROOT-20261001-001` | 2026-10-01 | Refresh status update | 792 retained messages in 8 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 009 | `TX-ROOT-20261001-002` | 2026-10-01 | Pancake Defense Dialogue | 205 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The manifest is the source-of-truth for normalized payload filenames, original/legacy paths, ordering, byte sizes and integrity metadata.
 
