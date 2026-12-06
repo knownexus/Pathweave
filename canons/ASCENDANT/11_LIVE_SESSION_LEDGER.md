@@ -158,3 +158,13 @@ These MERGED entries were moved verbatim; the exact bytes are in the archive nam
 - **Wedding:** January fifth converted to Day 140 evening; paintball tournament, separate vows, Novi and Aven's arenas; Make Make's timetable (Day 111 10:00–12:00, Day 112 14:00–17:00).
 - **Coverage:** `GAP-ASC-20261205-001` and `ALT-COVERAGE-REPAIR-20261205-017` resolved by the exact export.
 - **Transcript indexing:** `TX-ASC-20261205-051`..`-073` remain `semantic_index: pending` (callbacks not written); this sync promoted known deltas and did not drain the indexing queue. The ten older named coverage repairs remain open.
+
+## ALT-CP-20261206-093 — Tonken's tea table
+**Status:** PENDING
+**Source:** CAP-ASC-20261206-000189, TX-ASC-20261206-001 0001–0574 (six shards), read at 0896d82b9ce902b77ad0e699469e6a321c83d395. Setup 0001–0006; continuation from CP092 at 0007. Do not append overlapping TX-ASC-20261205-074..076 as new scenes. No full sync or backlog closure claimed.
+
+- **Scene and identity (0092–0112, 0474–0486, 0549–0574):** From the observation chamber Phill entered the emotional-suppression fork. He is now visiting that independent multiverse. Local Phill is elsewhere. Keep home observers and counterparts separate. Focus remains tracked via the existing slot. No new home-body allocation inferred.
+- **Mechanics (0429–0430, 0441–0450, 0472–0478):** Local Phill chose a C-grade restart with identity preserved. His donated Records plus a portion of the visitor's reserves funded transition under Principle of Uninterrupted Existence. Clara and the local System confirmed independence. The observation bridge allows return home. A persistent link is unresolved. Do not infer a numeric debit or change home levels.
+- **Family and threads (0533–0540, 0550–0562):** Two four-thread substitutes went into the past. Local Saelira and Aven returned intact and met Tonken. Do not infer ongoing allocation or transfer home Aven's Chosen status.
+- **Equipment (0563–0574):** Visiting Phill brought local Jake to tea and gifted him S-grade Sacred Kestrel. Jake laid out his existing gear. No review yet. No loadout for Villy inferred.
+- **For later sync:** review counterpart identities, family and knowledge, bridge and Record accounting, body roster, equipment and transcript indexing. The home lunch clock is the last verified time, not a new reading.

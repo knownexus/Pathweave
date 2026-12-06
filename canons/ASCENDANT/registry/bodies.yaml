@@ -137,13 +137,15 @@ bodies:
     threads: 1024
     count: 1
     time_rate: "1:1"
-    location: LOC-order-garden-terrace-restaurant
+    location: LOC-tonken-tea-table-independent
     mode: focus
-    last_message: TX-ASC-20261205-073 0026
-    with: [CHR-clara, CHR-jake, CHR-villy, CHR-umbra, CHR-caleb]
+    last_message: TX-ASC-20261206-001 0574
+    with: [CHR-independent-tonken, CHR-independent-saelira, CHR-independent-aven, CHR-independent-villy, CHR-independent-jake]
     history:
       - {cp: ALT-CP-20261205-091, location: LOC-order-garden-terrace-restaurant, note: "Phill's D-grade avatar for the Make Make cover: the Fundamentals of Soul Magic lesson with Clara (Sis Sis) and Villy (Mix Mix), then lunch with Jake and Umbra; 1,024 threads (owner, 5 Dec 2026)"}
       - {cp: ALT-CP-20261205-092, location: LOC-order-garden-terrace-restaurant, note: "lunch continues: Phill teleported Caleb to the table and told him about the wedding date, the custom reality, his wealth, resurrection, Clara as the System and his sister, his divinity and his three Chosen (the 5 Dec export, Day 110)"}
+      - {cp: ALT-CP-20261206-093, location: LOC-tonken-tea-table-independent, note: "Visiting via the observation bridge; focus tracks the visitor, not a confirmed relocation of the home bodies. Jake presents his gear."}
+
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048

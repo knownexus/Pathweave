@@ -3,39 +3,41 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261205-092` — the Order's garden-terrace restaurant (the active scene): lunch after the Order's Fundamentals of Soul Magic lesson; Make Make (Phill's D-grade avatar), Clara, Jake, Villy, Umbra and Caleb, whom Phill has just teleported in and briefed.
+**Current checkpoint:** `ALT-CP-20261206-093` — Tonken's tea table (the active scene): visiting Phill is about to review local Jake's equipment in the independent multiverse.
 **Latest sync attempt:** `ALT-SYNC-20261205-189` — PARTIAL. The exact 602-message "Resume roleplay setup" export (`TX-ASC-20261205-054`..`-073`) promoted; `GAP-ASC-20261205-001` resolved. Older source gaps and the indexing backlog remain.
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261205-073` msg 26, **the Order's garden-terrace restaurant** (export #602): Caleb clinks his glass with Phill ("Always, brother. … I'm proud of you"); Jake teases; Villy: "Become?"; Clara giggles; Umbra: "Let him have this one."
-**Provenance:** exact source for the whole Day 110 sequence: the owner-edited "Resume roleplay setup" export, `TX-ASC-20261205-054`..`-073` (602 messages; the OOC `[[sync]]` request and report at #513–#514 are not story). Earlier: CAP-ASC-20261205-000183 (`-051`), CAP-184 refresh report (`-052`, not a transcript), CAP-185 (`-053`: Clara Thayne naming). Earlier 5 Dec canon play remains `TX-ASC-20261205-001`..`-050`.
+**Saved endpoint:** `TX-ASC-20261206-001` msg 0574, **Tonken's tea table**: Jake has laid out his gear. His last line is “I preferred it when you were feeling sentimental.” Phill is next.
+**Provenance:** CAP-ASC-20261206-000189, packaged in six shards as TX-ASC-20261206-001. Messages 0001–0006 are setup, 0007 resumes CP092. Earlier overlapping captures are not additional events. Source through CP092: the owner-edited "Resume roleplay setup" export, `TX-ASC-20261205-054`..`-073` (602 messages; the OOC `[[sync]]` request and report at #513–#514 are not story). Earlier: CAP-ASC-20261205-000183 (`-051`), CAP-184 refresh report (`-052`, not a transcript), CAP-185 (`-053`: Clara Thayne naming). Earlier 5 Dec canon play remains `TX-ASC-20261205-001`..`-050`.
 **Rotation note:** the exact previous state is `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261204-089.md` (Git blob `52352e951cb43089689d2a763b0d37ca578eaa64`); earlier: `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261203-088.md` (blob `1396d1441acc769f580eac8df4734615edf99ae9`). **The only resume point is the current Resume instruction below.**
 
-## Resume instruction — ALT-CP-20261205-091
+## Resume instruction — ALT-CP-20261206-093
 
-**Location:** the Order's garden-terrace restaurant (a restaurant with an outdoor terrace overlooking one of the Order's ornamental gardens; its name is not given, so the registry name is descriptive; `TX-ASC-20261205-070`).
+**Location:** Tonken's tea table.
 
-**Time:** 93rd era, Year 18, Day 110, 12:00 MST (lunch, the day after CP090; clock time from the owner, 5 Dec 2026; Caleb's arrival and briefing fall within the lunch, not separately timed).
+**Time:** 93rd era, Year 18, Day 110, 12:00 MST (last confirmed home clock at lunch, carried forward as a reference only. Elapsed time and the local clock at tea are unspecified).
 
-**Privacy and covers:** Phill's focus manifestation is his D-grade avatar using **Make Make**. Clara is **Sis Sis**, Jake **Pew Pew**, Villy **Mix Mix**, and Umbra **Stab Stab**. These are Order cover identities; Clara's accepted surname Thayne is a private family choice, not evidence that Order staff know it. **Caleb** is family and knows the real names. In the export the party said "the System" and "god" aloud at the terrace table while briefing Caleb; no bystanders are described (the owner has not ruled on the venue's privacy). Keep to the personas in dialogue with strangers and staff (`00_ORDER_PERSONAS.md`).
+**Scope:** This is the independent multiverse from the emotional-suppression fork, not the earlier Court projection. “Local” is an identity qualifier only. Use ordinary names at the table. No home-world memories, gear, titles or private communications transfer to counterparts.
 
-**Present:** Phill, Clara, Jake, Villy, Umbra and Caleb.
+**Present:** Phill, Local Tonken, Local Saelira, Local Aven, Local Villy and Local Jake.
 
-Phill is here as his Make Make avatar (`Phill – Make Make`); Clara is Clara Thayne. Other people are not assumed present.
+Phill is the visitor through Clara’s observation bridge. The Make Make slot tracks continuing focus, not a confirmed physical transfer of the D-grade avatar. Local Phill is elsewhere. Home observers are not seated here. Clara confirmed independence and a route home. A permanent two-way link is still under discussion (0472–0480).
 
 **Scene IDs** (generated from `registry/bodies.yaml` by `control/tools/scene_registry.py --write`; edit the registry, not this block):
 
 ```yaml
 scene:
-  checkpoint: ALT-CP-20261205-092
-  location_id: LOC-order-garden-terrace-restaurant
+  checkpoint: ALT-CP-20261206-093
+  location_id: LOC-tonken-tea-table-independent
   focus_body: BODY-make-make
-  present: [CHR-phill, CHR-clara, CHR-jake, CHR-villy, CHR-umbra, CHR-caleb]
-  endpoint: TX-ASC-20261205-073#26
+  present: [CHR-phill, CHR-independent-tonken, CHR-independent-saelira, CHR-independent-aven, CHR-independent-villy, CHR-independent-jake]
+  endpoint: TX-ASC-20261206-001#0574
 ```
 
-**Exact endpoint** `TX-ASC-20261205-073` msg 26 (the Order's garden-terrace restaurant), export #602: Phill has teleported Caleb to the lunch table and told him, easiest news first: the wedding date (Day 140, evening), the custom reality (from scratch, with the System; Novi and Umbra designing), his wealth (about 18 sextillion credits liquid), multiversal resurrection with the trust fund and fee waiver, that Clara is the System and now his sister, that he is a god (The Unbound, God of Freedom and Unbound Potential) and his three Chosen (Aven, Clara, Novi). Caleb accepted all of it, raised his glass "to thirty days from now" and said he is proud of Phill; Clara, Umbra, Jake and Villy are laughing. The next turn is Phill's. No recap or advancement beyond it.
+**Exact endpoint** `TX-ASC-20261206-001` msg 0574 (Tonken's tea table): after accepting Phill’s S-grade Sacred Kestrel, Jake moves the biscuits and lays out predominantly S-grade armour, boots, bracers, cloak and accessories from different sources. Saelira moves her cup. Aven asks whether Uncle Jake is getting a lesson too. Villy jokes about a performance review. Jake: “I preferred it when you were feeling sentimental.” Wait for Phill. No inspection, detailed item list, replacement or upgrade has occurred.
 
-**Just happened (Day 110, `TX-ASC-20261205-054`..`-073`; `02` §1.36):** the morning tea assessment (DPA-000002: Race 1,844 / Class 1,734 / Profession 1,954; five Unique titles; Unique Lifeform ×6.0; Reconciliation 9 effective 749,602,409; [Archery Beyond the Foundations of Existence], [The Answer Beyond Possibility], [Covenants Beyond the Foundations of Existence]; the Liberator title brought **1,874 / 1,752 / 1,996** and 432,000 free points, exact attribute totals **not yet reconciled**); the **300 trillion RU Independent Record Reserve** (unspent) and a research partnership; the family evening replay (Clara chose sister; Novi accepted both True Blessings), the wedding choices ("January fifth" = Day 140; a paintball tournament; separate vows), the Principle of Independent Subjecthood and **three System-native individuals** made independent (Candidates 01, 02, 03; no names yet); Clara's own Path (preliminary); the Order's Fundamentals of Soul Magic lesson (10:00–11:30) and **Willow**; lunch; Caleb told.
+**Just happened:** Local Phill returned to C-grade by choice. His donated Records and a portion of visiting Phill’s reserves supported independence. Visiting Phill brought local Saelira and Aven into their present with their original souls, Records and Paths. Tonken welcomed them. Phill conjured tea and brought Jake back from Villy’s realm (0429–0430, 0472–0478, 0533–0538, 0549–0568).
+
+**Earlier at home (Day 110, `TX-ASC-20261205-054`..`-073`; `02` §1.36):** the morning tea assessment (DPA-000002: Race 1,844 / Class 1,734 / Profession 1,954; five Unique titles; Unique Lifeform ×6.0; Reconciliation 9 effective 749,602,409; [Archery Beyond the Foundations of Existence], [The Answer Beyond Possibility], [Covenants Beyond the Foundations of Existence]; the Liberator title brought **1,874 / 1,752 / 1,996** and 432,000 free points, exact attribute totals **not yet reconciled**); the **300 trillion RU Independent Record Reserve** (unspent) and a research partnership; the family evening replay (Clara chose sister; Novi accepted both True Blessings), the wedding choices ("January fifth" = Day 140; a paintball tournament; separate vows), the Principle of Independent Subjecthood and **three System-native individuals** made independent (Candidates 01, 02, 03; no names yet); Clara's own Path (preliminary); the Order's Fundamentals of Soul Magic lesson (10:00–11:30) and **Willow**; lunch; Caleb told.
 
 **Unresolved continuity:** the avatar's registered thread count is 1,024 (owner, 5 Dec 2026); Phill's divine body stayed at the Order residence (Willowmere). Open: exact attribute totals after the Liberator title; Clara's Path and starting grade; the names and forms of the three System-native individuals and their meeting with Elian; Elian's development and Clara's sabbatical; the research partnership; admissions and governance of The Unbound Horizons; the ceremony time (Day 140); Make Make's lessons (Day 111, 10:00–12:00 Foundation: Understanding Mana; Day 112, 14:00–17:00 Advanced); Clara's entrance test; Gudrun's martial duel, Valdemar's spar and wedding planning that evening; Caleb has not been told how Phill ascended, his Circle, the Void and Oras, or Covenant and System-personhood mechanics (`05`).
 
@@ -55,7 +57,7 @@ scene:
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Make Make | 1,024 | 1 | the Order's garden-terrace restaurant | 1:1 | Clara, Jake, Villy, Umbra, Caleb | lunch after the Fundamentals of Soul Magic lesson, Caleb teleported in and briefed (D-grade avatar; cover Make Make) | focus | `TX-ASC-20261205-073 0026` |
+| Phill – Make Make | 1,024 | 1 | Tonken's tea table | 1:1 | Local Tonken, Local Saelira, Local Aven, Local Villy, Local Jake | visiting via the observation bridge; Jake has shown his equipment | focus | `TX-ASC-20261206-001 0574` |
 | Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | — | divine body at the Order residence while the Make Make avatar is out | paused | `TX-ASC-20261205-050 0022` |
 | Phill – Bill | 2,048 | 1 | Courtyard Twelve | 1:1 | Ingrid, Erik, Lyrien | at home with Team Anxiety after the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |

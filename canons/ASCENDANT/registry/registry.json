@@ -2,18 +2,18 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261205-092",
-    "location_id": "LOC-order-garden-terrace-restaurant",
+    "checkpoint": "ALT-CP-20261206-093",
+    "location_id": "LOC-tonken-tea-table-independent",
     "focus_body": "BODY-make-make",
     "present": [
       "CHR-phill",
-      "CHR-clara",
-      "CHR-jake",
-      "CHR-villy",
-      "CHR-umbra",
-      "CHR-caleb"
+      "CHR-independent-tonken",
+      "CHR-independent-saelira",
+      "CHR-independent-aven",
+      "CHR-independent-villy",
+      "CHR-independent-jake"
     ],
-    "endpoint": "TX-ASC-20261205-073#26"
+    "endpoint": "TX-ASC-20261206-001#0574"
   },
   "locations": [
     {
@@ -1248,6 +1248,19 @@
       "source": "TX-ASC-20261205-035 0012 .. -050 0022",
       "note": "A large circular table overlooking the garden; smaller seating areas for drinks; no other guests.",
       "path": "the exclusive restaurant > Umbra's private dining room"
+    },
+    {
+      "id": "LOC-tonken-tea-table-independent",
+      "name": "Tonken's tea table",
+      "aliases": [
+        "Tonken’s tea table"
+      ],
+      "parent": null,
+      "kind": "area",
+      "status": "inferred",
+      "source": "TX-ASC-20261206-001 0550–0574",
+      "note": "Quiet seating area in the independent multiverse. Phill conjured the table. No named building or parent realm established.",
+      "path": "Tonken's tea table"
     }
   ],
   "characters": [
@@ -1725,6 +1738,36 @@
       "name": "Viridia",
       "aliases": [],
       "sheet": "character_sheets/current/Viridia_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-independent-tonken",
+      "name": "Local Tonken",
+      "aliases": [],
+      "sheet": "character_sheets/Independent_Multiverse_Tea_Table.md"
+    },
+    {
+      "id": "CHR-independent-saelira",
+      "name": "Local Saelira",
+      "aliases": [],
+      "sheet": "character_sheets/Independent_Multiverse_Tea_Table.md"
+    },
+    {
+      "id": "CHR-independent-aven",
+      "name": "Local Aven",
+      "aliases": [],
+      "sheet": "character_sheets/Independent_Multiverse_Tea_Table.md"
+    },
+    {
+      "id": "CHR-independent-villy",
+      "name": "Local Villy",
+      "aliases": [],
+      "sheet": "character_sheets/Independent_Multiverse_Tea_Table.md"
+    },
+    {
+      "id": "CHR-independent-jake",
+      "name": "Local Jake",
+      "aliases": [],
+      "sheet": "character_sheets/Independent_Multiverse_Tea_Table.md"
     }
   ],
   "bodies": [
@@ -1857,15 +1900,15 @@
       "threads": 1024,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-order-garden-terrace-restaurant",
+      "location": "LOC-tonken-tea-table-independent",
       "mode": "focus",
-      "last_message": "TX-ASC-20261205-073 0026",
+      "last_message": "TX-ASC-20261206-001 0574",
       "with": [
-        "CHR-clara",
-        "CHR-jake",
-        "CHR-villy",
-        "CHR-umbra",
-        "CHR-caleb"
+        "CHR-independent-tonken",
+        "CHR-independent-saelira",
+        "CHR-independent-aven",
+        "CHR-independent-villy",
+        "CHR-independent-jake"
       ]
     },
     {

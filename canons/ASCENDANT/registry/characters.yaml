@@ -297,3 +297,23 @@ characters:
     name: Viridia
     aliases: []
     sheet: character_sheets/current/Viridia_Character_Sheet.md
+  - id: CHR-independent-tonken
+    name: Local Tonken
+    aliases: []
+    sheet: character_sheets/Independent_Multiverse_Tea_Table.md
+  - id: CHR-independent-saelira
+    name: Local Saelira
+    aliases: []
+    sheet: character_sheets/Independent_Multiverse_Tea_Table.md
+  - id: CHR-independent-aven
+    name: Local Aven
+    aliases: []
+    sheet: character_sheets/Independent_Multiverse_Tea_Table.md
+  - id: CHR-independent-villy
+    name: Local Villy
+    aliases: []
+    sheet: character_sheets/Independent_Multiverse_Tea_Table.md
+  - id: CHR-independent-jake
+    name: Local Jake
+    aliases: []
+    sheet: character_sheets/Independent_Multiverse_Tea_Table.md
