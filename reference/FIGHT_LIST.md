@@ -245,5 +245,8 @@
 | FIGHT-ASC-0237 | Phill vs. Valdemar: the death match | duel | Phill vs. Valdemar | TX-ASC-20261201-014 #0024 |
 | FIGHT-ASC-0238 | Phill vs. Oras the All-Seeing | duel | Phill vs. Oras | TX-ASC-20261205-015 #0011 |
 | FIGHT-ASC-0239 | Valdemar vs. Oras | duel | Valdemar vs. Oras | TX-ASC-20261205-018 #0027 |
+| FIGHT-ASC-0240 | The tiny mana-civilization siege: Phill's tiny army vs. Art's fort | battle | Phill's mana constructs (Tiny Phill, Tiny Arnold, engineers, knights, drone) vs. Art's fort and defenders | TX-ASC-20261003-001 #0203 |
+| FIGHT-ASC-0241 | The Last Hunt: the party vs. the adaptive spatial entity — Floor 100 | monster | Phill, Jake, Mira, Art vs. an unnamed adaptive spatial entity | TX-ASC-20261003-001 #0369 |
+| FIGHT-ASC-0242 | Phill vs. the stronger beast on Jake's route ("The Apex Is a Direction") | monster | Phill vs. a beast stronger than him | TX-ASC-20261003-001 #0399 |
 
-239 fights.
+242 fights.

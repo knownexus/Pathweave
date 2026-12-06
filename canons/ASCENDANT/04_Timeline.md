@@ -769,6 +769,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 
 ---  
 ## Live Timeline — SYNC-20261002-002  
+- **Recovered detail (`TX-ASC-20261003-001` 0003–0045):** before the Sim-Jake purchase, Phill's mock first-year act turned into a numbered **"Fun Thayne facts"** riff at Jake's expense (thirteen facts, including the banana musa, the pet eels and Hawkie). Comedy only; no new facts about Jake are established by it.  
 - After the Thursday post-trial period, Phill purchased Eve's bespoke one-attempt peak-C Sim-Jake scenario for 100,000 Nevermore Points from his eventual run total. The simulation was temporary/high-fidelity, not a resurrection or independent historical Jake, and carried no direct reward.  
 - Phill deliberately prepared for the fight by modelling Jake, examining Bloodline integration and reducing his own empathic interference. In the encounter he first severed Sim-Jake's Bloodline-to-bearer relationship, later severed visual input from conscious processing through a relational route, and killed the simulation with an arrow. The method badly scared and hurt real Jake, but Jake remained present, explicitly reaffirmed brotherly love and did not treat Phill as lost.  
 - After restoring empathy, Phill suffered a severe emotional collapse and asked Eve for help. Eve respected his requested separation and offered physical comfort only after consent. The later crisis care did not resolve Eve/Phill romance.  
@@ -793,7 +794,8 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 ---
 
 ## ALT Timeline Import — ALT-SYNC-20261003-001  
-**Source:** explicit promotion into ALT of the ordered 2026-10-03 `NonCanon` export after its standalone `/noncanon` activation. The export reports `messageCount: 1257` and `orderVerified: true`. Adapter-level duplicate user capture rows are not double-counted as separate story actions. MAIN is unaffected.
+**Source:** explicit promotion into ALT of the ordered 2026-10-03 `NonCanon` export after its standalone `/noncanon` activation. The export reports `messageCount: 1257` and `orderVerified: true`. Adapter-level duplicate user capture rows are not double-counted as separate story actions. MAIN is unaffected.  
+**Exact source now held (6 Dec 2026):** `TX-ASC-20261003-001` (the owner's 3 Oct 2026, 8:51 PM chat; `/noncanon` at message 0333; this section's endpoint is message 1165). Callback chunk 455 gives message locators.
 
 ### Retrospective addition to the Floors 81–94 timeskip — Phill / Artemis  
 - During the skipped years, Phill and Artemis spoke frequently through their non-divine Chooser↔Chosen deliberate-word channel.  
@@ -933,14 +935,15 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 ### Artemis stops hiding behind the Chosen role  
 - Phill asked whether anything was wrong between Artemis and Jake. Artemis said their relationship was good, but acknowledged she had been leaning harder into being Phill's Chosen than the Covenant required because she was avoiding examining her feelings.  
 - Phill asked whether she wanted the Covenant terms changed. Artemis said the Covenant itself was not the problem: she still valued its revocability, nonownership, consent and deliberate choice, and genuinely liked being Phill's Chosen.  
-- Artemis refused to structurally deepen the Covenant merely to avoid figuring out what she actually wanted.  
+- Artemis refused to structurally deepen the Covenant merely to avoid figuring out what she actually wanted, while saying that afterwards **“I think I might want our bond to become something more.”**  
 - Artemis then confessed plainly: **“I think I've fallen for you.”**  
 - She explicitly said the feelings were **not because of the Covenant and not because Phill chose her**; she had used those facts as a convenient explanation for wanting his attention, praise, company and usefulness.  
 - Artemis reaffirmed without hesitation that she loves Jake and did not want the new feelings to make that relationship smaller.  
 - When Phill asked what she wanted, Artemis answered that she wanted Phill—**not instead of Jake, not at Jake's expense, not secretly**—and wanted a chance to discover what could exist between them while keeping the Chosen bond because she continued choosing it.  
 - Artemis admitted she wanted to kiss Phill.  
 - Phill did **not** accept immediate escalation. He took her hand and said they should do nothing they would regret: Artemis should talk to Jake, Phill would talk to Mira and Art, and they should not begin anything with betrayal.  
-- Artemis agreed.
+- Artemis agreed: **“I don't want the first real thing between us to be something we have to hide afterward.”** She thanked him “for not making this easier in the wrong way.”  
+- **Date and source:** this is the start of the Phill↔Artemis romance, **3 Oct 2026** (real-world chat date), on Floor 100 after the Nevermore run, `TX-ASC-20261003-001` messages 0575–0584.
 
 ### Immediate disclosure to Mira / Art and Jake  
 - Phill told Mira and Art that same night and replayed Artemis's confession/response accurately.  
@@ -975,7 +978,9 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 - Artemis later told Phill that his sincere pride/value statements mattered specifically because he does not counterfeit important feelings.  
 - Phill and Artemis agreed on a future **proper hunt wager**: loser must look the winner in the eyes and admit the winner was the **superior hunter for that hunt**. It has not occurred.  
 - They discussed using a B-grade Artemis incarnation so the hunt would genuinely challenge Phill; no match took place in the source.  
-- Artemis and Phill later exchanged explicit declarations of love:  
+- **Origin of “prey”:** during the flirting that set up the wager, Phill locked eyes with Artemis and mouthed **“prey”** (0709), then said that next time she would be “on your back. Like a good little prey” (0713). At the waffle breakfast it became **“my pretty little prey, until proven otherwise”** (0877–0881).  
+- **“This prey does.”** When Artemis said “this prey does” (enjoys it when prey fights back), Phill formed the words **“this prey does - My chosen”** on his own inner forearm (0949). Artemis inspected it, called him a menace and promised to give him worse sentences to immortalize. Whether the marking is persistent was not stated. She answered his “my prey” with **“My hunter”** (0952).  
+- Artemis and Phill later exchanged explicit declarations of love, through the Covenant channel while Phill (as Vex) and Fen lay on her lap at the waffle restaurant (0997–1002):  
   - Artemis: **“I think I do” / “I fell in love with you too.”**  
   - Phill: **“I love you Artemis. I choose you.”**  
   - Artemis: **“I choose you too.”**  
@@ -1043,14 +1048,14 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 ### Exact imported endpoint  
 - The conversation turned to Phill's prior dramatic platonic love speech to Jake at the inn, from shortly after Jake had seen Phill's emotions through the title and Phill declared **“you are loved.”**  
 - Phill pulls up a recording because he has one and begins to play it, intending the group to comment during the replay.  
-- **No assistant response exists after that user action in the promoted source.**  
+- **No assistant response exists after that user action in the promoted source.** (In `TX-ASC-20261003-001` the replay continues at message 1166, which is ALT-SYNC-20261003-002's source.)  
 - A following OOC clarification identifies which old speech Phill means; the final user “?” is a request for continuation, not an additional story event.  
 - **ALT resumes here:** recording initiated; no reactions/comments to the replay are established yet.
 
 ---
 
 ## ALT Timeline Continuation — ALT-SYNC-20261003-002  
-**Source:** explicit promotion of `NonCanon_2026-10-03T20-00-46-186Z.json` into ALT as a direct continuation of ALT-SYNC-20261003-001. The export begins with the assistant response to the prior unresolved recording-replay action, so that user action is not duplicated.
+**Source:** explicit promotion of `NonCanon_2026-10-03T20-00-46-186Z.json` into ALT as a direct continuation of ALT-SYNC-20261003-001. The export begins with the assistant response to the prior unresolved recording-replay action, so that user action is not duplicated. Exact source now held as `TX-ASC-20261003-001` messages 1166–1295.
 
 ### The “you are loved” recording is replayed  
 - The old recording plays in full for the present group. Jake repeatedly protests the theatricality while Mira, Art, Artemis, Eve and Villy review it with varying degrees of affection and mockery.  

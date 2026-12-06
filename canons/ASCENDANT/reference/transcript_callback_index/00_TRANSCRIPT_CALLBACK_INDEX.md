@@ -106,6 +106,7 @@
 | [059](059_ASCENDANT_20261022_Phill_Learns_The_Truth_Stride_Escape.md) | `TX-ASC-20261022-001` msgs 0399–0598 | Phill learns the truth, Stride escape, Mira's sanctuary, journals, reconciliation and the BOO tour | indexed |
 | [060](060_ASCENDANT_20261022_Teleport_Boo_Tour_Mistress_Of_Cuddles.md) | `TX-ASC-20261022-001` msgs 0599–0798 | Teleport "BOO" tour, Mistress of Cuddles, Movement class and the thread restraint | indexed |
 | [061](061_ASCENDANT_20261022_Movement_Class_Aftermath_The_Restoration_Question.md) | `TX-ASC-20261022-001` msgs 0799–1004 | Movement-class aftermath, the restoration question, Thread Phill, Operation Haunted Duck and House Duckington | indexed |
+| [455](455_ASCENDANT_20261003_Floor100_Fen_Confession_Prey_MVJ.md) | `TX-ASC-20261003-001`, messages 0001–1295 | pre-fork Sim-Jake, skill sharing and tiny siege (0001–0332); `/noncanon` 0333; Floor 100 The Last Hunt; Fen; Artemis's confession (0575–0584); "prey"; Covenant love; [Elves]; MVJ and Hubris (exact source of ALT-SYNC-20261003-001/-002) | indexed |
 
 ## Retrieval categories
 

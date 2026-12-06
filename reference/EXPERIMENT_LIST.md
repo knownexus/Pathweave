@@ -501,5 +501,9 @@
 | EXP-ASC-0493 | An entrance test of fundamental reasoning | proposal | completed | Phill; Viridia; Minaga; Clara | TX-ASC-20261205-044 #0003 |
 | EXP-ASC-0494 | Regrowing from a filament | demonstration | completed | Phill; Villy; Umbra; Clara | TX-ASC-20261205-045 #0017 |
 | EXP-ASC-0495 | Impressions with personality filters | demonstration | completed | Phill; Villy; Viridia; Aven; Valdemar; Minaga | TX-ASC-20261205-046 #0017 |
+| EXP-ASC-0496 | Wordless affection through the Covenant | ability-test | completed | Phill; Artemis | TX-ASC-20261003-001 #0987 |
+| EXP-ASC-0497 | Poison tracers across morphology (Vex and Flutter) | experiment | partial | Phill; Villy; Jake | TX-ASC-20261003-001 #1189 |
+| EXP-ASC-0498 | Finding Minimum Viable Jake | experiment | completed | Phill; Jake | TX-ASC-20261003-001 #1213 |
+| EXP-ASC-0499 | Hubris at MVJ scale and the supported firing platform | experiment | completed | Phill; Jake | TX-ASC-20261003-001 #1243 |
 
-495 entries.
+499 entries.

@@ -10,6 +10,8 @@ The historical spool begins after ASCENDANT's old `ALT` branch fork from the dur
 
 The first promoted source ends at the old “you are loved” recording request without a following assistant reaction. The second begins with that continuation and ends at Phill proposing the “mobile Hubris mount” backlash experiment. Missing reactions are explicitly not reconstructed.
 
+**Source now held (6 Dec 2026):** the full text of both promoted 2026-10-03 sources is packaged as `TX-ASC-20261003-001` (1,295 messages; `/noncanon` at 0333; the first source's endpoint is message 1165, and the second runs 1166–1295). See callback chunk 455 for locators.
+
 Tags: `#knowledge-boundary` `#future-hook`
 
 ## Tiny Jake / mobile Hubris mount backlash experiment

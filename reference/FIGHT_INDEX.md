@@ -2394,3 +2394,30 @@ Location: the Void outside Void Base Camp
 Outcome: Unfinished: Oras leads in the Void, both wounded; stopped by Phill's dinner countdown for Gudrun. **Left unfinished by owner ruling (5 Dec).**
 Tags: #valdemar #oras #void-god
 Source: callback 449.
+
+## FIGHT-ASC-0240 — The tiny mana-civilization siege: Phill's tiny army vs. Art's fort
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-003_messages-0201-0300.md msg 0203 — "*while i sit there watching I make a tiny bow and "
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-003_messages-0201-0300.md msg 0298 — "*Tiny Phill’s squad was about to be swallowed.* Th"
+Kind: battle · Status: completed · Who: Phill's mana constructs (Tiny Phill, Tiny Arnold, engineers, knights, drone) vs. Art's fort and defenders · Watching: Jake, Mira, Eve; Goddess Artemis arrives during it
+Location: Nevermore, the party's room during Jake's mana-bow lesson (pre-fork, SYNC-20261002-002)
+Outcome: Harmless miniature war; Tiny Phill's siege engines and drone flatten Art's defences; Art's defenders surrender. Tiny Phill's nose kiss to Art was the only direct real-Phill intervention. The constructs were not established as sentient people.
+Tags: #tiny-phill #arnold #art #siege #pre-fork
+Source: callback 455.
+
+## FIGHT-ASC-0241 — The Last Hunt: the party vs. the adaptive spatial entity — Floor 100
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-004_messages-0301-0400.md msg 0369 — "if it hasn't announced itself, its not friendly *I"
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-004_messages-0301-0400.md msg 0382 — "*Phill’s hand closed on nothing visible.* *But the"
+Kind: monster · Status: completed · Who: Phill, Jake, Mira, Art vs. an unnamed adaptive spatial entity · Watching: —
+Location: Nevermore Floor 100, "The Last Hunt"
+Outcome: The entity adapts to relational interception and committed-action exploitation; Phill switches to Desolation sweeps, then clamps its sight/hearing-to-processing connections and the team kills it. Its death reshapes the floor's paths.
+Tags: #floor-100 #the-last-hunt #desolation #party
+Source: callback 455.
+
+## FIGHT-ASC-0242 — Phill vs. the stronger beast on Jake's route ("The Apex Is a Direction")
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-004_messages-0301-0400.md msg 0399 — "You say its too strong, lets test that theory, if "
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-005_messages-0401-0500.md msg 0416 — "*Phill drew the bow.* The tone of the hunt changed"
+Kind: monster · Status: completed · Who: Phill vs. a beast stronger than him · Watching: Jake, Mira, Art; the duplicate "Other Phill"
+Location: Nevermore Floor 100, Jake's route
+Outcome: Phill folds its defensive response into his shots ("the Valdemar special"), layers Desolation and [Wounds the Soul Remembers], then punches through its charge with [The Hunt Takes What Is Returned]. Given one chance to leave, the beast retreats: "Target surpassed without destruction."
+Tags: #floor-100 #jakes-path #apex #redirection
+Source: callback 455.

@@ -4839,3 +4839,46 @@ Question: How convincing can Phill be as someone else?
 Result: Models applied as a personality filter; for Villy he duplicates the room's connections to Villy and intercepts causal responses; Jake's bloodline senses something; Viridia, Aven, Valdemar and Minaga follow.
 Tags: #impersonation #models #connections
 Source: callback 454.
+
+## EXP-ASC-0496 — Wordless affection through the Covenant
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-010_messages-0901-1000.md msg 0987 — "*i just send a profound feeling of affection down "
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-010_messages-0901-1000.md msg 0988 — "*Phill reached for the Covenant with no words at a"
+Kind: ability-test · Status: completed · Who: Phill; Artemis · Watching: Jake, Mira, Art
+Location: the waffle restaurant, Nevermore Floor 100
+Question: Does the Chooser↔Chosen Covenant carry emotion without words?
+Result: No. Nothing crossed; the Covenant carries deliberate words only. Artemis read his affection from the scene, not the bond.
+Tags: #covenant #artemis #chosen
+Source: callback 455.
+
+## EXP-ASC-0497 — Poison tracers across morphology (Vex and Flutter)
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-012_messages-1101-1200.md msg 1189 — "Wonderful. My first question is this... You two ca"
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-013_messages-1201-1295.md msg 1208 — "*Villy’s grin widened as Phill stepped closer.* Vi"
+Kind: experiment · Status: partial · Who: Phill; Villy; Jake · Watching: Mira, Art, Artemis, Eve
+Location: Nevermore, outdoors after the waffle breakfast
+Question: What happens to a poison when Phill transforms, and can an antidote reach the carried part?
+Result: Transformation keeps the poison and does not multiply it. 100 units split 11 expressed in Vex / 89 carried; a local antidote clears only the 11; a continuity-aware antidote clears all 100. Flutter expresses 4.6%. The Flutter whole-effect antidote test was not finished.
+Related: EXP-ASC-0498
+Tags: #alchemy #poison #vex #flutter #villy #order-training
+Source: callback 455.
+
+## EXP-ASC-0498 — Finding Minimum Viable Jake
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-013_messages-1201-1295.md msg 1213 — "If you let me tinker with your collar in human for"
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-013_messages-1201-1295.md msg 1242 — "*Phill resumed the reduction.* Not dramatically no"
+Kind: experiment · Status: completed · Who: Phill; Jake · Watching: Villy, Eve, Mira, Art, Artemis
+Location: Nevermore, outdoors after the waffle breakfast
+Question: How small can Jake be made while staying conscious and able to reverse himself?
+Result: Staged reduction with Jake sending "hi" once a second; at the limit a further 1% made him have to remember what he was doing, so Phill restored the previous step: the provisional MVJ. Exact size never stated. Jake refused the ant-scale jar.
+Related: EXP-ASC-0497, EXP-ASC-0499
+Tags: #mvj #tiny-jake #collar #consent
+Source: callback 455.
+
+## EXP-ASC-0499 — Hubris at MVJ scale and the supported firing platform
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-013_messages-1201-1295.md msg 1243 — "The true MVJ Does your bow still function? If so, "
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-013_messages-1201-1295.md msg 1256 — "*Jake did not move.* Phill’s hand whipped left. Ri"
+Kind: experiment · Status: completed · Who: Phill; Jake · Watching: Villy, Eve, Mira, Art, Artemis
+Location: Nevermore, outdoors after the waffle breakfast
+Question: Does [Hubris] work at MVJ scale, and can Phill take Jake's recoil?
+Result: Hubris shrinks with Jake. An unsupported full-Arcane shot launched him about 46 m into moss. With consent, Phill routed the firing reaction into himself: zero displacement and output above Jake's normal full-size peak. Removing Jake's relation to air resistance and to the hand's movement keeps him stable while Phill moves.
+Related: EXP-ASC-0498, EXP-ASC-0057
+Tags: #hubris #tiny-jake #recoil #shoulder-mounted-jake
+Source: callback 455.
