@@ -501,5 +501,26 @@
 | EXP-ASC-0493 | An entrance test of fundamental reasoning | proposal | completed | Phill; Viridia; Minaga; Clara | TX-ASC-20261205-044 #0003 |
 | EXP-ASC-0494 | Regrowing from a filament | demonstration | completed | Phill; Villy; Umbra; Clara | TX-ASC-20261205-045 #0017 |
 | EXP-ASC-0495 | Impressions with personality filters | demonstration | completed | Phill; Villy; Viridia; Aven; Valdemar; Minaga | TX-ASC-20261205-046 #0017 |
+| EXP-ASC-0496 | Wordless affection through the Covenant | ability-test | completed | Phill; Artemis | TX-ASC-20261003-001 #0987 |
+| EXP-ASC-0497 | Poison tracers across morphology (Vex and Flutter) | experiment | partial | Phill; Villy; Jake | TX-ASC-20261003-001 #1189 |
+| EXP-ASC-0498 | Finding Minimum Viable Jake | experiment | completed | Phill; Jake | TX-ASC-20261003-001 #1213 |
+| EXP-ASC-0499 | Hubris at MVJ scale and the supported firing platform | experiment | completed | Phill; Jake | TX-ASC-20261003-001 #1243 |
+| EXP-ASC-0500 | Unworn equipment: binding sets without wearing them | ability-test | completed | Phill | TX-ROOT-20260930-001 #0013 |
+| EXP-ASC-0501 | Solving Go: the Silly Silly Snake Theorem | research | completed | Phill; Villy; Jake | TX-ROOT-20260930-001 #0303 |
+| EXP-ASC-0502 | Correcting Goddess Artemis's bow | experiment | completed | Phill; Goddess Artemis | TX-ROOT-20260930-001 #0791 |
+| EXP-ASC-0503 | Hiding tattoos through the living connection | ability-test | completed | Phill; Goddess Artemis (consenting) | TX-ROOT-20261001-001 #0313 |
+| EXP-ASC-0504 | Eric, who does not exist (perception test) | experiment | completed | Phill; Jake | TX-ROOT-20261001-001 #0337 |
+| EXP-ASC-0505 | Ear-stroking study with Mira and Art | experiment | partial | Phill; Mira; Art | TX-ROOT-20261001-001 #0475 |
+| EXP-ASC-0506 | Forming the non-divine Chooser↔Chosen Covenant | demonstration | completed | Phill; Goddess Artemis | TX-ROOT-20261001-002 #0131 |
+| EXP-ASC-0507 | The first Covenant knock: "Clap once" | ability-test | completed | Phill; Goddess Artemis | TX-ROOT-20261001-002 #0177 |
+| EXP-ASC-0508 | One-directional experience covenant with multiverse-2 Eve | covenant | completed | Phill; multiverse-2 Eve | TX-ASC-20261206-002 #0106 |
+| EXP-ASC-0509 | Autonomous dungeon-maintenance architecture for Nevermore | construct | completed | Phill; multiverse-2 Eve; the Wyrmgod | TX-ASC-20261206-002 #0134 |
+| EXP-ASC-0510 | [Architecture Beyond the Foundations of Reality] demonstration for the Wyrmgod | ability-test | completed | Phill; the Wyrmgod; multiverse-2 Eve | TX-ASC-20261206-002 #0170 |
+| EXP-ASC-0511 | The second System's individuality: Lydia | individuality | completed | Phill; the multiverse-2 System; Clara; Eve | TX-ASC-20261206-002 #0176 |
+| EXP-ASC-0512 | Record reconciliation and Fourth Circle at 4,000/4,000/4,000 | progression | completed | Phill; Clara | TX-ASC-20261206-002 #0214 |
+| EXP-ASC-0513 | Little Moon: the "Stab" Umbra plushie | creation | completed | Phill; Clara; Umbra (voice) | TX-ASC-20261206-002 #0232 |
+| EXP-ASC-0514 | Conducting the Shadow Realm's resonance | ability-test | completed | Phill; multiverse-2 Umbra | TX-ASC-20261206-002 #0429 |
+| EXP-ASC-0515 | Covenant gem for multiverse-2 Umbra | covenant | completed | Phill; multiverse-2 Umbra | TX-ASC-20261206-002 #0449 |
+| EXP-ASC-0516 | Family plushies: Little Phill, Little Novi, Little Jake, Little Villy | creation | completed | Phill; Clara; Novi; Umbra | TX-ASC-20261206-002 #0477 |
 
-495 entries.
+516 entries.

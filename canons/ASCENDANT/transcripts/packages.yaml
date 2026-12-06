@@ -5123,6 +5123,16 @@ packages:
     date: 2026-12-06
     manifest: transcripts/sessions/2026-12-06/TX-ASC-20261206-001/manifest.yaml
     semantic_index: pending
+  - order: 1034
+    id: TX-ASC-20261003-001
+    date: 2026-10-03
+    manifest: transcripts/sessions/2026-10-03/TX-ASC-20261003-001/manifest.yaml
+    semantic_index: done
+  - order: 1035
+    id: TX-ASC-20261206-002
+    date: 2026-12-06
+    manifest: transcripts/sessions/2026-12-06/TX-ASC-20261206-002/manifest.yaml
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md

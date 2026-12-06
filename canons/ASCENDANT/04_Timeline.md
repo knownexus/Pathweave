@@ -569,6 +569,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 - The exact numbered Nevermore floor/city checkpoint is not stated by this continuation and remains unresolved  
 ---  
 ## Live Continuation — SYNC-20260930-001 (CP-20260929-002 through CP-20260930-002)  
+**Exact source now held (2026-12-06):** `TX-ROOT-20260930-001` ("Shopping Trip", dated by its own sync SYNC-20260930-002). Messages 0001–1090 run from the CP-20260929-002 endpoint ("Then don't use all of it") through the post-date recap. CP-20260930-001 is at 0717–0718, CP-20260930-003 at 1091–1092 and SYNC-20260930-002 at 1093–1094. Key locators: equipment sets and [Bearer of the Unworn] 0003–0047; the bell bet and hand-holding contest 0049–0073 and 0603–0681; Go and the Silly Silly Snake Theorem 0303–0393; the bowyer and Art's bow 0727–0999; Artemis's bow correction 0791–0811 and 0963–0985; the Aeon clone prank 0879–0913; the date-swap rules 1007–1031; the arrow challenge and "prey" 1039–1049; **the Floor 48 Dharma Monkey date 1051–1076**; "zoop" 1079–1088. Callback chunk 456.  
 ### Equipment market / unworn-equipment breakthrough  
 - Phill bought seven high-grade hunting/concealment sets and preserved valid set-synergy and equipment-stat relationships while the physical items remained stored.  
 - He reached the System equipment-stat cap (+60,217 at native total 401,447) and gained `[Bearer of the Unworn]`; native stats did not change.  
@@ -608,6 +609,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 ---
 
 ## Live Continuation — SYNC-20261001-001 (CP-20261001-001 through CP-20261001-002)
+**Exact source now held (2026-12-06):** `TX-ROOT-20261001-001` ("Refresh status update", dated by its own syncs SYNC-20261001-001/-002), messages 0001–0560. The `[[refresh]]` from CP-20260930-003 is at 0001, CP-20261001-001 at 0549–0550 and this sync at 0559–0560. Callback chunk 457.  
 
 ### Artemis disclosure and social follow-up  
 - Artemis disclosed the post-Floor-48 handholding shudder and her uncertainty about its cause to Jake, Mira and Art under the date-swap framework.  
@@ -666,6 +668,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 - The Thursday Jake/Artemis outfit-distraction trial remains later that day unless changed
 
 ## Live Continuation — SYNC-20261001-002 (CP-20261001-003)
+**Exact source now held (2026-12-06):** `TX-ROOT-20261001-001` messages 0561–0792; this sync is at 0791–0792. Callback chunk 457.  
 
 ### Private morning roleplay and relationship beats  
 - Mira and Phill continued the new-hunter / experienced-instructor fantasy while still in bed. Mira explicitly rejected blind obedience and framed good instruction around attention, thought, earned trust, questioning when needed and learning from mistakes. They discussed both eager/shy and talented/bratty student variants, with Mira preferring earned praise and slow professional-boundary erosion over arbitrary control.  
@@ -692,7 +695,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 
 ---  
 ## Coverage Repair Timeline — SYNC-20261001-003  
-**Recovered from the ordered Shopping Trip source span (CP-20260929-002 → CP-20260930-002):**  
+**Recovered from the ordered Shopping Trip source span (CP-20260929-002 → CP-20260930-002), now held exactly as `TX-ROOT-20260930-001`:**  
 - Phill and Villy's extended Go analysis settled on an **in-world** first-move/tempo value of **6.3**. Phill named the result the **Silly Silly Snake Theorem**; Villy objected to the name but accepted the result and joking co-authorship. This is story canon only and must not be presented as a real-world mathematical/Go claim.  
 - Phill explicitly said he wants to **join the Order of the Malefic Viper**. The proposed application is intentionally comedic: arrive with Jake and Villy and reduce the interaction to demanding a "badge." No membership, credential, badge type, registration rule or completed application is established yet.  
 - Phill offered to run **free bowcraft/bow-maintenance courses** when he has time, aimed especially at the Pantheon of Life's unusually archer-heavy population. A possible format is a consenting client's discounted commission used as a teaching piece, plus a "bring your own project" session for analysing students' technique. Nothing is scheduled or formally organized.  
@@ -702,6 +705,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 
 ---  
 ## Live Timeline Sync — SYNC-20261001-004
+**Exact source now held (2026-12-06):** `TX-ROOT-20261001-002` ("Pancake Defense Dialogue", dated by its own sync), messages 0001–0194; this sync is at 0193–0194. Callback chunk 458.  
 
 ### Thursday — Floor 80 city break / City Floor 16  
 - Stronger chapter chronology was reconciled into the live state: **Floor 80 is complete** and the party is on **City Floor 16**. Broad older timing descriptions are treated as approximate; the working run duration is about **nine, nearly ten, years**, leaving roughly forty-one years of the fifty-year Nevermore allowance. Explicit local durations still outrank this broad estimate.  
@@ -736,7 +740,19 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 - Artemis confirmed she currently has no divine Chosen.  
 - Phill stated that he is happy with the current Phill↔Artemis relationship and is not requesting a Blessing; his curiosity was prompted partly by prior discussion with Aeon that multiple Blessings might theoretically be possible for someone with Phill's unusual architecture.  
 - Artemis described her own criteria: she would care less about existing strength/talent than about respecting how someone walks their Path; they must learn without becoming her imitation, retain the ability to refuse/disagree, pursue something genuinely their own, adapt honestly when the hunt changes, and remain independent.  
-- Her strongest criterion: she would need to want the relationship even if the Blessing gave the person no power, prestige or other mechanical benefit. The conversation ended with neither offer nor rejection.  
+- Her strongest criterion: she would need to want the relationship even if the Blessing gave the person no power, prestige or other mechanical benefit. The conversation ended with neither offer nor rejection.
+
+### Coverage repair — exact source `TX-ROOT-20261001-002` (Pancake Defense Dialogue)
+The full ordered source for CP-20261001-003 → CP-20261001-005 is now held as `TX-ROOT-20261001-002` (205 messages; the four uncaptured replies are after the sync, in the out-of-story drawing requests). Audited against this section on 2026-12-06: every fact above is confirmed. Recovered details the compacted record left out:  
+- At breakfast Phill rang Jake's bell while patting his shoulder, then called him "Jakey-poo." He said he never weaponises genuine affection, and Jake agreed that genuine hugs are sacred (0003–0008).  
+- Villy adopted the joke tagline **"Vilastramoz: I'm Character Building"**. Phill offered the Order a slogan: **"The Order of the Malefic Viper — we build alchemical labs and character"** (0015–0020).  
+- Phill does consultancy pro bono for friends. He will accept payment from Villy in alchemical ingredients that are interesting rather than rare, and Villy approved of that (0023, 0039–0040).  
+- Invocation etiquette: Jake avoids swearing to Artemis because it would cause problems. Artemis approved Phill invoking her name when a prey dodges a good shot by luck, as long as he takes the lesson about complacency and entropy (0027–0034). Villy promised that if Phill blows up a potion with the wrong leaves, he will leave him sitting there smoking first (0035–0036).  
+- Jake conditionally agreed that if Schedule J Option 17 ever happens, Phill may say Jake is temporarily his chosen, lowercase (0126). Option 17 itself remains unaccepted.  
+- The "relational ouroboros": a hypothetical chain (if Villy were Phill's chosen) running Villy → Snappy → Sandy → Jake → Meira → Duskleaf → back to Villy. Phill could ask a Malefic Order hall master to direct him to "my chosen's companion's Chosen's best friend's Order-home housemate's patron's master." Villy wants to be standing beside the hall master when they work it out. Villy confirmed Duskleaf is his direct disciple (0159–0168). Comedy only; no new bond or right.  
+- Phill's first Covenant knock task: in an over-grand mental voice he asked Artemis to clap once and give Jake no explanation. She did; Phill praised her ("Excellent work my chosen", "I'm proud") and she accepted it (0177–0184).  
+- **Coverage result:** `COVERAGE-REPAIR-20261001-003` is closed as SOURCE VERIFIED, and SYNC-20261001-004's coverage is complete.
+  
 ## Live Timeline Sync — SYNC-20261002-001  
 ### Betting settlement and tattoo cleanup  
 - After the Thursday trial, Phill explicitly paid the winning-side monetary stakes: 14 Vex Coins to Jake, 7 Vex Coins to Art, 14,000 credits to Billy and 7,000 credits to Morenaga.  
@@ -769,6 +785,7 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 
 ---  
 ## Live Timeline — SYNC-20261002-002  
+- **Recovered detail (`TX-ASC-20261003-001` 0003–0045):** before the Sim-Jake purchase, Phill's mock first-year act turned into a numbered **"Fun Thayne facts"** riff at Jake's expense (thirteen facts, including the banana musa, the pet eels and Hawkie). Comedy only; no new facts about Jake are established by it.  
 - After the Thursday post-trial period, Phill purchased Eve's bespoke one-attempt peak-C Sim-Jake scenario for 100,000 Nevermore Points from his eventual run total. The simulation was temporary/high-fidelity, not a resurrection or independent historical Jake, and carried no direct reward.  
 - Phill deliberately prepared for the fight by modelling Jake, examining Bloodline integration and reducing his own empathic interference. In the encounter he first severed Sim-Jake's Bloodline-to-bearer relationship, later severed visual input from conscious processing through a relational route, and killed the simulation with an arrow. The method badly scared and hurt real Jake, but Jake remained present, explicitly reaffirmed brotherly love and did not treat Phill as lost.  
 - After restoring empathy, Phill suffered a severe emotional collapse and asked Eve for help. Eve respected his requested separation and offered physical comfort only after consent. The later crisis care did not resolve Eve/Phill romance.  
@@ -793,7 +810,8 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 ---
 
 ## ALT Timeline Import — ALT-SYNC-20261003-001  
-**Source:** explicit promotion into ALT of the ordered 2026-10-03 `NonCanon` export after its standalone `/noncanon` activation. The export reports `messageCount: 1257` and `orderVerified: true`. Adapter-level duplicate user capture rows are not double-counted as separate story actions. MAIN is unaffected.
+**Source:** explicit promotion into ALT of the ordered 2026-10-03 `NonCanon` export after its standalone `/noncanon` activation. The export reports `messageCount: 1257` and `orderVerified: true`. Adapter-level duplicate user capture rows are not double-counted as separate story actions. MAIN is unaffected.  
+**Exact source now held (6 Dec 2026):** `TX-ASC-20261003-001` (the owner's 3 Oct 2026, 8:51 PM chat; `/noncanon` at message 0333; this section's endpoint is message 1165). Callback chunk 455 gives message locators.
 
 ### Retrospective addition to the Floors 81–94 timeskip — Phill / Artemis  
 - During the skipped years, Phill and Artemis spoke frequently through their non-divine Chooser↔Chosen deliberate-word channel.  
@@ -933,14 +951,15 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 ### Artemis stops hiding behind the Chosen role  
 - Phill asked whether anything was wrong between Artemis and Jake. Artemis said their relationship was good, but acknowledged she had been leaning harder into being Phill's Chosen than the Covenant required because she was avoiding examining her feelings.  
 - Phill asked whether she wanted the Covenant terms changed. Artemis said the Covenant itself was not the problem: she still valued its revocability, nonownership, consent and deliberate choice, and genuinely liked being Phill's Chosen.  
-- Artemis refused to structurally deepen the Covenant merely to avoid figuring out what she actually wanted.  
+- Artemis refused to structurally deepen the Covenant merely to avoid figuring out what she actually wanted, while saying that afterwards **“I think I might want our bond to become something more.”**  
 - Artemis then confessed plainly: **“I think I've fallen for you.”**  
 - She explicitly said the feelings were **not because of the Covenant and not because Phill chose her**; she had used those facts as a convenient explanation for wanting his attention, praise, company and usefulness.  
 - Artemis reaffirmed without hesitation that she loves Jake and did not want the new feelings to make that relationship smaller.  
 - When Phill asked what she wanted, Artemis answered that she wanted Phill—**not instead of Jake, not at Jake's expense, not secretly**—and wanted a chance to discover what could exist between them while keeping the Chosen bond because she continued choosing it.  
 - Artemis admitted she wanted to kiss Phill.  
 - Phill did **not** accept immediate escalation. He took her hand and said they should do nothing they would regret: Artemis should talk to Jake, Phill would talk to Mira and Art, and they should not begin anything with betrayal.  
-- Artemis agreed.
+- Artemis agreed: **“I don't want the first real thing between us to be something we have to hide afterward.”** She thanked him “for not making this easier in the wrong way.”  
+- **Date and source:** this is the start of the Phill↔Artemis romance, **3 Oct 2026** (real-world chat date), on Floor 100 after the Nevermore run, `TX-ASC-20261003-001` messages 0575–0584.
 
 ### Immediate disclosure to Mira / Art and Jake  
 - Phill told Mira and Art that same night and replayed Artemis's confession/response accurately.  
@@ -975,7 +994,9 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 - Artemis later told Phill that his sincere pride/value statements mattered specifically because he does not counterfeit important feelings.  
 - Phill and Artemis agreed on a future **proper hunt wager**: loser must look the winner in the eyes and admit the winner was the **superior hunter for that hunt**. It has not occurred.  
 - They discussed using a B-grade Artemis incarnation so the hunt would genuinely challenge Phill; no match took place in the source.  
-- Artemis and Phill later exchanged explicit declarations of love:  
+- **Origin of “prey”:** during the flirting that set up the wager, Phill locked eyes with Artemis and mouthed **“prey”** (0709), then said that next time she would be “on your back. Like a good little prey” (0713). At the waffle breakfast it became **“my pretty little prey, until proven otherwise”** (0877–0881).  
+- **“This prey does.”** When Artemis said “this prey does” (enjoys it when prey fights back), Phill formed the words **“this prey does - My chosen”** on his own inner forearm (0949). Artemis inspected it, called him a menace and promised to give him worse sentences to immortalize. Whether the marking is persistent was not stated. She answered his “my prey” with **“My hunter”** (0952).  
+- Artemis and Phill later exchanged explicit declarations of love, through the Covenant channel while Phill (as Vex) and Fen lay on her lap at the waffle restaurant (0997–1002):  
   - Artemis: **“I think I do” / “I fell in love with you too.”**  
   - Phill: **“I love you Artemis. I choose you.”**  
   - Artemis: **“I choose you too.”**  
@@ -1043,14 +1064,14 @@ The previously uncaptured continuation is now supplied by the verified `Last Sce
 ### Exact imported endpoint  
 - The conversation turned to Phill's prior dramatic platonic love speech to Jake at the inn, from shortly after Jake had seen Phill's emotions through the title and Phill declared **“you are loved.”**  
 - Phill pulls up a recording because he has one and begins to play it, intending the group to comment during the replay.  
-- **No assistant response exists after that user action in the promoted source.**  
+- **No assistant response exists after that user action in the promoted source.** (In `TX-ASC-20261003-001` the replay continues at message 1166, which is ALT-SYNC-20261003-002's source.)  
 - A following OOC clarification identifies which old speech Phill means; the final user “?” is a request for continuation, not an additional story event.  
 - **ALT resumes here:** recording initiated; no reactions/comments to the replay are established yet.
 
 ---
 
 ## ALT Timeline Continuation — ALT-SYNC-20261003-002  
-**Source:** explicit promotion of `NonCanon_2026-10-03T20-00-46-186Z.json` into ALT as a direct continuation of ALT-SYNC-20261003-001. The export begins with the assistant response to the prior unresolved recording-replay action, so that user action is not duplicated.
+**Source:** explicit promotion of `NonCanon_2026-10-03T20-00-46-186Z.json` into ALT as a direct continuation of ALT-SYNC-20261003-001. The export begins with the assistant response to the prior unresolved recording-replay action, so that user action is not duplicated. Exact source now held as `TX-ASC-20261003-001` messages 1166–1295.
 
 ### The “you are loved” recording is replayed  
 - The old recording plays in full for the present group. Jake repeatedly protests the theatricality while Mira, Art, Artemis, Eve and Villy review it with varying degrees of affection and mockery.  
@@ -2146,3 +2167,17 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - **Lunch with Caleb.** Phill teleports Caleb in and tells him the wedding date, the custom reality, his wealth (about 18 sextillion credits liquid), multiversal resurrection, that Clara is the System and his sister, that he is the god The Unbound, and his three Chosen (Aven, Clara, Novi). Caleb accepts it all and is proud.
 - **Source note:** sources `TX-ASC-20261205-054`..`-073` (the owner-edited 602-message export, replacing the earlier gap GAP-ASC-20261205-001).
 - **Evening of Day 109 and morning of Day 110 (`TX-ASC-20261205-054`..`-057`, replayed from `ALT-CP-20261205-090` after a rollback):** Clara chose sister; Aven's Auntie Clara; Umbra paid the bill; Villy's family offered a home in Aven's world; Novi accepted both True Blessings; Phill and Umbra chose **January fifth (Day 140)** with a paintball tournament by day and an evening ceremony; 6:1 time-dilated cuddles; breakfast with Novi; teleport home as Make Make and Stab Stab.
+
+## 6 December — the independent multiverse: Tonken's tea, Lydia, the Fourth Circle and a first date (ALT-CP-20261206-093 and ALT-SYNC-20261206-190; `TX-ASC-20261206-001` and `TX-ASC-20261206-002`; callback 459; `02` §1.37)
+- **Clock.** Not stated after Day 110 lunch (12:00 MST, the last confirmed time); the visit took "an afternoon" (0205) and the date began at 19:00 local time in the independent multiverse.
+- **The fork becomes real (`TX-ASC-20261206-001`, CP093).** From Clara's observation chamber (made at the Order's garden-terrace restaurant) Phill met the Phill of the emotional-suppression fork, who restored his emotions, chose a C-grade restart with his identity kept, and is with Mira and Art. Phill's and his counterpart's Records made that multiverse independent and persistent; local Saelira and Aven were brought into its present intact and met Tonken; Phill gave local Jake the S-grade Sacred Kestrel and took tea at Tonken's table.
+- **Gifts and goodbyes (`-002` 0005–0019).** Local Jake: Genesis Horizon Armour and Quiver. Local Villy: Divine Genesis Artisan Armour and alchemical apparatus. Farewells to Saelira, Aven and Tonken.
+- **Local Jake and Artemis (0020–0083).** Phill tells Artemis he is from another reality and that they are dating there; recounts her confession and explains the Covenant (non-divine, voluntary, "chosen" a fond name). Their histories are shared up to the Sim-Jake fight. "You're still my brother." He tells the meeting-Umbra story, gives Jake a private note of things Artemis likes, and suggests she visit her Phill. Home observers: Jake, Villy, Umbra and Clara.
+- **Nevermore (0084–0141).** Through the pit entrance; asks the Wyrmgod for Eve. Tells Eve he is from another reality and that he and his Eve are in love; a one-directional experience covenant (`EXP-ASC-0508`); [Endless Tongues] now includes the Void dwellers' language; Clara is the System, his sister and an Order student; offers Eve voluntary individuality; builds autonomous dungeon maintenance with her and the Wyrmgod (`EXP-ASC-0509`).
+- **Café by the lake (0142–0177).** Tells Eve and the Wyrmgod about the dragon flinch and fight, Valdemar, Oras and opt-in resurrection; demonstrates [Architecture Beyond the Foundations of Reality] (`EXP-ASC-0510`); a second body with a million threads goes to the Wyrmgod's lab (it recombines on return; the research continues remotely).
+- **Lydia (0176–0199).** The local System talks with Clara, ratifies Genesis Restoration Services and Planetary Commissioning (19.839 sextillion MC commitment; 1.225 sextillion MC a year guaranteed), and becomes an independent individual named **Lydia**; Lydia and Clara keep a connection. OOC ruling: Jake's name is Jake, not Jacob.
+- **Home (0200–0231).** Goodbyes to Eve, Lydia, Jake, Artemis, Mira, Art and the counterpart ("Live."). Back beside Umbra. DPA-000003 (+2,892 levels, Second Circle); the Records went up (+234tn net); Phill assimilates 581tn RU to **4,000 / 4,000 / 4,000, Fourth Circle**.
+- **Little Moon (0232–0292).** A 1 RU Umbra plushie that says "Stab". Phill takes it to the local Umbra at the Court of Shadows (they had never met): "I got rid of a god I didn't like" (the local Phill's divinity); she asks him to dinner at seven. His Umbra approves ("If something develops between you, we'll navigate it together"). He books 19:15 at the restaurant his Umbra once took him to (a third chair for Little Moon; 100,000 MC tip).
+- **Valhal (0293–0358).** Meets the local Gudrun; a tailor fits a charcoal jacket and crescent-moon cufflinks (12,500 MC, 50,000 MC tip); two spars (`FIGHT-ASC-0247`, `FIGHT-ASC-0248`: Gudrun concedes the unarmed one); a stone "too heavy for Valdemar to lift" for her husband.
+- **First date (0359–0456).** Dinner, then her walk. He tells her about his fiancée Umbra, his partners, Caleb ("You asked to speak to his manager"), Novi and his C-grade win over a goddess. In her Shadow Realm he conducts its resonance and she plays along (`EXP-ASC-0514`). Tea and reading in her sitting room; a picnic planned; a covenant gem to reach him (`EXP-ASC-0515`). "Goodnight, my lovely menace."
+- **Home again (0457–0514).** He shows his Umbra the date. Clara makes Little Phill, Little Novi, Little Jake and Little Villy; Jake and Villy are summoned ("excitement and whimsey") and squeeze themselves. Endpoint 0514: Villy, "Official Viper merchandise, huh? Where's my cut?"

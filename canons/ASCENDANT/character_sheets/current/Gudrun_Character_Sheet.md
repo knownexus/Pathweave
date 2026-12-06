@@ -35,3 +35,6 @@
 
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - At the dinner bell for Valdemar's fight ("THAT'S NOT WHAT I MEANT!" / "MY WONDERFUL, BEAUTIFUL WIFE!"). Agreed a **purely martial armed duel with Phill on 6 Dec** (equalised attributes; his processing speed is not a skill, so it stays).
+
+## 6 December 2026 — `ALT-SYNC-20261206-190` (`TX-ASC-20261206-001`..`-002`; callback 459)
+- **Counterpart only:** the independent multiverse's Gudrun met Phill with Little Moon, chose his date clothes with a tailor and sparred him twice (no decision armed; conceded unarmed). New friend; will deliver a stone "too heavy for Valdemar to lift". The home Gudrun is unchanged.

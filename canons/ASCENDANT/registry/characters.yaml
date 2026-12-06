@@ -317,3 +317,23 @@ characters:
     name: Local Jake
     aliases: []
     sheet: character_sheets/Independent_Multiverse_Tea_Table.md
+  - id: CHR-independent-umbra
+    name: Local Umbra
+    aliases: [the other Umbra, multiverse-2 Umbra]
+    sheet: character_sheets/current/Umbra_Character_Sheet.md
+  - id: CHR-independent-gudrun
+    name: Local Gudrun
+    aliases: []
+    sheet: character_sheets/current/Gudrun_Character_Sheet.md
+  - id: CHR-independent-eve
+    name: Local Eve
+    aliases: []
+    sheet: character_sheets/current/Nevermore_Eve_Character_Sheet.md
+  - id: CHR-independent-artemis
+    name: Local Artemis
+    aliases: []
+    sheet: character_sheets/Independent_Multiverse_Tea_Table.md
+  - id: CHR-lydia
+    name: Lydia
+    aliases: [the local System, the independent multiverse's System]
+    sheet: character_sheets/Independent_Multiverse_Tea_Table.md

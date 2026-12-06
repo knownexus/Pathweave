@@ -2394,3 +2394,89 @@ Location: the Void outside Void Base Camp
 Outcome: Unfinished: Oras leads in the Void, both wounded; stopped by Phill's dinner countdown for Gudrun. **Left unfinished by owner ruling (5 Dec).**
 Tags: #valdemar #oras #void-god
 Source: callback 449.
+
+## FIGHT-ASC-0240 — The tiny mana-civilization siege: Phill's tiny army vs. Art's fort
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-003_messages-0201-0300.md msg 0203 — "*while i sit there watching I make a tiny bow and "
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-003_messages-0201-0300.md msg 0298 — "*Tiny Phill’s squad was about to be swallowed.* Th"
+Kind: battle · Status: completed · Who: Phill's mana constructs (Tiny Phill, Tiny Arnold, engineers, knights, drone) vs. Art's fort and defenders · Watching: Jake, Mira, Eve; Goddess Artemis arrives during it
+Location: Nevermore, the party's room during Jake's mana-bow lesson (pre-fork, SYNC-20261002-002)
+Outcome: Harmless miniature war; Tiny Phill's siege engines and drone flatten Art's defences; Art's defenders surrender. Tiny Phill's nose kiss to Art was the only direct real-Phill intervention. The constructs were not established as sentient people.
+Tags: #tiny-phill #arnold #art #siege #pre-fork
+Source: callback 455.
+
+## FIGHT-ASC-0241 — The Last Hunt: the party vs. the adaptive spatial entity — Floor 100
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-004_messages-0301-0400.md msg 0369 — "if it hasn't announced itself, its not friendly *I"
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-004_messages-0301-0400.md msg 0382 — "*Phill’s hand closed on nothing visible.* *But the"
+Kind: monster · Status: completed · Who: Phill, Jake, Mira, Art vs. an unnamed adaptive spatial entity · Watching: —
+Location: Nevermore Floor 100, "The Last Hunt"
+Outcome: The entity adapts to relational interception and committed-action exploitation; Phill switches to Desolation sweeps, then clamps its sight/hearing-to-processing connections and the team kills it. Its death reshapes the floor's paths.
+Tags: #floor-100 #the-last-hunt #desolation #party
+Source: callback 455.
+
+## FIGHT-ASC-0242 — Phill vs. the stronger beast on Jake's route ("The Apex Is a Direction")
+Start: TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-004_messages-0301-0400.md msg 0399 — "You say its too strong, lets test that theory, if "
+End:   TX-ASC-20261003-001 canons/ASCENDANT/transcripts/sessions/2026-10-03/TX-ASC-20261003-001/shard-005_messages-0401-0500.md msg 0416 — "*Phill drew the bow.* The tone of the hunt changed"
+Kind: monster · Status: completed · Who: Phill vs. a beast stronger than him · Watching: Jake, Mira, Art; the duplicate "Other Phill"
+Location: Nevermore Floor 100, Jake's route
+Outcome: Phill folds its defensive response into his shots ("the Valdemar special"), layers Desolation and [Wounds the Soul Remembers], then punches through its charge with [The Hunt Takes What Is Returned]. Given one chance to leave, the beast retreats: "Target surpassed without destruction."
+Tags: #floor-100 #jakes-path #apex #redirection
+Source: callback 455.
+
+## FIGHT-ASC-0243 — Goddess Artemis's arrow challenge: "Prey"
+Start: TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-011_messages-1001-1094.md msg 1039 — "*i stand in the middle of the clearing* here works"
+End:   TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-011_messages-1001-1094.md msg 1048 — "*Phill keeps walking.* *No pause. No feint. No las"
+Kind: test · Status: completed · Who: Phill vs. Goddess Artemis (real body) · Watching: Jake, Mira, Art, Villy
+Location: forest-based Nevermore training area
+Outcome: Phill narrowly dodges the first shot. On a voluntary second attempt he walks at her, dodges after release, closes, and taps her forehead: "Prey."
+Tags: #artemis #prey #archery #pre-fork
+Source: callback 456.
+
+## FIGHT-ASC-0244 — Phill vs. Goddess Artemis: the Floor 48 Dharma Monkey date hunt
+Start: TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-011_messages-1001-1094.md msg 1051 — "*i smile* 48th floor. *Artemis moves us both to th"
+End:   TX-ROOT-20260930-001 canons/ROOT/transcripts/sessions/2026-09-30/TX-ROOT-20260930-001/shard-011_messages-1001-1094.md msg 1070 — "*Artemis straightens as Phill releases her, one ha"
+Kind: duel · Status: completed · Who: Phill vs. Goddess Artemis (with a [Dharma Monkey] as the other win condition) · Watching: —
+Location: Nevermore Floor 48
+Outcome: Phill hunts Artemis's hunt of the monkey, uses a ~0.01-second sensory delay to make her miss the grab, steps through the predator↔prey connection with [Stride Along the Paths Between] and wins with a knife at her carotid. Artemis concedes; the monkey escapes.
+Related: FIGHT-ASC-0243
+Tags: #artemis #date #floor-48 #dharma-monkey #pre-fork
+Source: callback 456.
+
+## FIGHT-ASC-0245 — Jake vs. Goddess Artemis: distraction trial, baseline round
+Start: TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-001_messages-0001-0100.md msg 0057 — "Begin! ---"
+End:   TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-001_messages-0001-0100.md msg 0058 — "*The arena barrier sealed with a low pulse of mana"
+Kind: spar · Status: completed · Who: Jake vs. Goddess Artemis (normal gear) · Watching: Phill, Mira, Art, Villy, Blue, Billy, Morenaga
+Location: the arena Phill and Jake used for their baseline match (City Floor 16)
+Outcome: Two extremely close mutual-lethal-line exchanges: a tie, twice.
+Related: FIGHT-ASC-0246
+Tags: #jake #artemis #distraction-trial #pre-fork
+Source: callback 458.
+
+## FIGHT-ASC-0246 — Jake vs. Goddess Artemis: distraction trial, outfit round
+Start: TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-001_messages-0001-0100.md msg 0069 — "Begin! ---"
+End:   TX-ROOT-20261001-002 canons/ROOT/transcripts/sessions/2026-10-01/TX-ROOT-20261001-002/shard-001_messages-0001-0100.md msg 0070 — "*The signal flashed.* Artemis moved first. Not sid"
+Kind: spar · Status: completed · Who: Jake ("Unfairly Formal") vs. Goddess Artemis ("The Misdirection") · Watching: Phill, Mira, Art, Villy, Blue, Billy, Morenaga
+Location: the same arena
+Outcome: Jake finds Artemis's hidden Flutters mid-fight, then kicks Hubris across the stone instead of catching it; Artemis tracks the bow and Jake lands his lethal line first by about 0.2 s (Morenaga). Jake wins the fight, and Phill rules the kick the decisive distraction.
+Related: FIGHT-ASC-0245
+Tags: #jake #artemis #distraction-trial #hubris #pre-fork
+Source: callback 458.
+
+## FIGHT-ASC-0247 — Phill vs. Gudrun (multiverse 2): armed spar, twin short swords
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-004_messages-0299-0398.md msg 0325 — "*i conjure my 2 short swords and take a stance* --"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-004_messages-0299-0398.md msg 0332 — "*Gudrun's smile widens.* **Gudrun:** “Ah. That exp"
+Kind: spar · Status: completed (paused by Gudrun) · Who: Phill (twin short swords) vs. Gudrun (training weapon) · Watching: Little Moon (referee)
+Location: a Valhal training ground, second multiverse
+Outcome: Purely martial, Paths not doing the work. Phill fights with the technique built from his Valdemar training ("I prefer to only respond to what is real, not what might happen"). No decisive advantage either way; Gudrun calls a halt, delighted ("You're making me reconsider some habits I've had for a very long time").
+Related: FIGHT-ASC-0248
+Tags: #gudrun #valhal #spar #valdemar-style #little-moon #multiverse-2 #post-cp093
+Source: callback 459.
+
+## FIGHT-ASC-0248 — Phill vs. Gudrun (multiverse 2): unarmed spar, grappling allowed
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-004_messages-0299-0398.md msg 0335 — "*i dismiss my swords and take a much lighter stanc"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-004_messages-0299-0398.md msg 0340 — "*Gudrun laughs with you, thoroughly immersed in th"
+Kind: spar · Status: completed · Who: Phill (unarmed, light stance) vs. Gudrun · Watching: Little Moon (referee)
+Location: the same Valhal training ground
+Outcome: Victory by submission or decisive advantage. Phill uses the redirection style from the Jake spar after Valdemar ("hit what is true"; the ruling at 0336 cites 04_Timeline.md): he leads her own strikes into his, and commits only when she gives him nothing to redirect. Phill secures a decisive advantage and Gudrun concedes ("Well earned!"); she invites him to make it regular. Then the stone "too heavy for Valdemar to lift" (0345).
+Related: FIGHT-ASC-0247
+Tags: #gudrun #valhal #spar #unarmed #hit-what-is-true #little-moon #multiverse-2 #post-cp093
+Source: callback 459.

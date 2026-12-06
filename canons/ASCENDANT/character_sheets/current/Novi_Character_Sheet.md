@@ -14,3 +14,6 @@
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - **Learned her father is a god** (owner: she did not know) at home, and at dinner that **Clara is the System**, his second Chosen and his employer as auditor ("Dad. You made the SYSTEM your Chosen?!"). Saw the design interface; learned the four-hour day and Phill's System-rewards contract.
 - On 5 Dec evening, Novi reviewed and **accepted both parents' True Blessings**, choosing both as her Chosen. Phill's [True Blessing of The Unbound] has title [Chosen of The Unbound] and personalised skill [The Freedom to Become] with Sanctuary of the Self, The Unwritten Workshop, Harmony Across Disciplines, The Courage to Explore and A Horizon of Her Own. Umbra's prepared personalised skill is [Shadows of Endless Expression]; the captured source does not record its Blessing title or further mechanics. Novi affirmed that being their daughter remains her favourite title; no Court membership is implied.
+
+## 6 December 2026 — `ALT-SYNC-20261206-190` (`TX-ASC-20261206-001`..`-002`; callback 459)
+- Adores Little Moon ("SHE TALKS!"); asked for a tiny Daddy ("Hey, Umbra…") and secretly made Little Novi with Auntie Clara ("Mum! Dad's doing something again!"); set up the sofa ambush for Jake and Villy.

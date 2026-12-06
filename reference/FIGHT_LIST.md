@@ -245,5 +245,14 @@
 | FIGHT-ASC-0237 | Phill vs. Valdemar: the death match | duel | Phill vs. Valdemar | TX-ASC-20261201-014 #0024 |
 | FIGHT-ASC-0238 | Phill vs. Oras the All-Seeing | duel | Phill vs. Oras | TX-ASC-20261205-015 #0011 |
 | FIGHT-ASC-0239 | Valdemar vs. Oras | duel | Valdemar vs. Oras | TX-ASC-20261205-018 #0027 |
+| FIGHT-ASC-0240 | The tiny mana-civilization siege: Phill's tiny army vs. Art's fort | battle | Phill's mana constructs (Tiny Phill, Tiny Arnold, engineers, knights, drone) vs. Art's fort and defenders | TX-ASC-20261003-001 #0203 |
+| FIGHT-ASC-0241 | The Last Hunt: the party vs. the adaptive spatial entity — Floor 100 | monster | Phill, Jake, Mira, Art vs. an unnamed adaptive spatial entity | TX-ASC-20261003-001 #0369 |
+| FIGHT-ASC-0242 | Phill vs. the stronger beast on Jake's route ("The Apex Is a Direction") | monster | Phill vs. a beast stronger than him | TX-ASC-20261003-001 #0399 |
+| FIGHT-ASC-0243 | Goddess Artemis's arrow challenge: "Prey" | test | Phill vs. Goddess Artemis (real body) | TX-ROOT-20260930-001 #1039 |
+| FIGHT-ASC-0244 | Phill vs. Goddess Artemis: the Floor 48 Dharma Monkey date hunt | duel | Phill vs. Goddess Artemis (with a [Dharma Monkey] as the other win condition) | TX-ROOT-20260930-001 #1051 |
+| FIGHT-ASC-0245 | Jake vs. Goddess Artemis: distraction trial, baseline round | spar | Jake vs. Goddess Artemis (normal gear) | TX-ROOT-20261001-002 #0057 |
+| FIGHT-ASC-0246 | Jake vs. Goddess Artemis: distraction trial, outfit round | spar | Jake ("Unfairly Formal") vs. Goddess Artemis ("The Misdirection") | TX-ROOT-20261001-002 #0069 |
+| FIGHT-ASC-0247 | Phill vs. Gudrun (multiverse 2): armed spar, twin short swords | spar | Phill (twin short swords) vs. Gudrun (training weapon) | TX-ASC-20261206-002 #0325 |
+| FIGHT-ASC-0248 | Phill vs. Gudrun (multiverse 2): unarmed spar, grappling allowed | spar | Phill (unarmed, light stance) vs. Gudrun | TX-ASC-20261206-002 #0335 |
 
-239 fights.
+248 fights.
