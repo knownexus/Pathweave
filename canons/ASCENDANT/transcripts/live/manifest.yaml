@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 189
-total_captures: 152
-total_messages: 2736
+next_sequence: 190
+total_captures: 153
+total_messages: 3310
 last_capture:
-  id: CAP-ASC-20261205-000188
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261205-000188.md
-  sha256: b55d275a25c752a5d6eb8cef02bffdd6cea70cc2759e00a0866b265cf2c82fc2
-  message_count: 65
+  id: CAP-ASC-20261206-000189
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261206-000189.md
+  sha256: d611faef2608a463fedbd0a9b0b33274a2cf08f5925533632541f84870039746
+  message_count: 574
   overlap_with_previous: 0
 last_message:
-  role: USER
-  starts: "Clara, i'm curious How many of my record units would it cost to recreate something like the path of myriad choices, to see what would have happened if i'd joine"
-  ends: "ething like the path of myriad choices, to see what would have happened if i'd joined the court after my tutorial If someone from there found me instead of mira"
+  role: ASSISTANT
+  starts: "**Jake:** \"Fine. But you're not allowed to make disappointed noises.\" **Villy:** \"Oh, I want to watch this.\" *Jake begins laying his equipment out on the table,"
+  ends: "on too?\" **Villy:** \"I suspect Uncle Jake is about to receive a very thorough performance review.\" **Jake:** \"I preferred it when you were feeling sentimental.\""
