@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261205-092`
+- Last checkpoint ID: `ALT-CP-20261206-094`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261205-189` (PARTIAL: the exact 602-message "Resume roleplay setup" export `TX-ASC-20261205-054`..`-073` promoted into the stat sheet §1.36, Character Bible, Relationship Map, timeline, threads, mirrors, finances and the scene registry; GAP-ASC-20261205-001 and ALT-COVERAGE-REPAIR-20261205-017 resolved; semantic indexing of the 20 packages and the older source gaps remain open).
-- Next checkpoint sequence: `093`
-- Pending/PARTIAL ASCENDANT checkpoints: the earlier source-incomplete late-evening entry remains PENDING; GAP-ASC-20261205-001 is resolved; older source gaps remain unresolved. The Day 110 facts are merged (`ALT-SYNC-20261205-189`); exact attribute totals after [The Liberator of Unrecognised Existence] are an open item (`02` §1.36). Only resume point: ALT-CP-20261205-092 in 00_CURRENT_STATE.md.
+- Latest sync attempt: `ALT-SYNC-20261206-190` (PARTIAL: CP093 and the 6 Dec export `TX-ASC-20261206-002` promoted into the stat sheet §1.37, Character Bible, Relationship Map, timeline, threads, glossary, finances, mirrors and the scene registry; the older source gaps, the ten named coverage repairs and the indexing backlog remain).
+- Next checkpoint sequence: `095`
+- Pending/PARTIAL ASCENDANT checkpoints: the earlier source-incomplete late-evening entry remains PENDING; GAP-ASC-20261205-001 is resolved; older source gaps remain unresolved. The Day 110 facts are merged (`ALT-SYNC-20261205-189`); exact attribute totals after [The Liberator of Unrecognised Existence] are an open item (`02` §1.36). CP093 and CP094 are merged (`ALT-SYNC-20261206-190`). Only resume point: ALT-CP-20261206-094 in 00_CURRENT_STATE.md.
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`. (`ALT-COVERAGE-REPAIR-20261205-017` was resolved by `ALT-SYNC-20261205-189`.)
 
@@ -160,7 +160,7 @@ These MERGED entries were moved verbatim; the exact bytes are in the archive nam
 - **Transcript indexing:** `TX-ASC-20261205-051`..`-073` remain `semantic_index: pending` (callbacks not written); this sync promoted known deltas and did not drain the indexing queue. The ten older named coverage repairs remain open.
 
 ## ALT-CP-20261206-093 — Tonken's tea table
-**Status:** PENDING
+**Status:** MERGED by `ALT-SYNC-20261206-190` (facts in `04` 6 Dec, `03`, `01`, the independent-multiverse sheet; no numeric Record debit at CP093: the debit was reconciled later in `02` §1.37)
 **Source:** CAP-ASC-20261206-000189, TX-ASC-20261206-001 0001–0574 (six shards), read at 0896d82b9ce902b77ad0e699469e6a321c83d395. Setup 0001–0006; continuation from CP092 at 0007. Do not append overlapping TX-ASC-20261205-074..076 as new scenes. No full sync or backlog closure claimed.
 
 - **Scene and identity (0092–0112, 0474–0486, 0549–0574):** From the observation chamber Phill entered the emotional-suppression fork. He is now visiting that independent multiverse. Local Phill is elsewhere. Keep home observers and counterparts separate. Focus remains tracked via the existing slot. No new home-body allocation inferred.
@@ -168,3 +168,16 @@ These MERGED entries were moved verbatim; the exact bytes are in the archive nam
 - **Family and threads (0533–0540, 0550–0562):** Two four-thread substitutes went into the past. Local Saelira and Aven returned intact and met Tonken. Do not infer ongoing allocation or transfer home Aven's Chosen status.
 - **Equipment (0563–0574):** Visiting Phill brought local Jake to tea and gifted him S-grade Sacred Kestrel. Jake laid out his existing gear. No review yet. No loadout for Villy inferred.
 - **For later sync:** review counterpart identities, family and knowledge, bridge and Record accounting, body roster, equipment and transcript indexing. The home lunch clock is the last verified time, not a new reading.
+
+## ALT-CP-20261206-094 — Home after the independent multiverse: the plushie reveal (6 Dec)
+**Status:** MERGED in the same commit as `ALT-SYNC-20261206-190`. Endpoint `TX-ASC-20261206-002` msg 0514 (Villy: "Where's my cut?"). Location: Willowmere (`LOC-willowmere-estate`, INFERRED from "home in my multiverse"). Present: Phill, Umbra, Novi, Clara, Jake, Villy. Time: not stated (last confirmed Day 110, 12:00 MST). Registry: `BODY-make-make` moved to Willowmere, `with` the family, last message `TX-ASC-20261206-002 0514`. No new bodies (the date body and the Wyrmgod-lab body recombined).
+
+## ALT-SYNC-20261206-190 — The independent multiverse: Lydia, DPA-000003, Fourth Circle, Little Moon, Gudrun and the local Umbra (6 Dec)
+**Status:** PARTIAL (older source-incomplete entries, the ten named coverage repairs and the transcript indexing backlog remain; every fact below is MERGED). Sources `TX-ASC-20261206-001` (CP093) and `TX-ASC-20261206-002` (514 messages; callback 459). **Targets (all updated and reread):** `02_Phill_Stat_Sheet.md` (§1.37, Part A, currency line), `skill_sheets/Phill_Current_Mechanics.md`, `skill_sheets/Phill_Skills_Reference.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `10_World_Glossary.md`, `finances/00_PERSONAL_TREASURY.md`, `finances/01_TRANSACTION_LEDGER.md`, `finances/05_INCOME_AND_EXPENDITURE.md`, `registry/characters.yaml`, `registry/bodies.yaml` (and generated `registry.json`, `LOCATION_LOOKUP.md`), `00_CURRENT_STATE.md`, this ledger, and the character mirrors Phill, Umbra, Clara, Novi, Gudrun, Nevermore Eve and `Independent_Multiverse_Tea_Table.md`.
+- **Progression:** DPA-000003 +716 / +1,212 (+964 racial; +2,892) → 2,838 / 2,468 / 3,208 (Second Circle); Records +234tn net (−102tn spent, +480tn generated, 70:30); 706.108tn available; 581tn assimilated → **4,000 / 4,000 / 4,000, Fourth Circle**; 125.108tn left. Attributes **not reconciled** (open). All figures assistant-modelled, accepted in play.
+- **Lydia and contracts:** the local System became independent and named herself Lydia; Genesis Restoration Services and Planetary Commissioning ratified; 19.839 sextillion MC committed, 1.225 sextillion MC/year guaranteed (owner agreed, 0198); nothing credited (CON-001 memo).
+- **Money:** PAY-011 to PAY-013 (−162,500 MC); PAY-014 (dinner) UNRESOLVED (no amount). PT-MC 17,859,330,026,297,999,825,018 MC.
+- **Relationships:** first date with the local Umbra, approved by the home Umbra; local Gudrun a friend and sparring partner; local Jake, Artemis, Eve, the Wyrmgod and the counterpart family as in `03`. Counterparts carry no home-world knowledge beyond what Phill told them.
+- **New registry characters:** `CHR-independent-umbra`, `CHR-independent-gudrun`, `CHR-independent-eve`, `CHR-independent-artemis`, `CHR-lydia`.
+- **Owner rulings in the chat:** everyone in the independent multiverse knew Phill before the Sim-Jake divergence (0090–0091); Jake's name is Jake, not Jacob (0184); the Covenant with Artemis is non-divine and voluntary (0050).
+- **Indexing:** `TX-ASC-20261206-002` `semantic_index: done` (callback 459, `FIGHT-ASC-0247`..`0248`, `EXP-ASC-0508`..`0516`). `TX-ASC-20261206-001` remains `pending` (not re-indexed here).

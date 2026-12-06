@@ -41,3 +41,6 @@ Clara chose Phill as a brother rather than uncle; Jake welcomed her as his siste
 - **Order cover: Sis Sis.** Registered as Phill's guest; attended the soul magic class with Phill (Make Make) and Villy (Mix Mix); could not locate where her soulshape ends ("Perhaps there's a hereditary component"); joked "I haven't established which vegetable I am yet"; wrote notes for the whole class. Delighted by "My first day at school!". Needs her entrance test separately.
 - **Caleb.** Introduced herself as Clara Thayne, then "Yes. I'm the System"; accepted as sister. Heard "my god" slip (Phill covered). Known to Caleb as the System from now on.
 - **Family.** "Yesterday, there were two of us. Today, there are five." Loves being a Thayne ("I rather like the sound of that").
+
+## 6 December 2026 — `ALT-SYNC-20261206-190` (`TX-ASC-20261206-001`..`-002`; callback 459)
+- Ran the observation bridge; spoke with the local System and became friends with **Lydia** (connection kept open; strawberry tea); delivered DPA-000003 and regulated the assimilation to 4,000 ("All three perfectly aligned"); made Little Moon and the family plushies ("plushie confidentiality"); "Auntie Clara" to Novi.

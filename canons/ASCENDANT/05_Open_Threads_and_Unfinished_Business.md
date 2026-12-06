@@ -1368,3 +1368,17 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Classes:** Make Make's instructor timetable (Day 111 and Day 112); Clara's entrance examination; Willow (stories, communication); Phill's alternative soul-magic exercises; Gudrun's martial duel; Valdemar's spar; wedding planning that evening.
 - **Caleb:** not told how Phill ascended, his Circle, the Void and Oras, or Covenant and System-personhood mechanics; invitations to follow.
 - **Oras report research avenues** (hypotheses only): existential portability, Void-native Records, independent reality formation in the Void, cross-existential communication.
+
+## Additions — ALT-SYNC-20261206-190 (6 Dec; the independent multiverse; `02` §1.37)
+- **Progression:** attribute reconciliation for DPA-000003 (+2,892) and the 581tn RU assimilation to 4,000 / 4,000 / 4,000; any titles or skill evolutions from the visit (not assessed). (The Liberator-title reconciliation above is still open too.)
+- **Second-multiverse contracts:** 19.839 sextillion MC committed, 1.225 sextillion MC a year guaranteed; payment schedule and first settlements unreconciled; compensation for Lydia's and Eve's independence is separate and unset.
+- **Lydia and Clara:** their connection stays open until either ends it; joint research topics; Lydia may surprise Phill with an event; Artemis (local) wants to meet her.
+- **The two Eves:** Phill will talk to his Eve about meeting hers; the local Eve's individuality (offered, not decided) and her independent foundation; the Nevermore maintenance architecture rollout.
+- **The Wyrmgod:** the lab research on the walk-in reality crystal, continuing remotely.
+- **The local Phill:** wants to contact Jake and Artemis; Artemis will visit after he has had time with Mira and Art; Phill said he will "visit occasionally".
+- **Hunting:** the home Artemis and the local Artemis (and Jakes) going hunting together; visiting another multiverse "for a weekend".
+- **Local Umbra:** a picnic (she will be in touch) and Phill's choice of novel to read together; the covenant gem pendant; meeting the home Umbra one day; how dating her develops (the home Umbra: "we'll navigate it together").
+- **Local Gudrun and Valdemar:** regular spars; Valdemar receives the stone "too heavy for Valdemar to lift" (he has not met this Phill); Phill joked he might never be available when Valdemar is.
+- **Plushies:** the secret one-in-a-hundred lines of Little Moon, Little Novi, Little Jake and Little Villy are unrevealed; Villy asked for "my cut".
+- **Equipment:** local Jake's and local Villy's Genesis sets are gifts, not inventory sales; no PT-EQ deduction recorded.
+- **Clock:** the home clock after Day 110 lunch is not stated (the date ran from 19:00 local time).

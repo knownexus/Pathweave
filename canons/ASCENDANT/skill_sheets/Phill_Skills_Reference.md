@@ -108,7 +108,7 @@
 | [\[Convergence Without Horizons\]](#convergence-without-horizons) | Shared progression architecture | Shared architecture |
 
 
-**Phill now (5 Dec 2026, Day 110): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (1,874; Unique Lifeform, ×6.0), Class **[Guardian of the Inviolable Choice]** (1,752), Profession **[Architect of Unbound Horizons]** (1,996); **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. Chosen: Aven, Clara, Novi.
+**Phill now (5 Dec 2026, Day 110): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (4,000 from 6 Dec, `02` §1.37; was 1,874; Unique Lifeform, ×6.0), Class **[Guardian of the Inviolable Choice]** (4,000; was 1,752), Profession **[Architect of Unbound Horizons]** (4,000; was 1,996); **Fourth Circle**; **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. Chosen: Aven, Clara, Novi.
 
 **How this sheet is organised:** each track lists **every skill he holds now**, whatever grade it was gained at. Skills gained at A-grade, S-grade and divinity are all simply his Class, Profession or Race skills. When a skill evolved, the new skill **replaces** the old entry and names its predecessor; the old skill no longer exists (the full chain is in [History of skill changes](#history-of-skill-changes)). The System confirmed at each evolution that existing skills not evolved are kept (`TX-ASC-20261203-082`, `-084`, `-092`).
 

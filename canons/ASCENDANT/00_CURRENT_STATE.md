@@ -3,43 +3,45 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261206-093` — Tonken's tea table (the active scene): visiting Phill is about to review local Jake's equipment in the independent multiverse.
-**Latest sync attempt:** `ALT-SYNC-20261205-189` — PARTIAL. The exact 602-message "Resume roleplay setup" export (`TX-ASC-20261205-054`..`-073`) promoted; `GAP-ASC-20261205-001` resolved. Older source gaps and the indexing backlog remain.
+**Current checkpoint:** `ALT-CP-20261206-094` — Willowmere (the active scene): Phill's home (place inferred); Jake and Villy have just squeezed their own plushies.
+**Latest sync attempt:** `ALT-SYNC-20261206-190` — PARTIAL. Promoted CP093 (`TX-ASC-20261206-001`) and the 6 Dec export `TX-ASC-20261206-002` (the independent multiverse, Lydia, DPA-000003, Fourth Circle, Little Moon, Gudrun, the first date with the local Umbra). Older source gaps, the ten named coverage repairs and the indexing backlog remain.
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261206-001` msg 0574, **Tonken's tea table**: Jake has laid out his gear. His last line is “I preferred it when you were feeling sentimental.” Phill is next.
-**Provenance:** CAP-ASC-20261206-000189, packaged in six shards as TX-ASC-20261206-001. Messages 0001–0006 are setup, 0007 resumes CP092. Earlier overlapping captures are not additional events. Source through CP092: the owner-edited "Resume roleplay setup" export, `TX-ASC-20261205-054`..`-073` (602 messages; the OOC `[[sync]]` request and report at #513–#514 are not story). Earlier: CAP-ASC-20261205-000183 (`-051`), CAP-184 refresh report (`-052`, not a transcript), CAP-185 (`-053`: Clara Thayne naming). Earlier 5 Dec canon play remains `TX-ASC-20261205-001`..`-050`.
+**Saved endpoint:** `TX-ASC-20261206-002` msg 0514, **Willowmere**: Villy squeezes Little Villy ("For fuck's sake, Jake."), Jake squeezes Little Jake ("What the fuck, Phill?") and repeats it; Umbra is laughing on Phill's shoulder; Villy: "Official Viper merchandise, huh? Where's my cut?" Phill is next.
+**Provenance:** `TX-ASC-20261206-002` (the owner's 6 Dec 2026 export, 514 retained messages in 5 shards; callback 459). Messages 0001–0004 are a `[[refresh]]`; `[[start]]` at 0005 resumes CP093 exactly. Lines 0034–0040 repeat as 0042–0048 (an owner paste); they are one recounting, not two. CP093 source: CAP-ASC-20261206-000189 / `TX-ASC-20261206-001`. Source through CP092: `TX-ASC-20261205-054`..`-073`.
 **Rotation note:** the exact previous state is `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261204-089.md` (Git blob `52352e951cb43089689d2a763b0d37ca578eaa64`); earlier: `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261203-088.md` (blob `1396d1441acc769f580eac8df4734615edf99ae9`). **The only resume point is the current Resume instruction below.**
 
-## Resume instruction — ALT-CP-20261206-093
+## Resume instruction — ALT-CP-20261206-094
 
-**Location:** Tonken's tea table.
+**Location:** Willowmere.
 
-**Time:** 93rd era, Year 18, Day 110, 12:00 MST (last confirmed home clock at lunch, carried forward as a reference only. Elapsed time and the local clock at tea are unspecified).
+The chat says only "home in my multiverse", on a sofa; Willowmere (the Order residence where his divine body stayed) is INFERRED. Correct it if it is the Hearth manor.
 
-**Scope:** This is the independent multiverse from the emotional-suppression fork, not the earlier Court projection. “Local” is an identity qualifier only. Use ordinary names at the table. No home-world memories, gear, titles or private communications transfer to counterparts.
+**Time:** not stated. Last confirmed home clock: 93rd era, Year 18, Day 110, 12:00 MST (lunch). Since then: an afternoon in the independent multiverse, then the local Umbra's dinner at 19:00/19:15 local time and an evening at her home. Do not assert a home clock time.
 
-**Present:** Phill, Local Tonken, Local Saelira, Local Aven, Local Villy and Local Jake.
+**Privacy:** family only; ordinary names. At the Order, strangers still know only the personas (`00_ORDER_PERSONAS.md`).
 
-Phill is the visitor through Clara’s observation bridge. The Make Make slot tracks continuing focus, not a confirmed physical transfer of the D-grade avatar. Local Phill is elsewhere. Home observers are not seated here. Clara confirmed independence and a route home. A permanent two-way link is still under discussion (0472–0480).
+**Present:** Phill, Umbra, Novi, Clara, Jake and Villy.
+
+Phill's visiting body came home and recombined; the second body that went on the date "arrives" at 0458 and is the same Phill (no new body). The observation bridge to the independent multiverse can be reopened; a permanent link was not set up. Little Moon, Little Phill, Little Novi, Little Jake and Little Villy are on the sofa.
 
 **Scene IDs** (generated from `registry/bodies.yaml` by `control/tools/scene_registry.py --write`; edit the registry, not this block):
 
 ```yaml
 scene:
-  checkpoint: ALT-CP-20261206-093
-  location_id: LOC-tonken-tea-table-independent
+  checkpoint: ALT-CP-20261206-094
+  location_id: LOC-willowmere-estate
   focus_body: BODY-make-make
-  present: [CHR-phill, CHR-independent-tonken, CHR-independent-saelira, CHR-independent-aven, CHR-independent-villy, CHR-independent-jake]
-  endpoint: TX-ASC-20261206-001#0574
+  present: [CHR-phill, CHR-umbra, CHR-novi, CHR-clara, CHR-jake, CHR-villy]
+  endpoint: TX-ASC-20261206-002#0514
 ```
 
-**Exact endpoint** `TX-ASC-20261206-001` msg 0574 (Tonken's tea table): after accepting Phill’s S-grade Sacred Kestrel, Jake moves the biscuits and lays out predominantly S-grade armour, boots, bracers, cloak and accessories from different sources. Saelira moves her cup. Aven asks whether Uncle Jake is getting a lesson too. Villy jokes about a performance review. Jake: “I preferred it when you were feeling sentimental.” Wait for Phill. No inspection, detailed item list, replacement or upgrade has occurred.
+**Exact endpoint** `TX-ASC-20261206-002` msg 0514 (Willowmere): Phill sent "-jake, Villy: hello! Please come to my wonderful home for excitement and whimsey"; Novi lined up the five plushies; Jake and Villy arrived; Phill said "Official viper merch". Villy: "Official fucking what?", squeezed Little Villy and laughed ("Okay, that's fucking funny"; "Where's my cut?"); Jake squeezed Little Jake. Wait for Phill. Nobody has heard the secret one-in-a-hundred lines yet.
 
-**Just happened:** Local Phill returned to C-grade by choice. His donated Records and a portion of visiting Phill’s reserves supported independence. Visiting Phill brought local Saelira and Aven into their present with their original souls, Records and Paths. Tonken welcomed them. Phill conjured tea and brought Jake back from Villy’s realm (0429–0430, 0472–0478, 0533–0538, 0549–0568).
+**Just happened (`02` §1.37; `04` 6 Dec):** gifts and goodbyes at Tonken's table; local Jake and Artemis; Nevermore, the local Eve and the Wyrmgod; **Lydia** (the local System, now independent) and **19.839 sextillion MC** of ratified Genesis contracts; home; **DPA-000003** (+2,892) and **581tn RU** spent to reach **4,000 / 4,000 / 4,000, Fourth Circle** (about 125tn RU left; attributes not reconciled); **Little Moon**; the local Umbra at the Court of Shadows; the local Gudrun at Valhal (two spars); **a first date with the local Umbra**, with his Umbra's blessing; the family plushies.
 
-**Earlier at home (Day 110, `TX-ASC-20261205-054`..`-073`; `02` §1.36):** the morning tea assessment (DPA-000002: Race 1,844 / Class 1,734 / Profession 1,954; five Unique titles; Unique Lifeform ×6.0; Reconciliation 9 effective 749,602,409; [Archery Beyond the Foundations of Existence], [The Answer Beyond Possibility], [Covenants Beyond the Foundations of Existence]; the Liberator title brought **1,874 / 1,752 / 1,996** and 432,000 free points, exact attribute totals **not yet reconciled**); the **300 trillion RU Independent Record Reserve** (unspent) and a research partnership; the family evening replay (Clara chose sister; Novi accepted both True Blessings), the wedding choices ("January fifth" = Day 140; a paintball tournament; separate vows), the Principle of Independent Subjecthood and **three System-native individuals** made independent (Candidates 01, 02, 03; no names yet); Clara's own Path (preliminary); the Order's Fundamentals of Soul Magic lesson (10:00–11:30) and **Willow**; lunch; Caleb told.
+**Earlier (Day 110 morning and lunch, `02` §1.36):** DPA-000002, five titles, Unique Lifeform ×6.0, Reconciliation 9 (749,602,409), the Liberator title, the three System-native individuals, Clara's Path (preliminary), the soul magic lesson and Willow, Caleb told at lunch, then the observation chamber and the fork (CP093).
 
-**Unresolved continuity:** the avatar's registered thread count is 1,024 (owner, 5 Dec 2026); Phill's divine body stayed at the Order residence (Willowmere). Open: exact attribute totals after the Liberator title; Clara's Path and starting grade; the names and forms of the three System-native individuals and their meeting with Elian; Elian's development and Clara's sabbatical; the research partnership; admissions and governance of The Unbound Horizons; the ceremony time (Day 140); Make Make's lessons (Day 111, 10:00–12:00 Foundation: Understanding Mana; Day 112, 14:00–17:00 Advanced); Clara's entrance test; Gudrun's martial duel, Valdemar's spar and wedding planning that evening; Caleb has not been told how Phill ascended, his Circle, the Void and Oras, or Covenant and System-personhood mechanics (`05`).
+**Unresolved continuity:** the avatar's registered thread count is 1,024; Phill's divine body (Phill – Umbra) is at Willowmere. Open: attribute reconciliation (Liberator title, DPA-000003 and the assimilation); contract settlements and liberation compensation; the two Eves meeting; the local Umbra's picnic; Gudrun's and Valdemar's spars at home (the home Gudrun's duel was planned for Day 110); Clara's Path; the three System-native individuals; wedding planning; Make Make's lessons (Day 111, 10:00–12:00; Day 112, 14:00–17:00); Caleb's remaining questions (`05`).
 
 ## Earlier resume instruction — ALT-SYNC-20261205-186 (historical; superseded by ALT-CP-20261205-091)
 
@@ -57,7 +59,7 @@ scene:
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Make Make | 1,024 | 1 | Tonken's tea table | 1:1 | Local Tonken, Local Saelira, Local Aven, Local Villy, Local Jake | visiting via the observation bridge; Jake has shown his equipment | focus | `TX-ASC-20261206-001 0574` |
+| Phill – Make Make | 1,024 | 1 | Willowmere | 1:1 | Umbra, Novi, Clara, Jake, Villy | home after the independent multiverse and the date; the plushie reveal | focus | `TX-ASC-20261206-002 0514` |
 | Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | — | divine body at the Order residence while the Make Make avatar is out | paused | `TX-ASC-20261205-050 0022` |
 | Phill – Bill | 2,048 | 1 | Courtyard Twelve | 1:1 | Ingrid, Erik, Lyrien | at home with Team Anxiety after the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
