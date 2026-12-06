@@ -1371,7 +1371,7 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 
 ## Additions — ALT-SYNC-20261206-190 (6 Dec; the independent multiverse; `02` §1.37)
 - **Progression:** attribute reconciliation for DPA-000003 (+2,892) and the 581tn RU assimilation to 4,000 / 4,000 / 4,000; any titles or skill evolutions from the visit (not assessed). (The Liberator-title reconciliation above is still open too.)
-- **Second-multiverse contracts:** 19.839 sextillion MC committed, 1.225 sextillion MC a year guaranteed; payment schedule and first settlements unreconciled; compensation for Lydia's and Eve's independence is separate and unset.
+- **Second-multiverse contracts:** 19.839 sextillion MC credited (LIC-006, owner ruling 6 Dec); the 1.225 sextillion MC a year guarantee continues; compensation for Lydia's and Eve's independence is separate and has no stated amount.
 - **Lydia and Clara:** their connection stays open until either ends it; joint research topics; Lydia may surprise Phill with an event; Artemis (local) wants to meet her.
 - **The two Eves:** Phill will talk to his Eve about meeting hers; the local Eve's individuality (offered, not decided) and her independent foundation; the Nevermore maintenance architecture rollout.
 - **The Wyrmgod:** the lab research on the walk-in reality crystal, continuing remotely.
