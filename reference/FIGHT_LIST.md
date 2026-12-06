@@ -252,5 +252,7 @@
 | FIGHT-ASC-0244 | Phill vs. Goddess Artemis: the Floor 48 Dharma Monkey date hunt | duel | Phill vs. Goddess Artemis (with a [Dharma Monkey] as the other win condition) | TX-ROOT-20260930-001 #1051 |
 | FIGHT-ASC-0245 | Jake vs. Goddess Artemis: distraction trial, baseline round | spar | Jake vs. Goddess Artemis (normal gear) | TX-ROOT-20261001-002 #0057 |
 | FIGHT-ASC-0246 | Jake vs. Goddess Artemis: distraction trial, outfit round | spar | Jake ("Unfairly Formal") vs. Goddess Artemis ("The Misdirection") | TX-ROOT-20261001-002 #0069 |
+| FIGHT-ASC-0247 | Phill vs. Gudrun (multiverse 2): armed spar, twin short swords | spar | Phill (twin short swords) vs. Gudrun (training weapon) | TX-ASC-20261206-002 #0325 |
+| FIGHT-ASC-0248 | Phill vs. Gudrun (multiverse 2): unarmed spar, grappling allowed | spar | Phill (unarmed, light stance) vs. Gudrun | TX-ASC-20261206-002 #0335 |
 
-246 fights.
+248 fights.

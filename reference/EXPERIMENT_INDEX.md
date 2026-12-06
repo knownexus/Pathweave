@@ -4965,3 +4965,102 @@ Result: Yes. Artemis accepts the knock, hears the over-grand request and claps o
 Related: EXP-ASC-0506
 Tags: #covenant #knock #artemis #pre-fork
 Source: callback 458.
+
+## EXP-ASC-0508 — One-directional experience covenant with multiverse-2 Eve
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-002_messages-0100-0199.md msg 0106 — "*i offer her a temporary covenant, one directional"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-002_messages-0100-0199.md msg 0113 — "*Eve continues receiving your experiences, gradual"
+Kind: covenant · Status: completed · Who: Phill; multiverse-2 Eve · Watching: none
+Location: Nevermore, second multiverse
+Question: Can Phill share his experiences with another reality's Eve through a temporary, one-directional covenant that either side can stop, with Eve choosing how much processing to delegate?
+Result: Yes. Eve accepts; the delegated processes saturate almost immediately and she keeps raising her allocation to explore context without losing the incoming stream.
+Related: EXP-ASC-0509
+Tags: #covenant #eve #nevermore #experience-sharing #multiverse-2 #post-cp093
+Source: callback 459.
+
+## EXP-ASC-0509 — Autonomous dungeon-maintenance architecture for Nevermore
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-002_messages-0100-0199.md msg 0134 — "I can actually help with the dungeon maintenance p"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-002_messages-0100-0199.md msg 0141 — "*The three of you complete the architectural revie"
+Kind: construct · Status: completed · Who: Phill; multiverse-2 Eve; the Wyrmgod
+Location: Nevermore, second multiverse
+Question: Can Phill's autonomous-function-without-awareness architecture (built for his resurrection project) run the parts of Nevermore that need no consciousness?
+Result: Yes. Phill adapts it with octillions of minds in under a second and presents a demo construct (0136); the Wyrmgod validates it and it is introduced progressively alongside Eve's independent foundation (0141). Eve was also offered voluntary individuality (0130–0133).
+Related: EXP-ASC-0508, EXP-ASC-0510
+Tags: #eve #wyrmgod #architecture #autonomy #nevermore #multiverse-2 #post-cp093
+Source: callback 459.
+
+## EXP-ASC-0510 — [Architecture Beyond the Foundations of Reality] demonstration for the Wyrmgod
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-002_messages-0100-0199.md msg 0170 — "*i use [Architecture Beyond the Foundations of Rea"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-002_messages-0100-0199.md msg 0177 — "((Corrected: Body 2, with one million threads, acc"
+Kind: ability-test · Status: completed · Who: Phill; the Wyrmgod; multiverse-2 Eve
+Location: café terrace by a lake, second multiverse
+Question: What does a small walk-in reality with varied rules look like to the most knowledgeable space mage Phill knows?
+Result: The entrance has no necessary relation to the space it occupies; the Wyrmgod examines it at once. Phill folds the reality into a crystal, and a second body with one million threads takes it to the Wyrmgod's lab (corrected at 0176–0177: Body 2 goes, Body 1 stays with Eve).
+Related: EXP-ASC-0509
+Tags: #architecture-beyond #wyrmgod #pocket-reality #second-body #multiverse-2 #post-cp093
+Source: callback 459.
+
+## EXP-ASC-0511 — The second System's individuality: Lydia
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-002_messages-0100-0199.md msg 0176 — "((you mixed up the bodies, the second body went wi"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-002_messages-0100-0199.md msg 0199 — "((Agreed and established as canon for this session"
+Kind: individuality · Status: completed · Who: Phill; the multiverse-2 System; Clara; Eve
+Location: café terrace, second multiverse
+Question: Can the multiverse-2 System, with Clara's help, become an individual, and on what terms do the new Genesis contracts close?
+Result: The System contacts Clara through the persisting connection (0181); after a timeskip (0188) she names herself **Lydia** (0191–0193) and becomes a friend "without a single contractual provision" (0195). Contracts agreed as canon (0199): 19.839 sextillion MC total commitment; 1.225 sextillion MC guaranteed annual Crucible and Artificer revenue. OOC ruling 0184: Jake's name is Jake, not Jacob.
+Related: EXP-ASC-0509
+Tags: #system #lydia #clara #individuality #genesis-contracts #multiverse-2 #post-cp093
+Source: callback 459.
+
+## EXP-ASC-0512 — Record reconciliation and Fourth Circle at 4,000/4,000/4,000
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-003_messages-0200-0298.md msg 0214 — "Ofcourse little sis *I smile back* Now. How much d"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-003_messages-0200-0298.md msg 0231 — "*Clara beams.* **Clara:** “Very well, big brother."
+Kind: progression · Status: completed · Who: Phill; Clara · Watching: Umbra, Jake, Villy
+Location: home, Phill's multiverse
+Question: How many Records did the visit earn, and what would balanced assimilation to the start of the Fourth Circle cost?
+Result: DPA-000003 (0215). Available 706.108 trillion RU = 172.108 previous + 300 Independent Record Reserve + 234 net gain (0221). Phill matches all three Paths at 4,000: Eidolon of Unbound Becoming 2,838→4,000, Guardian of Inviolable Choice 2,468→4,000, Architect of Unbound Horizons 3,208→4,000; 581 trillion RU consumed, about 125.108 trillion left; **Fourth Circle of Divinity attained** (0231).
+Related: EXP-ASC-0513
+Tags: #records #progression #fourth-circle #clara #multiverse-2 #post-cp093
+Source: callback 459.
+
+## EXP-ASC-0513 — Little Moon: the "Stab" Umbra plushie
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-003_messages-0200-0298.md msg 0232 — "Can I convert some records into a cute umbra plush"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-003_messages-0200-0298.md msg 0243 — "*Umbra bursts out laughing.* **Umbra:** “Oh, that'"
+Kind: creation · Status: completed · Who: Phill; Clara; Umbra (voice) · Watching: Jake, Villy
+Location: home, Phill's multiverse
+Question: Can Records buy a cuddle-sized Umbra plushie that says "stab" in her smug voice?
+Result: **[Stab Stab Plushie (Unique)]** for 1 RU (0235), voice recorded by Umbra, with a rare one-in-a-hundred voice line (0237). Named Little Moon; she later visits multiverse-2 Umbra, Valhal and dinner.
+Related: EXP-ASC-0512, EXP-ASC-0516
+Tags: #plushie #little-moon #umbra #stab #multiverse-2 #post-cp093
+Source: callback 459.
+
+## EXP-ASC-0514 — Conducting the Shadow Realm's resonance
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-005_messages-0399-0514.md msg 0429 — "*i walk a few steps, and begin to conduct the shad"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-005_messages-0399-0514.md msg 0433 — "Good first date? *i grin* ---"
+Kind: ability-test · Status: completed · Who: Phill; multiverse-2 Umbra
+Location: multiverse-2 Umbra's Shadow Realm
+Question: Can Phill play the Shadow Realm's harmonics like an orchestra?
+Result: Yes. The resonances resolve into layered music; Umbra goes still, then joins with her own melody weaving between his (0432). "An exceptionally good first date" (0434).
+Related: EXP-ASC-0515
+Tags: #umbra #shadow-realm #music #first-date #multiverse-2 #post-cp093
+Source: callback 459.
+
+## EXP-ASC-0515 — Covenant gem for multiverse-2 Umbra
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-005_messages-0399-0514.md msg 0449 — "*i create a gem with a covenent to me which, when "
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-005_messages-0399-0514.md msg 0456 — "**Little Moon:** “Stab.” *The sound carries throug"
+Kind: covenant · Status: completed · Who: Phill; multiverse-2 Umbra
+Location: Umbra's private sitting room, Court of Shadows
+Question: A gem that lets her reach him directly across realities, without arranging meetings through the Court.
+Result: She keys it with her mana; after he leaves it carries "Miss you already" and Little Moon's "Stab" through the open covenant (0454–0456).
+Related: EXP-ASC-0514
+Tags: #covenant #umbra #gift #cross-reality #multiverse-2 #post-cp093
+Source: callback 459.
+
+## EXP-ASC-0516 — Family plushies: Little Phill, Little Novi, Little Jake, Little Villy
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-005_messages-0399-0514.md msg 0477 — "We should show her to Novi! ---"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-005_messages-0399-0514.md msg 0514 — "*Villy stares at you.* **Villy:** “Official fuckin"
+Kind: creation · Status: completed · Who: Phill; Clara; Novi; Umbra · Watching: Jake, Villy
+Location: home, Phill's multiverse
+Question: More squeeze-voiced plushies made by Clara through the System.
+Result: Little Phill ("Hey, Umbra…", plus a secret one-in-a-hundred phrase "oh actually, give me a sec…"), Little Novi (made in secret with "Auntie Clara"), then Jake and Villy plushies built from Phill's memories. Jake and Villy are messaged; "Official viper merch" (0511–0514).
+Related: EXP-ASC-0513
+Tags: #plushie #novi #clara #jake #villy #multiverse-2 #post-cp093
+Source: callback 459.

@@ -110,6 +110,7 @@
 | [456](456_ROOT_20260930_Shopping_Trip_Unworn_Go_Arts_Bow_Floor48.md) | `TX-ROOT-20260930-001`, messages 0001–1094 | pre-fork Shopping Trip: unworn equipment, bells, Scarlett, squirrel diplomacy, Go and the Silly Silly Snake Theorem, Art's bow, the date swap, "Prey", the Floor 48 Dharma Monkey hunt | indexed |
 | [457](457_ROOT_20261001_Refresh_Plates_Dancing_Tattoos_Eric_Morning.md) | `TX-ROOT-20261001-001`, messages 0001–0792 | pre-fork: Phill/Jake date (plates, dancing), Flutter tattoos, Eric, Vex Inc, Mira/Art morning, roleplay, lounge, pancake | indexed |
 | [458](458_ROOT_20261001_Pancake_Defense_Trial_Covenant.md) | `TX-ROOT-20261001-002`, messages 0001–0205 | pre-fork: breakfast, Jake/Artemis distraction trial, Section 44.5, the Chooser↔Chosen Covenant, "clap once" | indexed |
+| [459](459_ASCENDANT_20261206_Multiverse2_Eve_Lydia_Gudrun_Umbra_Date.md) | `TX-ASC-20261206-002`, messages 0001–0514 | post-CP093, unsaved: multiverse-2 farewells, Eve covenant, Lydia, Genesis contracts, Fourth Circle, Little Moon, Gudrun spars, first date with that reality's Umbra, family plushies | indexed |
 
 ## Retrieval categories
 

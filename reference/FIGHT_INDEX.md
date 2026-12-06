@@ -2460,3 +2460,23 @@ Outcome: Jake finds Artemis's hidden Flutters mid-fight, then kicks Hubris acros
 Related: FIGHT-ASC-0245
 Tags: #jake #artemis #distraction-trial #hubris #pre-fork
 Source: callback 458.
+
+## FIGHT-ASC-0247 — Phill vs. Gudrun (multiverse 2): armed spar, twin short swords
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-004_messages-0299-0398.md msg 0325 — "*i conjure my 2 short swords and take a stance* --"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-004_messages-0299-0398.md msg 0332 — "*Gudrun's smile widens.* **Gudrun:** “Ah. That exp"
+Kind: spar · Status: completed (paused by Gudrun) · Who: Phill (twin short swords) vs. Gudrun (training weapon) · Watching: Little Moon (referee)
+Location: a Valhal training ground, second multiverse
+Outcome: Purely martial, Paths not doing the work. Phill fights with the technique built from his Valdemar training ("I prefer to only respond to what is real, not what might happen"). No decisive advantage either way; Gudrun calls a halt, delighted ("You're making me reconsider some habits I've had for a very long time").
+Related: FIGHT-ASC-0248
+Tags: #gudrun #valhal #spar #valdemar-style #little-moon #multiverse-2 #post-cp093
+Source: callback 459.
+
+## FIGHT-ASC-0248 — Phill vs. Gudrun (multiverse 2): unarmed spar, grappling allowed
+Start: TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-004_messages-0299-0398.md msg 0335 — "*i dismiss my swords and take a much lighter stanc"
+End:   TX-ASC-20261206-002 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-002/shard-004_messages-0299-0398.md msg 0340 — "*Gudrun laughs with you, thoroughly immersed in th"
+Kind: spar · Status: completed · Who: Phill (unarmed, light stance) vs. Gudrun · Watching: Little Moon (referee)
+Location: the same Valhal training ground
+Outcome: Victory by submission or decisive advantage. Phill uses the redirection style from the Jake spar after Valdemar ("hit what is true"; the ruling at 0336 cites 04_Timeline.md): he leads her own strikes into his, and commits only when she gives him nothing to redirect. Phill secures a decisive advantage and Gudrun concedes ("Well earned!"); she invites him to make it regular. Then the stone "too heavy for Valdemar to lift" (0345).
+Related: FIGHT-ASC-0247
+Tags: #gudrun #valhal #spar #unarmed #hit-what-is-true #little-moon #multiverse-2 #post-cp093
+Source: callback 459.

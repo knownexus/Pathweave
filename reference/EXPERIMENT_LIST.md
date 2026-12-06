@@ -513,5 +513,14 @@
 | EXP-ASC-0505 | Ear-stroking study with Mira and Art | experiment | partial | Phill; Mira; Art | TX-ROOT-20261001-001 #0475 |
 | EXP-ASC-0506 | Forming the non-divine Chooser↔Chosen Covenant | demonstration | completed | Phill; Goddess Artemis | TX-ROOT-20261001-002 #0131 |
 | EXP-ASC-0507 | The first Covenant knock: "Clap once" | ability-test | completed | Phill; Goddess Artemis | TX-ROOT-20261001-002 #0177 |
+| EXP-ASC-0508 | One-directional experience covenant with multiverse-2 Eve | covenant | completed | Phill; multiverse-2 Eve | TX-ASC-20261206-002 #0106 |
+| EXP-ASC-0509 | Autonomous dungeon-maintenance architecture for Nevermore | construct | completed | Phill; multiverse-2 Eve; the Wyrmgod | TX-ASC-20261206-002 #0134 |
+| EXP-ASC-0510 | [Architecture Beyond the Foundations of Reality] demonstration for the Wyrmgod | ability-test | completed | Phill; the Wyrmgod; multiverse-2 Eve | TX-ASC-20261206-002 #0170 |
+| EXP-ASC-0511 | The second System's individuality: Lydia | individuality | completed | Phill; the multiverse-2 System; Clara; Eve | TX-ASC-20261206-002 #0176 |
+| EXP-ASC-0512 | Record reconciliation and Fourth Circle at 4,000/4,000/4,000 | progression | completed | Phill; Clara | TX-ASC-20261206-002 #0214 |
+| EXP-ASC-0513 | Little Moon: the "Stab" Umbra plushie | creation | completed | Phill; Clara; Umbra (voice) | TX-ASC-20261206-002 #0232 |
+| EXP-ASC-0514 | Conducting the Shadow Realm's resonance | ability-test | completed | Phill; multiverse-2 Umbra | TX-ASC-20261206-002 #0429 |
+| EXP-ASC-0515 | Covenant gem for multiverse-2 Umbra | covenant | completed | Phill; multiverse-2 Umbra | TX-ASC-20261206-002 #0449 |
+| EXP-ASC-0516 | Family plushies: Little Phill, Little Novi, Little Jake, Little Villy | creation | completed | Phill; Clara; Novi; Umbra | TX-ASC-20261206-002 #0477 |
 
-507 entries.
+516 entries.
