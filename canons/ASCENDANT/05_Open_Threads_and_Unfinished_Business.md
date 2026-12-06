@@ -1356,7 +1356,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara assessment, the personhood work and the Order lesson, and was promoted in `02` §1.36. GAP-ASC-20261205-001 is resolved (see its file).
 
 ## Additions — ALT-SYNC-20261205-189 (Day 110)
-- **Attribute reconciliation after the Liberator title:** [The Liberator of Unrecognised Existence] (+50,000 all; +10% Wisdom, Intelligence, Willpower) and 432,000 free points were allocated without totals; Clara deferred exact numbers (`02` §1.36).
+- **Attribute reconciliation after the Liberator title:** [The Liberator of Unrecognised Existence] (+50,000 all; +10% Wisdom, Intelligence, Willpower) and 432,000 free points were allocated without totals; Clara deferred exact numbers (`02` §1.36). **RESOLVED 6 Dec by Reconciliation 10 (`02` §1.2, effective 2,295,481,612).**
 - **Clara's Path:** profession researcher, class and race undecided; personal-Records assessment is preliminary; **starting grade requires further assessment**; she wondered whether she already qualifies for divinity.
 - **The three System-native individuals** (Candidates 01, 02, 03): choose names and physical forms, introduce them to Elian, give them tea; the passive sweep may find others (several indeterminate architectures, unsurveyed System portions).
 - **Elian's development** and **Clara's sabbatical / System-administration arrangements** (remain on Clara's agenda).
@@ -1370,7 +1370,7 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Oras report research avenues** (hypotheses only): existential portability, Void-native Records, independent reality formation in the Void, cross-existential communication.
 
 ## Additions — ALT-SYNC-20261206-190 (6 Dec; the independent multiverse; `02` §1.37)
-- **Progression:** attribute reconciliation for DPA-000003 (+2,892) and the 581tn RU assimilation to 4,000 / 4,000 / 4,000; any titles or skill evolutions from the visit (not assessed). (The Liberator-title reconciliation above is still open too.)
+- **Progression:** attribute reconciliation for DPA-000003 (+2,892) and the 581tn RU assimilation to 4,000 / 4,000 / 4,000; any titles or skill evolutions from the visit (not assessed). (The Liberator-title reconciliation above is still open too.) **RESOLVED 6 Dec by Reconciliation 10 (`02` §1.2, effective 2,295,481,612).**
 - **Second-multiverse contracts:** 19.839 sextillion MC credited (LIC-006, owner ruling 6 Dec); the 1.225 sextillion MC a year guarantee continues; compensation for Lydia's and Eve's independence is separate and has no stated amount.
 - **Lydia and Clara:** their connection stays open until either ends it; joint research topics; Lydia may surprise Phill with an event; Artemis (local) wants to meet her.
 - **The two Eves:** Phill will talk to his Eve about meeting hers; the local Eve's individuality (offered, not decided) and her independent foundation; the Nevermore maintenance architecture rollout.
