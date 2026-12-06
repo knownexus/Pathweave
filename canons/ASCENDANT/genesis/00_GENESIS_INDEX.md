@@ -24,6 +24,7 @@ This folder is a **reference mirror**. Money and ownership state is authoritativ
 | `10_Vex_Inc_Partnership_GH-VEX-SP001.md` | Exclusive supply, distribution and the combined agreement (proposed, not ratified) |
 | `11_Reality_Classes_Sizes_Pricing_Durability_and_Upgrades.md` | **All reality-class material:** existing realities and their sizes, tariffs, build speeds (established); size classes, price multipliers and the combined size and quality grid, Divine-tier tariffs and specification multipliers, research charges, upgrade pricing, durability and recovery by tier (proposals) |
 | `12_Facility_Sizes_Proposal.md` | **Proposed** factory and workshop footprints, internal areas and production capacity (pasted late reply, not yet approved) |
+| `13_Genesis_Armour_and_Equipment_Collections_PROPOSED.md` | **Proposed, not ratified** (added 6 Dec 2026 from the non-canon sandbox `Nontranscendent Form Comparison`): nine armour collections and nine equipment collections across six grades (54 + 54), class design specifications, review notes and open decisions |
 
 ## Related files elsewhere
 
