@@ -5242,3 +5242,14 @@ Related: EXP-ASC-0531
 Tags: #willow #plants #consensual-link #day110 #post-cp090
 Source: callback 468.
 
+## EXP-ASC-0533 — Covenant of audible communication between the instructor and Willow
+Start: TX-ASC-20261205-070 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-070/shard-001_messages-0001-0034.md msg 0001 — "No sir, just consent"
+End:   TX-ASC-20261205-070 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-070/shard-001_messages-0001-0034.md msg 0002 — "*You offer the Covenant to both individuals, its t"
+Kind: covenant · Status: complete · Who: Phill; the soul magic instructor; Willow · Watching: Clara, Villy
+Location: Soul magic classroom, the Order
+Question: Can the instructor and his vine speak to each other without either losing control?
+Result: A two-way audible Covenant with a per-side interface; private thoughts stay private; either party can end it. Both accept and Willow speaks.
+Related: EXP-ASC-0532
+Tags: #covenant #willow #consent #day110 #post-cp090
+Source: callback 469.
+
