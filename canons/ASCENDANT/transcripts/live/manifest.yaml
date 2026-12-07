@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 190
-total_captures: 153
-total_messages: 3310
+next_sequence: 191
+total_captures: 154
+total_messages: 3326
 last_capture:
-  id: CAP-ASC-20261206-000189
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261206-000189.md
-  sha256: d611faef2608a463fedbd0a9b0b33274a2cf08f5925533632541f84870039746
-  message_count: 574
+  id: CAP-ASC-20261207-000190
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261207-000190.md
+  sha256: d584b05b9872c7bce81e9510ff8ec2fa49815a6aa6b340ea986ec0f517e0eb6d
+  message_count: 16
   overlap_with_previous: 0
 last_message:
-  role: ASSISTANT
-  starts: "**Jake:** \"Fine. But you're not allowed to make disappointed noises.\" **Villy:** \"Oh, I want to watch this.\" *Jake begins laying his equipment out on the table,"
-  ends: "on too?\" **Villy:** \"I suspect Uncle Jake is about to receive a very thorough performance review.\" **Jake:** \"I preferred it when you were feeling sentimental.\""
+  role: USER
+  starts: "How so sir? *I smile back* *I make the mana from the fog start to climb up his legs, coiling and tightening as they do. At the same time i use the lash around t"
+  ends: "btly siphon his mana, storing it in the lash* *At the same time, i adapt the fog creeping up his legs to life attuned mana and use it to start to numb his legs*"
