@@ -5253,3 +5253,14 @@ Related: EXP-ASC-0532
 Tags: #covenant #willow #consent #day110 #post-cp090
 Source: callback 469.
 
+## EXP-ASC-0534 — Telling Caleb about godhood and three Chosen
+Start: TX-ASC-20261205-073 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-073/shard-001_messages-0001-0026.md msg 0001 — "*I share my title and moniker with caleb, smiling "
+End:   TX-ASC-20261205-073 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-073/shard-001_messages-0001-0026.md msg 0026 — "*Caleb smiles and raises his glass.*"
+Kind: disclosure · Status: complete · Who: Phill; Caleb · Watching: Jake, Umbra, Villy, Clara
+Location: Lunch terrace, the Order
+Question: How does Caleb take Phill's ascension, three Chosen (one the System) and the resurrection programme?
+Result: Caleb accepts every item calmly, asks about safeguards, and tells Phill he is proud of him.
+Related: EXP-ASC-0533
+Tags: #caleb #disclosure #chosen #day110 #post-cp090
+Source: callback 470.
+

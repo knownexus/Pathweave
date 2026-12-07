@@ -183,3 +183,6 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 **Status:** MERGED-EQUIVALENT, plus one PENDING completion. Callback 469; `EXP-ASC-0533`; all three `semantic_index: done`.
 **PENDING (completes `ALT-INDEX-20261207-065`):** the audible Covenant between the instructor and Willow was formed (`-070` 0002); both accepted; private thoughts excluded; either may end it. The caleb briefing (wedding date, custom reality, 18 sextillion liquid credits, resurrection, Clara as the System) was covered at `ALT-SYNC-20261205-189`; locators only.
 
+## ALT-INDEX-20261207-067 — `TX-ASC-20261205-073`..`-076` (export part 020 and captures `000186`–`000188`)
+**Status:** MERGED-EQUIVALENT (no new delta). Callback 470; `EXP-ASC-0534`; all four `semantic_index: done`. Phill's tutorial backstory is already authoritative in the stat sheet, bible and current state; Caleb's briefing was covered at `ALT-SYNC-20261205-189`. `-076` is a compressed capture; its user text is complete, assistant text is summarised. Open item unchanged: Clara's price for recreating the Path of Myriad Choices has no stated acceptance or debit.
+

@@ -539,5 +539,6 @@
 | EXP-ASC-0531 | Separating Clara's personal Records from the Records she administers | assessment | incomplete (three categories named; personal Records not quantified here) | Phill; Clara | TX-ASC-20261205-064 #0011 |
 | EXP-ASC-0532 | Talking with the instructor's vine and offering a consensual link | communication | complete | Phill; the soul magic instructor; Willow (vine) | TX-ASC-20261205-069 #0007 |
 | EXP-ASC-0533 | Covenant of audible communication between the instructor and Willow | covenant | complete | Phill; the soul magic instructor; Willow | TX-ASC-20261205-070 #0001 |
+| EXP-ASC-0534 | Telling Caleb about godhood and three Chosen | disclosure | complete | Phill; Caleb | TX-ASC-20261205-073 #0001 |
 
-533 entries.
+534 entries.
