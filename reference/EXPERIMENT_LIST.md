@@ -534,5 +534,6 @@
 | EXP-ASC-0526 | Revealing the pure Eidolon form to the study (and measuring the Elven ears) | demonstration | complete (form shown; race name and mechanics not disclosed) | Phill; Art, Umbra, Jake, Villy, Mira, Artemis, Eve, Aeon, the Wyrmgod, Valdemar, Tonken, Dina | TX-ASC-20261121-024 #0005 |
 | EXP-ASC-0527 | Novi receives Umbra's and Phill's True Blessings (replayed after the CP090 rollback) | demonstration | complete (this replay; same outcome as callback 453) | Phill; Umbra; Novi | TX-ASC-20261205-051 #0043 |
 | EXP-ASC-0528 | A 6:1 time-dilation bubble and the recursive-dilation ruling | demonstration | complete | Phill; Umbra | TX-ASC-20261205-057 #0001 |
+| EXP-ASC-0529 | Clara's deferred divine assessment: archery, [The Hunter's Answer], levels, titles, classification, compensation | assessment | complete | Phill; Clara | TX-ASC-20261205-058 #0015 |
 
-528 entries.
+529 entries.

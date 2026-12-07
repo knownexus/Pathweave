@@ -5198,3 +5198,14 @@ Related: none
 Tags: #time-dilation #umbra #day110 #post-cp090
 Source: callback 464.
 
+## EXP-ASC-0529 — Clara's deferred divine assessment: archery, [The Hunter's Answer], levels, titles, classification, compensation
+Start: TX-ASC-20261205-058 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-058/shard-001_messages-0001-0024.md msg 0015 — "*i smile brightly at being called big brother*"
+End:   TX-ASC-20261205-060 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-060/shard-001_messages-0001-0014.md msg 0014 — "Clara: Exactly, big brother. The Records would belong"
+Kind: assessment · Status: complete · Who: Phill; Clara · Watching: Jake, Villy, Umbra
+Location: Phill and Umbra's home at the Order
+Question: What do Phill's deferred Records and the Oras encounter earn in progression, titles and compensation?
+Result: [Archery of the Unwritten Hunt] and [The Hunter's Answer] evolve; levels 1,844 / 1,734 / 1,954 (combined 5,532); new Unique title [The One Who Prevailed Beyond Reality]; classification [Eidolon of Unbound Becoming] with the ×5.5 to ×6.0 racial multiplier; attributes reconciled; he stays in the First Circle (156 racial levels short of the Second); compensation is knowledge access plus a separate Record reserve.
+Related: none
+Tags: #assessment #clara #progression #oras #day110 #post-cp090
+Source: callback 465.
+

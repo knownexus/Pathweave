@@ -166,3 +166,6 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 ## ALT-INDEX-20261207-061 — `TX-ASC-20261205-054`..`-057` ("Resume roleplay setup" parts 1–4)
 **Status:** MERGED-EQUIVALENT (no new delta). Callback 464; `EXP-ASC-0528`; all four `semantic_index: done`. The facts (wedding on Day 140 evening; paintball tournament; Order timetable; the Day 110 09:00 MST clock) were promoted at `ALT-SYNC-20261205-189`. Locator details only; the 6:1 bubble is cosmetic and recursive dilation was refused.
 
+## ALT-INDEX-20261207-062 — `TX-ASC-20261205-058`..`-060` ("Resume roleplay setup" parts 5–7)
+**Status:** MERGED-EQUIVALENT (no new delta). Callback 465; `EXP-ASC-0529`; all three `semantic_index: done`. The assessment results were promoted at `ALT-SYNC-20261205-189` (`02` §1.36). Locators only.
+
