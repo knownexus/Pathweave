@@ -1997,6 +1997,7 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Jake:** plots the Caleb prank with Phill; dislikes being impersonated.
 - **Villy:** joins the "who's the real Villy" game.
 - **Art:** measures the ears (11.5 cm); boops the avatar; files his "compassionate leave".
+- **Ears and the Eidolon reveal (callback 462, `ALT-SYNC-20261207-193`):** Phill's elven ears measure 10 cm lobe to tip (Art's 11.5 cm); he can wiggle both and the left alone. On 21 Nov he told the study that Elf was a cover and showed his pure Eidolon form to Art, Umbra, Jake, Villy, Mira, Artemis, Eve, Aeon, the Wyrmgod, Valdemar, Tonken and Dina; they were not told the race name or mechanics then. Later disclosures (the 5 Dec ascension briefing) supersede anything stale.
 
 ## 22 November (evening) — new cognitive architecture and saving Eve — ALT-SYNC-20261122-155 (sources `TX-ASC-20261122-021`–`-030`, callbacks 295–297)
 - **Phill:** gives full attention as an act of love (all threads on Eve); treats his own cognition as an experiment with a rollback; plays "the cosmic cuddle horror"; teases Valdemar with a form that "would make Vald squeak".

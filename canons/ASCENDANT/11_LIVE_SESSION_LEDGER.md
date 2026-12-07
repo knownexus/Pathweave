@@ -152,8 +152,15 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 - **Stat-sheet check:** Phill's stated "373 million" total (0299) and the 18.6 million avatar (5%) are the 4 Dec Reconciliation 8 figure; the current effective total is `02` Reconciliation 10 (2,295,481,612). No change to `02`. Counterpart stats (Jake 18.6M, Race 1,247/1,248; Phill 214.8M; threads 655,368; wealth 84 quadrillion liquid) are generated, non-primary and not copied into mechanics files.
 - **Indexing:** `TX-ASC-20261206-001` `semantic_index: done`. Backlog: see `packages.yaml`.
 
+## ALT-SYNC-20261207-193 — backlog indexing deltas promoted (7 Dec)
+**Status:** PARTIAL (older source-incomplete entries and the ten named coverage repairs stay open; every fact below is MERGED). Sources: `ALT-INDEX-20261207-059`..`-067` (callbacks 462–470; `EXP-ASC-0526`..`0534`). **Targets (updated and reread):** `01_Character_Bible.md` (21 Nov section), `04_Timeline.md` (21 Nov list), `00_CURRENT_STATE.md` (latest sync line) and this ledger. No active-scene change (resume point stays `ALT-CP-20261207-095`); no new checkpoint; no registry or clock change.
+- **Promoted:** Phill's ears 10 cm (Art 11.5 cm) and the wiggle; who saw the pure Eidolon form on 21 Nov.
+- **Already merged, no change:** the Willow Covenant, the apple analogy, Caleb's briefing, the tutorial disclosure, the Records separation (`ALT-SYNC-20261205-189`); the reply-length instruction (rules cover it); the Thousandfold Soul receipt.
+- **Not posted:** a jet ski offered to Jake and Phill and Jake's "dibs" on telling Caleb (no purchase or later effect; locators only in callback 463). Open items unchanged: Path of Myriad Choices price, Saelira/Aven restoration price, counterpart Records spent.
+- **Indexing:** all `TX-*` packages are `semantic_index: done` (0 pending).
+
 ## ALT-INDEX-20261207-059 — `TX-ASC-20261121-024` and `TX-ASC-20261123-001` (21 and 23 Nov)
-**Status:** PENDING promotion (discovered by `/index-transcripts`; the next `[[sync]]` merges after review). Sources `TX-ASC-20261121-024` 0001–0023 and `TX-ASC-20261123-001` 0001–0004 (live captures); callback 462; `EXP-ASC-0526`; both `semantic_index: done`.
+**Status:** MERGED at `ALT-SYNC-20261207-193` (ears and the Eidolon reveal promoted to `01` and `04`; reply-length rule and Thousandfold Soul already covered). Sources `TX-ASC-20261121-024` 0001–0023 and `TX-ASC-20261123-001` 0001–0004 (live captures); callback 462; `EXP-ASC-0526`; both `semantic_index: done`.
 - **Elven ears:** Phill's ears measure 10 cm lobe to tip; Art's measure 11.5 cm; he can wiggle both and the left independently. Check `01`/`02` for Elven manifestation appearance before promoting (the ears were already established at callback 286; the measurements and the wiggle are new detail).
 - **Eidolon reveal to the study:** on 21 Nov Phill told the room Elf was a cover and showed his pure Eidolon form to Art, Umbra, Jake, Villy, Mira, Artemis, Eve, Aeon, the Wyrmgod, Valdemar, Tonken and Dina; they were not told the race name or mechanics. Affects `01` and `07a` (who knew when). Later canon (the 5 Dec "told partners he is a god", etc.) supersedes anything stale.
 - **Owner OOC:** reply-length instruction (ensemble scenes, NPC initiative; 0013). Rules already cover; no promotion unless `00b` lacks it.
@@ -176,13 +183,12 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 **Status:** MERGED-EQUIVALENT (no new delta). Callback 467; `EXP-ASC-0531`; all three `semantic_index: done`. Promoted at `ALT-SYNC-20261205-189`. Locators only.
 
 ## ALT-INDEX-20261207-065 — `TX-ASC-20261205-067`..`-069` ("Resume roleplay setup" parts 14–16)
-**Status:** PENDING for one item; the rest MERGED-EQUIVALENT. Callback 468; `EXP-ASC-0532`; all three `semantic_index: done`.
-**PENDING:** Phill offers the soul magic instructor (unnamed) and **Willow** (his hanging vine, named by him) a revocable two-way consensual connection; Willow accepts conditionally (can be quiet). The transcript ends before the link is confirmed as formed (`-069` 0038). Alias used in class: Villy = "Mix Mix", Clara = "Sis Sis".
+**Status:** MERGED-EQUIVALENT. The Willow item was already in `04` (`ALT-SYNC-20261205-189`). Callback 468; `EXP-ASC-0532`; all three `semantic_index: done`.
+**Item:** Phill offers the soul magic instructor (unnamed) and **Willow** (his hanging vine, named by him) a revocable two-way consensual connection; Willow accepts conditionally (can be quiet). The transcript ends before the link is confirmed as formed (`-069` 0038). Alias used in class: Villy = "Mix Mix", Clara = "Sis Sis".
 
 ## ALT-INDEX-20261207-066 — `TX-ASC-20261205-070`..`-072` ("Resume roleplay setup" parts 17–19)
-**Status:** MERGED-EQUIVALENT, plus one PENDING completion. Callback 469; `EXP-ASC-0533`; all three `semantic_index: done`.
-**PENDING (completes `ALT-INDEX-20261207-065`):** the audible Covenant between the instructor and Willow was formed (`-070` 0002); both accepted; private thoughts excluded; either may end it. The caleb briefing (wedding date, custom reality, 18 sextillion liquid credits, resurrection, Clara as the System) was covered at `ALT-SYNC-20261205-189`; locators only.
+**Status:** MERGED-EQUIVALENT (the Covenant completion is already in `04`). Callback 469; `EXP-ASC-0533`; all three `semantic_index: done`.
+**Item (completes `ALT-INDEX-20261207-065`):** the audible Covenant between the instructor and Willow was formed (`-070` 0002); both accepted; private thoughts excluded; either may end it. The caleb briefing (wedding date, custom reality, 18 sextillion liquid credits, resurrection, Clara as the System) was covered at `ALT-SYNC-20261205-189`; locators only.
 
 ## ALT-INDEX-20261207-067 — `TX-ASC-20261205-073`..`-076` (export part 020 and captures `000186`–`000188`)
 **Status:** MERGED-EQUIVALENT (no new delta). Callback 470; `EXP-ASC-0534`; all four `semantic_index: done`. Phill's tutorial backstory is already authoritative in the stat sheet, bible and current state; Caleb's briefing was covered at `ALT-SYNC-20261205-189`. `-076` is a compressed capture; its user text is complete, assistant text is summarised. Open item unchanged: Clara's price for recreating the Path of Myriad Choices has no stated acceptance or debit.
-

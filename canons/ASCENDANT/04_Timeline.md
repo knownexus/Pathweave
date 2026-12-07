@@ -2004,6 +2004,7 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 5. **Skill selections:** 410–470 Class; Profession selections.
 6. **Perfect Evolution:** Assassin, Maker of Independent Foundations, Eidolon (A).
 7. **Endpoint (`ALT-CP-20261121-065`):** the study, Phill back with pointed ears.
+8. **Detail (`ALT-SYNC-20261207-193`; callback 462, `EXP-ASC-0526`):** the ears measure 10 cm (Art's 11.5 cm); Phill wiggles both and the left alone; he shows his pure Eidolon form to the twelve people in the study (Art, Umbra, Jake, Villy, Mira, Artemis, Eve, Aeon, the Wyrmgod, Valdemar, Tonken, Dina) without giving the race name or mechanics.
 
 ## 22 November — ALT-SYNC-20261122-154 / ALT-CP-20261122-066 (sources `TX-ASC-20261122-001`–`-020`, callbacks 287–294)
 1. **The reveal:** Art's ruler; the Eidolon forms; Villy's mimicry game.
