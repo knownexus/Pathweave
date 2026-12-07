@@ -5122,11 +5122,11 @@ Source: callback 461.
 
 ## EXP-ASC-0522 — Making the reconstructed reality persistent: Clara, the local System and the Record Vault
 Start: TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-002_messages-0101-0200.md msg 0199 — "-Clara: will this reality persist after I'm done"
-End:   TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-003_messages-0201-0300.md msg 0208 — "*Through your Chosen bond with Clara, you establ"
-Kind: research · Status: proposed (the investigation continues past 0215; later messages not yet indexed) · Who: Phill; Clara; the local System (later Lydia)
+End:   TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-003_messages-0201-0300.md msg 0236 — "> 🦊 **Clara:** I'll let her know, brother. That's a lovely"
+Kind: research · Status: in progress (a small-portion test is running by 0232; the full result is past 0300) · Who: Phill; Clara; the local System (later Lydia)
 Location: the observation bridge, Tonken's tea table (the reconstruction)
 Question: Can the simulated reality survive the end of the simulation as an independently sustained reality, with identities, Records, relationships and memories intact (not copies)?
-Result: Clara says it is not automatic and preserving state is not independence; Phill proposes his reality-construction faculty for the environment and his Record Vault for continuity; they will investigate privately before telling anyone. Phill builds an interface through his Chosen bond with Clara to the local System and offers a voluntary communication Covenant (no authority either way); it accepts and Clara greets her counterpart.
+Result: Clara says it is not automatic and preserving state is not independence; Phill proposes his reality-construction faculty for the environment and his Record Vault for continuity; they will investigate privately before telling anyone. Phill builds an interface through his Chosen bond with Clara to the local System and offers a voluntary communication Covenant (no authority either way); it accepts and Clara greets her counterpart. Clara's three-stage plan (0230): Record Vault external anchor, an independent foundation around the existing reconstruction, then withdrawing simulation support; Phill grants Clara and her counterpart access (0232) and they test on a small uninhabited portion; soul continuity is next, without risking anyone. The counterpart Clara considers her own independence.
 Related: EXP-ASC-0521
 Tags: #persistence #reality-construction #clara #covenant #independence #post-cp092
 Source: callback 461.

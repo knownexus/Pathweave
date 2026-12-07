@@ -527,6 +527,6 @@
 | EXP-ASC-0519 | Party combat assessments: mana cost of manual healing, floating shields, walls, mud fog and mana missiles | assessment | completed | Phill (Make Make); Team Team; the party-combat instructor | TX-ASC-20261207-001 #0500 |
 | EXP-ASC-0520 | Eighteen shadow spears pin six D-grade constructs | demonstration | completed | Phill (Make Make); the instructor; Team Team | TX-ASC-20261207-001 #0824 |
 | EXP-ASC-0521 | Path of Myriad Choices recreation: Phill joins the Court; Phill never restores his empathy | simulation | partial (the simulation continues past 0140; later messages not yet indexed) | Phill; Clara (Sis Sis); Umbra, Jake, Caleb and Villy watching | TX-ASC-20261206-001 #0081 |
-| EXP-ASC-0522 | Making the reconstructed reality persistent: Clara, the local System and the Record Vault | research | proposed (the investigation continues past 0215; later messages not yet indexed) | Phill; Clara; the local System (later Lydia) | TX-ASC-20261206-001 #0199 |
+| EXP-ASC-0522 | Making the reconstructed reality persistent: Clara, the local System and the Record Vault | research | in progress (a small-portion test is running by 0232; the full result is past 0300) | Phill; Clara; the local System (later Lydia) | TX-ASC-20261206-001 #0199 |
 
 522 entries.

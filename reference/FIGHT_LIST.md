@@ -255,5 +255,6 @@
 | FIGHT-ASC-0247 | Phill vs. Gudrun (multiverse 2): armed spar, twin short swords | spar | Phill (twin short swords) vs. Gudrun (training weapon) | TX-ASC-20261206-002 #0325 |
 | FIGHT-ASC-0248 | Phill vs. Gudrun (multiverse 2): unarmed spar, grappling allowed | spar | Phill (unarmed, light stance) vs. Gudrun | TX-ASC-20261206-002 #0335 |
 | FIGHT-ASC-0249 | Team Team vs. an opposing party: the Fundamentals of Party Combat practice match | spar | Team Team (Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan) vs. an opposing D-grade party (mage, fighter, rogue, healer) | TX-ASC-20261207-001 #0775 |
+| FIGHT-ASC-0250 | Phill (S-grade avatar) vs. the alternative Jake: a no-Transcendence archery and melee spar | spar | Phill's million-thread S-grade avatar (limited to 5% of his stats, about 18.6 million) vs. the alternative Jake (late S-grade, Race level 1,247, about 18.6 million effective attributes, generated not canon) | TX-ASC-20261206-001 #0269 |
 
-249 fights.
+250 fights.

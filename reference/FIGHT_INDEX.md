@@ -2490,3 +2490,13 @@ Outcome: Make Make's disruptive mana missile unravels the opposing mage's spell;
 Related: EXP-ASC-0519
 Tags: #team-team #party-combat #order #make-make #post-cp094
 Source: callback 460.
+
+## FIGHT-ASC-0250 — Phill (S-grade avatar) vs. the alternative Jake: a no-Transcendence archery and melee spar
+Start: TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-003_messages-0201-0300.md msg 0269 — "No reality warping, just a good old archer and melee "
+End:   TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-003_messages-0201-0300.md msg 0290 — "Jake straightens as his exhaustion and injuries disap"
+Kind: spar · Status: complete (Phill stops, heals Jake fully; Jake wants a rematch after lunch) · Who: Phill's million-thread S-grade avatar (limited to 5% of his stats, about 18.6 million) vs. the alternative Jake (late S-grade, Race level 1,247, about 18.6 million effective attributes, generated not canon) · Watching: the alternative Phill, Mira, Art, and Phill's friends in the observation chamber
+Location: a temporary reality created by Phill (Ernest, per the owner OOC at 0277)
+Outcome: no reality manipulation and no Transcendences: archery with [Archery Beyond the Foundations of Existence], shadow step, [Stride Along the Paths Between], a shadow-armour greatsword melee form, an assassin form with two short swords. The avatar is not tired and Jake is pressured and delighted; Phill gives Jake a detailed improvement analysis.
+Related: EXP-ASC-0522
+Tags: #spar #phill #jake #alternative-jake #s-grade #post-cp092
+Source: callback 461.
