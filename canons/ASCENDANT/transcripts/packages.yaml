@@ -5123,7 +5123,7 @@ packages:
     date: 2026-12-06
     manifest: transcripts/sessions/2026-12-06/TX-ASC-20261206-001/manifest.yaml
     semantic_index: pending
-    indexed_through: 0300
+    indexed_through: 0400
   - order: 1034
     id: TX-ASC-20261003-001
     date: 2026-10-03
