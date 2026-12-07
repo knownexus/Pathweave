@@ -1388,3 +1388,14 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Duskleaf:** knows Phill is a god; ingredient-extraction collaboration; Phill will "pop by with a new concept"; the construct and array redesign.
 - **Villi and Pockets:** automate Villi's care; Art's treasure room for Pockets; the family "reunion" joke with Villy.
 - **Multiverse 2:** Umbra's picnic (she chooses; Phill cooks); Valdemar (local) and the stone.
+
+## Additions — ALT-SYNC-20261207-192 (`TX-ASC-20261206-001`; callback 461)
+- **Paintball wedding event.** Two-stage tournament design (free-for-all; one-on-one bracket); the common specification, trophy and who attends are open; Umbra wants her equipment intimidating.
+- **Path of Myriad Choices recreation.** Clara's proposed prices (600 billion RU one branch; 1.68 trillion RU full) were never stated as accepted or debited; check before posting any Record cost.
+- **Persistent connection between the two multiverses.** Clara and Lydia plan it before the observation bridge closes; Phill's relational-movement skill is to be tested across it; visits (Mira, Art, Jake, Villy's family, Clara's counterpart) are open.
+- **Counterpart Phill.** C-grade restart; lessons in baking; his separated Records are held by Phill and were donated to the new foundation (the portion used is unstated); Phill will tutor him.
+- **Spore and magical programming.** Assembly done; compiler, a C-like language and multiplayer Spore (needs a link between worlds).
+- **Bruce and Leonard.** Phill will check on his own Bruce when home (the counterpart's Bruce survived the population cull).
+- **Counterpart Jake's gear.** Phill is reviewing and may redesign it (equipment mostly S-grade, uncohesive); a joint project.
+- **Villy's vials.** The counterpart Villy to colour-code his vials; Tonken's items too (joke).
+- **Counterpart Villy's family** is restored (0534); catching up with Tonken, laboratory safety and the vials are open play, not mechanics.

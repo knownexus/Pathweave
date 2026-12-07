@@ -788,3 +788,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Fundamentals of Party Combat** — the D-grade Order class Team Team passed on Day 111; the instructor is an unnamed warrior (defensive combat, party coordination).
 - **How and When to Ask 'Why'** — Phill's proposed free, open-enrolment 90-minute seminar on independent reasoning.
 - **From Understanding to Application** — Make Make's eight-week mana-theory foundation course (30 places, 20 reserved for developing students).
+
+## Additions — ALT-SYNC-20261207-192 (`TX-ASC-20261206-001`; callback 461)
+- **[Principle of Uninterrupted Existence]** — a manifested Transcendent concept made at 0392 (a crystal around a single uninterrupted central thread); lets a reality or person change foundation without any gap in identity, Records or causal history; used for the independent multiverse's transition and the counterpart's revert.
+- **[Principle of Reflective Consistency]** — a manifested principle that reveals contradictions between intentions, reasoning and actions without imposing values or compelling change; given to the counterpart Phill ("a portable Mira").
+- **[That Which Was Shall Be Again]** — with the above, reverts progression to an earlier point while keeping the self continuous (counterpart Phill, C-grade Level 346).
+- **Path of Myriad Choices recreation** — the observer-only simulation Phill bought from Clara at Day 110 lunch (not a guaranteed independent person; price not posted).
+- **Self-sustaining mana sphere / collector array** — a harmonised sphere that persists on ambient mana after release; a mana-woven array lets it grow.
+- **Team Team names (full list at Day 110):** Make Make, Pew Pew, Mix Mix, Bonk Bonk, Stab Stab, Plan Plan, and **Maze Maze** (Minaga).
+- **Kestrel S-Grade (Sacred)** — folding warbow with Pocket Warbow, Overdraw Reservoir, Shadow Magazine and Corner Shot; Phill gave it to the counterpart Jake.
