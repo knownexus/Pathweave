@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 191
-total_captures: 154
-total_messages: 3326
+next_sequence: 192
+total_captures: 155
+total_messages: 3340
 last_capture:
-  id: CAP-ASC-20261207-000190
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261207-000190.md
-  sha256: d584b05b9872c7bce81e9510ff8ec2fa49815a6aa6b340ea986ec0f517e0eb6d
-  message_count: 16
+  id: CAP-ASC-20261207-000191
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261207-000191.md
+  sha256: 417de64278b8824025f2046b9eb8b577d47c3fe39fd7dc059b2c83d0827c2467
+  message_count: 14
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "How so sir? *I smile back* *I make the mana from the fog start to climb up his legs, coiling and tightening as they do. At the same time i use the lash around t"
-  ends: "btly siphon his mana, storing it in the lash* *At the same time, i adapt the fog creeping up his legs to life attuned mana and use it to start to numb his legs*"
+  starts: "Shall we head back? *I smile*"
+  ends: "Shall we head back? *I smile*"
