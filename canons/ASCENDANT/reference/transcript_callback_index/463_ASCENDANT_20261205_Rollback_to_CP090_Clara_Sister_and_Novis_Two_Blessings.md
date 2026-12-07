@@ -1,0 +1,21 @@
+# Callback 463 — Rollback to CP090: Clara becomes Phill's sister, Clara Thayne, and Novi accepts both True Blessings
+
+**Source:** `TX-ASC-20261205-051` (live capture `CAP-ASC-20261205-000183`, 71 messages), `-052` (`CAP-ASC-20261205-000184`, 3 messages) and `-053` (`CAP-ASC-20261205-000185`, 3 messages). Evidence-only captures. The events replay, after a rollback, material that callback 453 already indexes from the owner's export (Novi's blessings) and that `ALT-SYNC-20261205-188` and `ALT-SYNC-20261205-189` merged (Clara as sister, Clara Thayne, Novi's two Blessings). No new canon delta.
+
+## `TX-ASC-20261205-051` 0001–0071
+
+- **0001–0004 — rollback.** Owner: "roll back", to the **GitHub canon** (not a chat-only rewind): checkpoint `ALT-CP-20261205-090`. The assistant discards unsaved narrative; the scene is Umbra's private dining room with Aven holding Phill's miniature winged manifestation, having asked Clara whether Phill is her uncle too.
+- **0005–0018 — Clara chooses sister.** Clara: being his Chosen does not make him her uncle but they may choose that; Aven suggests cousin. Phill offers uncle, niece or sister without any expectation of being under his care; **Clara chooses sister** (0008), "I would quite like to walk alongside you rather than follow behind you". Aven: "Auntie Clara". Phill tells Jake to greet his sister; Jake: "Did you seriously just make the System my sister?"; Clara: she chose it herself. Phill and Jake touch their noses: **dibs not explaining to Caleb** (Phill 0011, Jake follows); Clara will introduce herself to Caleb and wants both there; Phill: "you have 3 brothers now". Phill: no asking his sister for free skill upgrades (Clara: no family discount).
+- **0019–0024 — the evening ends.** Goodnights ("Goodnight, Uncle Phill. Goodnight, Auntie Clara"). Clara will stay at the Chosen home Phill made for her in his divine realm to spend time simply being Clara; "I'll see you tomorrow for your assessment."
+- **0025–0032 — paying the bill.** Umbra invited everyone and reserved the restaurant; Phill argues he has about **a quadrillion times her net worth in liquid funds**; Umbra insists on treating her fiancé; he is "the richest individual in the multiverse in the same day" he became a god (six hours of divinity, Villy). He offers Jake a **jet ski** for the lake he created earlier; Jake accepts. (No purchase is posted in this span.)
+- **0033–0036 — Villy's family.** Phill offers Villy, Saelira and Aven the home he made in his facility, or to move to Aven's own world in his divine realm (labs, botanical setups; the home can be moved as is); they will visit first; Aven may start building there without moving. Umbra pays; **no MC spent** from Phill's accounts.
+- **0037–0070 — home with Novi (`EXP-ASC-0527`).** They teleport home; Novi, Umbra and Phill have tea. **Phill asks Novi how she feels about Aven becoming his Chosen** (she is happy for her). Umbra and Phill offer Novi a **True Blessing from each**, not tied to being Chosen of either; Phill shares the pre-planned [True Blessing of The Unbound] (title [Chosen of The Unbound], personalised skill [The Freedom to Become] with five components: Sanctuary of the Self, The Unwritten Workshop, Harmony Across Disciplines, The Courage to Explore, A Horizon of Her Own); the design is recorded in `TX-ASC-20261205-031` / `EXP-ASC-0489` (OOC, 0048: names and components recovered, not verbatim). Umbra's blessing carries [Shadows of Endless Expression] and does not mean joining the Court. **Novi accepts both** (0054), Umbra's first then Phill's (0058–0060; blessing words quoted). Novi will keep her next project secret, no peeking at her Records (Umbra cannot see Records directly).
+- **0071.** Owner `/transcript`. (The assistant's reminders about the overdue transcript save appear throughout.)
+
+## `TX-ASC-20261205-052` 0001–0003
+
+- **0001–0003 — refresh.** `[[refresh]]` returns grounding SHA `a7ff04c6`; saved position unchanged: Umbra's private dining room, Day 109 about 20:00 MST, checkpoint `ALT-CP-20261205-090`, saved transcript `TX-ASC-20261205-050`. Owner then `/transcribe`.
+
+## `TX-ASC-20261205-053` 0001–0003
+
+- **0001–0003 — Clara Thayne.** Phill names her **Clara Thayne**; she likes it; Jake: "welcome to the family, sis"; Villy toasts. Clara hugs her big brother.

@@ -4992,17 +4992,17 @@ packages:
     id: TX-ASC-20261205-051
     date: 2026-12-05
     manifest: transcripts/sessions/2026-12-05/TX-ASC-20261205-051/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1008
     id: TX-ASC-20261205-052
     date: 2026-12-05
     manifest: transcripts/sessions/2026-12-05/TX-ASC-20261205-052/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1009
     id: TX-ASC-20261205-053
     date: 2026-12-05
     manifest: transcripts/sessions/2026-12-05/TX-ASC-20261205-053/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1010
     id: TX-ASC-20261205-054
     date: 2026-12-05

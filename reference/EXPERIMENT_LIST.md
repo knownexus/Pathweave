@@ -532,5 +532,6 @@
 | EXP-ASC-0524 | Reverting a god's progression to C-grade with the self kept uninterrupted | demonstration | complete | Phill (Eidolon); the alternative Phill; the local System | TX-ASC-20261206-001 #0425 |
 | EXP-ASC-0525 | Restoring Saelira and Aven for the alternative Villy: a meeting reality, replacement copies and an uninterrupted return | demonstration | complete (the two are alive in the present with Villy; no price or debit stated) | Phill (Eidolon); the alternative Villy; Saelira; Aven; later Tonken | TX-ASC-20261206-001 #0507 |
 | EXP-ASC-0526 | Revealing the pure Eidolon form to the study (and measuring the Elven ears) | demonstration | complete (form shown; race name and mechanics not disclosed) | Phill; Art, Umbra, Jake, Villy, Mira, Artemis, Eve, Aeon, the Wyrmgod, Valdemar, Tonken, Dina | TX-ASC-20261121-024 #0005 |
+| EXP-ASC-0527 | Novi receives Umbra's and Phill's True Blessings (replayed after the CP090 rollback) | demonstration | complete (this replay; same outcome as callback 453) | Phill; Umbra; Novi | TX-ASC-20261205-051 #0043 |
 
-526 entries.
+527 entries.

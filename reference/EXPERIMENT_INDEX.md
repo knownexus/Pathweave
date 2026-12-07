@@ -5176,3 +5176,14 @@ Related: none
 Tags: #eidolon #elven-manifestation #reveal #art #study #post-cp065
 Source: callback 462.
 
+## EXP-ASC-0527 — Novi receives Umbra's and Phill's True Blessings (replayed after the CP090 rollback)
+Start: TX-ASC-20261205-051 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-051/shard-001_messages-0001-0071.md msg 0043 — "Yes dear, how do you feel about Aven becoming my "
+End:   TX-ASC-20261205-051 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-051/shard-001_messages-0001-0071.md msg 0060 — "*Umbra smiles mischievously.*"
+Kind: demonstration · Status: complete (this replay; same outcome as callback 453) · Who: Phill; Umbra; Novi · Watching: none
+Location: the family home
+Question: Will Novi accept a True Blessing from each parent, and what do they contain?
+Result: Phill shares [True Blessing of The Unbound] with the personalised skill [The Freedom to Become] (five components); Umbra's carries [Shadows of Endless Expression]. Novi accepts both (Umbra's first). Neither requires her to be a Chosen of that parent in the Court sense.
+Related: EXP-ASC-0489
+Tags: #novi #true-blessing #umbra #replay #post-cp090
+Source: callback 463.
+

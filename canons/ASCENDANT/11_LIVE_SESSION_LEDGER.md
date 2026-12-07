@@ -160,3 +160,6 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 - **Thousandfold Soul:** the commit receipt for [The Thousandfold Soul] (`115dfc1650d3`, 22 Nov) confirms a merged canon item; no new fact.
 - **Coverage:** both packages are evidence-only captures; no GAP resolved.
 
+## ALT-INDEX-20261207-060 — `TX-ASC-20261205-051`..`-053` (5 Dec, rollback replay)
+**Status:** MERGED-EQUIVALENT (no new delta). Callback 463; `EXP-ASC-0527`; all three `semantic_index: done`. The events (Clara sister and Clara Thayne; Novi's two True Blessings; Villy's family offer) are already merged by `ALT-SYNC-20261205-188`/`-189` and `ALT-SYNC-20261207-190`'s sources. Small details not previously recorded: Phill and Jake "dibs" on telling Caleb (0011); a jet ski offered to Jake (0029–0032; no purchase posted); the dinner bill paid by Umbra with no MC spent; Phill's Chosen offer to Aven. Check `05` on the Caleb introduction and the jet ski before the next sync.
+
