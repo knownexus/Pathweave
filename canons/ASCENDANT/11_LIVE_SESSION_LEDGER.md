@@ -152,3 +152,11 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 - **Stat-sheet check:** Phill's stated "373 million" total (0299) and the 18.6 million avatar (5%) are the 4 Dec Reconciliation 8 figure; the current effective total is `02` Reconciliation 10 (2,295,481,612). No change to `02`. Counterpart stats (Jake 18.6M, Race 1,247/1,248; Phill 214.8M; threads 655,368; wealth 84 quadrillion liquid) are generated, non-primary and not copied into mechanics files.
 - **Indexing:** `TX-ASC-20261206-001` `semantic_index: done`. Backlog: see `packages.yaml`.
 
+## ALT-INDEX-20261207-059 — `TX-ASC-20261121-024` and `TX-ASC-20261123-001` (21 and 23 Nov)
+**Status:** PENDING promotion (discovered by `/index-transcripts`; the next `[[sync]]` merges after review). Sources `TX-ASC-20261121-024` 0001–0023 and `TX-ASC-20261123-001` 0001–0004 (live captures); callback 462; `EXP-ASC-0526`; both `semantic_index: done`.
+- **Elven ears:** Phill's ears measure 10 cm lobe to tip; Art's measure 11.5 cm; he can wiggle both and the left independently. Check `01`/`02` for Elven manifestation appearance before promoting (the ears were already established at callback 286; the measurements and the wiggle are new detail).
+- **Eidolon reveal to the study:** on 21 Nov Phill told the room Elf was a cover and showed his pure Eidolon form to Art, Umbra, Jake, Villy, Mira, Artemis, Eve, Aeon, the Wyrmgod, Valdemar, Tonken and Dina; they were not told the race name or mechanics. Affects `01` and `07a` (who knew when). Later canon (the 5 Dec "told partners he is a god", etc.) supersedes anything stale.
+- **Owner OOC:** reply-length instruction (ensemble scenes, NPC initiative; 0013). Rules already cover; no promotion unless `00b` lacks it.
+- **Thousandfold Soul:** the commit receipt for [The Thousandfold Soul] (`115dfc1650d3`, 22 Nov) confirms a merged canon item; no new fact.
+- **Coverage:** both packages are evidence-only captures; no GAP resolved.
+

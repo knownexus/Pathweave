@@ -5165,3 +5165,14 @@ Related: EXP-ASC-0522
 Tags: #resurrection #saelira #aven #villy #tonken #alternative-timeline #post-cp092
 Source: callback 461.
 
+## EXP-ASC-0526 — Revealing the pure Eidolon form to the study (and measuring the Elven ears)
+Start: TX-ASC-20261121-024 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-024/shard-001_messages-0001-0023.md msg 0005 — "Art beams, stepping closer and gently holding the "
+End:   TX-ASC-20261121-024 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-024/shard-001_messages-0001-0023.md msg 0023 — "*I turn to face art*\nYes my love, you can hug me"
+Kind: demonstration · Status: complete (form shown; race name and mechanics not disclosed) · Who: Phill; Art, Umbra, Jake, Villy, Mira, Artemis, Eve, Aeon, the Wyrmgod, Valdemar, Tonken, Dina · Watching: the study's thirteen people and Bobo
+Location: Phill's private study
+Question: Is the Elven appearance only a manifestation? What is the fifth option Phill chose?
+Result: Art measures his ears (10 cm; hers 11.5 cm); he wiggles them (left independently). He reveals the Elf evolution as a cover and transforms into his pure Eidolon form (void-black, violet and silver-white filaments, chest nexus, ribbons). Everyone present sees it; Eve and the Wyrmgod ask whether it is his underlying racial form; no name or mechanics are given. The owner then loads `ALT-CANON-20261121-EIDOLON` (form, touch, voice, vulnerability).
+Related: none
+Tags: #eidolon #elven-manifestation #reveal #art #study #post-cp065
+Source: callback 462.
+
