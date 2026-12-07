@@ -5119,3 +5119,14 @@ Result: Clara prices a single-branch reconstruction at 600 billion RU and a full
 Related: EXP-ASC-0508
 Tags: #path-of-myriad-choices #simulation #fork #clara #umbra #post-cp092
 Source: callback 461.
+
+## EXP-ASC-0522 — Making the reconstructed reality persistent: Clara, the local System and the Record Vault
+Start: TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-002_messages-0101-0200.md msg 0199 — "-Clara: will this reality persist after I'm done"
+End:   TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-003_messages-0201-0300.md msg 0208 — "*Through your Chosen bond with Clara, you establ"
+Kind: research · Status: proposed (the investigation continues past 0215; later messages not yet indexed) · Who: Phill; Clara; the local System (later Lydia)
+Location: the observation bridge, Tonken's tea table (the reconstruction)
+Question: Can the simulated reality survive the end of the simulation as an independently sustained reality, with identities, Records, relationships and memories intact (not copies)?
+Result: Clara says it is not automatic and preserving state is not independence; Phill proposes his reality-construction faculty for the environment and his Record Vault for continuity; they will investigate privately before telling anyone. Phill builds an interface through his Chosen bond with Clara to the local System and offers a voluntary communication Covenant (no authority either way); it accepts and Clara greets her counterpart.
+Related: EXP-ASC-0521
+Tags: #persistence #reality-construction #clara #covenant #independence #post-cp092
+Source: callback 461.
