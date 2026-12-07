@@ -5220,3 +5220,14 @@ Related: EXP-ASC-0460
 Tags: #independent-subjecthood #system #auditor #clara #day110 #post-cp090
 Source: callback 466.
 
+## EXP-ASC-0531 — Separating Clara's personal Records from the Records she administers
+Start: TX-ASC-20261205-064 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-064/shard-001_messages-0001-0018.md msg 0011 — "Are you capable of being d-grade with your records?"
+End:   TX-ASC-20261205-064 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-064/shard-001_messages-0001-0018.md msg 0018 — "*Rather than examining the magnitude of Clara's Reco"
+Kind: assessment · Status: incomplete (three categories named; personal Records not quantified here) · Who: Phill; Clara · Watching: Jake, Villy
+Location: Phill's home at the Order
+Question: Which of Clara's Records are hers and what Path do they support?
+Result: Phill traces each Record to the identity responsible and separates administered Records, functional System Records and her personal Records; Clara keeps all personal Records and excludes administered ones, so she will not claim a D-grade start.
+Related: EXP-ASC-0530
+Tags: #clara #records #assessment #day110 #post-cp090
+Source: callback 467.
+

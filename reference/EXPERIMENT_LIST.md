@@ -536,5 +536,6 @@
 | EXP-ASC-0528 | A 6:1 time-dilation bubble and the recursive-dilation ruling | demonstration | complete | Phill; Umbra | TX-ASC-20261205-057 #0001 |
 | EXP-ASC-0529 | Clara's deferred divine assessment: archery, [The Hunter's Answer], levels, titles, classification, compensation | assessment | complete | Phill; Clara | TX-ASC-20261205-058 #0015 |
 | EXP-ASC-0530 | The Principle of Independent Subjecthood and the System-native survey | research | complete (three individuals made independent; a passive sweep continues) | Phill; Clara; Candidates 01, 02 and 03 | TX-ASC-20261205-062 #0001 |
+| EXP-ASC-0531 | Separating Clara's personal Records from the Records she administers | assessment | incomplete (three categories named; personal Records not quantified here) | Phill; Clara | TX-ASC-20261205-064 #0011 |
 
-530 entries.
+531 entries.

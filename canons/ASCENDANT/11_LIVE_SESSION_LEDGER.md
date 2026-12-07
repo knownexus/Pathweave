@@ -172,3 +172,6 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 ## ALT-INDEX-20261207-063 — `TX-ASC-20261205-061`..`-063` ("Resume roleplay setup" parts 8–10)
 **Status:** MERGED-EQUIVALENT (no new delta). Callback 466; `EXP-ASC-0530`; all three `semantic_index: done`. The 300 trillion RU reserve and the independent individuals were promoted at `ALT-SYNC-20261205-189`. Locators only.
 
+## ALT-INDEX-20261207-064 — `TX-ASC-20261205-064`..`-066` ("Resume roleplay setup" parts 11–13)
+**Status:** MERGED-EQUIVALENT (no new delta). Callback 467; `EXP-ASC-0531`; all three `semantic_index: done`. Promoted at `ALT-SYNC-20261205-189`. Locators only.
+
