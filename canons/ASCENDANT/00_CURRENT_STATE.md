@@ -16,7 +16,7 @@
 
 The place is INFERRED (the chat names the class, not the hall). Willowmere is the household's residence at the Order; the lake there holds Villi.
 
-**Time:** **93rd era, Year 18, Day 111, 14:00 MST — ESTIMATED by the sync, not stated in the chat.** Anchors: the lecture was at 10:00; lunch followed; the class ran through sandwiches and a practice match; the instructor is invited to dinner at 19:00. Phill should confirm the clock.
+**Time:** **93rd era, Year 18, Day 111, 14:00 MST** (confirmed by Phill, 7 Dec, after the sync). Context: the lecture was at 10:00; lunch followed; the class ran through sandwiches and a practice match; the instructor is invited to dinner at 19:00.
 
 **Privacy:** family only; ordinary names. At the Order, strangers still know only the personas (`00_ORDER_PERSONAS.md`). The instructor, the opposing party and the students know only Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk and Plan Plan (Team Team). Duskleaf now knows Phill is a god (Fourth Circle, two days) from the Day 111 lunch.
 

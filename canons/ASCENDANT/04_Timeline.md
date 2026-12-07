@@ -2184,7 +2184,7 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 
 
 ## 7 December — Day 110 afternoon to Day 111: the restoration class, Villi and Pockets, Make Make's lecture, the hexagon experiments and Team Team (ALT-CP-20261207-095 and ALT-SYNC-20261207-191; `TX-ASC-20261207-001`; callback 460)
-- **Clock.** Day 110 afternoon (flashback, after the 12:00 lunch); Day 111: breakfast, the 10:00 lecture, lunch, then the afternoon class (the clock at the endpoint is ESTIMATED at 14:00; the instructor's dinner is at 19:00).
+- **Clock.** Day 110 afternoon (flashback, after the 12:00 lunch); Day 111: breakfast, the 10:00 lecture, lunch, then the afternoon class (the clock at the endpoint is 14:00 MST, confirmed by Phill; the instructor's dinner is at 19:00).
 - **Multiverse 2 meanwhile (0019–0030).** Umbra keys the covenant gem; the picnic: she picks the place, Phill brings the food. Gudrun gives Valdemar the stone and he cannot lift it.
 - **The restoration class (Day 110, 0031–0122).** Phill's Make Make avatar and Pew Pew attend. The instructor's lesson fails the novices; Phill takes fourteen students aside as faculty and teaches skill-free mana manipulation (`EXP-ASC-0517`).
 - **Kebabs, Villi and Pockets (0123–0215).** River serpent kebabs; a beast market; Villi (800 MC) and Pockets (1,200 MC, for Art); Jake presents Villi to Villy as a long-lost cousin; beers by the Willowmere lake.

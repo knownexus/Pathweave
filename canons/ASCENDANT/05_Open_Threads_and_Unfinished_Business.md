@@ -1383,7 +1383,7 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Equipment:** local Jake's and local Villy's Genesis sets are gifts, not inventory sales; no PT-EQ deduction recorded.
 - **Clock:** the home clock after Day 110 lunch is not stated (the date ran from 19:00 local time).
 
-- **Day 111 (7 Dec export):** the duel with the party-combat instructor (conditions unset) and his 19:00 dinner at Willowmere; the combat-healing workshop for whole parties; the clock at the endpoint (estimated 14:00) needs Phill's confirmation.
+- **Day 111 (7 Dec export):** the duel with the party-combat instructor (conditions unset) and his 19:00 dinner at Willowmere; the combat-healing workshop for whole parties.
 - **Make Make's teaching:** Day 111 afternoon and the Day 112, 14:00–17:00 advanced lesson (Duskleaf, Jake and the faculty plan to attend); the free "How and When to Ask 'Why'" seminar (90 minutes, registration next week; Duskleaf sponsors; Phill may invite Villy to make bullshit claims); the beginner alchemy class's two recipes (Phill's and Duskleaf's); the fourteen restoration students and two prerequisites (the restoration instructor will revise her catalogue entry).
 - **Duskleaf:** knows Phill is a god; ingredient-extraction collaboration; Phill will "pop by with a new concept"; the construct and array redesign.
 - **Villi and Pockets:** automate Villi's care; Art's treasure room for Pockets; the family "reunion" joke with Villy.
