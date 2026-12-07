@@ -163,3 +163,6 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 ## ALT-INDEX-20261207-060 — `TX-ASC-20261205-051`..`-053` (5 Dec, rollback replay)
 **Status:** MERGED-EQUIVALENT (no new delta). Callback 463; `EXP-ASC-0527`; all three `semantic_index: done`. The events (Clara sister and Clara Thayne; Novi's two True Blessings; Villy's family offer) are already merged by `ALT-SYNC-20261205-188`/`-189` and `ALT-SYNC-20261207-190`'s sources. Small details not previously recorded: Phill and Jake "dibs" on telling Caleb (0011); a jet ski offered to Jake (0029–0032; no purchase posted); the dinner bill paid by Umbra with no MC spent; Phill's Chosen offer to Aven. Check `05` on the Caleb introduction and the jet ski before the next sync.
 
+## ALT-INDEX-20261207-061 — `TX-ASC-20261205-054`..`-057` ("Resume roleplay setup" parts 1–4)
+**Status:** MERGED-EQUIVALENT (no new delta). Callback 464; `EXP-ASC-0528`; all four `semantic_index: done`. The facts (wedding on Day 140 evening; paintball tournament; Order timetable; the Day 110 09:00 MST clock) were promoted at `ALT-SYNC-20261205-189`. Locator details only; the 6:1 bubble is cosmetic and recursive dilation was refused.
+

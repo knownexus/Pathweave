@@ -5187,3 +5187,14 @@ Related: EXP-ASC-0489
 Tags: #novi #true-blessing #umbra #replay #post-cp090
 Source: callback 463.
 
+## EXP-ASC-0528 — A 6:1 time-dilation bubble and the recursive-dilation ruling
+Start: TX-ASC-20261205-057 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-057/shard-001_messages-0001-0038.md msg 0001 — "I could use time magic to give us a dilation bubble"
+End:   TX-ASC-20261205-057 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-057/shard-001_messages-0001-0038.md msg 0010 — "Umbra: Good. I love you."
+Kind: demonstration · Status: complete · Who: Phill; Umbra · Watching: none
+Location: Phill and Umbra's home
+Question: Can Phill dilate time around them, and may the last subjective minutes be dilated again?
+Result: He dilates the area 6:1 (an hour for them, ten minutes outside); Umbra rules out recursive dilation ("no recursively dilating our cuddle time"); Phill accepts.
+Related: none
+Tags: #time-dilation #umbra #day110 #post-cp090
+Source: callback 464.
+
