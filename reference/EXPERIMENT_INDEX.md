@@ -5108,3 +5108,14 @@ Result: Eighteen spears of shadow, three per construct, pin all six constructs t
 Related: EXP-ASC-0519
 Tags: #shadow #demonstration #make-make #order #post-cp094
 Source: callback 460.
+
+## EXP-ASC-0521 — Path of Myriad Choices recreation: Phill joins the Court; Phill never restores his empathy
+Start: TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-001_messages-0001-0100.md msg 0081 — "Clara, i'm curious How many of my record units w"
+End:   TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-002_messages-0101-0200.md msg 0140 — "*For a moment, he stiffens in your arms.* *Then "
+Kind: simulation · Status: partial (the simulation continues past 0140; later messages not yet indexed) · Who: Phill; Clara (Sis Sis); Umbra, Jake, Caleb and Villy watching
+Location: an observation chamber built at the Order's garden-terrace restaurant
+Question: What would have happened had the Court of Shadows found Phill after his tutorial, and had he refused to restore his empathy after the Sim-Jake fight?
+Result: Clara prices a single-branch reconstruction at 600 billion RU and a full multi-choice simulation at 1.68 trillion RU (proposed, not a System tariff; reserve 300 trillion RU) and builds a separate observer layer. Branch 1 (Court): Phill's skills are corrected (Stride Between Shadows already evolved); he and Umbra form a close bond but no romance is modelled until the owner insists (0097–0102). Branch 2 (empathy never restored): he ascends on a narrow hunt-centred divine Path; his reconstructed levels are Race 1,684 / Class 1,972 / Profession 1,126 with six Transcendences; Phill confronts him in his divine realm ("Your existence sickens me"), the alternative Phill restores his own emotions and breaks down; Phill holds him.
+Related: EXP-ASC-0508
+Tags: #path-of-myriad-choices #simulation #fork #clara #umbra #post-cp092
+Source: callback 461.

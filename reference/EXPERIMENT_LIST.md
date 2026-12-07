@@ -526,5 +526,6 @@
 | EXP-ASC-0518 | Hexagon fusion experiments: 23 hexagons, then five deliberately incompatible hexagons each | experiment | completed | Phill; Villy; Jake; Umbra (Stab Stab); Duskleaf | TX-ASC-20261207-001 #0320 |
 | EXP-ASC-0519 | Party combat assessments: mana cost of manual healing, floating shields, walls, mud fog and mana missiles | assessment | completed | Phill (Make Make); Team Team; the party-combat instructor | TX-ASC-20261207-001 #0500 |
 | EXP-ASC-0520 | Eighteen shadow spears pin six D-grade constructs | demonstration | completed | Phill (Make Make); the instructor; Team Team | TX-ASC-20261207-001 #0824 |
+| EXP-ASC-0521 | Path of Myriad Choices recreation: Phill joins the Court; Phill never restores his empathy | simulation | partial (the simulation continues past 0140; later messages not yet indexed) | Phill; Clara (Sis Sis); Umbra, Jake, Caleb and Villy watching | TX-ASC-20261206-001 #0081 |
 
-520 entries.
+521 entries.
