@@ -522,5 +522,9 @@
 | EXP-ASC-0514 | Conducting the Shadow Realm's resonance | ability-test | completed | Phill; multiverse-2 Umbra | TX-ASC-20261206-002 #0429 |
 | EXP-ASC-0515 | Covenant gem for multiverse-2 Umbra | covenant | completed | Phill; multiverse-2 Umbra | TX-ASC-20261206-002 #0449 |
 | EXP-ASC-0516 | Family plushies: Little Phill, Little Novi, Little Jake, Little Villy | creation | completed | Phill; Clara; Novi; Umbra | TX-ASC-20261206-002 #0477 |
+| EXP-ASC-0517 | Restoration class (Day 110): free-form mana, affinity as description, water mana by imagination | assessment | completed | Phill (Make Make); Jake (Pew Pew); fourteen students; the restoration instructor | TX-ASC-20261207-001 #0031 |
+| EXP-ASC-0518 | Hexagon fusion experiments: 23 hexagons, then five deliberately incompatible hexagons each | experiment | completed | Phill; Villy; Jake; Umbra (Stab Stab); Duskleaf | TX-ASC-20261207-001 #0320 |
+| EXP-ASC-0519 | Party combat assessments: mana cost of manual healing, floating shields, walls, mud fog and mana missiles | assessment | completed | Phill (Make Make); Team Team; the party-combat instructor | TX-ASC-20261207-001 #0500 |
+| EXP-ASC-0520 | Eighteen shadow spears pin six D-grade constructs | demonstration | completed | Phill (Make Make); the instructor; Team Team | TX-ASC-20261207-001 #0824 |
 
-516 entries.
+520 entries.

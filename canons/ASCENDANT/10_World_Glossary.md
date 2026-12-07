@@ -783,3 +783,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Genesis Restoration Services / Genesis Planetary Commissioning** — the two agreements ratified with the independent multiverse's System.
 - **Little Moon** — **[Stab Stab Plushie (Unique)]**: a cuddle-sized Umbra plushie (red scarf, fabric daggers, embroidered smirk) that says "Stab". **Little Phill, Little Novi, Little Jake, Little Villy** — Clara's follow-up plushies with voice lines and one-in-a-hundred secret phrases. "Official Viper merch."
 - **Hit what is true** — Phill's Valdemar-derived martial philosophy (respond only to real commitments), as used against Gudrun.
+- **Villi** — a captive-bred purple river serpent, 800 MC, in the Willowmere lake; "Villi, with an I", Villy's "cousin" (joke). **Pockets** — a hoarding creature with a pebble collection (1,200 MC), Art's.
+- **Team Team** — the six real members and their Order personas: Phill — Make Make; Umbra — Stab Stab; Jake — Pew Pew; Villy — Mix Mix; Valdemar — Bonk Bonk; Gudrun — Plan Plan. Each is a mid-D-grade avatar except Jake (B-grade, restricted). Jokes: Bonk fights badly, Plan plans badly, Pew misses, Stab cannot sneak, Mix's alchemy is awful, Make heals everything.
+- **Fundamentals of Party Combat** — the D-grade Order class Team Team passed on Day 111; the instructor is an unnamed warrior (defensive combat, party coordination).
+- **How and When to Ask 'Why'** — Phill's proposed free, open-enrolment 90-minute seminar on independent reasoning.
+- **From Understanding to Application** — Make Make's eight-week mana-theory foundation course (30 places, 20 reserved for developing students).

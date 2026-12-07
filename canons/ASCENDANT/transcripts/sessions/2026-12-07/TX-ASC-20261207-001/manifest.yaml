@@ -1,0 +1,129 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261207-001
+canon: ASCENDANT
+date: 2026-12-07
+title: Pathweave — 7 Dec 2026: Day 110 restoration class to Day 111 Fundamentals of Party Combat
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Pathweave_2026-12-07T18-20-39-837Z.md
+source_sha256: 16a8727f54d89eec3b4e44cdcd3b4172a4ded36585d1ab6f9b5e25bf9b4c209b
+notes: |
+  Imported from upload Pathweave_2026-12-07T18-20-39-837Z.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0100.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md
+    legacy_byte_start: 0
+    legacy_byte_end: 62164
+    git_blob: 7c8208cf04be99fd5b6e7106202526a3e4ea9327
+    bytes: 62164
+    sha256: 46719a002c86c6a96b78d012702ed81d82ccb0b9d5f52fb9225931cbacd2e4c8
+    message_count: 100
+    messages_start: 0001
+    messages_end: 0100
+    boundary_reason: user-message-boundary
+  - sequence: 002
+    file: shard-002_messages-0101-0200.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md
+    legacy_byte_start: 62164
+    legacy_byte_end: 105597
+    git_blob: 486c94f5f9a0b621d7c2081f0842b10f423a6ee0
+    bytes: 43433
+    sha256: 71a448a2eefdf944584259fb378438ce328f219c4c7875453d97c9d535518622
+    message_count: 100
+    messages_start: 0101
+    messages_end: 0200
+    boundary_reason: user-message-boundary
+  - sequence: 003
+    file: shard-003_messages-0201-0299.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md
+    legacy_byte_start: 105597
+    legacy_byte_end: 175085
+    git_blob: 40f3f48b68995301b92745d26f19d4657be60a12
+    bytes: 69488
+    sha256: 84fa26616cdc9324ae5ac9e99a9faa30cf7e3eb6bc034cda71489729dee4603f
+    message_count: 99
+    messages_start: 0201
+    messages_end: 0299
+    boundary_reason: user-message-boundary
+  - sequence: 004
+    file: shard-004_messages-0300-0399.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md
+    legacy_byte_start: 175085
+    legacy_byte_end: 254515
+    git_blob: fd2b972b7f80903ec2258e697d807261f53ea6ed
+    bytes: 79430
+    sha256: 7d04eadd37894c8d81e75a93265af91d9292adaede3c64bdcf52969b1837a7de
+    message_count: 100
+    messages_start: 0300
+    messages_end: 0399
+    boundary_reason: user-message-boundary
+  - sequence: 005
+    file: shard-005_messages-0400-0499.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md
+    legacy_byte_start: 254515
+    legacy_byte_end: 309726
+    git_blob: e0ed320488bb025a0b5d264fcb86b5e451529ca8
+    bytes: 55211
+    sha256: 922e84cd28022a21d1a87818e5cdddc80d7c74dc8c098c8729bbec3aef7cf672
+    message_count: 100
+    messages_start: 0400
+    messages_end: 0499
+    boundary_reason: user-message-boundary
+  - sequence: 006
+    file: shard-006_messages-0500-0599.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md
+    legacy_byte_start: 309726
+    legacy_byte_end: 352622
+    git_blob: 66608bf771248cd2cec69de9addda0e7c1246a75
+    bytes: 42896
+    sha256: 14d0258f54b4968d185bac2e84cad1cda9f4ecdaf5856746a669f0c0a17111f0
+    message_count: 100
+    messages_start: 0500
+    messages_end: 0599
+    boundary_reason: user-message-boundary
+  - sequence: 007
+    file: shard-007_messages-0600-0699.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md
+    legacy_byte_start: 352622
+    legacy_byte_end: 400727
+    git_blob: a8409eb0755db03d702e76192c654cfaaad3cb7f
+    bytes: 48105
+    sha256: 1e2b427500def9b469c8078ef3d46ae262bc56ec795c55d729aacb1b6c6e9ea5
+    message_count: 100
+    messages_start: 0600
+    messages_end: 0699
+    boundary_reason: user-message-boundary
+  - sequence: 008
+    file: shard-008_messages-0700-0799.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md
+    legacy_byte_start: 400727
+    legacy_byte_end: 450233
+    git_blob: da4629fe1c7c0dc35c29da6f8964348121ebb2da
+    bytes: 49506
+    sha256: 7d9282727303a28a5780f7f2aaa067f45f0c15d52b4f9788cfc58328c17306e0
+    message_count: 100
+    messages_start: 0700
+    messages_end: 0799
+    boundary_reason: user-message-boundary
+  - sequence: 009
+    file: shard-009_messages-0800-0839.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-07/Pathweave_2026-12-07T18-20-39-837Z.md
+    legacy_byte_start: 450233
+    legacy_byte_end: 467773
+    git_blob: 873c5b303d1cf8c34e39285a8cb2476cead8f36f
+    bytes: 17540
+    sha256: 32487b6c5f227258134f63754698977025cfac4ad7910254adda816f3c4b6e7d
+    message_count: 40
+    messages_start: 0800
+    messages_end: 0839
+    boundary_reason: source-end

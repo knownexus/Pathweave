@@ -2,18 +2,18 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261206-094",
-    "location_id": "LOC-willowmere-estate",
+    "checkpoint": "ALT-CP-20261207-095",
+    "location_id": "LOC-order-party-combat-training-hall",
     "focus_body": "BODY-make-make",
     "present": [
       "CHR-phill",
       "CHR-umbra",
-      "CHR-novi",
-      "CHR-clara",
       "CHR-jake",
-      "CHR-villy"
+      "CHR-villy",
+      "CHR-valdemar",
+      "CHR-gudrun"
     ],
-    "endpoint": "TX-ASC-20261206-002#0514"
+    "endpoint": "TX-ASC-20261207-001#0839"
   },
   "locations": [
     {
@@ -1132,6 +1132,21 @@
       "path": "the hillside lake café"
     },
     {
+      "id": "LOC-order-party-combat-training-hall",
+      "name": "the Order's party-combat training hall",
+      "aliases": [
+        "the party combat hall",
+        "the Fundamentals of Party Combat hall",
+        "the party-combat arena"
+      ],
+      "parent": "LOC-order-of-the-malefic-viper",
+      "kind": "area",
+      "status": "inferred",
+      "source": "TX-ASC-20261207-001 0497..0839",
+      "note": "Where Team Team took the D-grade Fundamentals of Party Combat class; the hall and arena are not named in the chat.",
+      "path": "the Order of the Malefic Viper > the Order's party-combat training hall"
+    },
+    {
       "id": "LOC-order-garden-terrace-restaurant",
       "name": "the Order's garden-terrace restaurant",
       "aliases": [
@@ -1936,15 +1951,15 @@
       "threads": 1024,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-willowmere-estate",
+      "location": "LOC-order-party-combat-training-hall",
       "mode": "focus",
-      "last_message": "TX-ASC-20261206-002 0514",
+      "last_message": "TX-ASC-20261207-001 0839",
       "with": [
         "CHR-umbra",
-        "CHR-novi",
-        "CHR-clara",
         "CHR-jake",
-        "CHR-villy"
+        "CHR-villy",
+        "CHR-valdemar",
+        "CHR-gudrun"
       ]
     },
     {

@@ -5064,3 +5064,47 @@ Result: Little Phill ("Hey, Umbra…", plus a secret one-in-a-hundred phrase "oh
 Related: EXP-ASC-0513
 Tags: #plushie #novi #clara #jake #villy #multiverse-2 #post-cp093
 Source: callback 459.
+
+## EXP-ASC-0517 — Restoration class (Day 110): free-form mana, affinity as description, water mana by imagination
+Start: TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-001_messages-0001-0100.md msg 0031 — "((When Phill set off to prepare for his date wit"
+End:   TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-002_messages-0101-0200.md msg 0122 — "*Jake walks alongside you as you leave the class"
+Kind: assessment · Status: completed · Who: Phill (Make Make); Jake (Pew Pew); fourteen students; the restoration instructor
+Location: the Order's restoration classroom
+Question: Whether students without a System mana skill can learn to manipulate and re-attune mana, and why the lesson failed novices.
+Result: The instructor assumed skill-independent casting; fourteen students were taken aside and taught circulation, release, both-hand control and retention. Phill shows desolation changed to a stable wall, first aid built from unattuned mana shifted to water, air and earth, and a student produces water mana by imagining a river. Affinity is described as a convenient term; the instructor will revise the prerequisites.
+Related: EXP-ASC-0518
+Tags: #mana-theory #teaching #affinity #order #post-cp094
+Source: callback 460.
+
+## EXP-ASC-0518 — Hexagon fusion experiments: 23 hexagons, then five deliberately incompatible hexagons each
+Start: TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-004_messages-0300-0399.md msg 0320 — "Yeah okay. create a series of tessellating const"
+End:   TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-004_messages-0300-0399.md msg 0384 — "a good amount when appropriate Why do work that "
+Kind: experiment · Status: completed · Who: Phill; Villy; Jake; Umbra (Stab Stab); Duskleaf
+Location: a research room at the Order Academy (Duskleaf's measuring equipment)
+Question: Whether a set of independent mana constructs can be fused, and how to combine constructs designed to resist fusion.
+Result: Round one: Phill's separate-then-fuse panel (frequency matching) versus Villy's design-to-fuse panel; Phill's critique is that the brief tested changing face properties, not designing them in. Round two: each builds five self-incompatible hexagons (no active defence) and combines one of everyone's; Phill's counter-frequency hexagons work as an interface hub when the first is infused from within. Panels inspected: Villy (uniform, expensive, sabotage-resistant), Jake (structural frame), Umbra (relational, flexible), Duskleaf (intermediate frequencies). Phill: he prioritises reproducibility over results.
+Related: EXP-ASC-0517; EXP-ASC-0519
+Tags: #mana-theory #constructs #duskleaf #villy #order #post-cp094
+Source: callback 460.
+
+## EXP-ASC-0519 — Party combat assessments: mana cost of manual healing, floating shields, walls, mud fog and mana missiles
+Start: TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-006_messages-0500-0599.md msg 0500 — "That's a good point, as team healer doing so wou"
+End:   TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-008_messages-0700-0799.md msg 0774 — "sure thing pew and that one was a lot worse at d"
+Kind: assessment · Status: completed · Who: Phill (Make Make); Team Team; the party-combat instructor
+Location: the Order's party-combat training hall
+Question: What a D-grade healer-mage with free-form mana can sustain in a party.
+Result: Make Make's nominal reserve is 100,000 mana at level 161 (assistant-computed); about 25 mana across a session of manual healing (2 mana a heal); ~10,000 mana for a dying party member; floating shields about 5 mana/s each (30/s for six); no damage from a D-grade offensive pulse; independent walls, ramps and stairs; an earth-attuned mud fog that Phill can open for allies; unattuned mana missiles. Phill also coaches seven healers in manual life-mana healing and passes the five-minute crystal assessment.
+Related: FIGHT-ASC-0249
+Tags: #party-combat #healing #shields #make-make #order #post-cp094
+Source: callback 460.
+
+## EXP-ASC-0520 — Eighteen shadow spears pin six D-grade constructs
+Start: TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-009_messages-0800-0839.md msg 0824 — "could you activate a few constructs in the train"
+End:   TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-009_messages-0800-0839.md msg 0830 — "yes sir, you asked for my most advanced applicat"
+Kind: demonstration · Status: completed · Who: Phill (Make Make); the instructor; Team Team
+Location: the Order's party-combat training hall
+Question: The instructor's request for Phill's most advanced application of independent mana manipulation in an educational setting.
+Result: Eighteen spears of shadow, three per construct, pin all six constructs to the ground at once; the instructor puts down his sandwich. Phill: the demonstration is the most appropriate for the setting, not his limit.
+Related: EXP-ASC-0519
+Tags: #shadow #demonstration #make-make #order #post-cp094
+Source: callback 460.

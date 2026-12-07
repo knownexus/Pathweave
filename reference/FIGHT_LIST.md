@@ -254,5 +254,6 @@
 | FIGHT-ASC-0246 | Jake vs. Goddess Artemis: distraction trial, outfit round | spar | Jake ("Unfairly Formal") vs. Goddess Artemis ("The Misdirection") | TX-ROOT-20261001-002 #0069 |
 | FIGHT-ASC-0247 | Phill vs. Gudrun (multiverse 2): armed spar, twin short swords | spar | Phill (twin short swords) vs. Gudrun (training weapon) | TX-ASC-20261206-002 #0325 |
 | FIGHT-ASC-0248 | Phill vs. Gudrun (multiverse 2): unarmed spar, grappling allowed | spar | Phill (unarmed, light stance) vs. Gudrun | TX-ASC-20261206-002 #0335 |
+| FIGHT-ASC-0249 | Team Team vs. an opposing party: the Fundamentals of Party Combat practice match | spar | Team Team (Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan) vs. an opposing D-grade party (mage, fighter, rogue, healer) | TX-ASC-20261207-001 #0775 |
 
-248 fights.
+249 fights.

@@ -2480,3 +2480,13 @@ Outcome: Victory by submission or decisive advantage. Phill uses the redirection
 Related: FIGHT-ASC-0247
 Tags: #gudrun #valhal #spar #unarmed #hit-what-is-true #little-moon #multiverse-2 #post-cp093
 Source: callback 459.
+
+## FIGHT-ASC-0249 — Team Team vs. an opposing party: the Fundamentals of Party Combat practice match
+Start: TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-008_messages-0700-0799.md msg 0775 — "**Pew Pew:** Thank you, Make. I'm glad someone e"
+End:   TX-ASC-20261207-001 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-001/shard-009_messages-0800-0839.md msg 0822 — "yes it is *I smile* I can actually do more, but "
+Kind: spar · Status: incomplete (three eliminations on the opposing side; the chat moves on at 0822 and no result is called) · Who: Team Team (Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan) vs. an opposing D-grade party (mage, fighter, rogue, healer) · Watching: the instructor
+Location: the Order's party-combat training arena
+Outcome: Make Make's disruptive mana missile unravels the opposing mage's spell; barricades, a small tower for Pew and six personal floating shields; Mix throws lemonade; Phill heals every eliminated opponent. About 92,000 of Make Make's 100,000 mana remain. The opposing mage and healer ask to attend his class.
+Related: EXP-ASC-0519
+Tags: #team-team #party-combat #order #make-make #post-cp094
+Source: callback 460.

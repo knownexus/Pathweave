@@ -2181,3 +2181,15 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - **Valhal (0293–0358).** Meets the local Gudrun; a tailor fits a charcoal jacket and crescent-moon cufflinks (12,500 MC, 50,000 MC tip); two spars (`FIGHT-ASC-0247`, `FIGHT-ASC-0248`: Gudrun concedes the unarmed one); a stone "too heavy for Valdemar to lift" for her husband.
 - **First date (0359–0456).** Dinner, then her walk. He tells her about his fiancée Umbra, his partners, Caleb ("You asked to speak to his manager"), Novi and his C-grade win over a goddess. In her Shadow Realm he conducts its resonance and she plays along (`EXP-ASC-0514`). Tea and reading in her sitting room; a picnic planned; a covenant gem to reach him (`EXP-ASC-0515`). "Goodnight, my lovely menace."
 - **Home again (0457–0514).** He shows his Umbra the date. Clara makes Little Phill, Little Novi, Little Jake and Little Villy; Jake and Villy are summoned ("excitement and whimsey") and squeeze themselves. Endpoint 0514: Villy, "Official Viper merchandise, huh? Where's my cut?"
+
+
+## 7 December — Day 110 afternoon to Day 111: the restoration class, Villi and Pockets, Make Make's lecture, the hexagon experiments and Team Team (ALT-CP-20261207-095 and ALT-SYNC-20261207-191; `TX-ASC-20261207-001`; callback 460)
+- **Clock.** Day 110 afternoon (flashback, after the 12:00 lunch); Day 111: breakfast, the 10:00 lecture, lunch, then the afternoon class (the clock at the endpoint is ESTIMATED at 14:00; the instructor's dinner is at 19:00).
+- **Multiverse 2 meanwhile (0019–0030).** Umbra keys the covenant gem; the picnic: she picks the place, Phill brings the food. Gudrun gives Valdemar the stone and he cannot lift it.
+- **The restoration class (Day 110, 0031–0122).** Phill's Make Make avatar and Pew Pew attend. The instructor's lesson fails the novices; Phill takes fourteen students aside as faculty and teaches skill-free mana manipulation (`EXP-ASC-0517`).
+- **Kebabs, Villi and Pockets (0123–0215).** River serpent kebabs; a beast market; Villi (800 MC) and Pockets (1,200 MC, for Art); Jake presents Villi to Villy as a long-lost cousin; beers by the Willowmere lake.
+- **Evening and morning (0216–0262).** Umbra, Art, Jake and Villy; the lesson plan; fish; Day 111 begins. The class cap is 30 (retcon 0249).
+- **Make Make's first lecture (0263–0299, Day 111, 10:00).** Novi's apprenticeship; the entrance plan; Jake, Villy, Umbra, Duskleaf and the alchemy instructor attend; Phill briefs two assistants.
+- **Lunch and experiments (0299–0440).** Duskleaf; economy of mana; the hexagon trials (`EXP-ASC-0518`); the elixir recipe test; the free "Why" seminar proposal and administrators; Jake's archery.
+- **Duskleaf is told (0442–0486).** Phill is a god of two days, Fourth Circle; resurrection and independent realities explained; research collaboration agreed.
+- **Team Team (0488–0839).** The six enrol in Fundamentals of Party Combat; assessments, the crystal test, the practice match (`FIGHT-ASC-0249`, `EXP-ASC-0519`); eighteen shadow spears (`EXP-ASC-0520`); all pass; the instructor is invited to dinner at 19:00; Phill asks him for a duel (0839).
