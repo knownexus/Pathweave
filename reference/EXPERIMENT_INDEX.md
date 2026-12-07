@@ -5231,3 +5231,14 @@ Related: EXP-ASC-0530
 Tags: #clara #records #assessment #day110 #post-cp090
 Source: callback 467.
 
+## EXP-ASC-0532 — Talking with the instructor's vine and offering a consensual link
+Start: TX-ASC-20261205-069 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-069/shard-001_messages-0001-0038.md msg 0007 — "Yes sir *I point at his hanging vine pot*"
+End:   TX-ASC-20261205-069 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-069/shard-001_messages-0001-0038.md msg 0038 — "Instructor: Of course. I wouldn't expect him to l"
+Kind: communication · Status: complete · Who: Phill; the soul magic instructor; Willow (vine) · Watching: Clara, Villy
+Location: Soul magic classroom, the Order
+Question: Can ordinary plants converse, and can the instructor be given a way to talk with his vine?
+Result: Phill converses with the vine, relays its wishes, the instructor names it Willow, and Phill offers a revocable two-way consensual link that Willow accepts on condition of privacy.
+Related: EXP-ASC-0531
+Tags: #willow #plants #consensual-link #day110 #post-cp090
+Source: callback 468.
+

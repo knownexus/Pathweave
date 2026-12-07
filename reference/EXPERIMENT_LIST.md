@@ -537,5 +537,6 @@
 | EXP-ASC-0529 | Clara's deferred divine assessment: archery, [The Hunter's Answer], levels, titles, classification, compensation | assessment | complete | Phill; Clara | TX-ASC-20261205-058 #0015 |
 | EXP-ASC-0530 | The Principle of Independent Subjecthood and the System-native survey | research | complete (three individuals made independent; a passive sweep continues) | Phill; Clara; Candidates 01, 02 and 03 | TX-ASC-20261205-062 #0001 |
 | EXP-ASC-0531 | Separating Clara's personal Records from the Records she administers | assessment | incomplete (three categories named; personal Records not quantified here) | Phill; Clara | TX-ASC-20261205-064 #0011 |
+| EXP-ASC-0532 | Talking with the instructor's vine and offering a consensual link | communication | complete | Phill; the soul magic instructor; Willow (vine) | TX-ASC-20261205-069 #0007 |
 
-531 entries.
+532 entries.

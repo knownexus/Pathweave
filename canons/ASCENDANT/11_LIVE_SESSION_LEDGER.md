@@ -175,3 +175,7 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 ## ALT-INDEX-20261207-064 — `TX-ASC-20261205-064`..`-066` ("Resume roleplay setup" parts 11–13)
 **Status:** MERGED-EQUIVALENT (no new delta). Callback 467; `EXP-ASC-0531`; all three `semantic_index: done`. Promoted at `ALT-SYNC-20261205-189`. Locators only.
 
+## ALT-INDEX-20261207-065 — `TX-ASC-20261205-067`..`-069` ("Resume roleplay setup" parts 14–16)
+**Status:** PENDING for one item; the rest MERGED-EQUIVALENT. Callback 468; `EXP-ASC-0532`; all three `semantic_index: done`.
+**PENDING:** Phill offers the soul magic instructor (unnamed) and **Willow** (his hanging vine, named by him) a revocable two-way consensual connection; Willow accepts conditionally (can be quiet). The transcript ends before the link is confirmed as formed (`-069` 0038). Alias used in class: Villy = "Mix Mix", Clara = "Sis Sis".
+
