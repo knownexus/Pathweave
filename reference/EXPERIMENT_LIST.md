@@ -530,5 +530,6 @@
 | EXP-ASC-0522 | Making the reconstructed reality persistent: Clara, the local System and the Record Vault | research | complete (last region transitioned and independence confirmed by Clara and the local System at 0474) | Phill; Clara; the local System (later Lydia) | TX-ASC-20261206-001 #0199 |
 | EXP-ASC-0523 | Self-sustaining mana constructs: copying an affinity, ambient mana, and arrays woven from mana | teaching | complete (demonstrated; the Spore and compiler work is only described) | Phill (Eidolon); the alternative Jake; the alternative Phill | TX-ASC-20261206-001 #0317 |
 | EXP-ASC-0524 | Reverting a god's progression to C-grade with the self kept uninterrupted | demonstration | complete | Phill (Eidolon); the alternative Phill; the local System | TX-ASC-20261206-001 #0425 |
+| EXP-ASC-0525 | Restoring Saelira and Aven for the alternative Villy: a meeting reality, replacement copies and an uninterrupted return | demonstration | complete (the two are alive in the present with Villy; no price or debit stated) | Phill (Eidolon); the alternative Villy; Saelira; Aven; later Tonken | TX-ASC-20261206-001 #0507 |
 
-524 entries.
+525 entries.

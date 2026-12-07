@@ -5153,3 +5153,15 @@ Result: With consent, Phill uses [Principle of Uninterrupted Existence] with [Th
 Related: EXP-ASC-0522
 Tags: #progression-revert #uninterrupted-existence #records #post-cp092
 Source: callback 461.
+
+## EXP-ASC-0525 — Restoring Saelira and Aven for the alternative Villy: a meeting reality, replacement copies and an uninterrupted return
+Start: TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-006_messages-0501-0574.md msg 0507 — "your family Vilas"
+End:   TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-006_messages-0501-0574.md msg 0534 — "*The two bodies depart along the historical conn"
+Kind: demonstration · Status: complete (the two are alive in the present with Villy; no price or debit stated) · Who: Phill (Eidolon); the alternative Villy; Saelira; Aven; later Tonken · Watching: the alternative Jake (until 0517)
+Location: Villy's divine realm, the memorial of Saelira and Aven, then Tonken's quarters in the alternate reality
+Question: Can the dead be brought back as the original uninterrupted people, with their own consent, and without breaking the timeline?
+Result: Phill traces the history back from the memorial to a point before their deaths and builds a meeting reality tied to their original existence. They are told the whole story and choose to come. He creates two 4-thread bodies in their forms that scan causality, refuse the pain and take their places in the original timeline, then returns Villy, Saelira and Aven to the present with souls, Records and Paths intact (91 eras after their deaths). Tonken (alive) is reunited with them.
+Related: EXP-ASC-0522
+Tags: #resurrection #saelira #aven #villy #tonken #alternative-timeline #post-cp092
+Source: callback 461.
+
