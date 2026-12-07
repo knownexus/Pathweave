@@ -527,7 +527,8 @@
 | EXP-ASC-0519 | Party combat assessments: mana cost of manual healing, floating shields, walls, mud fog and mana missiles | assessment | completed | Phill (Make Make); Team Team; the party-combat instructor | TX-ASC-20261207-001 #0500 |
 | EXP-ASC-0520 | Eighteen shadow spears pin six D-grade constructs | demonstration | completed | Phill (Make Make); the instructor; Team Team | TX-ASC-20261207-001 #0824 |
 | EXP-ASC-0521 | Path of Myriad Choices recreation: Phill joins the Court; Phill never restores his empathy | simulation | partial (the simulation continues past 0140; later messages not yet indexed) | Phill; Clara (Sis Sis); Umbra, Jake, Caleb and Villy watching | TX-ASC-20261206-001 #0081 |
-| EXP-ASC-0522 | Making the reconstructed reality persistent: Clara, the local System and the Record Vault | research | in progress (the independently anchored region is stable by 0362 and soul continuity is under investigation; Phill makes [Principle of Uninterrupted Existence] at 0392; the full result is past 0400) | Phill; Clara; the local System (later Lydia) | TX-ASC-20261206-001 #0199 |
+| EXP-ASC-0522 | Making the reconstructed reality persistent: Clara, the local System and the Record Vault | research | complete (last region transitioned and independence confirmed by Clara and the local System at 0474) | Phill; Clara; the local System (later Lydia) | TX-ASC-20261206-001 #0199 |
 | EXP-ASC-0523 | Self-sustaining mana constructs: copying an affinity, ambient mana, and arrays woven from mana | teaching | complete (demonstrated; the Spore and compiler work is only described) | Phill (Eidolon); the alternative Jake; the alternative Phill | TX-ASC-20261206-001 #0317 |
+| EXP-ASC-0524 | Reverting a god's progression to C-grade with the self kept uninterrupted | demonstration | complete | Phill (Eidolon); the alternative Phill; the local System | TX-ASC-20261206-001 #0425 |
 
-523 entries.
+524 entries.

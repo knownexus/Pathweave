@@ -5123,10 +5123,11 @@ Source: callback 461.
 ## EXP-ASC-0522 — Making the reconstructed reality persistent: Clara, the local System and the Record Vault
 Start: TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-002_messages-0101-0200.md msg 0199 — "-Clara: will this reality persist after I'm done"
 End:   TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-003_messages-0201-0300.md msg 0236 — "> 🦊 **Clara:** I'll let her know, brother. That's a lovely"
-Kind: research · Status: in progress (the independently anchored region is stable by 0362 and soul continuity is under investigation; Phill makes [Principle of Uninterrupted Existence] at 0392; the full result is past 0400) · Who: Phill; Clara; the local System (later Lydia)
+Kind: research · Status: complete (last region transitioned and independence confirmed by Clara and the local System at 0474) · Who: Phill; Clara; the local System (later Lydia)
 Location: the observation bridge, Tonken's tea table (the reconstruction)
 Question: Can the simulated reality survive the end of the simulation as an independently sustained reality, with identities, Records, relationships and memories intact (not copies)?
 Result: Clara says it is not automatic and preserving state is not independence; Phill proposes his reality-construction faculty for the environment and his Record Vault for continuity; they will investigate privately before telling anyone. Phill builds an interface through his Chosen bond with Clara to the local System and offers a voluntary communication Covenant (no authority either way); it accepts and Clara greets her counterpart. Clara's three-stage plan (0230): Record Vault external anchor, an independent foundation around the existing reconstruction, then withdrawing simulation support; Phill grants Clara and her counterpart access (0232) and they test on a small uninhabited portion; soul continuity is next, without risking anyone. The counterpart Clara considers her own independence. At 0362 Clara reports the anchored region stable; at 0388 she sends the research through the Chosen Covenant and Phill manifests [Principle of Uninterrupted Existence], a self-sustaining crystal not yet applied to the reality (0392), teleported to Clara (0393).
+Final result (0471–0474): the transition is run region by region under [Principle of Uninterrupted Existence], using the alternative Phill's donated Records and a portion of Phill's reserves; no interruption to inhabitants; no remaining dependency on the originating simulation; the multiverse is self-sustaining. A persistent connection between the two multiverses is planned (0478).
 Related: EXP-ASC-0521
 Tags: #persistence #reality-construction #clara #covenant #independence #post-cp092
 Source: callback 461.
@@ -5140,4 +5141,15 @@ Question: Can a mana construct hold itself without its creator, and can an affin
 Result: Phill mimics Jake's arcane properties through his eidolic affinity, then causally alters his own mana into the destructive arcane affinity. A properly harmonised sphere persists on ambient mana after control is released (indefinitely, per Phill); a collector array woven from the mana itself makes it grow, with its size as an input to the array. Jake and the alternative Phill reproduce the sphere. Phill says this is part of the programming-language style magic he and Jake are developing (Spore project: assembly done, compiler and a C-like layer next).
 Related: EXP-ASC-0522
 Tags: #mana #free-form #arcane #eidolic #teaching #spore #post-cp092
+Source: callback 461.
+
+## EXP-ASC-0524 — Reverting a god's progression to C-grade with the self kept uninterrupted
+Start: TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-005_messages-0401-0500.md msg 0425 — "Here's a question for you Phill.\nIf you're willing "
+End:   TX-ASC-20261206-001 canons/ASCENDANT/transcripts/sessions/2026-12-06/TX-ASC-20261206-001/shard-005_messages-0401-0500.md msg 0432 — "Phill smiles."
+Kind: demonstration · Status: complete · Who: Phill (Eidolon); the alternative Phill; the local System · Watching: Mira, Art, Jake
+Location: Mira's tea table in the reconstruction (the Chosen-Covenant observation context)
+Question: Can progression be rolled back to an earlier point without breaking the person's continuity or destroying the lost Records?
+Result: With consent, Phill uses [Principle of Uninterrupted Existence] with [That Which Was Shall Be Again]: Divine Authority and the S-, A- and B-grade advancements recede; the soul stays continuously present; memories and understanding are kept; the lost Records are separated and held by Phill. The alternative Phill is Human, C-grade, Level 346. The local System says the separated Records could help the independent foundation but continuity is the real requirement.
+Related: EXP-ASC-0522
+Tags: #progression-revert #uninterrupted-existence #records #post-cp092
 Source: callback 461.
