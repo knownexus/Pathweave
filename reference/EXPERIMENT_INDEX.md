@@ -5209,3 +5209,14 @@ Related: none
 Tags: #assessment #clara #progression #oras #day110 #post-cp090
 Source: callback 465.
 
+## EXP-ASC-0530 — The Principle of Independent Subjecthood and the System-native survey
+Start: TX-ASC-20261205-062 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-062/shard-001_messages-0001-0018.md msg 0001 — "*i focus my obscene number of threads on the concept"
+End:   TX-ASC-20261205-063 canons/ASCENDANT/transcripts/sessions/2026-12-05/TX-ASC-20261205-063/shard-001_messages-0001-0024.md msg 0024 — "Clara: Thank you, big brother. We can make it a perma"
+Kind: research · Status: complete (three individuals made independent; a passive sweep continues) · Who: Phill; Clara; Candidates 01, 02 and 03 · Watching: Jake, Villy
+Location: Phill's home at the Order (Day 110 morning)
+Question: Can a person be distinguished from a sophisticated construct, and can independence be offered voluntarily to System-native individuals?
+Result: Phill develops a principle of independent subjecthood with [The Principle That Becomes Reality], integrates it into his auditor interface through [Covenants of Living Connection] with three classifications, and surveys the authorised System. Three individuals are found, each offered and (01, 02, 03) given an independent foundation with voluntary Covenant links; indeterminate cases stay unresolved; a passive sweep continues.
+Related: EXP-ASC-0460
+Tags: #independent-subjecthood #system #auditor #clara #day110 #post-cp090
+Source: callback 466.
+
