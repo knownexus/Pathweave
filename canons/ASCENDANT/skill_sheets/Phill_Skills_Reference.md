@@ -118,136 +118,154 @@
 
 <details><summary>Transcendent (14)</summary>
 
-- [\[Convergence of the Relentless Hunt\]](#convergence-of-the-relentless-hunt) — Model opponents and identify vulnerabilities across plausible behaviours.
-- [\[Desolation of Connection\]](#desolation-of-connection) — Sever understood connections without necessarily destroying either endpoint.
-- [\[Identify Beyond Names\]](#identify-beyond-names) — Identify what something is and does from available evidence.
-- [\[Instincts of the Unwritten Hunt\]](#instincts-of-the-unwritten-hunt) — Turn knowledge and analysis into adaptive, actionable instincts.
-- [\[Precognative Analysis\]](#precognative-analysis) — Obtain reliable information about the actual future.
-- [\[Stride Through Cause and Connection\]](#stride-through-cause-and-connection) — Travel through genuine connections and relocate or defer causal effects.
-- [\[The Hunt Answers All Opposition\]](#the-hunt-answers-all-opposition) — Turn genuine opposition into leverage against it.
-- [\[The Forged Origin\]](#the-forged-origin) — Create genuine new Bloodlines from understood principles.
-- [\[The Answer Beyond Possibility\]](#the-answer-beyond-possibility) — Find attainable successful possibilities and acquire compatible Bloodline adaptations.
-- [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) — Bind existing injuries to the soul so ordinary healing cannot simply erase them.
-- [\[That Which Was Shall Be Again\]](#that-which-was-shall-be-again) — Restore lost, destroyed or deceased existences, including unrealised possibilities.
-- [\[The Principle That Becomes Reality\]](#the-principle-that-becomes-reality) — Use understood principles as construction materials.
-- [\[Understanding Beyond the Known\]](#understanding-beyond-the-known) — Discover new principles beyond established explanations through recursive inquiry.
-- [\[Existence Beyond Necessity\]](#existence-beyond-necessity) — Replace the conditions something depends on to exist.
+| Skill | Purpose |
+| --- | --- |
+| [\[Convergence of the Relentless Hunt\]](#convergence-of-the-relentless-hunt) | Model opponents and identify vulnerabilities across plausible behaviours. |
+| [\[Desolation of Connection\]](#desolation-of-connection) | Sever understood connections without necessarily destroying either endpoint. |
+| [\[Identify Beyond Names\]](#identify-beyond-names) | Identify what something is and does from available evidence. |
+| [\[Instincts of the Unwritten Hunt\]](#instincts-of-the-unwritten-hunt) | Turn knowledge and analysis into adaptive, actionable instincts. |
+| [\[Precognative Analysis\]](#precognative-analysis) | Obtain reliable information about the actual future. |
+| [\[Stride Through Cause and Connection\]](#stride-through-cause-and-connection) | Travel through genuine connections and relocate or defer causal effects. |
+| [\[The Hunt Answers All Opposition\]](#the-hunt-answers-all-opposition) | Turn genuine opposition into leverage against it. |
+| [\[The Forged Origin\]](#the-forged-origin) | Create genuine new Bloodlines from understood principles. |
+| [\[The Answer Beyond Possibility\]](#the-answer-beyond-possibility) | Find attainable successful possibilities and acquire compatible Bloodline adaptations. |
+| [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) | Bind existing injuries to the soul so ordinary healing cannot simply erase them. |
+| [\[That Which Was Shall Be Again\]](#that-which-was-shall-be-again) | Restore lost, destroyed or deceased existences, including unrealised possibilities. |
+| [\[The Principle That Becomes Reality\]](#the-principle-that-becomes-reality) | Use understood principles as construction materials. |
+| [\[Understanding Beyond the Known\]](#understanding-beyond-the-known) | Discover new principles beyond established explanations through recursive inquiry. |
+| [\[Existence Beyond Necessity\]](#existence-beyond-necessity) | Replace the conditions something depends on to exist. |
 
 </details>
 
 <details><summary>Divine (39)</summary>
 
-- [\[Archery Beyond the Foundations of Existence\]](#archery-beyond-the-foundations-of-existence) — Express archery through unconventional media and custom existential frameworks.
-- [\[Avatars of the Unbroken Self\]](#avatars-of-the-unbroken-self) — Manifest additional independent bodies of the same self.
-- [\[Desolation of the Closed Path\]](#desolation-of-the-closed-path) — Remove imposed restrictions on development without destroying the subject.
-- [\[Desolation of the Inevitable\]](#desolation-of-the-inevitable) — Challenge imposed inevitability and reopen genuine alternative outcomes.
-- [\[Sanctuary Beyond the Reach of Harm\]](#sanctuary-beyond-the-reach-of-harm) — Protect willing recipients from harmful interactions and hostile environments.
-- [\[Freedom of Expression\]](#freedom-of-expression) — Recompose existing capabilities into alternative compatible expressions.
-- [\[The Freedom to Become\]](#the-freedom-to-become) — Free future development from restrictions on a person's present state.
-- [\[A Future Worth Preserving\]](#a-future-worth-preserving) — Preserve opportunities for recovery, survival and independent development.
-- [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) — Express Class techniques through alternative compatible combat media.
-- [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) — Build on demonstrated successes against stronger opposition.
-- [\[The Hunt That Transcends the Journey\]](#the-hunt-that-transcends-the-journey) — Preserve Hunting Momentum across interruptions and concurrent manifestations.
-- [\[The Killing Ground Without Horizon\]](#the-killing-ground-without-horizon) — Establish a distributed Shadow-based combat domain.
-- [\[No Existence Owes Its Freedom\]](#no-existence-owes-its-freedom) — Free willing individuals from existential restrictions on their choices.
-- [\[The Principle of Unrestricted Expression\]](#the-principle-of-unrestricted-expression) — Develop and express Class techniques independently of their original implementation.
-- [\[Protection Beyond Presence\]](#protection-beyond-presence) — Provide sustained protection without needing to be personally present.
-- [\[The Sanctuary No Will May Violate\]](#the-sanctuary-no-will-may-violate) — Protect willing individuals' identity and autonomy against external interference.
-- [\[Silence Beyond the Witness\]](#silence-beyond-the-witness) — Selectively conceal presence and activity from compatible forms of perception.
-- [\[Sovereign Arcana of Desolation\]](#sovereign-arcana-of-desolation) — Shape and manipulate Desolation as a conceptual magical medium.
-- [\[The Unseen Architecture of Opposition\]](#the-unseen-architecture-of-opposition) — Understand opposition through its interconnected principles and dependencies.
-- [\[The World Beyond Opposition\]](#the-world-beyond-opposition) — Make genuinely compatible but conflicting principles coexist.
-- [\[Architecture Beyond the Foundations of Reality\]](#architecture-beyond-the-foundations-of-reality) — Build independent spatial, temporal, magical and conceptual architectures.
-- [\[Comprehension of the Foundational Whole\]](#comprehension-of-the-foundational-whole) — Audit how creations and systems actually work and where they can improve.
-- [\[Covenants Beyond the Foundations of Existence\]](#covenants-beyond-the-foundations-of-existence) — Build independent connections and covenants across incompatible forms of existence.
-- [\[The Craft of the Immaterial World\]](#the-craft-of-the-immaterial-world) — Create functional things from information, relationships and other immaterial foundations.
-- [\[The Creation That Surpasses Its Maker\]](#the-creation-that-surpasses-its-maker) — Create things capable of independently surpassing their maker.
-- [\[The Forge of Unbounded Existence\]](#the-forge-of-unbounded-existence) — Construct or transform the foundations sustaining independent existence.
-- [\[The Form That Carries No Shape\]](#the-form-that-carries-no-shape) — Translate functional designs between compatible implementations.
-- [\[The Foundations of Another's Path\]](#the-foundations-of-anothers-path) — Build personalised learning and development environments.
-- [\[Foundations of the Unwritten Future\]](#foundations-of-the-unwritten-future) — Make previously unattainable possibilities accessible through new foundations.
-- [\[Foundations Without a Prescribed Horizon\]](#foundations-without-a-prescribed-horizon) — Build domains and architectures that can develop beyond their original design.
-- [\[Knowledge That Outlives Its Pioneer\]](#knowledge-that-outlives-its-pioneer) — Create independently developing knowledge and teaching systems.
-- [\[The Language Beneath Creation\]](#the-language-beneath-creation) — Represent underlying principles in a functional symbolic language.
-- [\[The Open Workshop of Creation\]](#the-open-workshop-of-creation) — Build shared research and crafting environments for independent collaborators.
-- [\[Understanding Without Inheritance\]](#understanding-without-inheritance) — Reconstruct how phenomena work without inheriting their creator's Path.
-- [\[Unity Without Surrender\]](#unity-without-surrender) — Integrate independent beings or systems without assimilating them.
-- [\[The Workshop of Infinite Inquiry\]](#the-workshop-of-infinite-inquiry) — Build persistent, configurable environments for concurrent experimentation.
-- [\[The Abyss That Remembers You\]](#the-abyss-that-remembers-you) — Defend against appraisal by reflecting distorted Records back to observers.
-- [\[Shroud of the Primordial\]](#shroud-of-the-primordial) — Conceal or selectively present identity, status and Records.
-- [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) — Create interactive shadow representations of accessible phenomena for study.
+| Skill | Purpose |
+| --- | --- |
+| [\[Archery Beyond the Foundations of Existence\]](#archery-beyond-the-foundations-of-existence) | Express archery through unconventional media and custom existential frameworks. |
+| [\[Avatars of the Unbroken Self\]](#avatars-of-the-unbroken-self) | Manifest additional independent bodies of the same self. |
+| [\[Desolation of the Closed Path\]](#desolation-of-the-closed-path) | Remove imposed restrictions on development without destroying the subject. |
+| [\[Desolation of the Inevitable\]](#desolation-of-the-inevitable) | Challenge imposed inevitability and reopen genuine alternative outcomes. |
+| [\[Sanctuary Beyond the Reach of Harm\]](#sanctuary-beyond-the-reach-of-harm) | Protect willing recipients from harmful interactions and hostile environments. |
+| [\[Freedom of Expression\]](#freedom-of-expression) | Recompose existing capabilities into alternative compatible expressions. |
+| [\[The Freedom to Become\]](#the-freedom-to-become) | Free future development from restrictions on a person's present state. |
+| [\[A Future Worth Preserving\]](#a-future-worth-preserving) | Preserve opportunities for recovery, survival and independent development. |
+| [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) | Express Class techniques through alternative compatible combat media. |
+| [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) | Build on demonstrated successes against stronger opposition. |
+| [\[The Hunt That Transcends the Journey\]](#the-hunt-that-transcends-the-journey) | Preserve Hunting Momentum across interruptions and concurrent manifestations. |
+| [\[The Killing Ground Without Horizon\]](#the-killing-ground-without-horizon) | Establish a distributed Shadow-based combat domain. |
+| [\[No Existence Owes Its Freedom\]](#no-existence-owes-its-freedom) | Free willing individuals from existential restrictions on their choices. |
+| [\[The Principle of Unrestricted Expression\]](#the-principle-of-unrestricted-expression) | Develop and express Class techniques independently of their original implementation. |
+| [\[Protection Beyond Presence\]](#protection-beyond-presence) | Provide sustained protection without needing to be personally present. |
+| [\[The Sanctuary No Will May Violate\]](#the-sanctuary-no-will-may-violate) | Protect willing individuals' identity and autonomy against external interference. |
+| [\[Silence Beyond the Witness\]](#silence-beyond-the-witness) | Selectively conceal presence and activity from compatible forms of perception. |
+| [\[Sovereign Arcana of Desolation\]](#sovereign-arcana-of-desolation) | Shape and manipulate Desolation as a conceptual magical medium. |
+| [\[The Unseen Architecture of Opposition\]](#the-unseen-architecture-of-opposition) | Understand opposition through its interconnected principles and dependencies. |
+| [\[The World Beyond Opposition\]](#the-world-beyond-opposition) | Make genuinely compatible but conflicting principles coexist. |
+| [\[Architecture Beyond the Foundations of Reality\]](#architecture-beyond-the-foundations-of-reality) | Build independent spatial, temporal, magical and conceptual architectures. |
+| [\[Comprehension of the Foundational Whole\]](#comprehension-of-the-foundational-whole) | Audit how creations and systems actually work and where they can improve. |
+| [\[Covenants Beyond the Foundations of Existence\]](#covenants-beyond-the-foundations-of-existence) | Build independent connections and covenants across incompatible forms of existence. |
+| [\[The Craft of the Immaterial World\]](#the-craft-of-the-immaterial-world) | Create functional things from information, relationships and other immaterial foundations. |
+| [\[The Creation That Surpasses Its Maker\]](#the-creation-that-surpasses-its-maker) | Create things capable of independently surpassing their maker. |
+| [\[The Forge of Unbounded Existence\]](#the-forge-of-unbounded-existence) | Construct or transform the foundations sustaining independent existence. |
+| [\[The Form That Carries No Shape\]](#the-form-that-carries-no-shape) | Translate functional designs between compatible implementations. |
+| [\[The Foundations of Another's Path\]](#the-foundations-of-anothers-path) | Build personalised learning and development environments. |
+| [\[Foundations of the Unwritten Future\]](#foundations-of-the-unwritten-future) | Make previously unattainable possibilities accessible through new foundations. |
+| [\[Foundations Without a Prescribed Horizon\]](#foundations-without-a-prescribed-horizon) | Build domains and architectures that can develop beyond their original design. |
+| [\[Knowledge That Outlives Its Pioneer\]](#knowledge-that-outlives-its-pioneer) | Create independently developing knowledge and teaching systems. |
+| [\[The Language Beneath Creation\]](#the-language-beneath-creation) | Represent underlying principles in a functional symbolic language. |
+| [\[The Open Workshop of Creation\]](#the-open-workshop-of-creation) | Build shared research and crafting environments for independent collaborators. |
+| [\[Understanding Without Inheritance\]](#understanding-without-inheritance) | Reconstruct how phenomena work without inheriting their creator's Path. |
+| [\[Unity Without Surrender\]](#unity-without-surrender) | Integrate independent beings or systems without assimilating them. |
+| [\[The Workshop of Infinite Inquiry\]](#the-workshop-of-infinite-inquiry) | Build persistent, configurable environments for concurrent experimentation. |
+| [\[The Abyss That Remembers You\]](#the-abyss-that-remembers-you) | Defend against appraisal by reflecting distorted Records back to observers. |
+| [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Conceal or selectively present identity, status and Records. |
+| [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) | Create interactive shadow representations of accessible phenomena for study. |
 
 </details>
 
 <details><summary>Sacred (5)</summary>
 
-- [\[Arrows of the Unmaking Horizon\]](#arrows-of-the-unmaking-horizon) — Carry magical Desolation along a projectile's reachable connections.
-- [\[The Arsenal That Has Not Chosen\]](#the-arsenal-that-has-not-chosen) — Keep multiple viable offensive options open until committing.
-- [\[Fangs of the Ruined Foundation\]](#fangs-of-the-ruined-foundation) — Extend magical Desolation through the foundations supporting a struck target.
-- [\[The Unbroken War of a Thousand Fangs\]](#the-unbroken-war-of-a-thousand-fangs) — Coordinate multiple genuine offensive fronts within one combat architecture.
-- [\[Equipment That Walks Beside the Path\]](#equipment-that-walks-beside-the-path) — Make equipment that develops alongside its bearer.
+| Skill | Purpose |
+| --- | --- |
+| [\[Arrows of the Unmaking Horizon\]](#arrows-of-the-unmaking-horizon) | Carry magical Desolation along a projectile's reachable connections. |
+| [\[The Arsenal That Has Not Chosen\]](#the-arsenal-that-has-not-chosen) | Keep multiple viable offensive options open until committing. |
+| [\[Fangs of the Ruined Foundation\]](#fangs-of-the-ruined-foundation) | Extend magical Desolation through the foundations supporting a struck target. |
+| [\[The Unbroken War of a Thousand Fangs\]](#the-unbroken-war-of-a-thousand-fangs) | Coordinate multiple genuine offensive fronts within one combat architecture. |
+| [\[Equipment That Walks Beside the Path\]](#equipment-that-walks-beside-the-path) | Make equipment that develops alongside its bearer. |
 
 </details>
 
 <details><summary>Mythical (9)</summary>
 
-- [\[Desolate Horizon\]](#desolate-horizon) — Project Desolation across intervening space and obstacles.
-- [\[Desolation of the Supporting Link\]](#desolation-of-the-supporting-link) — Apply Desolation to the dependencies sustaining hostile phenomena.
-- [\[The Hunt Does Not End\]](#the-hunt-does-not-end) — Maintain endurance, focus and efficiency throughout a worthy hunt.
-- [\[Reinforcement of the Living Hunt\]](#reinforcement-of-the-living-hunt) — Reinforce the body for efficient exertion and powerful bursts.
-- [\[Form Follows the Living Legacy\]](#form-follows-the-living-legacy) — Shape creations to express their current identity and Records.
-- [\[Legacy of Worthy Prey\]](#legacy-of-worthy-prey) — Use the defining Records of worthy prey as crafting foundations.
-- [\[Perfect Desolate Separation\]](#perfect-desolate-separation) — Precisely remove unwanted properties and attachments from useful materials.
-- [\[Records of the Worthy Hunt\]](#records-of-the-worthy-hunt) — Harvest crafting-relevant understanding of Records from the hunt itself.
-- [\[Workshop of the Unbound Maker\]](#workshop-of-the-unbound-maker) — Combine multiple crafting disciplines within one workshop.
+| Skill | Purpose |
+| --- | --- |
+| [\[Desolate Horizon\]](#desolate-horizon) | Project Desolation across intervening space and obstacles. |
+| [\[Desolation of the Supporting Link\]](#desolation-of-the-supporting-link) | Apply Desolation to the dependencies sustaining hostile phenomena. |
+| [\[The Hunt Does Not End\]](#the-hunt-does-not-end) | Maintain endurance, focus and efficiency throughout a worthy hunt. |
+| [\[Reinforcement of the Living Hunt\]](#reinforcement-of-the-living-hunt) | Reinforce the body for efficient exertion and powerful bursts. |
+| [\[Form Follows the Living Legacy\]](#form-follows-the-living-legacy) | Shape creations to express their current identity and Records. |
+| [\[Legacy of Worthy Prey\]](#legacy-of-worthy-prey) | Use the defining Records of worthy prey as crafting foundations. |
+| [\[Perfect Desolate Separation\]](#perfect-desolate-separation) | Precisely remove unwanted properties and attachments from useful materials. |
+| [\[Records of the Worthy Hunt\]](#records-of-the-worthy-hunt) | Harvest crafting-relevant understanding of Records from the hunt itself. |
+| [\[Workshop of the Unbound Maker\]](#workshop-of-the-unbound-maker) | Combine multiple crafting disciplines within one workshop. |
 
 </details>
 
 <details><summary>Legendary (3)</summary>
 
-- [\[Continuity of the Hunt\]](#continuity-of-the-hunt) — Switch combat methods without losing rhythm or continuity.
-- [\[Mark of the Relentless Hunter\]](#mark-of-the-relentless-hunter) — Track a designated prey by its individual existence.
-- [\[Harmonization of Material and Record\]](#harmonization-of-material-and-record) — Combine materials according to physical, magical and Record compatibility.
+| Skill | Purpose |
+| --- | --- |
+| [\[Continuity of the Hunt\]](#continuity-of-the-hunt) | Switch combat methods without losing rhythm or continuity. |
+| [\[Mark of the Relentless Hunter\]](#mark-of-the-relentless-hunter) | Track a designated prey by its individual existence. |
+| [\[Harmonization of Material and Record\]](#harmonization-of-material-and-record) | Combine materials according to physical, magical and Record compatibility. |
 
 </details>
 
 <details><summary>Unique (10)</summary>
 
-- [\[Existence Without an Ultimate Form\]](#existence-without-an-ultimate-form) — Develop new forms and existential properties without a fixed final state.
-- [\[The Possibility That Remains\]](#the-possibility-that-remains) — Discover unrealised developmental possibilities and their prerequisites.
-- [\[One Self Across Infinite Horizons\]](#one-self-across-infinite-horizons) — Maintain specialised manifestations of one self across independent realities.
-- [\[The Divinity That Remains Free\]](#the-divinity-that-remains-free) — Develop divine identity without being permanently bound to its original form.
-- [\[Potential Without Precedent\]](#potential-without-precedent) — Develop innate racial capabilities beyond inherited species traits.
-- [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) — Improve physical attributes and adaptation to unfamiliar conditions.
-- [\[Curious Spirit of Man\]](#curious-spirit-of-man) — Improve mental attributes and learning through investigation.
-- [\[Sovereign of the Hunt\]](#sovereign-of-the-hunt) — Develop problem-specific adaptations through genuine encounters.
-- [\[The Self-Sown Voice\]](#the-self-sown-voice) — Perceive and communicate directly with botanical life.
-- [\[The Thousandfold Soul\]](#the-thousandfold-soul) — Exist in multiple authentic physical bodies sharing one Truesoul and awareness.
+| Skill | Purpose |
+| --- | --- |
+| [\[Existence Without an Ultimate Form\]](#existence-without-an-ultimate-form) | Develop new forms and existential properties without a fixed final state. |
+| [\[The Possibility That Remains\]](#the-possibility-that-remains) | Discover unrealised developmental possibilities and their prerequisites. |
+| [\[One Self Across Infinite Horizons\]](#one-self-across-infinite-horizons) | Maintain specialised manifestations of one self across independent realities. |
+| [\[The Divinity That Remains Free\]](#the-divinity-that-remains-free) | Develop divine identity without being permanently bound to its original form. |
+| [\[Potential Without Precedent\]](#potential-without-precedent) | Develop innate racial capabilities beyond inherited species traits. |
+| [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) | Improve physical attributes and adaptation to unfamiliar conditions. |
+| [\[Curious Spirit of Man\]](#curious-spirit-of-man) | Improve mental attributes and learning through investigation. |
+| [\[Sovereign of the Hunt\]](#sovereign-of-the-hunt) | Develop problem-specific adaptations through genuine encounters. |
+| [\[The Self-Sown Voice\]](#the-self-sown-voice) | Perceive and communicate directly with botanical life. |
+| [\[The Thousandfold Soul\]](#the-thousandfold-soul) | Exist in multiple authentic physical bodies sharing one Truesoul and awareness. |
 
 </details>
 
 <details><summary>Authority (1)</summary>
 
-- [\[The Inviolable Freedom of Being\]](#the-inviolable-freedom-of-being) — Exercise divine Authority to protect freedom, identity and voluntary choice.
+| Skill | Purpose |
+| --- | --- |
+| [\[The Inviolable Freedom of Being\]](#the-inviolable-freedom-of-being) | Exercise divine Authority to protect freedom, identity and voluntary choice. |
 
 </details>
 
 <details><summary>Intrinsic divine faculty (8)</summary>
 
-- [\[Presence Beyond the Horizon\]](#presence-beyond-the-horizon) — Extend divine presence across realities to answer requests for help.
-- [\[Sanctuary of Self-Determination\]](#sanctuary-of-self-determination) — Protect existence, identity and independent choice through divine architectures.
-- [\[The Open Path\]](#the-open-path) — Provide accessible knowledge, training and development without imposed allegiance.
-- [\[Inheritance Without a Ceiling\]](#inheritance-without-a-ceiling) — Enable recipients to independently improve upon inherited knowledge and creations.
-- [\[Divinity Without Dependency\]](#divinity-without-dependency) — Sustain divinity without worship or submission.
-- [\[The Freedom to Choose Otherwise\]](#the-freedom-to-choose-otherwise) — Reveal compromised choices and establish genuine alternatives.
-- [\[No Path Is a Prison\]](#no-path-is-a-prison) — Free individuals from unjust restrictions tied to origin, Path or destiny.
-- [\[Freedom Without Allegiance\]](#freedom-without-allegiance) — Provide divine benefits without requiring allegiance or obedience.
+| Skill | Purpose |
+| --- | --- |
+| [\[Presence Beyond the Horizon\]](#presence-beyond-the-horizon) | Extend divine presence across realities to answer requests for help. |
+| [\[Sanctuary of Self-Determination\]](#sanctuary-of-self-determination) | Protect existence, identity and independent choice through divine architectures. |
+| [\[The Open Path\]](#the-open-path) | Provide accessible knowledge, training and development without imposed allegiance. |
+| [\[Inheritance Without a Ceiling\]](#inheritance-without-a-ceiling) | Enable recipients to independently improve upon inherited knowledge and creations. |
+| [\[Divinity Without Dependency\]](#divinity-without-dependency) | Sustain divinity without worship or submission. |
+| [\[The Freedom to Choose Otherwise\]](#the-freedom-to-choose-otherwise) | Reveal compromised choices and establish genuine alternatives. |
+| [\[No Path Is a Prison\]](#no-path-is-a-prison) | Free individuals from unjust restrictions tied to origin, Path or destiny. |
+| [\[Freedom Without Allegiance\]](#freedom-without-allegiance) | Provide divine benefits without requiring allegiance or obedience. |
 
 </details>
 
 <details><summary>Shared progression architecture (1)</summary>
 
-- [\[Convergence Without Horizons\]](#convergence-without-horizons) — Share discoveries and development across compatible aspects of Phill's Path.
+| Skill | Purpose |
+| --- | --- |
+| [\[Convergence Without Horizons\]](#convergence-without-horizons) | Share discoveries and development across compatible aspects of Phill's Path. |
 
 </details>
 
@@ -256,141 +274,161 @@
 
 <details><summary>Class (30)</summary>
 
-- [\[Archery Beyond the Foundations of Existence\]](#archery-beyond-the-foundations-of-existence) — Express archery through unconventional media and custom existential frameworks.
-- [\[Arrows of the Unmaking Horizon\]](#arrows-of-the-unmaking-horizon) — Carry magical Desolation along a projectile's reachable connections.
-- [\[The Arsenal That Has Not Chosen\]](#the-arsenal-that-has-not-chosen) — Keep multiple viable offensive options open until committing.
-- [\[Avatars of the Unbroken Self\]](#avatars-of-the-unbroken-self) — Manifest additional independent bodies of the same self.
-- [\[Continuity of the Hunt\]](#continuity-of-the-hunt) — Switch combat methods without losing rhythm or continuity.
-- [\[Desolate Horizon\]](#desolate-horizon) — Project Desolation across intervening space and obstacles.
-- [\[Desolation of the Closed Path\]](#desolation-of-the-closed-path) — Remove imposed restrictions on development without destroying the subject.
-- [\[Desolation of the Inevitable\]](#desolation-of-the-inevitable) — Challenge imposed inevitability and reopen genuine alternative outcomes.
-- [\[Sanctuary Beyond the Reach of Harm\]](#sanctuary-beyond-the-reach-of-harm) — Protect willing recipients from harmful interactions and hostile environments.
-- [\[Desolation of the Supporting Link\]](#desolation-of-the-supporting-link) — Apply Desolation to the dependencies sustaining hostile phenomena.
-- [\[Fangs of the Ruined Foundation\]](#fangs-of-the-ruined-foundation) — Extend magical Desolation through the foundations supporting a struck target.
-- [\[Freedom of Expression\]](#freedom-of-expression) — Recompose existing capabilities into alternative compatible expressions.
-- [\[The Freedom to Become\]](#the-freedom-to-become) — Free future development from restrictions on a person's present state.
-- [\[A Future Worth Preserving\]](#a-future-worth-preserving) — Preserve opportunities for recovery, survival and independent development.
-- [\[The Hunt Does Not End\]](#the-hunt-does-not-end) — Maintain endurance, focus and efficiency throughout a worthy hunt.
-- [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) — Express Class techniques through alternative compatible combat media.
-- [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) — Build on demonstrated successes against stronger opposition.
-- [\[The Hunt That Transcends the Journey\]](#the-hunt-that-transcends-the-journey) — Preserve Hunting Momentum across interruptions and concurrent manifestations.
-- [\[The Killing Ground Without Horizon\]](#the-killing-ground-without-horizon) — Establish a distributed Shadow-based combat domain.
-- [\[Mark of the Relentless Hunter\]](#mark-of-the-relentless-hunter) — Track a designated prey by its individual existence.
-- [\[No Existence Owes Its Freedom\]](#no-existence-owes-its-freedom) — Free willing individuals from existential restrictions on their choices.
-- [\[The Principle of Unrestricted Expression\]](#the-principle-of-unrestricted-expression) — Develop and express Class techniques independently of their original implementation.
-- [\[Protection Beyond Presence\]](#protection-beyond-presence) — Provide sustained protection without needing to be personally present.
-- [\[Reinforcement of the Living Hunt\]](#reinforcement-of-the-living-hunt) — Reinforce the body for efficient exertion and powerful bursts.
-- [\[The Sanctuary No Will May Violate\]](#the-sanctuary-no-will-may-violate) — Protect willing individuals' identity and autonomy against external interference.
-- [\[Silence Beyond the Witness\]](#silence-beyond-the-witness) — Selectively conceal presence and activity from compatible forms of perception.
-- [\[Sovereign Arcana of Desolation\]](#sovereign-arcana-of-desolation) — Shape and manipulate Desolation as a conceptual magical medium.
-- [\[The Unbroken War of a Thousand Fangs\]](#the-unbroken-war-of-a-thousand-fangs) — Coordinate multiple genuine offensive fronts within one combat architecture.
-- [\[The Unseen Architecture of Opposition\]](#the-unseen-architecture-of-opposition) — Understand opposition through its interconnected principles and dependencies.
-- [\[The World Beyond Opposition\]](#the-world-beyond-opposition) — Make genuinely compatible but conflicting principles coexist.
+| Skill | Purpose |
+| --- | --- |
+| [\[Archery Beyond the Foundations of Existence\]](#archery-beyond-the-foundations-of-existence) | Express archery through unconventional media and custom existential frameworks. |
+| [\[Arrows of the Unmaking Horizon\]](#arrows-of-the-unmaking-horizon) | Carry magical Desolation along a projectile's reachable connections. |
+| [\[The Arsenal That Has Not Chosen\]](#the-arsenal-that-has-not-chosen) | Keep multiple viable offensive options open until committing. |
+| [\[Avatars of the Unbroken Self\]](#avatars-of-the-unbroken-self) | Manifest additional independent bodies of the same self. |
+| [\[Continuity of the Hunt\]](#continuity-of-the-hunt) | Switch combat methods without losing rhythm or continuity. |
+| [\[Desolate Horizon\]](#desolate-horizon) | Project Desolation across intervening space and obstacles. |
+| [\[Desolation of the Closed Path\]](#desolation-of-the-closed-path) | Remove imposed restrictions on development without destroying the subject. |
+| [\[Desolation of the Inevitable\]](#desolation-of-the-inevitable) | Challenge imposed inevitability and reopen genuine alternative outcomes. |
+| [\[Sanctuary Beyond the Reach of Harm\]](#sanctuary-beyond-the-reach-of-harm) | Protect willing recipients from harmful interactions and hostile environments. |
+| [\[Desolation of the Supporting Link\]](#desolation-of-the-supporting-link) | Apply Desolation to the dependencies sustaining hostile phenomena. |
+| [\[Fangs of the Ruined Foundation\]](#fangs-of-the-ruined-foundation) | Extend magical Desolation through the foundations supporting a struck target. |
+| [\[Freedom of Expression\]](#freedom-of-expression) | Recompose existing capabilities into alternative compatible expressions. |
+| [\[The Freedom to Become\]](#the-freedom-to-become) | Free future development from restrictions on a person's present state. |
+| [\[A Future Worth Preserving\]](#a-future-worth-preserving) | Preserve opportunities for recovery, survival and independent development. |
+| [\[The Hunt Does Not End\]](#the-hunt-does-not-end) | Maintain endurance, focus and efficiency throughout a worthy hunt. |
+| [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) | Express Class techniques through alternative compatible combat media. |
+| [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) | Build on demonstrated successes against stronger opposition. |
+| [\[The Hunt That Transcends the Journey\]](#the-hunt-that-transcends-the-journey) | Preserve Hunting Momentum across interruptions and concurrent manifestations. |
+| [\[The Killing Ground Without Horizon\]](#the-killing-ground-without-horizon) | Establish a distributed Shadow-based combat domain. |
+| [\[Mark of the Relentless Hunter\]](#mark-of-the-relentless-hunter) | Track a designated prey by its individual existence. |
+| [\[No Existence Owes Its Freedom\]](#no-existence-owes-its-freedom) | Free willing individuals from existential restrictions on their choices. |
+| [\[The Principle of Unrestricted Expression\]](#the-principle-of-unrestricted-expression) | Develop and express Class techniques independently of their original implementation. |
+| [\[Protection Beyond Presence\]](#protection-beyond-presence) | Provide sustained protection without needing to be personally present. |
+| [\[Reinforcement of the Living Hunt\]](#reinforcement-of-the-living-hunt) | Reinforce the body for efficient exertion and powerful bursts. |
+| [\[The Sanctuary No Will May Violate\]](#the-sanctuary-no-will-may-violate) | Protect willing individuals' identity and autonomy against external interference. |
+| [\[Silence Beyond the Witness\]](#silence-beyond-the-witness) | Selectively conceal presence and activity from compatible forms of perception. |
+| [\[Sovereign Arcana of Desolation\]](#sovereign-arcana-of-desolation) | Shape and manipulate Desolation as a conceptual magical medium. |
+| [\[The Unbroken War of a Thousand Fangs\]](#the-unbroken-war-of-a-thousand-fangs) | Coordinate multiple genuine offensive fronts within one combat architecture. |
+| [\[The Unseen Architecture of Opposition\]](#the-unseen-architecture-of-opposition) | Understand opposition through its interconnected principles and dependencies. |
+| [\[The World Beyond Opposition\]](#the-world-beyond-opposition) | Make genuinely compatible but conflicting principles coexist. |
 
 </details>
 
 <details><summary>Profession (23)</summary>
 
-- [\[Architecture Beyond the Foundations of Reality\]](#architecture-beyond-the-foundations-of-reality) — Build independent spatial, temporal, magical and conceptual architectures.
-- [\[Comprehension of the Foundational Whole\]](#comprehension-of-the-foundational-whole) — Audit how creations and systems actually work and where they can improve.
-- [\[Covenants Beyond the Foundations of Existence\]](#covenants-beyond-the-foundations-of-existence) — Build independent connections and covenants across incompatible forms of existence.
-- [\[The Craft of the Immaterial World\]](#the-craft-of-the-immaterial-world) — Create functional things from information, relationships and other immaterial foundations.
-- [\[The Creation That Surpasses Its Maker\]](#the-creation-that-surpasses-its-maker) — Create things capable of independently surpassing their maker.
-- [\[Equipment That Walks Beside the Path\]](#equipment-that-walks-beside-the-path) — Make equipment that develops alongside its bearer.
-- [\[The Forge of Unbounded Existence\]](#the-forge-of-unbounded-existence) — Construct or transform the foundations sustaining independent existence.
-- [\[Form Follows the Living Legacy\]](#form-follows-the-living-legacy) — Shape creations to express their current identity and Records.
-- [\[The Form That Carries No Shape\]](#the-form-that-carries-no-shape) — Translate functional designs between compatible implementations.
-- [\[The Foundations of Another's Path\]](#the-foundations-of-anothers-path) — Build personalised learning and development environments.
-- [\[Foundations of the Unwritten Future\]](#foundations-of-the-unwritten-future) — Make previously unattainable possibilities accessible through new foundations.
-- [\[Foundations Without a Prescribed Horizon\]](#foundations-without-a-prescribed-horizon) — Build domains and architectures that can develop beyond their original design.
-- [\[Harmonization of Material and Record\]](#harmonization-of-material-and-record) — Combine materials according to physical, magical and Record compatibility.
-- [\[Knowledge That Outlives Its Pioneer\]](#knowledge-that-outlives-its-pioneer) — Create independently developing knowledge and teaching systems.
-- [\[The Language Beneath Creation\]](#the-language-beneath-creation) — Represent underlying principles in a functional symbolic language.
-- [\[Legacy of Worthy Prey\]](#legacy-of-worthy-prey) — Use the defining Records of worthy prey as crafting foundations.
-- [\[The Open Workshop of Creation\]](#the-open-workshop-of-creation) — Build shared research and crafting environments for independent collaborators.
-- [\[Perfect Desolate Separation\]](#perfect-desolate-separation) — Precisely remove unwanted properties and attachments from useful materials.
-- [\[Records of the Worthy Hunt\]](#records-of-the-worthy-hunt) — Harvest crafting-relevant understanding of Records from the hunt itself.
-- [\[Understanding Without Inheritance\]](#understanding-without-inheritance) — Reconstruct how phenomena work without inheriting their creator's Path.
-- [\[Unity Without Surrender\]](#unity-without-surrender) — Integrate independent beings or systems without assimilating them.
-- [\[The Workshop of Infinite Inquiry\]](#the-workshop-of-infinite-inquiry) — Build persistent, configurable environments for concurrent experimentation.
-- [\[Workshop of the Unbound Maker\]](#workshop-of-the-unbound-maker) — Combine multiple crafting disciplines within one workshop.
+| Skill | Purpose |
+| --- | --- |
+| [\[Architecture Beyond the Foundations of Reality\]](#architecture-beyond-the-foundations-of-reality) | Build independent spatial, temporal, magical and conceptual architectures. |
+| [\[Comprehension of the Foundational Whole\]](#comprehension-of-the-foundational-whole) | Audit how creations and systems actually work and where they can improve. |
+| [\[Covenants Beyond the Foundations of Existence\]](#covenants-beyond-the-foundations-of-existence) | Build independent connections and covenants across incompatible forms of existence. |
+| [\[The Craft of the Immaterial World\]](#the-craft-of-the-immaterial-world) | Create functional things from information, relationships and other immaterial foundations. |
+| [\[The Creation That Surpasses Its Maker\]](#the-creation-that-surpasses-its-maker) | Create things capable of independently surpassing their maker. |
+| [\[Equipment That Walks Beside the Path\]](#equipment-that-walks-beside-the-path) | Make equipment that develops alongside its bearer. |
+| [\[The Forge of Unbounded Existence\]](#the-forge-of-unbounded-existence) | Construct or transform the foundations sustaining independent existence. |
+| [\[Form Follows the Living Legacy\]](#form-follows-the-living-legacy) | Shape creations to express their current identity and Records. |
+| [\[The Form That Carries No Shape\]](#the-form-that-carries-no-shape) | Translate functional designs between compatible implementations. |
+| [\[The Foundations of Another's Path\]](#the-foundations-of-anothers-path) | Build personalised learning and development environments. |
+| [\[Foundations of the Unwritten Future\]](#foundations-of-the-unwritten-future) | Make previously unattainable possibilities accessible through new foundations. |
+| [\[Foundations Without a Prescribed Horizon\]](#foundations-without-a-prescribed-horizon) | Build domains and architectures that can develop beyond their original design. |
+| [\[Harmonization of Material and Record\]](#harmonization-of-material-and-record) | Combine materials according to physical, magical and Record compatibility. |
+| [\[Knowledge That Outlives Its Pioneer\]](#knowledge-that-outlives-its-pioneer) | Create independently developing knowledge and teaching systems. |
+| [\[The Language Beneath Creation\]](#the-language-beneath-creation) | Represent underlying principles in a functional symbolic language. |
+| [\[Legacy of Worthy Prey\]](#legacy-of-worthy-prey) | Use the defining Records of worthy prey as crafting foundations. |
+| [\[The Open Workshop of Creation\]](#the-open-workshop-of-creation) | Build shared research and crafting environments for independent collaborators. |
+| [\[Perfect Desolate Separation\]](#perfect-desolate-separation) | Precisely remove unwanted properties and attachments from useful materials. |
+| [\[Records of the Worthy Hunt\]](#records-of-the-worthy-hunt) | Harvest crafting-relevant understanding of Records from the hunt itself. |
+| [\[Understanding Without Inheritance\]](#understanding-without-inheritance) | Reconstruct how phenomena work without inheriting their creator's Path. |
+| [\[Unity Without Surrender\]](#unity-without-surrender) | Integrate independent beings or systems without assimilating them. |
+| [\[The Workshop of Infinite Inquiry\]](#the-workshop-of-infinite-inquiry) | Build persistent, configurable environments for concurrent experimentation. |
+| [\[Workshop of the Unbound Maker\]](#workshop-of-the-unbound-maker) | Combine multiple crafting disciplines within one workshop. |
 
 </details>
 
 <details><summary>Transcendence (14)</summary>
 
-- [\[Convergence of the Relentless Hunt\]](#convergence-of-the-relentless-hunt) — Model opponents and identify vulnerabilities across plausible behaviours.
-- [\[Desolation of Connection\]](#desolation-of-connection) — Sever understood connections without necessarily destroying either endpoint.
-- [\[Identify Beyond Names\]](#identify-beyond-names) — Identify what something is and does from available evidence.
-- [\[Instincts of the Unwritten Hunt\]](#instincts-of-the-unwritten-hunt) — Turn knowledge and analysis into adaptive, actionable instincts.
-- [\[Precognative Analysis\]](#precognative-analysis) — Obtain reliable information about the actual future.
-- [\[Stride Through Cause and Connection\]](#stride-through-cause-and-connection) — Travel through genuine connections and relocate or defer causal effects.
-- [\[The Hunt Answers All Opposition\]](#the-hunt-answers-all-opposition) — Turn genuine opposition into leverage against it.
-- [\[The Forged Origin\]](#the-forged-origin) — Create genuine new Bloodlines from understood principles.
-- [\[The Answer Beyond Possibility\]](#the-answer-beyond-possibility) — Find attainable successful possibilities and acquire compatible Bloodline adaptations.
-- [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) — Bind existing injuries to the soul so ordinary healing cannot simply erase them.
-- [\[That Which Was Shall Be Again\]](#that-which-was-shall-be-again) — Restore lost, destroyed or deceased existences, including unrealised possibilities.
-- [\[The Principle That Becomes Reality\]](#the-principle-that-becomes-reality) — Use understood principles as construction materials.
-- [\[Understanding Beyond the Known\]](#understanding-beyond-the-known) — Discover new principles beyond established explanations through recursive inquiry.
-- [\[Existence Beyond Necessity\]](#existence-beyond-necessity) — Replace the conditions something depends on to exist.
+| Skill | Purpose |
+| --- | --- |
+| [\[Convergence of the Relentless Hunt\]](#convergence-of-the-relentless-hunt) | Model opponents and identify vulnerabilities across plausible behaviours. |
+| [\[Desolation of Connection\]](#desolation-of-connection) | Sever understood connections without necessarily destroying either endpoint. |
+| [\[Identify Beyond Names\]](#identify-beyond-names) | Identify what something is and does from available evidence. |
+| [\[Instincts of the Unwritten Hunt\]](#instincts-of-the-unwritten-hunt) | Turn knowledge and analysis into adaptive, actionable instincts. |
+| [\[Precognative Analysis\]](#precognative-analysis) | Obtain reliable information about the actual future. |
+| [\[Stride Through Cause and Connection\]](#stride-through-cause-and-connection) | Travel through genuine connections and relocate or defer causal effects. |
+| [\[The Hunt Answers All Opposition\]](#the-hunt-answers-all-opposition) | Turn genuine opposition into leverage against it. |
+| [\[The Forged Origin\]](#the-forged-origin) | Create genuine new Bloodlines from understood principles. |
+| [\[The Answer Beyond Possibility\]](#the-answer-beyond-possibility) | Find attainable successful possibilities and acquire compatible Bloodline adaptations. |
+| [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) | Bind existing injuries to the soul so ordinary healing cannot simply erase them. |
+| [\[That Which Was Shall Be Again\]](#that-which-was-shall-be-again) | Restore lost, destroyed or deceased existences, including unrealised possibilities. |
+| [\[The Principle That Becomes Reality\]](#the-principle-that-becomes-reality) | Use understood principles as construction materials. |
+| [\[Understanding Beyond the Known\]](#understanding-beyond-the-known) | Discover new principles beyond established explanations through recursive inquiry. |
+| [\[Existence Beyond Necessity\]](#existence-beyond-necessity) | Replace the conditions something depends on to exist. |
 
 </details>
 
 <details><summary>Divine faculty (8)</summary>
 
-- [\[Presence Beyond the Horizon\]](#presence-beyond-the-horizon) — Extend divine presence across realities to answer requests for help.
-- [\[Sanctuary of Self-Determination\]](#sanctuary-of-self-determination) — Protect existence, identity and independent choice through divine architectures.
-- [\[The Open Path\]](#the-open-path) — Provide accessible knowledge, training and development without imposed allegiance.
-- [\[Inheritance Without a Ceiling\]](#inheritance-without-a-ceiling) — Enable recipients to independently improve upon inherited knowledge and creations.
-- [\[Divinity Without Dependency\]](#divinity-without-dependency) — Sustain divinity without worship or submission.
-- [\[The Freedom to Choose Otherwise\]](#the-freedom-to-choose-otherwise) — Reveal compromised choices and establish genuine alternatives.
-- [\[No Path Is a Prison\]](#no-path-is-a-prison) — Free individuals from unjust restrictions tied to origin, Path or destiny.
-- [\[Freedom Without Allegiance\]](#freedom-without-allegiance) — Provide divine benefits without requiring allegiance or obedience.
+| Skill | Purpose |
+| --- | --- |
+| [\[Presence Beyond the Horizon\]](#presence-beyond-the-horizon) | Extend divine presence across realities to answer requests for help. |
+| [\[Sanctuary of Self-Determination\]](#sanctuary-of-self-determination) | Protect existence, identity and independent choice through divine architectures. |
+| [\[The Open Path\]](#the-open-path) | Provide accessible knowledge, training and development without imposed allegiance. |
+| [\[Inheritance Without a Ceiling\]](#inheritance-without-a-ceiling) | Enable recipients to independently improve upon inherited knowledge and creations. |
+| [\[Divinity Without Dependency\]](#divinity-without-dependency) | Sustain divinity without worship or submission. |
+| [\[The Freedom to Choose Otherwise\]](#the-freedom-to-choose-otherwise) | Reveal compromised choices and establish genuine alternatives. |
+| [\[No Path Is a Prison\]](#no-path-is-a-prison) | Free individuals from unjust restrictions tied to origin, Path or destiny. |
+| [\[Freedom Without Allegiance\]](#freedom-without-allegiance) | Provide divine benefits without requiring allegiance or obedience. |
 
 </details>
 
 <details><summary>Race (8)</summary>
 
-- [\[Existence Without an Ultimate Form\]](#existence-without-an-ultimate-form) — Develop new forms and existential properties without a fixed final state.
-- [\[The Possibility That Remains\]](#the-possibility-that-remains) — Discover unrealised developmental possibilities and their prerequisites.
-- [\[One Self Across Infinite Horizons\]](#one-self-across-infinite-horizons) — Maintain specialised manifestations of one self across independent realities.
-- [\[The Divinity That Remains Free\]](#the-divinity-that-remains-free) — Develop divine identity without being permanently bound to its original form.
-- [\[Potential Without Precedent\]](#potential-without-precedent) — Develop innate racial capabilities beyond inherited species traits.
-- [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) — Improve physical attributes and adaptation to unfamiliar conditions.
-- [\[Curious Spirit of Man\]](#curious-spirit-of-man) — Improve mental attributes and learning through investigation.
-- [\[The Abyss That Remembers You\]](#the-abyss-that-remembers-you) — Defend against appraisal by reflecting distorted Records back to observers.
+| Skill | Purpose |
+| --- | --- |
+| [\[Existence Without an Ultimate Form\]](#existence-without-an-ultimate-form) | Develop new forms and existential properties without a fixed final state. |
+| [\[The Possibility That Remains\]](#the-possibility-that-remains) | Discover unrealised developmental possibilities and their prerequisites. |
+| [\[One Self Across Infinite Horizons\]](#one-self-across-infinite-horizons) | Maintain specialised manifestations of one self across independent realities. |
+| [\[The Divinity That Remains Free\]](#the-divinity-that-remains-free) | Develop divine identity without being permanently bound to its original form. |
+| [\[Potential Without Precedent\]](#potential-without-precedent) | Develop innate racial capabilities beyond inherited species traits. |
+| [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) | Improve physical attributes and adaptation to unfamiliar conditions. |
+| [\[Curious Spirit of Man\]](#curious-spirit-of-man) | Improve mental attributes and learning through investigation. |
+| [\[The Abyss That Remembers You\]](#the-abyss-that-remembers-you) | Defend against appraisal by reflecting distorted Records back to observers. |
 
 </details>
 
 <details><summary>Bloodline (3)</summary>
 
-- [\[Sovereign of the Hunt\]](#sovereign-of-the-hunt) — Develop problem-specific adaptations through genuine encounters.
-- [\[The Self-Sown Voice\]](#the-self-sown-voice) — Perceive and communicate directly with botanical life.
-- [\[The Thousandfold Soul\]](#the-thousandfold-soul) — Exist in multiple authentic physical bodies sharing one Truesoul and awareness.
+| Skill | Purpose |
+| --- | --- |
+| [\[Sovereign of the Hunt\]](#sovereign-of-the-hunt) | Develop problem-specific adaptations through genuine encounters. |
+| [\[The Self-Sown Voice\]](#the-self-sown-voice) | Perceive and communicate directly with botanical life. |
+| [\[The Thousandfold Soul\]](#the-thousandfold-soul) | Exist in multiple authentic physical bodies sharing one Truesoul and awareness. |
 
 </details>
 
 <details><summary>Authority (1)</summary>
 
-- [\[The Inviolable Freedom of Being\]](#the-inviolable-freedom-of-being) — Exercise divine Authority to protect freedom, identity and voluntary choice.
+| Skill | Purpose |
+| --- | --- |
+| [\[The Inviolable Freedom of Being\]](#the-inviolable-freedom-of-being) | Exercise divine Authority to protect freedom, identity and voluntary choice. |
 
 </details>
 
 <details><summary>From Umbra's True Blessing (1)</summary>
 
-- [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) — Create interactive shadow representations of accessible phenomena for study.
+| Skill | Purpose |
+| --- | --- |
+| [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) | Create interactive shadow representations of accessible phenomena for study. |
 
 </details>
 
 <details><summary>From [Holder of a Primordial's True Blessing] (1)</summary>
 
-- [\[Shroud of the Primordial\]](#shroud-of-the-primordial) — Conceal or selectively present identity, status and Records.
+| Skill | Purpose |
+| --- | --- |
+| [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Conceal or selectively present identity, status and Records. |
 
 </details>
 
 <details><summary>Shared architecture (1)</summary>
 
-- [\[Convergence Without Horizons\]](#convergence-without-horizons) — Share discoveries and development across compatible aspects of Phill's Path.
+| Skill | Purpose |
+| --- | --- |
+| [\[Convergence Without Horizons\]](#convergence-without-horizons) | Share discoveries and development across compatible aspects of Phill's Path. |
 
 </details>
 
