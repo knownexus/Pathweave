@@ -797,3 +797,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Self-sustaining mana sphere / collector array** — a harmonised sphere that persists on ambient mana after release; a mana-woven array lets it grow.
 - **Team Team names (full list at Day 110):** Make Make, Pew Pew, Mix Mix, Bonk Bonk, Stab Stab, Plan Plan, and **Maze Maze** (Minaga).
 - **Kestrel S-Grade (Sacred)** — folding warbow with Pocket Warbow, Overdraw Reservoir, Shadow Magazine and Corner Shot; Phill gave it to the counterpart Jake.
+
+
+## Additions — ALT-SYNC-20261209-194 (`TX-ASC-20261209-001`)
+- **Aldren Voss** — C-grade defensive-combat and party-coordination instructor at the Order (Fundamentals of Party Combat); Teren Voss's younger brother; dined at Willowmere on Day 111; see `08` for the "Aldren Vale" naming conflict.
+- **Seraveth** — an original ASCENDANT deity, "the Patient Brewer", a subordinate god of the Malefic Viper (introduced by the assistant, 0111); granted a Minor Blessing to Villy's Mix Mix avatar (0150).
+- **Elowen Reed** — instrument maker and shopkeeper at the Order's music shop; invited Phill's family to her workshop. **Brunna Stonevein** — A-grade dwarven enchanted-materials maker, Phill's student; **Lethira** her apprentice.
+- **[Nocturne of the Resonant Shadow (Sacred)]** — Phill's personal violin, made wholly of shadows, built around resonance; no combat properties.
+- **Music lounge** — the Willowmere extension on the garden side built on Day 112; family instruments (17,000,000 Credits) delivered when it is ready.
+- **Pseudo-path-bound training equipment** — Phill's training weapons that reflect "incorrectness" relative to what the wearer wants to achieve.
+- **Non-reality marbles / a-temporal training reality** — Phill's isolated realities used to evolve Jake's Bloodline (about six subjective years); Jake's Bloodline now senses non-real things and causal change.
