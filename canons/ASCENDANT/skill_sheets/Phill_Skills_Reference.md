@@ -14,6 +14,8 @@
 
 **Sections:** [Transcendences](#transcendences) · [Class](#class-skills) · [Profession](#profession-skills) · [Race](#race-skills) · [Bloodlines and Blessing skills](#sovereign-of-the-hunt) · [Divine faculties and Authority](#divine-faculties-and-authority) · [Not System skills](#not-system-skills) · [History of skill changes](#history-of-skill-changes)
 
+<!--idx-fold--><details open><summary><b>Quick index table</b> (click to collapse)</summary>
+
 | Skill | Rarity | Track |
 |---|---|---|
 | [\[Convergence of the Relentless Hunt\]](#convergence-of-the-relentless-hunt) | Transcendent | Transcendence (Class) |
@@ -106,6 +108,7 @@
 | [\[Freedom Without Allegiance\]](#freedom-without-allegiance) | Intrinsic divine faculty | Divine faculty |
 | [\[The Inviolable Freedom of Being\]](#the-inviolable-freedom-of-being) | Authority | Authority |
 | [\[Convergence Without Horizons\]](#convergence-without-horizons) | Shared progression architecture | Shared architecture |
+</details><!--/idx-fold-->
 
 <!--skill-views:begin-->
 

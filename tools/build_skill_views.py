@@ -23,6 +23,8 @@ text = re.sub(r"\n\n" + re.escape(VIEWS_BEGIN) + r".*?" + re.escape(VIEWS_END), 
 text = re.sub(re.escape(FOLD) + r"<details><summary>.*?</summary>\n\n", "", text)
 text = re.sub(r"\n</details><!--/skill-fold-->\n", "\n", text)
 
+text = re.sub(r"<!--idx-fold--><details open><summary>.*?</summary>\n\n", "", text)
+text = text.replace("\n</details><!--/idx-fold-->", "")
 lines = text.split("\n")
 
 
@@ -133,6 +135,10 @@ def anchor_of(l):
 
 
 last = max(k for k, l in enumerate(lines) if anchor_of(l) in rows)
-lines[last + 1:last + 1] = [""] + block
+first = min(k for k, l in enumerate(lines) if anchor_of(l) in rows)
+header = first - 2  # table header + separator rows precede the first entry
+assert lines[header].startswith("|") and lines[header + 1].startswith("|---")
+lines[last + 1:last + 1] = ["</details><!--/idx-fold-->", ""] + block
+lines[header:header] = ["<!--idx-fold--><details open><summary><b>Quick index table</b> (click to collapse)</summary>", ""]
 path.write_text("\n".join(lines), encoding="utf-8")
 print(f"folded {folded} sections; {len(rows)} index rows; {len(by_rarity)} rarities, {len(by_track)} tracks")
