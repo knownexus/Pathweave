@@ -10,6 +10,8 @@
 
 ## Part 1 — Quick index
 
+<!--craft-tbl--><details open><summary><b>Quick index table</b> (click to collapse)</summary>
+
 | Creation | Made for / held by | Rarity | Status |
 |---|---|---|---|
 | Risk-o-meter (three personal devices) | Gudrun (Valdemar), Umbra (Phill), sent to Artemis (Jake) | Not established | Done; personal gifts (2 Dec, CAP-ASC-20261202-000181) |
@@ -80,6 +82,221 @@
 | **The Wandering Forge** | Phill, potential long-term personal crafting project | Divine (target) | Proposed — OOC design only; unbuilt |
 | **Kestrel** | Phill / assassin or specialist hunter; intended for Court use | Mythical (target) | Active — almost finished; Jake's first performance check passed; final testing and copies to come (16 Nov) |
 | **Twin Verdict** | Phill; only if he chooses to reforge his present blades | Divine (target) | Proposed — OOC design only; unbuilt |
+</details><!--/craft-tbl-->
+
+<!--craft-views:begin-->
+
+**Filtered views** (click to open; markdown has no live filters, so the table above is also grouped here):
+
+<details><summary><b>Filter by status</b></summary>
+
+<details><summary>Done off-screen (2)</summary>
+
+- Bruce's equipment line
+- [Hearthhold Expedition Pavilion](#hearthhold-expedition-pavilion-mythical--completed-off-screen)
+
+</details>
+
+<details><summary>Done (42)</summary>
+
+- Risk-o-meter (three personal devices)
+- Adventure cubes and shared network (six)
+- \[Water Jug (Divine)\]
+- Raiment of the Sovereign Thread (rebuilt, eight new matrices)
+- Prototype propulsion boot (three systems, no plating)
+- \[Continuity Reagent — Alchemical Production Protocol\] and three research volumes
+- Portable training system (heals a lethal blow, teleports out)
+- Medical cabinets and packs (two cabinets with six months of stock; packs for Erik, Ingrid, Lyrien)
+- D-grade Spatial Storage Pouch (25 m³)
+- Engagement ring (crystallised intent in a shadow band)
+- Private library and research facility ("home away from home")
+- \[Legacy of the Relentless Hunter of the Living Principle\]; \[Legacy of the Crafter of Unbound Worth\]
+- Jake's alchemy lab ("Project Little Bro")
+- Caleb family suite (visitors wing)
+- Red-button beep/boop cube
+- Troublebug (successor bow)
+- Original signature bow ("my bow"; unnamed)
+- Paired short swords
+- Lightweight C-grade hunting armour
+- [Odyssey Suit (finished phasing armour; prototype earlier)](#odyssey-suit-divine-soulbound--full-record)
+- [Aegis of the Unseen Horizon](#aegis-of-the-unseen-horizon--battery-and-runtime-owner-ruling-16-nov-2026)
+- Hubris
+- Hat of the Silly Silly Snake
+- Vest of the Verdant Companion
+- Three legendary shadow daggers
+- Leonard-motif hunting armour
+- Artemis' Continuance
+- Blue's Continuity Choker
+- Blue's continuity-substrate cube
+- Prey Seeker's Helm (Leonard's helmet)
+- Sable (living shadow-fox tattoo)
+- Fen (fox companion)
+- Transformation collars (Vex, Artemis, Owlbra)
+- DOUG
+- Desolation containment devices (\[Assassin Trap\]; \[Friendly Assassin Trap\])
+- Derek the chair
+- Tattoos (Artemis's Flutters, Jake's wager tattoos)
+- Translucent plates (nine)
+- Personalised sevens
+- Prototype Vex Plush Number One
+- Kobayashi Maru assessment
+- [Gravedust](#gravedust-legendary)
+
+</details>
+
+<details><summary>Active (4)</summary>
+
+- Project Little Moon (Umbra-signature shadow construct)
+- Blue ward-frequency drift orb
+- Shadownet translator
+- [Kestrel](#kestrel-mythical)
+
+</details>
+
+<details><summary>Promised (1)</summary>
+
+- Enchanted pajamas
+
+</details>
+
+<details><summary>Proposed (15)</summary>
+
+- Caleb independent family-home teleport link
+- [Black Meridian](#black-meridian-divine)
+- [The Last Whisper](#the-last-whisper-divine)
+- [Crownbreaker](#crownbreaker-divine)
+- [Murder of Crows](#murder-of-crows-divine)
+- [Veil of the Unnamed](#veil-of-the-unnamed-sacred)
+- [Blackroom Stakes](#blackroom-stakes-mythical)
+- [Moth-Eaten Key](#moth-eaten-key-mythical)
+- [Hat of Plausible Deniability](#hat-of-plausible-deniability-sacred)
+- [Operation Quackpocalypse](#operation-quackpocalypse-mythical)
+- [Tea Break Contingency](#tea-break-contingency-legendary)
+- [The Quiet Between Hunts](#the-quiet-between-hunts-divine-umbra-bound-intended)
+- [Waystone Array](#waystone-array-sacred)
+- [The Wandering Forge](#the-wandering-forge-divine)
+- [Twin Verdict](#twin-verdict-divine)
+
+</details>
+
+<details><summary>Other (prototype, built, existing, ...) (4)</summary>
+
+- Timeperware (stasis tupperware)
+- Chocolate cake for Varun's tea
+- [The Good Apron (crafting apron; design finalised OOC)](#the-good-apron-legendary)
+- [Second Exit](#second-exit-sacred)
+
+</details>
+
+</details>
+
+<details><summary><b>Filter by rarity</b></summary>
+
+<details><summary>Transcendent (1)</summary>
+
+- [Aegis of the Unseen Horizon](#aegis-of-the-unseen-horizon--battery-and-runtime-owner-ruling-16-nov-2026)
+
+</details>
+
+<details><summary>Divine (9)</summary>
+
+- \[Water Jug (Divine)\]
+- [Odyssey Suit (finished phasing armour; prototype earlier)](#odyssey-suit-divine-soulbound--full-record)
+- [Black Meridian](#black-meridian-divine)
+- [The Last Whisper](#the-last-whisper-divine)
+- [Crownbreaker](#crownbreaker-divine)
+- [Murder of Crows](#murder-of-crows-divine)
+- [The Quiet Between Hunts](#the-quiet-between-hunts-divine-umbra-bound-intended)
+- [The Wandering Forge](#the-wandering-forge-divine)
+- [Twin Verdict](#twin-verdict-divine)
+
+</details>
+
+<details><summary>Sacred (7)</summary>
+
+- Raiment of the Sovereign Thread (rebuilt, eight new matrices)
+- Troublebug (successor bow)
+- Hubris
+- [Veil of the Unnamed](#veil-of-the-unnamed-sacred)
+- [Second Exit](#second-exit-sacred)
+- [Hat of Plausible Deniability](#hat-of-plausible-deniability-sacred)
+- [Waystone Array](#waystone-array-sacred)
+
+</details>
+
+<details><summary>Mythical (9)</summary>
+
+- Original signature bow ("my bow"; unnamed)
+- Hat of the Silly Silly Snake
+- Vest of the Verdant Companion
+- Desolation containment devices (\[Assassin Trap\]; \[Friendly Assassin Trap\])
+- [Blackroom Stakes](#blackroom-stakes-mythical)
+- [Moth-Eaten Key](#moth-eaten-key-mythical)
+- [Operation Quackpocalypse](#operation-quackpocalypse-mythical)
+- [Hearthhold Expedition Pavilion](#hearthhold-expedition-pavilion-mythical--completed-off-screen)
+- [Kestrel](#kestrel-mythical)
+
+</details>
+
+<details><summary>Legendary (4)</summary>
+
+- Three legendary shadow daggers
+- [The Good Apron (crafting apron; design finalised OOC)](#the-good-apron-legendary)
+- [Gravedust](#gravedust-legendary)
+- [Tea Break Contingency](#tea-break-contingency-legendary)
+
+</details>
+
+<details><summary>Unique (2)</summary>
+
+- Artemis' Continuance
+- Blue's Continuity Choker
+
+</details>
+
+<details><summary>Not established (36)</summary>
+
+- Risk-o-meter (three personal devices)
+- Adventure cubes and shared network (six)
+- Prototype propulsion boot (three systems, no plating)
+- \[Continuity Reagent — Alchemical Production Protocol\] and three research volumes
+- Portable training system (heals a lethal blow, teleports out)
+- Medical cabinets and packs (two cabinets with six months of stock; packs for Erik, Ingrid, Lyrien)
+- D-grade Spatial Storage Pouch (25 m³)
+- Engagement ring (crystallised intent in a shadow band)
+- Private library and research facility ("home away from home")
+- \[Legacy of the Relentless Hunter of the Living Principle\]; \[Legacy of the Crafter of Unbound Worth\]
+- Jake's alchemy lab ("Project Little Bro")
+- Caleb family suite (visitors wing)
+- Project Little Moon (Umbra-signature shadow construct)
+- Caleb independent family-home teleport link
+- Blue ward-frequency drift orb
+- Red-button beep/boop cube
+- Paired short swords
+- Lightweight C-grade hunting armour
+- Leonard-motif hunting armour
+- Blue's continuity-substrate cube
+- Prey Seeker's Helm (Leonard's helmet)
+- Bruce's equipment line
+- Sable (living shadow-fox tattoo)
+- Fen (fox companion)
+- Shadownet translator
+- Transformation collars (Vex, Artemis, Owlbra)
+- DOUG
+- Derek the chair
+- Tattoos (Artemis's Flutters, Jake's wager tattoos)
+- Translucent plates (nine)
+- Personalised sevens
+- Prototype Vex Plush Number One
+- Kobayashi Maru assessment
+- Timeperware (stasis tupperware)
+- Enchanted pajamas
+- Chocolate cake for Varun's tea
+
+</details>
+
+</details>
+<!--craft-views:end-->
 
 | **Vanguard Shortsword** (VX-VG-006-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (owner ruling, 24 Nov); presented 25 Nov as Epic, 2.4m MC |
 | **Vanguard Sentinel** (VX-VG-004-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (one complete set; owner ruling, 24 Nov); presented 25 Nov as Epic, 5.6m MC |
@@ -96,6 +313,9 @@
 - Phill has never used attribute-granting equipment; the seven stored set frameworks were **purchased**, not made (§1.9).
 
 #### [Odyssey Suit] (Divine, Soulbound) — full record
+
+<!--craft-fold--><details><summary>[Odyssey Suit] (Divine): a Divine suit of armour created by Phill. It is designed aroun... (click to expand)</summary>
+
 **[Odyssey Suit] (Divine)**: a Divine suit of armour created by Phill. It is designed around the principle that survival should never depend upon anticipating every possible danger. Developed from his experimental phasing equipment, it combines selective intangibility, restorative state preservation, emergency stabilisation and wearer-defined contingencies into one survival system. Phill wears it daily under his clothes and under his shadow armour (the shadow armour remains a separate manual shadow skill).
 
 The armour responds to the wearer's intent without needing conscious activation. It has no independent authority to make decisions on the wearer's behalf and runs automatic responses only where they are specifically authorised.
@@ -110,16 +330,24 @@ As a final contingency, it may try to return its wearer to a previously establis
 
 **Enchantments:** Selective Phasing, Remembered Form, Stasis of Harm, Emergency Reserve, Bound Contingency, Anchor of Return.
 **Requirements:** Soulbound.
+</details><!--/craft-fold-->
 
 ##### Capability specifications
+
+<!--craft-fold--><details><summary>- Selective Phasing: precisely controls which physical and magical interactions affect... (click to expand)</summary>
+
 - **Selective Phasing:** precisely controls which physical and magical interactions affect the wearer. Supports partial and full-body intangibility, selective tangibility of limbs and equipment, and continuous intent-driven operation. This was the original prototype's defining ability, refined to Divine quality.
 - **Remembered Form:** keeps a wearer-approved, refreshable physical-state reference. It can negate injuries by restoring the affected bodily structures towards their validated state, without rewinding memories or unrelated changes. Severe damage costs substantially more stored energy. It **cannot reverse established death or restore Truesoul damage**.
 - **Stasis of Harm:** temporarily halts or substantially slows physiological damage, bleeding, toxins and organ failure. It repairs nothing; its purpose is to buy time when restoration is unavailable or not enough.
 - **Emergency Reserve:** a protected, rechargeable energy reserve separate from the wearer's mana pool. It powers the suit when the wearer is exhausted, incapacitated or otherwise unable to. Its capacity is finite, and the wearer can set aside portions for specific emergency functions. **Capacity 1,000,000 Mana, recharging like the Aegis battery** (owner ruling, 16 Nov 2026; see "Aegis and Odyssey Suit — power and battery").
 - **Bound Contingency:** lets the wearer configure conditional responses: triggers, priorities, resource limits and authorised actions. It works while the wearer is unconscious or otherwise incapacitated, but **cannot invent new permissions or override the wearer's established boundaries**.
 - **Anchor of Return (last resort):** keeps a persistent connection to one or more explicitly designated safe destinations. When the wearer or an authorised contingency activates it, the suit tries to move the wearer and their worn equipment to a valid anchor. The connection must stay legitimate and traversable (a destination that no longer exists or can't be reached can't be used). Magical interference **not backed by Authority**, including ordinary magical spatial isolation or anchor-blocking, is resisted or ignored. Only **Authority-backed** interference, such as spatial isolation imposed with superior Authority, can prevent the transfer. It cannot retrieve a wearer from established death. **It costs a substantial portion of the Emergency Reserve** (**about 30%**, `ALT-SYNC-20261105-094`), which keeps it a true last resort rather than a free teleport.
+</details><!--/craft-fold-->
 
 ##### How the emergency systems work together
+
+<!--craft-fold--><details><summary>Example: Phill is incapacitated by an attack that bypassed phasing, and a contingency h... (click to expand)</summary>
+
 Example: Phill is incapacitated by an attack that bypassed phasing, and a contingency he configured beforehand runs this sequence:
 1. Critical condition detected; the wearer's preconfigured criteria are met.
 2. **Stabilise:** Stasis of Harm arrests deterioration.
@@ -129,8 +357,12 @@ Example: Phill is incapacitated by an attack that bypassed phasing, and a contin
 The wearer configures this sequence in advance; the suit does not decide what is best.
 
 **Design principle:** *The Odyssey Suit does not decide whether the journey should continue. It ensures that, whenever possible, the wearer retains the opportunity to decide.*
+</details><!--/craft-fold-->
 
 ##### Demonstrated in Vale's testing chamber (5 Nov; `ALT-SYNC-20261105-094`, `TX-ASC-20261105-001`, callback 150)
+
+<!--craft-fold--><details><summary>- Look: close-fitting black suit with angular reinforcement at the shoulders, forearms... (click to expand)</summary>
+
 - **Look:** close-fitting black suit with angular reinforcement at the shoulders, forearms and chest; the hood and mask appear when the outer clothes are removed. Subtle by design and wearable under ordinary equipment.
 - **Control:** follows intent (point-of-impact phasing, phasing out of locked restraints). By intent it ignored all four stages of Vale's suppression lattice, raising priority alerts from stage 3 while still negating.
 - **Power order:** ambient mana first, then the wearer if they choose, then the Emergency Reserve.
@@ -140,6 +372,7 @@ The wearer configures this sequence in advance; the suit does not decide what is
 - **Anchor of Return details:** conscious command or contingency only, never fear; it establishes the connection before spending power. If it fails, it tells the wearer, or a contingency moves to its secondary directive. Cost about **30%** of the reserve. If the reserve is short, a conscious command gets a warning that the suit will be damaged; a contingency proceeds regardless, drawing on **suit integrity**; **more than 5% overdraw needs proper maintenance**.
 - **Efficiency:** the whole test series (several restorations, a fracture, a severed finger, a cardiac injury held in stasis, the head shot, suppression) used about **6% of the reserve with ambient mana, about 10% without**.
 - **Wearer-agnostic design:** anyone could wear one and it would work identically. Phill's own unit is Soulbound; whether issued copies bind to their wearers is **to be decided in a Court meeting** (owner, `ALT-SYNC-20261105-095`).
+</details><!--/craft-fold-->
 
 ##### Court standard-issue proposal (`ALT-SYNC-20261105-094`, callback 151)
 Phill offered the Court **identical Odyssey Suits** (with Court customisations) **at material cost**, saying Divine rates would be unaffordable in bulk even for the Court, with **maintenance as an ongoing Vex service** if wanted. He designed it for Umbra's people (DM: "the client was you my love"). Production: **one suit every 3 days** working alone with materials up front (about ten a month). The process is fully documented: a Vale-level craftsman could make the base suit, but the Divine enchantments and programming need Phill. A **time-dilated workshop** from the Court or from his patron would raise effective output. Vale wants to try making the base. **Status: proposed; nothing agreed or commissioned.**
@@ -148,6 +381,8 @@ Phill offered the Court **identical Odyssey Suits** (with Court customisations) 
 Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watched the full test series and saw the **"ODYSSEY SUIT"** diagnostic panel. **Charlie** has the head-shot video. At the tea, **Varun, Seris, Teren, Lysa, Daren, Eli and Charlie** heard about the injuries survived and that the suit is **Divine**; the proposal was discussed openly. Those who saw the prototype or its point-of-contact phasing (Umbra, Caleb, Mira, Art, Eve, Artemis) know about the phasing, not the Divine suit. Not yet established: the anchor destinations and which contingencies Phill has configured.
 
 ##### Emergency Reserve and sustained phasing (owner ruling, 16 Nov 2026)
+
+<!--craft-fold--><details><summary>| Measure | Per second | Per minute | Per hour | Basis | (click to expand)</summary>
 
 | Measure | Per second | Per minute | Per hour | Basis |
 |---|---:|---:|---:|---|
@@ -181,6 +416,7 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 The faster "off" rate is assumed for the Odyssey Suit only when it is taken off or dormant; Phill wears it daily, so it normally recharges at the passive rate. That assumption is not ruled.
 
 - **[Raiment of the Sovereign Thread]** (30 Nov) — Halvard's A-grade Sacred ensemble, bought for 185bn MC. Phill added eight matrices around the original sixteen insulated circuits: Adaptive Expression, Non-Assimilative Interface, Continuity of Structure, Responsive Movement, Configurable Protection, Reservoir Architecture (four independent reservoirs, 800,000 combined), Self-Maintaining Weave and Developmental Foundation. Source: `TX-ASC-20261130-001`, `EXP-ASC-0290`.
+</details><!--/craft-fold-->
 
 ### Made for others
 - **[Aegis of the Unseen Horizon]** — Transcendent, Path-Bound, bound to Jake Thayne (1 Nov). Nano-armour that deploys from a cube or any chosen standby shape (Jake chose a glove); fits any humanoid of reasonable size. Features: adaptive armour; morphic standby form; Hunter's Shroud (invisibility for the suit or suit and wearer); a **true AI** (not a thread) speaking in Phill's voice with his humour, named **Horizon** by Jake on 2 November ("Aegis is the suit. Horizon is you."); powered flight; repulsors; energy katars; energy bow; **+50% reaction speed, speed and strength** while fully deployed, bypassing System equipment limits (about 2 hours on, 2 hours off); adaptive synchronisation that never overrides the bearer; **Jake-Protocol-Omega** (360-degree analysis pulse calibrated to Jake's Bloodline); **restriction level 0** (authorisation Thayne18496Alpha) adds [Precognative Analysis] to the feed; pre-System Earth music archive. Made with Phill's Transcendent skill; built since he met Jake, finished "last week". Earned Phill [Armourer of the Unbound Path] (+500 all, +30% all) and the Originator effect [The Craft Does Not Own the Bearer]. **Power:** own 1,000,000-Mana battery; about 2 hours on at full power, 2 hours off to recharge (owner ruling, 16 Nov 2026; tables in "Aegis and Odyssey Suit — power and battery" below). Source: `TX-ASC-20261101-003`.
@@ -197,6 +433,8 @@ The faster "off" rate is assumed for the Odyssey Suit only when it is taken off 
 - **[Crownbranch (Sacred)]** — a livingwood druidic staff (Verdant Conduction, Forest Unbound, Heart of the Grove), Phill's only successful livingwood item (a passion project). **Given to Dina as caretaker,** with his care journal. The wood refused other projects; Phill didn't force it. A mana-crystal diet and an ambient-mana charging device support it (`EXP-ASC-0220`).
 
 #### Aegis of the Unseen Horizon — battery and runtime (owner ruling, 16 Nov 2026)
+
+<!--craft-fold--><details><summary>| Measure | Per second | Per minute | Per hour | Basis | (click to expand)</summary>
 
 | Measure | Per second | Per minute | Per hour | Basis |
 |---|---:|---:|---:|---|
@@ -232,6 +470,8 @@ Owner rulings: the **Aegis has its own Mana battery of 1,000,000** and recharges
 **Assumption to flag:** the passive recharge while on is taken as **one third of the off rate** (awake versus meditating, as in the house system). If the passive rate should differ, the Aegis full-power draw and the Odyssey figures change with it.
 
 - **Prototype propulsion boot for Kael** (30 Nov) — an early prototype from the Aegis line, plating removed, with its three propulsion systems (all reusable) intact; given to Kael to study. Source: `TX-ASC-20261130-005`, `EXP-ASC-0296`.
+</details><!--/craft-fold-->
+
 ## Part 3 — Living creations and constructs
 - **Sable** — living shadow-fox tattoo made for Umbra; default state is the tattoo on Umbra's **left shoulder**; steps off as a finger-sized 3D fox by Umbra's will (golden eyes); fox-level instincts, learns simple commands (roll over, paw, come, attack). Not a System item or person. Source: `character_sheets/current/Sable_Character_Sheet.md`; `08` (Sable correction).
 - **Fen** — tiny persistent fox companion made as Artemis's promised reward, named by her; not a copy of Phill; functions without him while ambient mana exists. Source: `01_Character_Bible.md`.
@@ -260,6 +500,9 @@ Owner rulings: the **Aegis has its own Mana battery of 1,000,000** and recharges
 - **Independent family-home connection for Caleb Thayne — Proposed, not constructed.** Phill says he could set up an exclusively Caleb-keyed, self-activated route to his family and back, under his own control, without Phill accompanying each trip; he claims ordinary nonfollowing, on-demand use, Caleb-controlled irreversible closure until Phill reinstates it, and ward/Divine-boundary bypass. These are **design and capability assertions in conversation**, not the result of a new controlled test or a working installed connection. Caleb wants it **only after consulting his family and establishing secure endpoints, terms and Court/Academy authorisation**, and specifically rejects secret use merely because bypass might go undetected. None of those approvals, the construction, a test or travel occurs in the captured conversation. Source `TX-ASC-20261109-006` msgs 0011–0016, `EXP-ASC-0140`. This note does not supersede or alter any previously established teleport mechanics.
 
 #### Causal and series objects (10 Nov)
+
+<!--craft-fold--><details><summary>- Causal reference box: a causally severed interior, holding a copy of Specimen 001's c... (click to expand)</summary>
+
 - **Causal reference box:** a causally severed interior, holding a copy of Specimen 001's causal state.
 - **Thousand-year causally separate series** (`EXP-ASC-0150`):
   - **thousand-year bloom:** fully opened;
@@ -270,8 +513,11 @@ Owner rulings: the **Aegis has its own Mana battery of 1,000,000** and recharges
   - the delayed cube, which beeps at a random offset of ±1 s to 3 min, by causal engineering (`EXP-ASC-0152`).
 - **Interface antidote vial:** saline with [Interface Without Assimilation] and a triggered relational connection, which swaps out harmful substances (not ones natural to the drinker). Twelve causally identical copies; Villy keeps one. "Just a flex", not alchemy (`EXP-ASC-0154`).
 - **Shadow formalwear and harmonic music** in Umbra's Realm (`EXP-ASC-0144`).
+</details><!--/craft-fold-->
 
 #### Hearthhold Expedition Pavilion (Mythical) — completed off-screen
+
+<!--craft-fold--><details><summary>[Hearthhold Expedition Pavilion (Mythical)] (click to expand)</summary>
 
 **[Hearthhold Expedition Pavilion (Mythical)]**
 
@@ -295,6 +541,8 @@ A spatially compressed expedition shelter contained within a small reinforced me
 - **Portable training system** (30 Nov) — a portable version of the training-hall system: it heals a lethal or incapacitating blow and teleports the casualty out; used for the three rounds against Hadrik's party. Source: `TX-ASC-20261130-013`, `EXP-ASC-0303`.
 - **Bill's medical cabinets and packs** (30 Nov) — two cabinets of field-medic stock (the second a six-month supply for human, elf, dwarf and dryad plus a smaller beastkin and scalekin supply; most made by Bill), and packs labelled for Erik (empty, with a note), Ingrid (the same) and Lyrien (fully stocked). Source: `TX-ASC-20261130-029`, `-030`, `EXP-ASC-0307`.
 - **D-grade Spatial Storage Pouch, 25 m³** (30 Nov) — a burgundy pouch Bill sold for 100,000 MC; turned inside out it places the contents neatly around the user; general-purpose pouches do not keep ingredients fresh or hold volatile compounds. Source: `TX-ASC-20261130-028`, `EXP-ASC-0305`.
+</details><!--/craft-fold-->
+
 ## Part 5 — Tattoos, gifts and keepsakes
 - **Tattoos** — Phill creates visual and moving tattoos directly on skin (about 1 second to 5 minutes), removable at range by severing the connection. Artemis kept two (public collarbone Flutter and mobile Flutter) with ownership transferred to her; Jake kept several from the tattoo wager by choice. Source: `07b`; `06_Resolved_Threads.md` items 26, 70.
 - **Nine translucent plates** — chosen in a neutral-hub workshop; combinations form images; associated with Phill, Blue, Mira, Art, Jake, Billy, Morenaga, Goddess Artemis and Villy. Blue, Billy and Morenaga's plates form a library scene; Phill kept one. Source: `04_Timeline.md`.
@@ -383,6 +631,8 @@ A spatially compressed expedition shelter contained within a small reinforced me
 
 ##### [Black Meridian (Divine)]
 
+<!--craft-fold--><details><summary>Intended use: Monumental siege bow; anti-fortification. Potential recipient: Siege oper... (click to expand)</summary>
+
 **Intended use:** Monumental siege bow; anti-fortification. **Potential recipient:** Siege operators / future Phill project.
 
 A monumental siege bow built to destroy fortress-sized prey and heavily warded fortifications. Charges enormous projectiles and distributes their energy across successive layers of defence rather than exhausting the attack on the first barrier.
@@ -394,8 +644,11 @@ A monumental siege bow built to destroy fortress-sized prey and heavily warded f
 - **Ruinseed:** On penetration, releases a finite concentrated Desolation charge through connected structural supports to cause extensive internal damage.
 
 **Scope / caveat:** Requires genuinely supplied energy and successful penetration; opposing authority and Records still matter.
+</details><!--/craft-fold-->
 
 ##### [The Last Whisper (Divine)]
+
+<!--craft-fold--><details><summary>Intended use: Specialist anti-defence assassination dagger. Potential recipient: Specia... (click to expand)</summary>
 
 **Intended use:** Specialist anti-defence assassination dagger. **Potential recipient:** Specialist assassin / possible Court candidate.
 
@@ -408,8 +661,11 @@ A slender assassination blade intended for heavily protected targets. Its contro
 - **Deadly Persistence:** Inflicts a Desolation-laced wound that resists magical healing and regeneration until its finite charge expires or is overcome.
 
 **Scope / caveat:** Not an automatic kill; does not erase a soul or ignore superior spatial or Record authority.
+</details><!--/craft-fold-->
 
 ##### [Crownbreaker (Divine)]
+
+<!--craft-fold--><details><summary>Intended use: Anti-ward war-pick. Potential recipient: Heavy assault specialist. (click to expand)</summary>
 
 **Intended use:** Anti-ward war-pick. **Potential recipient:** Heavy assault specialist.
 
@@ -422,8 +678,11 @@ An immense war-pick designed to shatter enchanted armour, magical barriers and p
 - **King's Ransom:** Stores some of the power released by disrupted magical defences for a stronger subsequent strike.
 
 **Scope / caveat:** Does not create force or energy without an actual source; no guaranteed breach against superior Records.
+</details><!--/craft-fold-->
 
 ##### [Murder of Crows (Divine)]
+
+<!--craft-fold--><details><summary>Intended use: Swarm weapon bracelet with 64 enchanted blades. Potential recipient: Elit... (click to expand)</summary>
 
 **Intended use:** Swarm weapon bracelet with 64 enchanted blades. **Potential recipient:** Elite assassin / multi-target specialist.
 
@@ -436,10 +695,13 @@ A black-metal bracelet holding sixty-four full-sized enchanted throwing blades w
 - **Circle of Knives:** Recalls available blades to intercept incoming attacks, reducing offensive coverage while the protective formation is active.
 
 **Scope / caveat:** Requires power and observable targeting information; constructs do not read minds or predict unobserved choices.
+</details><!--/craft-fold-->
 
 #### Court of Shadows — equipment for Umbra to evaluate
 
 ##### [Veil of the Unnamed (Sacred)]
+
+<!--craft-fold--><details><summary>Intended use: Infiltration armour and multi-channel concealment. Potential recipient: C... (click to expand)</summary>
 
 **Intended use:** Infiltration armour and multi-channel concealment. **Potential recipient:** Court operatives, pending Umbra's consideration.
 
@@ -452,8 +714,11 @@ An assassin's hood and mantle meant to defeat coordinated searches, conceal the 
 - **Vanishing Act:** Deploys numerous convincing decoys and greatly strengthens concealment for a brief withdrawal.
 
 **Scope / caveat:** Strong observation and superior Record authority can contest these effects.
+</details><!--/craft-fold-->
 
 ##### [Blackroom Stakes (Mythical)]
+
+<!--craft-fold--><details><summary>Intended use: Four-anchor temporary mission perimeter. Potential recipient: Court teams... (click to expand)</summary>
 
 **Intended use:** Four-anchor temporary mission perimeter. **Potential recipient:** Court teams, pending Umbra's consideration.
 
@@ -465,8 +730,12 @@ Four palm-sized anchors which form a temporary isolation perimeter around a room
 - **Selective Passage:** Lets the operator designate permitted channels and exits while maintaining isolation of the remainder.
 
 **Scope / caveat:** Finite power and area; destroyed anchors or stronger spatial and magical authorities can defeat containment.
+</details><!--/craft-fold-->
 
 ##### [Second Exit (Sacred)]
+
+<!--craft-fold--><details><summary>Status update (16 Nov 2026): prototype in early testing; fail-safe, supports backup anc... (click to expand)</summary>
+
 **Status update (16 Nov 2026):** prototype in early testing; fail-safe, supports backup anchors; testing plans with Villy (`ALT-SYNC-20261116-141`).
 
 **Intended use:** Single-use team extraction token. **Potential recipient:** Court operatives, pending Umbra's consideration.
@@ -479,8 +748,11 @@ An emergency extraction token opening a brief passage to an authorised safehouse
 - **Clean Departure:** Closes the route promptly and suppresses residual magical travel traces to complicate pursuit.
 
 **Scope / caveat:** Cannot compel unwilling travellers or bypass superior boundary wards. Single use.
+</details><!--/craft-fold-->
 
 ##### [Moth-Eaten Key (Mythical)]
+
+<!--craft-fold--><details><summary>Intended use: Discreet controlled breaching construct. Potential recipient: Court infil... (click to expand)</summary>
 
 **Intended use:** Discreet controlled breaching construct. **Potential recipient:** Court infiltration teams, pending Umbra's consideration.
 
@@ -492,8 +764,12 @@ A compact mechanical construct for creating narrow temporary passages through st
 - **Perfect Patch:** Reinstates retained material behind the team and reconstructs compatible observed reinforcement, concealing the entry point.
 
 **Scope / caveat:** Cannot faithfully recreate ward structures it never understood or overcame.
+</details><!--/craft-fold-->
 
 ##### [Gravedust (Legendary)]
+
+<!--craft-fold--><details><summary>Status update (16 Nov 2026): finished; Umbra holds it for forensic trials (ALT-SYNC-202... (click to expand)</summary>
+
 **Status update (16 Nov 2026):** finished; Umbra holds it for forensic trials (`ALT-SYNC-20261116-141`).
 
 **Intended use:** Post-operation forensic countermeasures. **Potential recipient:** Court infiltration teams, pending Umbra's consideration.
@@ -506,10 +782,13 @@ A palm-sized case of enchanted shadow dust that rapidly cleans a limited scene a
 - **False Conclusion:** Repairs superficial disturbance and lays a chosen, plausible false trail.
 
 **Scope / caveat:** Cannot erase witnesses, existing remote recordings or inaccessible Records.
+</details><!--/craft-fold-->
 
 #### Fun and deliberately excessive designs
 
 ##### [Hat of Plausible Deniability (Sacred)]
+
+<!--craft-fold--><details><summary>Intended use: Top hat / emergency fortified combat emplacement. Potential recipient: Ph... (click to expand)</summary>
 
 **Intended use:** Top hat / emergency fortified combat emplacement. **Potential recipient:** Phill / whimsical demonstrations.
 
@@ -522,8 +801,11 @@ An immaculate top hat that unfolds into an armoured mobile emplacement, shelteri
 - **Brimstone:** Turns the brim into a short-range circular artillery array fed by the hat's charged reservoir.
 
 **Scope / caveat:** No actual production, gift or demonstration has occurred.
+</details><!--/craft-fold-->
 
 ##### [Operation Quackpocalypse (Mythical)]
+
+<!--craft-fold--><details><summary>Intended use: Deployable 64-duck shadow-construct tactical system. Potential recipient:... (click to expand)</summary>
 
 **Intended use:** Deployable 64-duck shadow-construct tactical system. **Potential recipient:** Phill / deliberately ridiculous field support.
 
@@ -535,8 +817,11 @@ A wind-up duck releasing sixty-four flying armoured shadow-duck constructs for s
 - **QUACK:** Combines the flock's stored energy into one powerful disruption volley or protective barrier, interrupting their individual operations.
 
 **Scope / caveat:** A humorous proposal, not an established autonomous lifeform or actual combat deployment.
+</details><!--/craft-fold-->
 
 ##### [Tea Break Contingency (Legendary)]
+
+<!--craft-fold--><details><summary>Intended use: Warded expedition tea chest and field kitchen. Potential recipient: Phill... (click to expand)</summary>
 
 **Intended use:** Warded expedition tea chest and field kitchen. **Potential recipient:** Phill / squad support.
 
@@ -548,10 +833,13 @@ A fine travelling tea chest that unfolds into a warded field kitchen capable of 
 - **Medicinal Menu:** Prepares restorative and antitoxic meals or drinks using suitable supplied ingredients and recipes known to the operator.
 
 **Scope / caveat:** Does not conjure ingredients or create medicinal properties without an appropriate source.
+</details><!--/craft-fold-->
 
 #### Personal wedding-gift design — for Umbra only
 
 ##### [The Quiet Between Hunts (Divine, Umbra-bound (intended))]
+
+<!--craft-fold--><details><summary>Intended use: Subject-governed portable residence / wedding-gift concept. Potential rec... (click to expand)</summary>
 
 **Intended use:** Subject-governed portable residence / wedding-gift concept. **Potential recipient:** Umbra; private wedding gift concept, not committed or presented.
 
@@ -564,10 +852,13 @@ A small dark-metal key engraved with two distinct shadow lines meeting at a door
 - **Her Key:** Gives Umbra exclusive control over access, thresholds and development, with no hidden maker authority, tracking, coercive access or veto reserved to Phill.
 
 **Scope / caveat:** Separate from the already-made engagement ring, Umbra's private Shadow Realm garden and the unbuilt joint poison garden. Reflects the ordinary shared evenings she values without presuming her future decisions, a marriage or a gift already given.
+</details><!--/craft-fold-->
 
 #### Additional requested designs — earlier favourites and reforgings
 
 ##### [Waystone Array (Sacred)]
+
+<!--craft-fold--><details><summary>Intended use: Eight-anchor secure travel network. Potential recipient: Future transport... (click to expand)</summary>
 
 **Intended use:** Eight-anchor secure travel network. **Potential recipient:** Future transport infrastructure / possible authorised recipients.
 
@@ -580,8 +871,11 @@ Eight transport waystones designed to form a persistent network of bidirectional
 - **Whole Passage:** Maintains whole-subject crossing boundaries and closes safely rather than leaving a partially transferred traveller on interruption.
 
 **Scope / caveat:** Still subject to opposing spatial protections and actual destination permission. Not the same as Caleb's conditional family-home teleport proposal, which remains unbuilt and unapproved.
+</details><!--/craft-fold-->
 
 ##### [The Wandering Forge (Divine)]
+
+<!--craft-fold--><details><summary>Intended use: Portable master-artificer workshop. Potential recipient: Phill, potential... (click to expand)</summary>
 
 **Intended use:** Portable master-artificer workshop. **Potential recipient:** Phill, potential long-term personal crafting project.
 
@@ -593,8 +887,12 @@ An entire high-end artificer's workshop folded into a portable spatial reliquary
 - **Unbroken Work:** Protects surviving components and recorded work states during movement or failure, isolates destructive cascades and permits resumption from genuinely retained stages.
 
 **Scope / caveat:** Requires materials, power, skilled supervision and genuine craft knowledge; cannot recreate lost substances or guarantee rarity.
+</details><!--/craft-fold-->
 
 ##### [Kestrel (Mythical)]
+
+<!--craft-fold--><details><summary>Status update (16 Nov 2026): shown collapsed at the bowyery; almost finished after ~5 h... (click to expand)</summary>
+
 **Status update (16 Nov 2026):** shown collapsed at the bowyery; almost finished after ~5 hours of development testing; Jake's first performance check passed (`EXP-ASC-0206`); final testing, finger detection (`EXP-ASC-0207`) and several copies to come; intended for Court use (`ALT-SYNC-20261116-141`).
 
 **Intended use:** Upgraded folding assassin's warbow. **Potential recipient:** Phill / assassin or specialist hunter.
@@ -609,8 +907,11 @@ A compact folding warbow for confined combat and covert carry. Expands to full h
 - **Corner Shot:** Permits one selected, bounded mid-flight turn along a route the archer has genuinely identified; no independent target finding.
 
 **Scope / caveat:** This supersedes only the earlier OOC Legendary Kestrel concept; no earlier Kestrel was canonically made. Stronger defensive Records can defeat the projectile.
+</details><!--/craft-fold-->
 
 ##### [Twin Verdict (Divine)]
+
+<!--craft-fold--><details><summary>Intended use: Future reforging of Phill's existing complementary short swords. Potentia... (click to expand)</summary>
 
 **Intended use:** Future reforging of Phill's existing complementary short swords. **Potential recipient:** Phill; only if he chooses to reforge his present blades.
 
@@ -624,10 +925,14 @@ A proposed Divine evolution of Phill's existing two short swords, preserving the
 - **Unbroken Pair:** Repairs damage from compatible supplied material while preserving each blade's distinct surviving Records and development, without resetting them to a historical template.
 
 **Scope / caveat:** Future design only: Phill's present paired short swords remain completed and unchanged until an actual in-story refounding is chosen and accomplished. Neither sword copies Phill's Transcendent skills.
+</details><!--/craft-fold-->
 
 #### Approved personal crafting attire — OOC design finalised 16 November 2026
 
 ##### [The Good Apron (Legendary)]
+
+<!--craft-fold--><details><summary>Status update (16 Nov 2026): shown as Phill's usual crafting apron; treat as existing (... (click to expand)</summary>
+
 **Status update (16 Nov 2026):** shown as Phill's usual crafting apron; treat as existing (`ALT-SYNC-20261116-141`).
 
 **Intended use:** Phill's everyday protective workshop apron. **Status:** OOC design approved by owner; **proposed and unbuilt** in persistent canon, with Legendary as intended rarity rather than an issued System Identify result.
@@ -643,6 +948,7 @@ A practical charcoal-black monster-hide crafting apron with reinforced stitching
 - **The Apron Endures:** Self-repairs tears, burns, punctures, worn stitching and damaged enchantment channels using surviving material, mana and compatible stored replacement resources where needed. Reconstructs the apron without erasing its familiar wear and character.
 
 **Design notes:** The apron offers powerful workplace protection and quality-of-life improvements, but neither duplicates Phill's manual Shadow techniques nor performs crafting tasks for him. It is separate from the **Legendary Apron of Myriad Recipes**, the established culinary apron whose three fixed effects remain unchanged. Approval of this design does not establish an in-story crafting event, an additional equipped item, a bonus to attributes, or a new System-recognised equipment result.
+</details><!--/craft-fold-->
 
 ### Stalled
 

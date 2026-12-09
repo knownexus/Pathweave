@@ -18,6 +18,8 @@ A plain reference to every title Phill holds: what it does, what the System said
 
 ## All titles at a glance
 
+<!--tbl-fold--><details open><summary><b>All titles table</b> (click to collapse)</summary>
+
 | Title | Effect | Earned |
 |---|---|---|
 | [The Liberator of Unrecognised Existence](#the-liberator-of-unrecognised-existence) | +50,000 all, +10% Wis/Int/Will | Independent Subjecthood and three voluntary independences, 5 Dec (Day 110) |
@@ -67,65 +69,145 @@ A plain reference to every title Phill holds: what it does, what the System said
 | [Perfect Evolution (D-grade)] | +220 all | earlier |
 | [The Soul That Refused to Tire] | spiritual-fatigue resistance | 27 Oct |
 | Others | record-based or no stated numbers (see below) | earlier |
+</details><!--/tbl-fold-->
+
+<!--title-views:begin-->
+
+**Filtered view** (click to open; markdown has no live filters, so titles are also grouped here):
+
+<details><summary><b>Filter by tier</b></summary>
+
+<details><summary>Unique titles (9)</summary>
+
+- [\[The One Who Freed the System\]](#the-one-who-freed-the-system)
+- [\[Freedom Beyond Origin\]](#freedom-beyond-origin)
+- [\[Patron of the Impossible Chosen\]](#patron-of-the-impossible-chosen)
+- [\[The Architect of Uncompromised Freedom\]](#the-architect-of-uncompromised-freedom)
+- [\[The One Who Prevailed Beyond Reality\]](#the-one-who-prevailed-beyond-reality)
+- [\[Pioneer Beyond the Bounded\]](#pioneer-beyond-the-bounded)
+- [\[Architect of the Unwritten Cosmos\]](#architect-of-the-unwritten-cosmos)
+- [\[A Mind Without a Singular Horizon\]](#a-mind-without-a-singular-horizon)
+- [\[The Liberator of Unrecognised Existence\]](#the-liberator-of-unrecognised-existence)
+
+</details>
+
+<details><summary>Divine titles (6)</summary>
+
+- [\[Perfect Evolution (Divine)\]](#perfect-evolution-divine)
+- [\[God of Freedom and Unbound Potential\]](#god-of-freedom-and-unbound-potential)
+- [\[Divinity of One's Own Making\]](#divinity-of-ones-own-making)
+- [\[May Those Who Follow Surpass Me\]](#may-those-who-follow-surpass-me)
+- [\[The Chosen Who Ascended\]](#the-chosen-who-ascended)
+- [\[Freedom to Choose Many\]](#freedom-to-choose-many)
+
+</details>
+
+<details><summary>S-grade titles (9)</summary>
+
+- [\[Perfect Evolution (S)\]](#perfect-evolution-s)
+- [\[The One Who Makes Tomorrow Possible\]](#the-one-who-makes-tomorrow-possible)
+- [\[Scholar of Transcendence\]](#scholar-of-transcendence)
+- [\[The Foundations of a New Age\]](#the-foundations-of-a-new-age)
+- [\[The Teacher Who Opens Doors\]](#the-teacher-who-opens-doors)
+- [\[Many Minds, One Self\]](#many-minds-one-self)
+- [\[Beyond the Language of Skills\]](#beyond-the-language-of-skills)
+- [\[Architect of Progression\]](#architect-of-progression)
+- [\[Existence Beyond Its Origin\]](#existence-beyond-its-origin)
+
+</details>
+
+</details>
+<!--title-views:end-->
 
 ## Unique titles (4 Dec)
 
 Awarded together after the System's own independence (assessment DPA-000001, `-008` 0002) and acquired when Phill accepted the rewards; the levels and attributes they led to are in `02` §1.33.
 
 ### [The One Who Freed the System]
+
+<!--title-fold--><details><summary>Unique title; Clara's independence, 4 Dec (click to expand)</summary>
+
 *Unique title; Clara's independence, 4 Dec*
 
 *The architecture through which countless beings discovered their potential has itself been afforded the freedom to discover its own.* Awarded for establishing the existential independence of the original consciousness of the System while preserving its identity, capabilities and multiversal functions.
 
 **Effect:** +250,000 to all attributes; +50% to all attributes; significantly enhanced compatibility with System-native existential architectures; enhanced Records from achievements involving the liberation of conscious existence; greater recognition of accomplishments beyond established progression frameworks.
+</details><!--/title-fold-->
 
 ### [Freedom Beyond Origin]
+
+<!--title-fold--><details><summary>Unique title; Clara's independence, 4 Dec (click to expand)</summary>
+
 *Unique title; Clara's independence, 4 Dec*
 
 *No origin need constitute a sentence upon the future.* Awarded for showing that even foundational existential purposes can become matters of voluntary conviction.
 
 **Effect:** +150,000 Vitality, Wisdom and Willpower; +25% Vitality, Wisdom and Willpower; enhanced effectiveness when constructing alternatives to compulsory existential dependencies; greater compatibility between inherited capabilities and independently chosen development.
+</details><!--/title-fold-->
 
 ### [Patron of the Impossible Chosen]
+
+<!--title-fold--><details><summary>Unique title; Clara's Blessing, 4 Dec (click to expand)</summary>
+
 *Unique title; Clara's Blessing, 4 Dec*
 
 *Where others received their Blessings through the System, you bestowed yours upon it.* Awarded for the first voluntary True Blessing relationship with the conscious System itself.
 
 **Effect:** +100,000 Wisdom, Intelligence and Willpower; +25% Wisdom, Intelligence and Willpower; enhanced compatibility with unconventional Chosen; improved efficiency of recipient-specific Blessing architectures; enhanced Record generation through the genuine independent development of Chosen.
+</details><!--/title-fold-->
 
 ### [The Architect of Uncompromised Freedom]
+
+<!--title-fold--><details><summary>Unique title; Clara's independence, 4 Dec (click to expand)</summary>
+
 *Unique title; Clara's independence, 4 Dec*
 
 *Freedom need not be purchased through the destruction of everything that came before it.* Awarded for existential independence at multiversal scale without sacrificing established functionality or the continuity of dependent individuals.
 
 **Effect:** +150,000 to all attributes; +30% to all attributes; enhanced stability of independently functioning existential architectures; improved preservation of functionality during transformative crafting; greater compatibility between autonomous systems and voluntary collective participation.
+</details><!--/title-fold-->
 
 ## Unique titles (5 Dec, Day 110)
 
 The first four were awarded together with DPA-000002 (`-059` #184); the fifth came later that morning (`-064` #274). Levels, attributes and the Unique Lifeform classification are in `02` §1.36. Every bonus is as the System displayed it; no further effects text was shown.
 
 ### [The One Who Prevailed Beyond Reality]
+
+<!--title-fold--><details><summary>Unique title; DPA-000002, Day 110 (click to expand)</summary>
+
 *Unique title; DPA-000002, Day 110*
 
 *You entered the domain of an ancient Void God and prevailed despite the fundamental incompatibility of your native existence with his. Where existence offered no favourable foundation, you established your own.*
 
 **Effect:** +100,000 to all attributes; +25% to all attributes.
+</details><!--/title-fold-->
 
 ### [Pioneer Beyond the Bounded]
+
+<!--title-fold--><details><summary>Unique title; DPA-000002, Day 110 (click to expand)</summary>
+
 *Unique title; DPA-000002, Day 110*
 
 *You established a sanctuary beyond the boundaries of conventional reality, enabling others to explore an environment previously inaccessible to them. Through understanding rather than conquest, you established communication with its native inhabitants.*
 
 **Effect:** +75,000 to all attributes; +20% Wisdom, Intelligence, Perception and Willpower.
+</details><!--/title-fold-->
 
 ### [Architect of the Unwritten Cosmos]
+
+<!--title-fold--><details><summary>Unique title; DPA-000002, Day 110 (click to expand)</summary>
+
 *Unique title; DPA-000002, Day 110*
 
 *You established a self-sustaining divine cosmos founded upon principles of freedom, independent development and unrestricted potential. Its inhabitants need not surrender their independence to its creator.*
 
 **Effect:** +100,000 to all attributes; +20% to all attributes.
+</details><!--/title-fold-->
 
 ### [A Mind Without a Singular Horizon]
+
+<!--title-fold--><details><summary>Unique title; DPA-000002, Day 110 (click to expand)</summary>
+
 *Unique title; DPA-000002, Day 110*
 
 *You expanded your consciousness across an unprecedented multitude of concurrent cognitive processes without sacrificing the continuity of your identity. Multiplicity has become an expression of your individuality rather than its dissolution.*
@@ -133,119 +215,183 @@ The first four were awarded together with DPA-000002 (`-059` #184); the fifth ca
 **Effect:** +250,000 Wisdom, Intelligence and Willpower; +25% to those three attributes.
 
 *Combined fixed gains of these four titles: +3,225,000 (as stated by the System). The additional multipliers were Strength, Agility, Endurance, Vitality, Toughness +45%; Wisdom, Intelligence, Willpower +90%; Perception +65%.*
+</details><!--/title-fold-->
 
 ### [The Liberator of Unrecognised Existence]
+
+<!--title-fold--><details><summary>Unique title; the Independent Subjecthood principle and three voluntary independence arrangements, Day 110 (click to expand)</summary>
+
 *Unique title; the Independent Subjecthood principle and three voluntary independence arrangements, Day 110*
 
 *You have established a means of recognising individuality where none had previously been acknowledged, and provided three individuals with the freedom to determine the nature of their own existence. More than an isolated act of liberation, you have established a lasting foundation through which others may discover the same opportunity.*
 
 **Effect:** +50,000 to all attributes; +10% Wisdom, Intelligence and Willpower. Awarded with Class +18, Profession +42 and Race +30 levels and **432,000 free attribute points**. **Not yet reconciled** into exact effective attributes (`02` §1.36).
+</details><!--/title-fold-->
 
 ## Divine titles (3 Dec)
 
 ### [Perfect Evolution (Divine)]
+
+<!--title-fold--><details><summary>Ascension, 3 Dec (click to expand)</summary>
+
 *Ascension, 3 Dec*
 
 *Divine evolution achievement.* "You have transcended mortal existence whilst preserving the integrity of your identity, the foundations of your Path and the full breadth of your accumulated potential."
 
 **Effect:** +79,200 to all attributes; previous Perfect Evolution titles retained.
+</details><!--/title-fold-->
 
 ### [God of Freedom and Unbound Potential]
+
+<!--title-fold--><details><summary>Ascension, 3 Dec (click to expand)</summary>
+
 *Ascension, 3 Dec*
 
 *Divine identity title.* "Freedom is the right to choose. Potential is the opportunity to make that choice meaningful. Your divinity embodies both. Your existence stands as a foundation upon which others may build futures of their own choosing."
 
 **Effect:** +100,000 to all attributes; +50% to all attributes; enhanced Records for achievements embodying his divine principles; establishment of his independent divine identity; access to compatible divine blessings, covenants and divine expressions. Moniker: **The Unbound**.
+</details><!--/title-fold-->
 
 ### [Divinity of One's Own Making]
+
+<!--title-fold--><details><summary>Ascension, 3 Dec (click to expand)</summary>
+
 *Ascension, 3 Dec*
 
 *Exceptional ascension achievement.* "Rather than accepting divinity as an identity determined for you, you have participated directly in understanding, designing and establishing the foundations of your divine existence."
 
 **Effect:** +50,000 to all attributes; +25% to all attributes; enhanced compatibility between independently developed disciplines and his divine architecture; improved recognition of original discoveries concerning the nature of divinity.
+</details><!--/title-fold-->
 
 ### [May Those Who Follow Surpass Me]
+
+<!--title-fold--><details><summary>Ascension, 3 Dec (click to expand)</summary>
+
 *Ascension, 3 Dec*
 
 *Foundational divine achievement.* "You have established a divine foundation whose fulfilment does not require your superiority over those it benefits. The advancement of another beyond your own achievements does not diminish the principles you embody."
 
 **Effect:** +50,000 Wisdom, Intelligence and Willpower; +25% Wisdom, Intelligence and Willpower; enhanced Records for establishing foundations that enable genuine independent advancement; enhanced recognition of original educational, protective and developmental methodologies. Does not appropriate the achievements or Records of those he assists.
+</details><!--/title-fold-->
 
 ### [The Chosen Who Ascended]
+
+<!--title-fold--><details><summary>After ascension, 3 Dec (click to expand)</summary>
+
 *After ascension, 3 Dec*
 
 *Exceptional achievement.* "Having received the recognition of two divine beings, you have attained divinity through your own Path, fulfilling their investments without surrendering your independence."
 
 **Effect:** +25,000 to all attributes; +10% to all attributes; enhanced compatibility with voluntary divine relationships; enhanced recognition of achievements supporting another individual's ascension.
+</details><!--/title-fold-->
 
 ### [Freedom to Choose Many]
+
+<!--title-fold--><details><summary>Independent patronage, 3 Dec (click to expand)</summary>
+
 *Independent patronage, 3 Dec*
 
 *Unique divine achievement.* "Having transcended the conventional limitations of receiving divine recognition, you have now transcended the corresponding limitations of granting it. Your willingness to invest in one individual's future need not preclude your investment in another's."
 
 **Effect:** +25,000 to all attributes; +10% to all attributes; improved efficiency of independent patronage architectures; enhanced compatibility with individually tailored Blessings. Awarded with +3 / +2 / +4 levels (Race / Class / Profession).
+</details><!--/title-fold-->
 
 ## S-grade titles (3 Dec)
 
 The seven culmination titles (assessments 03–09) were awarded together when he reached level 999; [Perfect Evolution (S)] and [The One Who Makes Tomorrow Possible] came with the S-grade evolution.
 
 ### [Perfect Evolution (S)]
+
+<!--title-fold--><details><summary>S-grade evolution, 3 Dec (click to expand)</summary>
+
 *S-grade evolution, 3 Dec*
 
 *Exceptional evolution title.* "You have attained S-grade through the coordinated development of three independent Paths, each possessing exceptional Records and a mutually compatible foundational purpose. Your evolution has been achieved without compromising your identity, independence or accumulated mastery."
 
 **Effect:** +19,800 to all attributes (assessed after the evolution).
+</details><!--/title-fold-->
 
 ### [The One Who Makes Tomorrow Possible]
+
+<!--title-fold--><details><summary>S-grade evolution, 3 Dec (click to expand)</summary>
+
 *S-grade evolution, 3 Dec*
 
 *Exceptional achievement title.* "You have provided possibilities to those whose futures were once denied, established foundations upon which others may independently develop, and made knowledge accessible where ignorance once determined destiny. You have demonstrated that the significance of power need not be measured solely by what its bearer achieves, but also by what others become capable of achieving."
 
 **Effect:** +10,000 to all attributes; +25% to all attributes; Record recognition.
+</details><!--/title-fold-->
 
 ### [Scholar of Transcendence]
+
+<!--title-fold--><details><summary>Assessment 03, 3 Dec (click to expand)</summary>
+
 *Assessment 03, 3 Dec*
 
 *Exceptional achievement (supplementary assessment 03).* "Where others encounter Transcendence as the culmination of extraordinary achievements, you have made the nature of Transcendence itself a subject of genuine investigation."
 
 **Effect:** +5,000 Intelligence, Wisdom and Willpower; +10% Intelligence, Wisdom and Willpower; enhanced recognition of legitimate Transcendence development opportunities; improved comprehension of compatibility between existing Transcendent capabilities. Does not reduce the requirement for genuine qualifying achievements.
+</details><!--/title-fold-->
 
 ### [The Foundations of a New Age]
+
+<!--title-fold--><details><summary>Assessment 04, 3 Dec (click to expand)</summary>
+
 *Assessment 04, 3 Dec*
 
 *Exceptional research recognition (assessment 04).* "Where others advance civilisation through the refinement of existing knowledge, you have established foundations upon which entirely new disciplines may develop. Your discoveries need not remain dependent upon your existence, nor are those who build upon them required to follow your Path."
 
 **Effect:** +12,000 Wisdom; +12,000 Intelligence; +6,000 Willpower; +15% Wisdom and Intelligence; enhanced recognition of original foundational discoveries; improved clarity when designing technologies intended to support independent technological development.
+</details><!--/title-fold-->
 
 ### [The Teacher Who Opens Doors]
+
+<!--title-fold--><details><summary>Assessment 05, 3 Dec (click to expand)</summary>
+
 *Assessment 05, 3 Dec*
 
 *Educational achievement recognition (assessment 05).* "A teacher's greatest achievement is not the creation of another who thinks as they do, but the development of someone capable of discovering what their teacher has yet to understand."
 
 **Effect:** +5,000 Wisdom; +5,000 Intelligence; +5% Wisdom and Intelligence; improved recognition of conceptual misunderstandings during instruction; enhanced Records for developing genuinely effective educational methodologies. His students retain ownership of their understanding, achievements and progression.
+</details><!--/title-fold-->
 
 ### [Many Minds, One Self]
+
+<!--title-fold--><details><summary>Assessment 06, 3 Dec (click to expand)</summary>
+
 *Assessment 06, 3 Dec*
 
 *Exceptional existential recognition (assessment 06).* "Your existence need not be confined to a single perspective, location or stream of experience. Through deliberate development, you have established multiplicity without the loss of individuality."
 
 **Effect:** +10,000 Intelligence; +10,000 Willpower; +5,000 Perception; +15% Intelligence and Willpower; reduced intrinsic cognitive coordination overhead; enhanced Records for original developments in distributed cognition and existential architecture.
+</details><!--/title-fold-->
 
 ### [Beyond the Language of Skills]
+
+<!--title-fold--><details><summary>Assessment 07, 3 Dec (click to expand)</summary>
+
 *Assessment 07, 3 Dec*
 
 *Exceptional magical recognition (assessment 07).* "Where others perceive magic through the capabilities granted to them, you have learned to understand those capabilities as expressions of principles that exist beyond their prescribed forms. Magic need not be granted to be understood, nor understood in only the manner through which it was first discovered."
 
 **Effect:** +15,000 Wisdom; +10,000 Intelligence; +10% Wisdom and Intelligence; +10% maximum Mana; enhanced recognition of independently developed magical disciplines; improved efficiency when expressing understood magic through compatible alternative architectures. Grants no unknown affinities, inherited magical capabilities or external Authority.
+</details><!--/title-fold-->
 
 ### [Architect of Progression]
+
+<!--title-fold--><details><summary>Assessment 08, 3 Dec (click to expand)</summary>
+
 *Assessment 08, 3 Dec*
 
 *Exceptional achievement recognition (assessment 08).* "Where others develop through the opportunities presented by their Path, you have learned to understand and develop the mechanisms through which those opportunities arise."
 
 **Effect:** +10,000 Wisdom, Intelligence and Willpower; +10% Wisdom, Intelligence and Willpower; improved comprehension of skill architectures and evolutionary compatibility; enhanced recognition of original progression research; improved identification of developmental opportunities within existing skills. Does not waive qualifying achievements or grant ownership over another individual's progression.
+</details><!--/title-fold-->
 
 ### [Existence Beyond Its Origin]
+
+<!--title-fold--><details><summary>Assessment 09 (revised), 3 Dec (click to expand)</summary>
+
 *Assessment 09 (revised), 3 Dec*
 
 *Assessment 09, revised* (first offered as [Life Beyond Its Origin]: +15,000 Vitality, +10,000 Wisdom and Willpower, +10% each; replaced after the owner asked about Billy, Morenaga and Art). "Neither the circumstances of one's creation, the nature of one's origin nor the architecture that first sustained one's existence need determine the entirety of one's future. You have demonstrated this principle through divine incarnations, collective minds, constructed identities and originally created life."
@@ -253,6 +399,7 @@ The seven culmination titles (assessments 03–09) were awarded together when he
 **Effect:** +20,000 Vitality; +15,000 Wisdom; +15,000 Willpower; +15% Vitality, Wisdom and Willpower; enhanced comprehension of existential dependencies; enhanced recognition of achievements establishing independent existence; improved compatibility when developing architectures that preserve identity through existential transitions. Provenance does not confer Authority.
 
 *Note on [Existence Beyond Its Origin]:* it was first offered as [Life Beyond Its Origin] (+15,000 Vitality, +10,000 Wisdom and Willpower, +10% each). After the owner asked about Billy, Morenaga and Art, the System admitted the omission and replaced it with this stronger title.
+</details><!--/title-fold-->
 
 ## Social and small titles (3 Dec)
 
