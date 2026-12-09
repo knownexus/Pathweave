@@ -447,7 +447,7 @@
 
 ## Transcendences
 
-<!--category-fold--><details><summary><b>View transcendences (14 entries)</b></summary>
+<!--category-fold--><details open><summary><b>View transcendences (14 entries)</b></summary>
 
 **Fourteen held.** Known positions: **5th** [The Hunt Takes What Is Returned] (Ch. 51; now [The Hunt Answers All Opposition]), **6th** [Precognative Analysis], **10th** [The Forged Origin] (20 Nov), **11th** [That Which Was Shall Be Again] (26 Nov), **12th** [The Principle That Becomes Reality] (2–3 Dec), **13th** [Understanding Beyond the Known] (3 Dec), **14th** [Existence Beyond Necessity] (4 Dec); the others are [Desolation of Connection], [Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers], [Identify Beyond Names] and [The Hunter's Answer] (order in `02` §1.3 and `07b`). Some came from his Class or Profession and still belong to that Path; they are listed here, not in the track lists. (A 3 Dec message saying "twelve" was stale; owner, 4 Dec.)
 
@@ -638,7 +638,7 @@
 
 ## Class skills
 
-<!--category-fold--><details><summary><b>View class skills (30 entries)</b></summary>
+<!--category-fold--><details open><summary><b>View class skills (30 entries)</b></summary>
 
 **[Guardian of the Inviolable Choice]** (Divine, level 1,346). Path of the Class: Relentless Hunter (Ch. 1) → … → [Relentless Hunter of the Living Principle] (B) → [Assassin of the Unseen Conclusion] (A, 21 Nov) → [Assassin of the Unwritten Future] (S, 3 Dec) → [Guardian of the Inviolable Choice] (Divine, 3 Dec). Thirty Class skills, alphabetical ([Sanctuary Beyond the Reach of Harm] added 5 Dec). The Class-born Transcendences ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Wounds the Soul Remembers]) are under Transcendences.
 
@@ -1009,7 +1009,7 @@
 
 ## Profession skills
 
-<!--category-fold--><details><summary><b>View profession skills (23 entries)</b></summary>
+<!--category-fold--><details open><summary><b>View profession skills (23 entries)</b></summary>
 
 **[Architect of Unbound Horizons]** (Divine, level 1,544). Path: … → [Crafter of Unbound Worth] (B, 1 Nov) → [Maker of Independent Foundations] (A, 21 Nov) → [Architect of Unbound Potential] (S, 3 Dec) → [Architect of Unbound Horizons] (Divine, 3 Dec). Twenty-three Profession skills, alphabetical. The Profession-born Transcendences ([That Which Was Shall Be Again], [The Principle That Becomes Reality]) are under Transcendences. The A-grade selections were [The Heir Without a Chain] (now [The Creation That Surpasses Its Maker]), [A Principle Given Form] (now the 12th Transcendence), [The Shape of the Untouchable] (now [The Craft of the Immaterial World]) and [The Form That Carries No Shape] (selection 4's result notification is not on page; its offer text is used).
 
@@ -1294,7 +1294,7 @@
 
 ## Race skills
 
-<!--category-fold--><details><summary><b>View race skills (8 entries)</b></summary>
+<!--category-fold--><details open><summary><b>View race skills (8 entries)</b></summary>
 
 **[Eidolon of Unbound Becoming]** (Divine, level 1,445). Path: Human (to B, levels 350–499) → [Eidolon (A)] (Perfect Evolution, 21 Nov) → [Eidolon of Unbounded Possibility] (S, 3 Dec) → [Eidolon of Unbound Becoming] (Divine, 3 Dec). Eight Race skills: the four Eidolon skills of S-grade and divinity first, then the remaining A-grade Eidolon skill ([Potential Without Precedent]), then the two Human (B) skills carried over (owner-confirmed 21 Nov) and the Divine counter-identification skill (owner insertion, 10 Nov).
 
@@ -1483,7 +1483,7 @@
 
 ## Divine faculties and Authority
 
-<!--category-fold--><details><summary><b>View divine faculties and authority (10 entries)</b></summary>
+<!--category-fold--><details open><summary><b>View divine faculties and authority (10 entries)</b></summary>
 
 Not System skills: **eight intrinsic divine faculties** that came with the divine identity at ascension (3 Dec), plus the Authority and the shared progression architecture. They use no skill slot and are distinct from the Class and Profession skills.
 
