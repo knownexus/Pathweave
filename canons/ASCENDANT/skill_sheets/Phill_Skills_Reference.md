@@ -447,6 +447,8 @@
 
 ## Transcendences
 
+<!--category-fold--><details><summary><b>View transcendences (14 entries)</b></summary>
+
 **Fourteen held.** Known positions: **5th** [The Hunt Takes What Is Returned] (Ch. 51; now [The Hunt Answers All Opposition]), **6th** [Precognative Analysis], **10th** [The Forged Origin] (20 Nov), **11th** [That Which Was Shall Be Again] (26 Nov), **12th** [The Principle That Becomes Reality] (2–3 Dec), **13th** [Understanding Beyond the Known] (3 Dec), **14th** [Existence Beyond Necessity] (4 Dec); the others are [Desolation of Connection], [Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers], [Identify Beyond Names] and [The Hunter's Answer] (order in `02` §1.3 and `07b`). Some came from his Class or Profession and still belong to that Path; they are listed here, not in the track lists. (A 3 Dec message saying "twelve" was stale; owner, 4 Dec.)
 
 **Prices (owner, 10 Nov):** [Desolation of Connection] originally cost a random connection of equal value for every cut; his first use severed that cost. Of the later Transcendences, those whose price is collected after the effect had that link severed; those whose price is taken before activation had it looped, so activating them is the price. The 11th to 14th had their prices severed when acquired. Do not invent prices.
@@ -628,12 +630,15 @@
 - **Does:** "Existence need not remain bound to the circumstances that first made it possible." Comprehends the **existential necessities** through which an entity, architecture, phenomenon or principle persists, distinguishing what it is from the conditions that keep it. With enough understanding he establishes **alternative foundations** that sustain the original existence without those necessities, preserving identity, causal continuity, accumulated Records, intrinsic properties and capabilities. The new foundations can develop beyond their predecessors, including further self-sustenance. Applies to individual, collective, distributed, conceptual and multiversal existence. Used on Elian, Clara and the foundation of the divine realm.
 - **Limits:** needs genuine understanding. **Price:** for every existential necessity he replaces, one of his own existential freedoms of equivalent significance becomes a necessity; **severed** with [Desolation of Connection] and [The Inviolable Freedom of Being] (nothing sacrificed).
 </details><!--/skill-fold-->
+</details><!--/category-fold-->
 
 [↑ Back to index](#quick-index)
 
 ---
 
 ## Class skills
+
+<!--category-fold--><details><summary><b>View class skills (30 entries)</b></summary>
 
 **[Guardian of the Inviolable Choice]** (Divine, level 1,346). Path of the Class: Relentless Hunter (Ch. 1) → … → [Relentless Hunter of the Living Principle] (B) → [Assassin of the Unseen Conclusion] (A, 21 Nov) → [Assassin of the Unwritten Future] (S, 3 Dec) → [Guardian of the Inviolable Choice] (Divine, 3 Dec). Thirty Class skills, alphabetical ([Sanctuary Beyond the Reach of Harm] added 5 Dec). The Class-born Transcendences ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Wounds the Soul Remembers]) are under Transcendences.
 
@@ -996,12 +1001,15 @@
 - **Does:** Investigates the conditions that make opposing principles incompatible; where genuine compatibility is possible he isolates the relationships responsible for the opposition so conflicting principles can coexist without either surrendering its defining properties. Compatible with his conceptual Desolation and independent architectural capabilities.
 - **Limits:** does not manufacture compatibility where fundamental contradictions remain unresolved.
 </details><!--/skill-fold-->
+</details><!--/category-fold-->
 
 [↑ Back to index](#quick-index)
 
 ---
 
 ## Profession skills
+
+<!--category-fold--><details><summary><b>View profession skills (23 entries)</b></summary>
 
 **[Architect of Unbound Horizons]** (Divine, level 1,544). Path: … → [Crafter of Unbound Worth] (B, 1 Nov) → [Maker of Independent Foundations] (A, 21 Nov) → [Architect of Unbound Potential] (S, 3 Dec) → [Architect of Unbound Horizons] (Divine, 3 Dec). Twenty-three Profession skills, alphabetical. The Profession-born Transcendences ([That Which Was Shall Be Again], [The Principle That Becomes Reality]) are under Transcendences. The A-grade selections were [The Heir Without a Chain] (now [The Creation That Surpasses Its Maker]), [A Principle Given Form] (now the 12th Transcendence), [The Shape of the Untouchable] (now [The Craft of the Immaterial World]) and [The Form That Carries No Shape] (selection 4's result notification is not on page; its offer text is used).
 
@@ -1278,12 +1286,15 @@
 
 - **Does:** a cross-disciplinary workshop combining materials, mana architecture, inscriptions, conceptual supports and Record-bearing components.
 </details><!--/skill-fold-->
+</details><!--/category-fold-->
 
 [↑ Back to index](#quick-index)
 
 ---
 
 ## Race skills
+
+<!--category-fold--><details><summary><b>View race skills (8 entries)</b></summary>
 
 **[Eidolon of Unbound Becoming]** (Divine, level 1,445). Path: Human (to B, levels 350–499) → [Eidolon (A)] (Perfect Evolution, 21 Nov) → [Eidolon of Unbounded Possibility] (S, 3 Dec) → [Eidolon of Unbound Becoming] (Divine, 3 Dec). Eight Race skills: the four Eidolon skills of S-grade and divinity first, then the remaining A-grade Eidolon skill ([Potential Without Precedent]), then the two Human (B) skills carried over (owner-confirmed 21 Nov) and the Divine counter-identification skill (owner insertion, 10 Nov).
 
@@ -1385,6 +1396,7 @@
 
 (Human racial skills are exempt from the B-grade rarity reduction.)
 </details><!--/skill-fold-->
+</details><!--/category-fold-->
 
 [↑ Back to index](#quick-index)
 
@@ -1470,6 +1482,8 @@
 ---
 
 ## Divine faculties and Authority
+
+<!--category-fold--><details><summary><b>View divine faculties and authority (10 entries)</b></summary>
 
 Not System skills: **eight intrinsic divine faculties** that came with the divine identity at ascension (3 Dec), plus the Authority and the shared progression architecture. They use no skill slot and are distinct from the Class and Profession skills.
 
@@ -1594,6 +1608,7 @@ Not System skills: **eight intrinsic divine faculties** that came with the divin
 - **Does:** Race, Class, Profession, faculties, Authority and independent disciplines share one developmental foundation; discoveries in one can inform any compatible part of his existence. Not a skill or Transcendence; uses no slot.
 - **Limits:** none stated.
 </details><!--/skill-fold-->
+</details><!--/category-fold-->
 
 [↑ Back to index](#quick-index)
 
