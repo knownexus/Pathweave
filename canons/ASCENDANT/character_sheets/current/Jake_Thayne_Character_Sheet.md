@@ -212,3 +212,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - A "void tadpole" under [Sanctuary Beyond the Reach of Harm]; walked Professor Squeaky through the Order ("Found him in the Void. Likes sandwiches"); speaks to Vaelis through the revised [Endless Tongues of the Myriad Races]; read Phill's evolved archery with Artemis ("Brother, what the fuck were you doing out there?"). Builds Terra with Phill (Minecraft redstone background). Received a **divine wooden spoon** (Divine–Divine materials, enchanted to stay a spoon) via Genesis. Sensed Phill's Villy impression through his bloodline. **Owner: Jake is Jake;** "Jacob" is only Villy's nickname.
+
+
+## 9 December 2026 (Day 111–112) — `ALT-SYNC-20261209-194` (`TX-ASC-20261209-001`)
+- Played drums with Phill ("Thunderstruck", Breaking Benjamin, Chelsea Grin); bought a drum kit (850,000 Credits).
+- **Bloodline evolution (1664):** with Phill's marbles of "non-reality" Jake's Bloodline now gives instinctive awareness of non-real things and of **causal** change (about six subjective years in an isolated reality); the System notification and effects on his status are still to be checked on return; no Perception modifier change assumed. A "Jake Sphere" artefact reproduces his Sphere of Perception; use needs his consent.
+- Phill ("Jake Thayne 2.0") beat him in a hunt; then Phill **lent him all thirty of his class skills** and the transcendent **[Stride Through Cause and Connection]**; Jake moved himself to Earth (Brazil) by accident, used [Hunter's Mark] on Caleb to pull Caleb over, and lost the second spar. Phill's critique: strengths mobility, variety, power; under-uses them; needs more crowd control, mana disruption and thinner One Step use. These are loans, not permanent grants (status of the loan after the spar is unstated).

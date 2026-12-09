@@ -13,3 +13,7 @@
 
 ## Boundaries
 - Does not know Jake is Phill or Vi is Umbra.
+
+
+## Brother — `ALT-SYNC-20261209-194` (`TX-ASC-20261209-001`)
+- Teren is the **elder brother of Aldren Voss**, the Order's C-grade party-combat instructor (0216–0222); Aldren knows Phill's cover only as Make Make and has not met Teren in this scene.

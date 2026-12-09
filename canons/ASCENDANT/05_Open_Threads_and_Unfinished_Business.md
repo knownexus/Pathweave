@@ -1399,3 +1399,17 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Counterpart Jake's gear.** Phill is reviewing and may redesign it (equipment mostly S-grade, uncohesive); a joint project.
 - **Villy's vials.** The counterpart Villy to colour-code his vials; Tonken's items too (joke).
 - **Counterpart Villy's family** is restored (0534); catching up with Tonken, laboratory safety and the vials are open play, not mechanics.
+
+
+## From the 9 Dec export (`ALT-SYNC-20261209-194`, `TX-ASC-20261209-001`)
+- **Owner confirmation:** the instructor is Aldren Voss (not "Aldren Vale"); see `08`.
+- **Aldren's lessons:** Make teaches him anti-mana-manipulation defences; a combat-healing workshop; the "award" Team Team asked for.
+- **Commissions and shops:** two commission introductions from *Equipment For Him & Her* by token message; the prototype appraisal; Elowen Reed's workshop invitation.
+- **Viridia's open-ended time-dilated class:** Viridia will contact Phill; facilities and capacity to design.
+- **Music lounge:** furnish the room and send word to the shop for delivery of the 17,000,000 Credit order; Phill's drum and ensemble sessions.
+- **Clara:** results and classes at the Order; credits from Phill.
+- **Jake:** check status for the Bloodline evolution; the thirty loaned skills and [Stride Through Cause and Connection]; Haven trip.
+- **Records:** quantify Make's direct credit, Phill's avatar credit and the patronage return.
+- **Mix Mix:** three independent potions for Seraveth.
+- **Posting:** 17,000,000 Credits and 850,000 (Jake's) payments, 67,070 AC and the teaching income are not yet posted to `finances/`; the Eidolon "luminous filament" form and voice are proposals awaiting approval.
+- **Two runs of the 7 Dec spar:** `CAP-ASC-20261207-000190`/`-000191` hold a different run (lash and siphon); not promoted.

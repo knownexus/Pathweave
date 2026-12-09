@@ -114,3 +114,7 @@ Primordial-tier power; capable of forming C-grade-restricted incarnations of him
 - Trust with Phill deepened through repeated restraint; Phill's listening offer remains open if Villy chooses, subject unspecified.
 - Beach house complete/stocked; towel throne never for sitting. Villy holds a gag-issued **Gold** Order token.
 - Teaching style with Phill is blunt/Socratic, evidence-first and anti-answer-machine.
+
+
+## 9 December 2026 — `ALT-SYNC-20261209-194` (`TX-ASC-20261209-001`)
+- **Mix Mix** holds a **Minor Blessing of Seraveth** on that single D-grade avatar only (Phill's weaving, 0146–0150); Villy's true form and other avatars are unaffected. If the avatar is dismissed the blessing would report Mix as dead. Mix must return to Seraveth in a few days with three potions brewed independently (he only barely passes alchemy). Villy learned piano from Phill (Pachelbel's Canon).
