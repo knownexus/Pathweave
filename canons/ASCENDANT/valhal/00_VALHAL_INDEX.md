@@ -49,3 +49,5 @@ Pinned grounding for this expansion: a3ea46e101ca227eb65785c2091242e9734486e5, c
 Timetable expansion authorised by the owner on 25 November 2026 (follow-up to the omitted schedules). The calendar and timetable files control the scheduling defaults; use 13 as the master and 14–17 as its coordinated views. The first cycle is anchored relatively rather than assigning an unsupported in-world civil date.
 
 No story advancement, transcript fabrication, checkpoint, stat/skill change, relationship change or automatic public disclosure is effected by this expansion.
+
+**Songs (music folder, 12 Dec 2026):** [`music/07_We_Rise_Again.md`](../music/07_We_Rise_Again.md) (the anthem of Valhal); [`music/11_We_Havent_Died_Yet.md`](../music/11_We_Havent_Died_Yet.md) (Team Anxiety).

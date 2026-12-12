@@ -201,3 +201,5 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - Opened the passage to the Void and led there; "no fucking imagination" at Void Base Camp; conceded Vaelis is sapient ("a recovering boundist"); shared Oras's signature; issued the Professor Squeaky **Visiting Research Fellow** token; Duskleaf asked him about "the Void god in the Order" ("Among other things"). Invited **Viridia** to dinner personally. Agreed to deconstructed-alchemy experiments with Phill (Derek stays outside); wants filament samples. Phill impersonated him (owner: Villy has no horns).
+
+**Songs (music folder, 12 Dec 2026):** [`music/02_The_Long_Suffering_Primordial.md`](../../music/02_The_Long_Suffering_Primordial.md); [`music/08_Anthem_of_the_Order_of_the_Malefic_Viper.md`](../../music/08_Anthem_of_the_Order_of_the_Malefic_Viper.md); [`music/04_The_God_Who_Wouldnt_Sit_Still.md`](../../music/04_The_God_Who_Wouldnt_Sit_Still.md) (co-writer).

@@ -223,3 +223,5 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 ## 12 December 2026 (Day 112) — `ALT-SYNC-20261212-195` (`TX-ASC-20261212-001`)
 - Backed the Universal Liberation Initiative ("I'd rather die than have someone take ownership of my existence"); hunted Sarynth's B-grade manifestation in a portal and won; found on his return that Phill is a Tenth Circle Godking ("I WENT FOR A FUCKING WALK IN THE WOODS!").
 - **Deferred assessment (about 0888):** Race (Human B) **374**, Class **386**, Profession **362** (+24 / +36 / +12; +72 levels); Class [Arcane Hunter of the Boundless Horizon], Profession [Primeval Alchemist of Malefic Origins]; 45,864 fixed base attributes; 9,375 unspent Free Points. Borrowed skills confer no progression. He refused Phill's offer of levels or Records ("I want to earn my own levels"). Assistant-modelled; baseline was 350/350/350.
+
+**Songs (music folder, 12 Dec 2026):** [`music/13_The_Ballad_of_the_Silly_Hunter.md`](../../music/13_The_Ballad_of_the_Silly_Hunter.md); [`music/04_The_God_Who_Wouldnt_Sit_Still.md`](../../music/04_The_God_Who_Wouldnt_Sit_Still.md) (co-writer).

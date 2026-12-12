@@ -546,6 +546,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Worn path (trace of a closed passage)** — the faint structure left in Umbra's Realm by a closed passage that she and Phill used to rebuild it. (`TX-ASC-20261027-004`, `-005`)
 
 ## Glossary note — ALT-SYNC-20261027-050
+- **Music folder** — dedicated reference folder `music/` (index `00_MUSIC_INDEX.md`): every original song with its full lyrics (Phill's Day 112 songs and anthems, Anxious Melody's songs), the Eidolic songs, and the real-world songs Phill has performed (titles only), each linked to the people and places it mentions. Created 12 Dec 2026.
 - **Court of Shadows folder** — dedicated reference folder `court_of_shadows/` (index `00_COURT_OF_SHADOWS_INDEX.md`) consolidating the Court, Academy, classes and lecturers, senior officials, Phill's role, Office of the Arbiter, aware shadows and Court operations. It carries **provisional invented names** for officials and instructors who were unnamed on page (flagged `PROVISIONAL-NAME`); established facts are separately labelled.
 - **Senior Table** — provisional collective name for the senior officials (not used on page).
 
@@ -729,12 +730,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 30 November 2026
 - **[Continuity Reagent]** — the product of the restored research in Marielle's shop; **[Continuity Reagent — Alchemical Production Protocol]** — the staged process Phill wrote. **The Verdant Crucible** — Marielle's alchemy shop in Valhal.
-- **Anxious Melody** — Team Anxiety's band (Bill rebec, Ingrid dulcimer, Erik lute, Lyrien flute); **"We Haven't Died Yet"** — the Team Anxiety anthem.
+- **Anxious Melody** — Team Anxiety's band (Bill rebec, Ingrid dulcimer, Erik lute, Lyrien flute); **"We Haven't Died Yet"** — the Team Anxiety anthem Lyrics: `music/11_We_Havent_Died_Yet.md`.
 - **Hadrik's party** — Hadrik, Runa, Sigrid, Torven and Einar; **[Architect of the Falling Heavens]** — Runa's class.
 - **Phill – Halvard** — the 1,024-thread body at Halvard's shop.
 
 ## Additions — 30 November 2026 (evening)
-- **Iona Stoneleaf** — the Academy mana-theory instructor; **Happy Hops** — Team Anxiety's brewing idea; **"Till Death Do Us Part"** and **The Ballad of the Silly Hunter** — Anxious Melody's songs; **Brewing and Fermentation** — the Academy's alchemy class.
+- **Iona Stoneleaf** — the Academy mana-theory instructor; **Happy Hops** — Team Anxiety's brewing idea; **"Till Death Do Us Part"** and **The Ballad of the Silly Hunter** — Anxious Melody's songs (lyrics in `music/`); **Brewing and Fermentation** — the Academy's alchemy class.
 
 ## Additions — 1 December 2026
 - **[Sovereign Arcana of Desolation]** — Phill's Divine Desolation skill (from [Desolate Arcana]); **Temporary Shadowbound Domain** — his restoring duel realm; **[Make Make's Assorted Fox Gummies]** — his full-allowance elixir bag; **Confectionery Credit (CC)** — the gummy nation's currency; **Reginald & Associates**, **Sssamuel**, **Sssanctuary** — the owl consultancy, the snake diplomat and the snake nation; **Mix Mix, Pew Pew, Make Make, Stab Stab, Bonk Bonk, Plan Plan, Mab Mab** — the Order personas and their fictional child.

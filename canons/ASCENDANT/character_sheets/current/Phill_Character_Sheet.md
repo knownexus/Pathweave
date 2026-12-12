@@ -365,3 +365,5 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - **Little Moon** and family plushies (1 RU each). **First date with the local Umbra** (Court visit, dinner, Shadow Realm music, reading, covenant gem), with his Umbra's blessing. **Local Gudrun**: tailoring, two spars (won the unarmed one), a stone for Valdemar.
 - **Money:** PT-MC 37,698,330,026,297,999,823,018 MC after PAY-011 to PAY-016 and the 19.839 sextillion MC contract credit LIC-006 (`finances/`).
 - **Voice in scenes:** cheeky and warm ("I think you're cute"; "Try not to be too distracted by my awesomeness tomorrow"), tender about Sim-Jake ("that kind of thing doesn't go away, it just gets easier"), "Official viper merch".
+
+**Songs (music folder, 12 Dec 2026):** [`music/00_MUSIC_INDEX.md`](../../music/00_MUSIC_INDEX.md) (all his songs); [`music/04_The_God_Who_Wouldnt_Sit_Still.md`](../../music/04_The_God_Who_Wouldnt_Sit_Still.md) (written for him).

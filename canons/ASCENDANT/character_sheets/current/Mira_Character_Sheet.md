@@ -103,3 +103,5 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - Learned the realm, Phill's divinity, his Chosen and that Clara is the System. Order persona **Stalk Stalk** (an aspiring stalker who thinks she is stealthy; her first "BOO!" lands). Protected by [Sanctuary Beyond the Reach of Harm] in the Void. Marketing for Vex staffing (conditions) and DMA kits; will help design **Primordial-5**.
+
+**Songs (music folder, 12 Dec 2026):** [`music/05_Six_Years_and_a_Bucket_of_Water.md`](../../music/05_Six_Years_and_a_Bucket_of_Water.md); [`music/09_Vex_Inc_Anthem.md`](../../music/09_Vex_Inc_Anthem.md) (heard as head of marketing).
