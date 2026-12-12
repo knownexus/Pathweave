@@ -540,5 +540,26 @@
 | EXP-ASC-0532 | Talking with the instructor's vine and offering a consensual link | communication | complete | Phill; the soul magic instructor; Willow (vine) | TX-ASC-20261205-069 #0007 |
 | EXP-ASC-0533 | Covenant of audible communication between the instructor and Willow | covenant | complete | Phill; the soul magic instructor; Willow | TX-ASC-20261205-070 #0001 |
 | EXP-ASC-0534 | Telling Caleb about godhood and three Chosen | disclosure | complete | Phill; Caleb | TX-ASC-20261205-073 #0001 |
+| EXP-ASC-0535 | Teaching the "anti-mage tank": the instructor asks to be Make's student | proposal | proposed (a lesson schedule is to be set over the 19:00 dinner) | Phill (Make Make); the instructor | TX-ASC-20261209-001 #0034 |
+| EXP-ASC-0536 | Showing a bracer prototype and agreeing a trial commission at the Order's blessed-equipment shop | demonstration | completed | Phill (Make Make); the shop manager; Team Team | TX-ASC-20261209-001 #0083 |
+| EXP-ASC-0537 | Making Seraveth's Minor Blessing adhere to Villy's D-grade avatar | ability-test | completed | Phill (Make Make, using the Eidolon skills); Villy (Mix Mix); Seraveth | TX-ASC-20261209-001 #0141 |
+| EXP-ASC-0538 | Pseudo path-bound gear: the axe and the knives | demonstration | completed | Phill (Make Make); Valdemar; Umbra; Gudrun; Villy | TX-ASC-20261209-001 #0907 |
+| EXP-ASC-0539 | Clara's Order entrance assessment | assessment | completed | Clara (with Phill's family); Order assessors | TX-ASC-20261209-001 #1055 |
+| EXP-ASC-0540 | The instrument shop: the rings, the violin and the 17,000,000 Credit order | demonstration | completed | Phill (Make Make); Umbra; Jake; Villy; Valdemar; Gudrun; the shop staff | TX-ASC-20261209-001 #1102 |
+| EXP-ASC-0541 | The Day 112 advanced mana lesson: arrays as circuits and resisting a skill | demonstration | completed | Phill (Make Make); the assistants; students Lethira Vael, Corven Hale and Brunna Stonevein | TX-ASC-20261209-001 #1196 |
+| EXP-ASC-0542 | The Eidolon peaceful form: a form that appears while playing | experiment | completed | Phill (Eidolon); Umbra; the family | TX-ASC-20261209-001 #1431 |
+| EXP-ASC-0543 | Avatar-anchored self-patronage: a Major Blessing for an avatar of Phill | experiment | partial (outcomes provisional) | Phill (Make Make and the true body); Villy; Valdemar; Jake; Clara | TX-ASC-20261209-001 #1506 |
+| EXP-ASC-0544 | Examining and evolving Jake's Bloodline | experiment | completed | Phill; Jake; Villy | TX-ASC-20261209-001 #1569 |
+| EXP-ASC-0545 | The causal-awareness sphere artefact | ability-test | partial | Phill; Jake; Villy; Gudrun | TX-ASC-20261209-001 #1710 |
+| EXP-ASC-0546 | Lending Phill's Class skills to Jake and the multiverse Hunter's Mark test | experiment | completed | Phill; Jake; Caleb; Clara | TX-ASC-20261209-001 #1803 |
+| EXP-ASC-0547 | The 1,500:1 time-dilation skill and the sanctuary | ability-test | partial | Phill; Caleb | TX-ASC-20261209-001 #2070 |
+| EXP-ASC-0548 | The songs: ballads, anthems and the Court's song | demonstration | completed | Phill and his copies; Umbra; Jake; Villy; Mira; Clara; Caleb | TX-ASC-20261212-001 #0019 |
+| EXP-ASC-0549 | The Universal Liberation Initiative: announcement tariff and first liberations | research | ongoing | Phill (many manifestations); Clara; Villy; Jake | TX-ASC-20261212-001 #0165 |
+| EXP-ASC-0550 | A covenant that lets Mira talk to plants | ability-test | completed | Phill; Mira | TX-ASC-20261212-001 #0825 |
+| EXP-ASC-0551 | Simulation Run 02: the second Induction | simulation | completed (merged back through Homecoming) | Phill (as a fresh F-grade human) and the observers; Clara; Villy; Jake; Mira; Artemis; Umbra | TX-ASC-20261212-001 #0944 |
+| EXP-ASC-0552 | Project Godfall and Aegis: the Absolute combat assessment | assessment | completed | The simulated Phill; Clara | TX-ASC-20261212-001 #1289 |
+| EXP-ASC-0553 | Project Exodus: moving the simulated Vilastromoz into the real multiverse | experiment | completed | The simulated Phill; the simulated Vilastromoz (Zomo); Clara; Villy | TX-ASC-20261212-001 #1291 |
+| EXP-ASC-0554 | Project Homecoming: merging the simulated Phill back into Phill | experiment | completed | Phill; Clara; Villy; Umbra; Mira; Zomo | TX-ASC-20261212-001 #1311 |
+| EXP-ASC-0555 | Restructuring the Absolute skill into seven specialised skills | proposal | ongoing | Phill; the assistant | TX-ASC-20261212-001 #1355 |
 
-534 entries.
+555 entries.

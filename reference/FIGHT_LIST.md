@@ -256,5 +256,14 @@
 | FIGHT-ASC-0248 | Phill vs. Gudrun (multiverse 2): unarmed spar, grappling allowed | spar | Phill (unarmed, light stance) vs. Gudrun | TX-ASC-20261206-002 #0335 |
 | FIGHT-ASC-0249 | Team Team vs. an opposing party: the Fundamentals of Party Combat practice match | spar | Team Team (Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan) vs. an opposing D-grade party (mage, fighter, rogue, healer) | TX-ASC-20261207-001 #0775 |
 | FIGHT-ASC-0250 | Phill (S-grade avatar) vs. the alternative Jake: a no-Transcendence archery and melee spar | spar | Phill's million-thread S-grade avatar (limited to 5% of his stats, about 18.6 million) vs. the alternative Jake (late S-grade, Race level 1,247, about 18.6 million effective attributes, generated not canon) | TX-ASC-20261206-001 #0269 |
+| FIGHT-ASC-0251 | Make Make vs. the party-combat instructor (capture run): the equalised-attribute friendly spar | spar | Phill (Make Make, D-grade avatar) vs. the party-combat instructor (B-grade in this run, attributes equalised, techniques independent) | TX-ASC-20261207-002 #0008 |
+| FIGHT-ASC-0252 | Make Make vs. Aldren Voss (C-grade): the unequalised friendly spar | spar | Phill (Make Make, D-grade avatar, about 40,000 of 100,000 mana left) vs. the instructor (C-grade, unequalised attributes, abilities allowed; surrender, mana sparks upwards or an observer's call ends it) | TX-ASC-20261209-001 #0009 |
+| FIGHT-ASC-0253 | Phill vs. Jake: a hunters' contest with Phill replicating Jake's Path (9 Dec) | spar | Phill (an S-grade manifestation, equal attributes, using only a model of Jake's skills and the sphere artefact) vs. Jake Thayne | TX-ASC-20261209-001 #1735 |
+| FIGHT-ASC-0254 | Jake (borrowed skills) vs. Phill: the skill-loan spar (9 Dec) | spar | Jake Thayne (no Bloodline, no own skills, B-grade cognition, using Phill's lent Class skills) vs. Phill | TX-ASC-20261209-001 #1930 |
+| FIGHT-ASC-0255 | Phill vs. Vaeroth (God of Dominion and Hierarchy): the Authority duel (12 Dec) | duel | Phill (Fourth Circle in the narrative, God of Freedom and Unbound Potential) vs. Vaeroth, Seventh Circle | TX-ASC-20261212-001 #0309 |
+| FIGHT-ASC-0256 | Phill vs. Kharvoss (God of Conquest and Martial Dominion): the unarmed fight (12 Dec) | duel | Phill (unarmed) vs. Kharvoss, Seventh Circle, four arms | TX-ASC-20261212-001 #0626 |
+| FIGHT-ASC-0257 | Phill vs. Sarynth (God of Predation): the hunt in a 100 km reality (12 Dec) | duel | Phill (two short swords, one skill from Jake's Bloodline copy) vs. Sarynth, Seventh Circle | TX-ASC-20261212-001 #0699 |
+| FIGHT-ASC-0258 | Phill vs. Dravok (God of Absolute Command): the glaive duel (12 Dec) | duel | Phill (Tenth Circle in the export) vs. Dravok, Eighth Circle | TX-ASC-20261212-001 #0761 |
+| FIGHT-ASC-0259 | Phill (simulation Run 02) vs. Vilastromoz: the cleared objective (12 Dec) | trial | The simulated Phill (S-grade, mortal, about 1.03 sextillion effective attributes) vs. the simulated Vilastromoz (Primordial) | TX-ASC-20261212-001 #1256 |
 
-250 fights.
+259 fights.
