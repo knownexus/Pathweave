@@ -154,9 +154,8 @@ These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIV
 
 - ALT-CP-20261207-095 — Fundamentals of Party Combat: the duel request (7 Dec, Day 111) (MERGED; historical, not a resume point) → same archive
 - ALT-INDEX-20261212-068 — `TX-ASC-20261207-002`, `-003` and `TX-ASC-20261209-001` messages 0001–0049 (callback 471; `FIGHT-ASC-0251`, `-0252`; `EXP-ASC-0535`; MERGED-EQUIVALENT; `indexed_through: 49`) → same archive
-
-## ALT-CP-20261212-096 — Willowmere, the end of the 12 Dec export (Day 112)
-**Status:** MERGED (a checkpoint written with its sync, `ALT-SYNC-20261212-195`; owner confirmed the clock, Zomo's presence, Aldren Voss and the export-as-canon on 12 Dec). Endpoint `TX-ASC-20261212-001` msg 1366; location Willowmere (`LOC-willowmere-estate`), Phill's home in the Order, on the owner's say-so (12 Dec). Time: Day 112, 22:00 MST (owner-confirmed; the export began at 19:00). Present: Phill, Umbra, Clara, Jake, Villy, Mira, Artemis, Zomo. Registry: `BODY-make-make` moved to Willowmere. Part A and §1.2 of `02` now carry Reconciliation 11 (owner: "yes, reconcile").
+- ALT-INDEX-20261212-069 — `TX-ASC-20261209-001` 0050–2104 and `TX-ASC-20261212-001` (callbacks 472–473; `FIGHT-ASC-0253`..`-0259`; `EXP-ASC-0536`..`-0555`; both `done`; MERGED-EQUIVALENT) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261212-069.md` (Git blob `41c3bde8bf2708b68ef66bf61c17dc549851bdfd`)
+- ALT-CP-20261212-096 — Willowmere, the end of the 12 Dec export (Day 112, 22:00 MST; MERGED; its resume block is in `00_CURRENT_STATE.md`) → same archive
 
 ## ALT-HOMECOMING-20261212-197 — Project Homecoming totals calculated (owner request, 12 Dec)
 **Status:** PENDING (assistant-calculated; not an audited ledger). Combined effective attributes ≈1.0392 × 10²¹ (≈1.1546 × 10²⁰ per attribute), from the simulation's own formula F × (1 + P ÷ 900) with F = 137,722,444,100,000 and P = 6,790,891,900; the formula reproduces the simulation's 490,346,388,682,675 exactly. Reconciliation 11 (6,815,602,832) adds 6.6 parts per trillion. Divine levels stay 10,346 each; the simulated S999 tracks add no levels. Unconfirmed: the seven Absolute skills of `TX-ASC-20261212-001` 1366, class and profession names, and overlapping Records. Written to `02` Part A and §1.38.

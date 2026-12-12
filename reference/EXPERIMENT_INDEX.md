@@ -5274,3 +5274,210 @@ Result: Make says he would teach resistance to everything he used and how to pro
 Related: FIGHT-ASC-0252
 Tags: #teaching #anti-mage-tank #instructor #post-cp095
 Source: callback 471.
+
+## EXP-ASC-0536 — Showing a bracer prototype and agreeing a trial commission at the Order's blessed-equipment shop
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-001_messages-0001-0100.md msg 0083 — "*I take out a 'failed' bracer prototype for a duelis"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-002_messages-0101-0200.md msg 0102 — "“Perfect. May I register your token's contact detail"
+Kind: demonstration · Status: completed · Who: Phill (Make Make); the shop manager; Team Team
+Location: the equipment shop for those blessed by the Malefic Viper
+Question: Can an Ancient-rarity duelist bracer, rejected as not Legendary, win a commission?
+Result: The manager offers a trial armour commission with materials covered and a guaranteed fee; Make prefers to work for a named wearer; two candidate clients are to be introduced.
+Tags: #commission #crafting #bracer #order #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0537 — Making Seraveth's Minor Blessing adhere to Villy's D-grade avatar
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-002_messages-0101-0200.md msg 0141 — "-team team: villy, if you want to, I can use my abil"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-002_messages-0101-0200.md msg 0150 — "((Confirmed. The Minor Blessing of Seraveth successf"
+Kind: ability-test · Status: completed · Who: Phill (Make Make, using the Eidolon skills); Villy (Mix Mix); Seraveth
+Location: Seraveth's shrine and consultation room
+Question: Can a subordinate god's blessing be anchored to one avatar instead of Villy's true existence?
+Result: It works, adhering to that one D-grade avatar only; Villy's other avatars are unaffected. Seraveth sets three self-brewed potions as the next step.
+Tags: #blessing #seraveth #villy #avatar #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0538 — Pseudo path-bound gear: the axe and the knives
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-010_messages-0901-1000.md msg 0907 — "Yeah, people buy into the 'bigger numbers makes me a"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-010_messages-0901-1000.md msg 0931 — "oh and sure Villy, we can have a chat about that at "
+Kind: demonstration · Status: completed · Who: Phill (Make Make); Valdemar; Umbra; Gudrun; Villy
+Location: Willowmere
+Question: How do the pseudo path-bound weapons Phill made reflect their user's intent?
+Result: Phill hands Valdemar an axe and Umbra knives; the items reflect the wielder's goal and flag 'incorrect' technique rather than impose one. Villy asks about crafting and alchemy uses.
+Tags: #crafting #path-bound #equipment #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0539 — Clara's Order entrance assessment
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-011_messages-1001-1100.md msg 1055 — "((we enjoy our morning until I get the notification)"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-011_messages-1001-1100.md msg 1060 — "*Clara proudly holds out a white token bearing three"
+Kind: assessment · Status: completed · Who: Clara (with Phill's family); Order assessors
+Location: the Order
+Question: What token does Clara earn on her own merits?
+Result: A White token with three stars, earned without administrative help (pending checkpoint).
+Tags: #clara #order #assessment #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0540 — The instrument shop: the rings, the violin and the 17,000,000 Credit order
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-012_messages-1101-1200.md msg 1102 — "*You demonstrate the brighter ring first, moving thr"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-012_messages-1101-1200.md msg 1170 — "**Shopkeeper:** And you, sir! I hope your friends en"
+Kind: demonstration · Status: completed · Who: Phill (Make Make); Umbra; Jake; Villy; Valdemar; Gudrun; the shop staff
+Location: the Order's music shop and recital room
+Question: How does Phill's music respond to the shop's electronic mana rings and instruments?
+Result: Phill builds a philharmonic from the rings and plays Saint-Saëns's Introduction and Rondo Capriccioso on his shadow violin; the order costs 17,000,000 Credits (delivery and setup included).
+Tags: #music #violin #shopping #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0541 — The Day 112 advanced mana lesson: arrays as circuits and resisting a skill
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-012_messages-1101-1200.md msg 1196 — "((I'll run the full three-hour lesson, including pra"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-013_messages-1201-1300.md msg 1260 — "*The first assistant makes a note of your suggestion"
+Kind: demonstration · Status: completed · Who: Phill (Make Make); the assistants; students Lethira Vael, Corven Hale and Brunna Stonevein
+Location: the Order lecture hall
+Question: How does a node-based array behave when a node is replaced, and can a student resist a skill's pull with intent?
+Result: A removed array node is replaced by one with lower throughput (7 against 12 mana/s) and the array still works; a student learns to hold a barrier against a skill's resistance; new NPCs and a research invitation follow.
+Tags: #lesson #arrays #intent #students #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0542 — The Eidolon peaceful form: a form that appears while playing
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-015_messages-1401-1500.md msg 1431 — "you wonder what form I naturally adopt whilst playin"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-015_messages-1401-1500.md msg 1437 — "*Your voice emerges with a noticeably different qual"
+Kind: experiment · Status: completed · Who: Phill (Eidolon); Umbra; the family
+Location: Willowmere music lounge
+Question: What form does Phill's Eidolon body take while relaxed and playing 'River Flows in You'?
+Result: A graceful silhouette with long luminous filaments and no elven features (proposed; not approved as canon).
+Tags: #eidolon #form #music #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0543 — Avatar-anchored self-patronage: a Major Blessing for an avatar of Phill
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-016_messages-1501-1600.md msg 1506 — "*Villy's amusement gives way to genuine curiosity.* "
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-016_messages-1501-1600.md msg 1556 — "*Clara pauses her appraisal.* **Clara:** Actually, t"
+Kind: experiment · Status: partial (outcomes provisional) · Who: Phill (Make Make and the true body); Villy; Valdemar; Jake; Clara
+Location: Willowmere
+Question: Can Phill, as a god, patronise his own avatar and what Records result?
+Result: The self-patronage works; direct credit goes to Make, avatar-attributed credit to Phill, plus a patronage return; an 'experimental award' of 25.2 tn RU was proposed after a 504 bn first value. Recursive generation is not established.
+Tags: #blessing #patronage #avatar #records #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0544 — Examining and evolving Jake's Bloodline
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-016_messages-1501-1600.md msg 1569 — "alright I'll tell you what it says... *I reach into "
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-017_messages-1601-1700.md msg 1674 — "*You return to Willowmere at the very instant you le"
+Kind: experiment · Status: completed · Who: Phill; Jake; Villy
+Location: Willowmere
+Question: Can Jake's Bloodline be led to perceive causal and non-real things it cannot yet sense?
+Result: Phill examines it with his identification skills, builds non-real marbles as prompts, and Jake's Bloodline evolves to causal awareness.
+Related: EXP-ASC-0545
+Tags: #jake #bloodline #evolution #causality #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0545 — The causal-awareness sphere artefact
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-018_messages-1701-1800.md msg 1710 — "**Jake:** Thousands?! *He stares at you before laugh"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-018_messages-1701-1800.md msg 1714 — "*The crystalline sphere activates.* *Its internal re"
+Kind: ability-test · Status: partial · Who: Phill; Jake; Villy; Gudrun
+Location: Willowmere
+Question: Can an artefact reproduce Jake's Bloodline perception for Phill?
+Result: Spatial and causal awareness work for Phill (a trillion cognitive threads on the input); compatibility with other bearers and range are untested.
+Related: EXP-ASC-0544
+Tags: #artefact #jake #perception #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0546 — Lending Phill's Class skills to Jake and the multiverse Hunter's Mark test
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-019_messages-1801-1900.md msg 1803 — "definitely I used that information so much Clara can"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-019_messages-1801-1900.md msg 1900 — "*Caleb looks up sharply.* **Caleb:** Six years?! **J"
+Kind: experiment · Status: completed · Who: Phill; Jake; Caleb; Clara
+Location: Willowmere and a training reality
+Question: Can Jake use Phill's Class skills reversibly, and can [Hunter's Mark] follow a target anywhere?
+Result: Jake uses the lent skills; the Mark leads him to a person in Brazil; six subjective years of experimentation are reported to Caleb.
+Related: FIGHT-ASC-0254
+Tags: #skill-loan #jake #hunters-mark #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0547 — The 1,500:1 time-dilation skill and the sanctuary
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-021_messages-2001-2098.md msg 2070 — "*Clara smiles and reconnects to her administrative a"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-021_messages-2001-2098.md msg 2078 — "**Caleb:** You know what? I think I actually will. *"
+Kind: ability-test · Status: partial · Who: Phill; Caleb
+Location: the Willowmere sanctuary
+Question: Can Phill's time dilation be made a Divine skill and lent to Caleb's family?
+Result: A Divine-rarity skill is adjudicated; 1,500:1 is Phill's earlier estimate, not a verified maximum; Caleb agrees to use the sanctuary.
+Tags: #time-dilation #caleb #skill #post-cp095
+Source: callback 472.
+
+## EXP-ASC-0548 — The songs: ballads, anthems and the Court's song
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-001_messages-0001-0100.md msg 0019 — "*I perform a song i wrote for umbra* ((have them rea"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-002_messages-0101-0200.md msg 0152 — "*The musical Phills take their positions. Brass, str"
+Kind: demonstration · Status: completed · Who: Phill and his copies; Umbra; Jake; Villy; Mira; Clara; Caleb
+Location: Willowmere
+Question: How do the lyrics land with each listener?
+Result: Phill performs a song for Umbra, 'The Ballad of the Silly Hunter', 'A Brother by Choice', 'The God Who Wouldn't Sit Still', the Court's anthem and 'We Rise Again', and plans the tenets pedestal.
+Tags: #music #songs #anthem #post-cp095
+Source: callback 473.
+
+## EXP-ASC-0549 — The Universal Liberation Initiative: announcement tariff and first liberations
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-002_messages-0101-0200.md msg 0165 — "Clara, how many of my stored records would it cost f"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-002_messages-0101-0200.md msg 0198 — "*Villy's amusement fades somewhat.* **Villy:** I wou"
+Kind: research · Status: ongoing · Who: Phill (many manifestations); Clara; Villy; Jake
+Location: Willowmere sanctuary and the field
+Question: What does a system-wide, unbiased announcement cost, and how are bonds severed without backlash?
+Result: Clara prices the announcement in Records; Phill funds it; manifestations liberate individuals, with policy talks with Villy about the Order's dependants.
+Tags: #liberation #clara #records #post-cp095
+Source: callback 473.
+
+## EXP-ASC-0550 — A covenant that lets Mira talk to plants
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-009_messages-0801-0900.md msg 0825 — "*I create a covenant which uses [The Self-Sown Voice"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-009_messages-0801-0900.md msg 0828 — "**Plant:** Hello. Yes, please. *Mira goes completely"
+Kind: ability-test · Status: completed · Who: Phill; Mira
+Location: Villy's pool
+Question: Can [The Self-Sown Voice] translate for plants in a covenant?
+Result: A plant answers Mira, who is delighted.
+Tags: #covenant #mira #plants #post-cp095
+Source: callback 473.
+
+## EXP-ASC-0551 — Simulation Run 02: the second Induction
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-010_messages-0901-1000.md msg 0944 — "**Clara:** That depends on what we're resetting, big"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-014_messages-1301-1366.md msg 1340 — "*Jake absolutely loses it.* **Jake:** Oh, for fuck's"
+Kind: simulation · Status: completed (merged back through Homecoming) · Who: Phill (as a fresh F-grade human) and the observers; Clara; Villy; Jake; Mira; Artemis; Umbra
+Location: a constructed simulation with an observation chamber
+Question: Can Phill, directing his own development from F-grade Human with seven days, defeat Vilastromoz?
+Result: He builds Absolute skills, an Authority, a Bloodline, a Regalia, a Wellspring and a Genesis Nexus; he beats Vilastromoz and later merges back (Homecoming).
+Related: FIGHT-ASC-0259, EXP-ASC-0552
+Tags: #simulation #run-02 #homecoming #post-cp095
+Source: callback 473.
+
+## EXP-ASC-0552 — Project Godfall and Aegis: the Absolute combat assessment
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-013_messages-1201-1300.md msg 1289 — "*I assess my current combat capabilities against God"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-013_messages-1201-1300.md msg 1290 — "*You reopen Project Godfall, incorporating the full "
+Kind: assessment · Status: completed · Who: The simulated Phill; Clara
+Location: the simulation
+Question: How does the simulated Phill fare against Godking and Primordial models?
+Result: Benchmarks show effective attributes about 1.03 sextillion, S999 mortal grade, 228 Absolute abilities and no lasting damage from the simulated opposition.
+Related: EXP-ASC-0551
+Tags: #simulation #godfall #aegis #post-cp095
+Source: callback 473.
+
+## EXP-ASC-0553 — Project Exodus: moving the simulated Vilastromoz into the real multiverse
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-013_messages-1201-1300.md msg 1291 — "*I continue the research in the 1 quadrillion to 1 t"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-014_messages-1301-1366.md msg 1306 — "*Vilastromoz shakes your hand firmly, his expression"
+Kind: experiment · Status: completed · Who: The simulated Phill; the simulated Vilastromoz (Zomo); Clara; Villy
+Location: the simulation and the observation chamber
+Question: Can an independent Truesoul pass out of the simulation?
+Result: Zomo passes through with his own Truesoul and memories intact; the passage is closed and he appears in the observation chamber.
+Related: FIGHT-ASC-0259
+Tags: #exodus #vilastromoz #zomo #post-cp095
+Source: callback 473.
+
+## EXP-ASC-0554 — Project Homecoming: merging the simulated Phill back into Phill
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-014_messages-1301-1366.md msg 1311 — "*I finish my drink, stand up and look at where i kno"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-014_messages-1301-1366.md msg 1318 — "*You make your personal status and attribute interfa"
+Kind: experiment · Status: completed · Who: Phill; Clara; Villy; Umbra; Mira; Zomo
+Location: the simulation and Willowmere
+Question: Can the simulated Phill rejoin the original with Records, Authority, Class and Profession?
+Result: The owner rules the merger persistent; the divine baseline is kept, the new entitlements are incorporated, and the numbers were reconciled afterwards (about 1.04 sextillion).
+Related: EXP-ASC-0551
+Tags: #homecoming #merger #records #post-cp095
+Source: callback 473.
+
+## EXP-ASC-0555 — Restructuring the Absolute skill into seven specialised skills
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-014_messages-1301-1366.md msg 1355 — "*I pull up the full skill description of my single n"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-014_messages-1301-1366.md msg 1366 — "((Right. I'll establish the seven Absolute skills wi"
+Kind: proposal · Status: ongoing · Who: Phill; the assistant
+Location: Willowmere
+Question: Can the single 228-ability Absolute skill become seven skills with named aspects?
+Result: Three configurations are proposed; Phill adopts seven skills with individually named aspects; the final message sets them out (unconfirmed).
+Tags: #absolute-skill #restructure #post-cp095
+Source: callback 473.
