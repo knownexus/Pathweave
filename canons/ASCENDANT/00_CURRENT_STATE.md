@@ -3,24 +3,28 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261207-095` — the Order's party-combat training hall (the active scene): Day 111 afternoon, Team Team has passed Fundamentals of Party Combat and Phill has asked the instructor for a friendly duel.
+**Current checkpoint:** `ALT-CP-20261212-096` — Willowmere (the active scene): Phill's home in the Order, the end of the 12 Dec export, Day 112 evening. The multiverse's liberation is under way, the gods have been bargained with, Phill is at the **Tenth Circle** (`02` §1.38) and Project Homecoming is PENDING. Earlier: `ALT-CP-20261207-095` (the party-combat hall).
 **Latest sync attempt:** `ALT-SYNC-20261212-195` — PARTIAL: promoted the 12 Dec export `TX-ASC-20261212-001` (Day 112 from 19:00 MST: the liberation of the multiverse, the gods, Phill at the **Tenth Circle**, `02` §1.38; Project Homecoming PENDING; **no scene change, no checkpoint; resume stays CP095, ledger first**). Earlier `ALT-SYNC-20261209-194` — PARTIAL: imported and promoted the 9 Dec export `TX-ASC-20261209-001` (Day 111 afternoon to Day 112 night, unsaved play after CP095; Clara level 150 D-grade, Jake's Bloodline evolved, the music lounge; **no scene change, no new checkpoint; resume point stays CP095 until Phill gives a clock time; check the PENDING ledger entry first**). Earlier `ALT-SYNC-20261207-193` — PARTIAL: promoted the indexing-backlog deltas (Phill's ear measurements and who saw the pure Eidolon form on 21 Nov; no scene change); the indexing backlog is now empty. Earlier `ALT-SYNC-20261207-192` — PARTIAL: promoted the indexed `TX-ASC-20261206-001` deltas (callback 461; no scene change). Earlier `ALT-SYNC-20261207-191` — PARTIAL. Promoted the 7 Dec export `TX-ASC-20261207-001` (839 messages; callback 460): the Day 110 restoration class, Villi and Pockets, Day 111 morning and Make Make's first lecture, the hexagon experiments, Duskleaf learning Phill is a god, the Why seminar proposal, and Team Team's party-combat class. Older source gaps, the ten named coverage repairs and the indexing backlog remain.
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261207-001` msg 0839, **the Order's party-combat training hall**: after the sandwiches, the shield and wall demonstrations, the practice match and the eighteen shadow spears, Phill (Make Make) says "my speciality is mana manipulation, I just like being a healer" and asks the instructor (a warrior, defensive combat) for a duel; the instructor agrees to a friendly spar and asks the conditions ("equalised attributes and independent techniques, or something different?"). Phill is next.
+**Saved endpoint:** `TX-ASC-20261212-001` msg 1366, **Willowmere** (owner: "in Phill's home in the Order"), the last message of the 12 Dec export; the previous endpoint was `TX-ASC-20261207-001` msg 0839, **the Order's party-combat training hall**: after the sandwiches, the shield and wall demonstrations, the practice match and the eighteen shadow spears, Phill (Make Make) says "my speciality is mana manipulation, I just like being a healer" and asks the instructor (a warrior, defensive combat) for a duel; the instructor agrees to a friendly spar and asks the conditions ("equalised attributes and independent techniques, or something different?"). Phill is next.
 **Provenance:** `TX-ASC-20261207-001` (the owner's 7 Dec 2026 export, 839 retained messages in 9 shards; callback 460; sixteen chunks re-joined in order). Message 0001 is the `[[start]]` card, 0003 a `[[refresh]]`, 0005 `[[start]]` resumes CP094 exactly. The Day 110 restoration class (0031–0122) is a flashback to the afternoon of the date; Day 111 begins at 0243. Source through CP094: `TX-ASC-20261206-002`; CP093: `TX-ASC-20261206-001`.
 **Rotation note:** the exact previous state is `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261206-094.md` (Git blob `419eaf8416cbc68cb4eac818797114356b2de58e`; it holds the historical ALT-SYNC-20261205-186 resume block, its just-happened summary and the CP090 scene IDs); earlier: `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261204-089.md` (Git blob `52352e951cb43089689d2a763b0d37ca578eaa64`); earlier: `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261203-088.md` (blob `1396d1441acc769f580eac8df4734615edf99ae9`). **The only resume point is the current Resume instruction below.**
 
-## Resume instruction — ALT-CP-20261207-095
+## Resume instruction — ALT-CP-20261212-096
 
-**Location:** the Order's party-combat training hall.
+**Location:** Willowmere.
+
+Phill's home in the Order (owner-confirmed 12 Dec). Phill's multiverse-liberation work is under way (Clara, Villy, Jake, Mira and Artemis with Phill and Umbra; Zomo, the independent Vilastromoz, may be present). The exact room and the last message's detail: read `TX-ASC-20261212-001` 1360–1366, which is the real endpoint.
 
 The place is INFERRED (the chat names the class, not the hall). Willowmere is the household's residence at the Order; the lake there holds Villi.
 
-**Time:** **93rd era, Year 18, Day 111, 14:00 MST** (confirmed by Phill, 7 Dec, after the sync). Context: the lecture was at 10:00; lunch followed; the class ran through sandwiches and a practice match; the instructor is invited to dinner at 19:00.
+**Time:** **93rd era, Year 18, Day 112, 19:00 MST** — NOT an end time: this is the clock Phill gave for the START of the 12 Dec export (the in-chat message "19:00"). The export's length is not known, so the real end clock is later; Phill to confirm or correct. Previous time: Day 111, 14:00 MST (confirmed by Phill, 7 Dec, after the sync). Context: the lecture was at 10:00; lunch followed; the class ran through sandwiches and a practice match; the instructor is invited to dinner at 19:00.
 
 **Privacy:** family only; ordinary names. At the Order, strangers still know only the personas (`00_ORDER_PERSONAS.md`). The instructor, the opposing party and the students know only Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk and Plan Plan (Team Team). Duskleaf now knows Phill is a god (Fourth Circle, two days) from the Day 111 lunch.
 
-**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun.
+**Present:** Phill, Umbra, Clara, Jake, Villy, Mira and Artemis.
+
+(Roster follows the export's last page; read `TX-ASC-20261212-001` 1350–1366 to confirm who is in the room.)
 
 In persona at the Order: Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk and Plan Plan (Team Team), with the unnamed party-combat instructor beside them. Owner rule: the six are the real Team Team; each is a mid-D-grade avatar at the house, except Jake (B-grade, restricting himself).
 
@@ -30,14 +34,14 @@ Make Make keeps his nominal D-grade reserve of 100,000 mana at level 161 (about 
 
 ```yaml
 scene:
-  checkpoint: ALT-CP-20261207-095
-  location_id: LOC-order-party-combat-training-hall
+  checkpoint: ALT-CP-20261212-096
+  location_id: LOC-willowmere-estate
   focus_body: BODY-make-make
-  present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
-  endpoint: TX-ASC-20261207-001#0839
+  present: [CHR-phill, CHR-umbra, CHR-clara, CHR-jake, CHR-villy, CHR-mira, CHR-artemis]
+  endpoint: TX-ASC-20261212-001#1366
 ```
 
-**Exact endpoint** `TX-ASC-20261207-001` msg 0839 (the Order's party-combat training hall): Phill asks the instructor, "i was wondering if you'd be interested in a duel". The instructor, a warrior of defensive combat and party coordination, is "pleasantly surprised", agrees to a friendly spar ("a dedicated mana specialist") and asks for the conditions. Stab offers to mind Phill's sandwich; Bonk asks to watch and the instructor says yes. Wait for Phill. The instructor is coming to dinner at 19:00 (pulled pork, fresh bread, roast vegetables, roast potatoes) at Willowmere and has Phill's contact token; he wants to run a combat-healing workshop for whole adventuring parties.
+**Exact endpoint** `TX-ASC-20261212-001` msg 1366 (Willowmere): the last message of the 12 Dec export; read it and 1350–1365 for the exact beat. Before it, `TX-ASC-20261207-001` msg 0839 (the Order's party-combat training hall): Phill asks the instructor, "i was wondering if you'd be interested in a duel". The instructor, a warrior of defensive combat and party coordination, is "pleasantly surprised", agrees to a friendly spar ("a dedicated mana specialist") and asks for the conditions. Stab offers to mind Phill's sandwich; Bonk asks to watch and the instructor says yes. Wait for Phill. The instructor is coming to dinner at 19:00 (pulled pork, fresh bread, roast vegetables, roast potatoes) at Willowmere and has Phill's contact token; he wants to run a combat-healing workshop for whole adventuring parties.
 
 **Just happened (`04` 7 Dec; callback 460):** (Day 110 afternoon) the restoration class where Phill taught fourteen students free-form mana; kebabs; **Villi** (a purple river serpent, 800 MC, now in the Willowmere lake) and **Pockets** (a hoarding creature, 1,200 MC, a gift to Art); Villy introduced to "his cousin"; (Day 111) breakfast with Novi, who is trialling an apprenticeship with the Pantheon of Life warden; **Make Make's first lecture** (30 students, the foundation class at capacity), the hexagon fusion experiments with Villy, Jake, Umbra and Duskleaf, Duskleaf told that Phill is a god, a free "How and When to Ask 'Why'" seminar proposed (90 minutes, registration next week); **Team Team passed Fundamentals of Party Combat**.
 
@@ -53,7 +57,7 @@ scene:
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Make Make | 1,024 | 1 | the Order's party-combat training hall | 1:1 | Umbra (Stab Stab), Jake (Pew Pew), Villy (Mix Mix), Valdemar (Bonk Bonk), Gudrun (Plan Plan), the instructor | Day 111 afternoon: Fundamentals of Party Combat, about to duel the instructor | focus | `TX-ASC-20261207-001 0839` |
+| Phill – Make Make | 1,024 | 1 | Willowmere | 1:1 | Umbra, Clara, Jake, Villy, Mira, Artemis | Day 112 evening: home after the liberation work and the gods' negotiations | focus | `TX-ASC-20261212-001 1366` |
 | Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | — | divine body at the Order residence while the Make Make avatar is out | paused | `TX-ASC-20261205-050 0022` |
 | Phill – Bill | 2,048 | 1 | Courtyard Twelve | 1:1 | Ingrid, Erik, Lyrien | at home with Team Anxiety after the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |

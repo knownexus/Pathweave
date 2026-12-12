@@ -137,16 +137,17 @@ bodies:
     threads: 1024
     count: 1
     time_rate: "1:1"
-    location: LOC-order-party-combat-training-hall
+    location: LOC-willowmere-estate
     mode: focus
-    last_message: TX-ASC-20261207-001 0839
-    with: [CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
+    last_message: TX-ASC-20261212-001 1366
+    with: [CHR-umbra, CHR-clara, CHR-jake, CHR-villy, CHR-mira, CHR-artemis]
     history:
       - {cp: ALT-CP-20261205-091, location: LOC-order-garden-terrace-restaurant, note: "Phill's D-grade avatar for the Make Make cover: the Fundamentals of Soul Magic lesson with Clara (Sis Sis) and Villy (Mix Mix), then lunch with Jake and Umbra; 1,024 threads (owner, 5 Dec 2026)"}
       - {cp: ALT-CP-20261205-092, location: LOC-order-garden-terrace-restaurant, note: "lunch continues: Phill teleported Caleb to the table and told him about the wedding date, the custom reality, his wealth, resurrection, Clara as the System and his sister, his divinity and his three Chosen (the 5 Dec export, Day 110)"}
       - {cp: ALT-CP-20261206-093, location: LOC-tonken-tea-table-independent, note: "Visiting via the observation bridge; focus tracks the visitor, not a confirmed relocation of the home bodies. Jake presents his gear."}
       - {cp: ALT-CP-20261206-094, location: LOC-willowmere-estate, note: "back home from the independent multiverse (Lydia, Fourth Circle, the date with the local Umbra); location INFERRED: the chat says only 'home in my multiverse' with a sofa, Novi and Phill's divine body there; correct if it is the Hearth manor"}
       - {cp: ALT-CP-20261207-095, location: LOC-order-party-combat-training-hall, note: "Day 111, afternoon: Make Make with Team Team (Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan) in the D-grade Fundamentals of Party Combat class; passed all six; practice match; Phill has just asked the instructor for a duel (7 Dec export). Time 14:00 MST, confirmed by Phill."}
+      - {cp: ALT-CP-20261212-096, location: LOC-willowmere-estate, note: "Day 112, from 19:00 MST: home at Willowmere (Phill's home in the Order, owner-confirmed 12 Dec) at the end of the 12 Dec export (liberation of the multiverse, the gods, Phill at the Tenth Circle; Project Homecoming pending). Clock is the 19:00 start, not an end time; confirm."}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048
