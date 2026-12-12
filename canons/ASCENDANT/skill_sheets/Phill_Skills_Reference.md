@@ -96,6 +96,7 @@
 | [\[Sovereign of the Hunt\]](#sovereign-of-the-hunt) | Unique | Bloodline |
 | [\[The Self-Sown Voice\]](#the-self-sown-voice) | Unique | Bloodline (Forged) |
 | [\[The Thousandfold Soul\]](#the-thousandfold-soul) | Unique | Bloodline (Forged) |
+| [\[The Bloodline Beyond the Foundations of Infinite Becoming\]](#the-bloodline-beyond-the-foundations-of-infinite-becoming) | Bloodline architecture | Acquired (Project Homecoming) |
 | [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Divine | From [Holder of a Primordial's True Blessing] (kept after the Blessing culminated) |
 | [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) | Divine | From Umbra's True Blessing (kept after it culminated) |
 | [\[A Moment Without End\]](#a-moment-without-end) | Divine | Standalone (granted by Clara, 9 Dec) |
@@ -262,6 +263,14 @@
 | [\[The Freedom to Choose Otherwise\]](#the-freedom-to-choose-otherwise) | Reveal compromised choices and establish genuine alternatives. |
 | [\[No Path Is a Prison\]](#no-path-is-a-prison) | Free individuals from unjust restrictions tied to origin, Path or destiny. |
 | [\[Freedom Without Allegiance\]](#freedom-without-allegiance) | Provide divine benefits without requiring allegiance or obedience. |
+
+</details>
+
+<details><summary>Bloodline architecture (1)</summary>
+
+| Skill | Purpose |
+| --- | --- |
+| [\[The Bloodline Beyond the Foundations of Infinite Becoming\]](#the-bloodline-beyond-the-foundations-of-infinite-becoming) | Acquired evolved Bloodline architecture: the hunter's adaptation carried beyond its original foundations into permanent, self-directed becoming. |
 
 </details>
 
@@ -437,6 +446,14 @@
 
 </details>
 
+<details><summary>Acquired Bloodline architecture (1)</summary>
+
+| Skill | Purpose |
+| --- | --- |
+| [\[The Bloodline Beyond the Foundations of Infinite Becoming\]](#the-bloodline-beyond-the-foundations-of-infinite-becoming) | Acquired evolved Bloodline architecture: the hunter's adaptation carried beyond its original foundations into permanent, self-directed becoming. |
+
+</details>
+
 <details><summary>Shared architecture (1)</summary>
 
 | Skill | Purpose |
@@ -449,7 +466,7 @@
 <!--skill-views:end-->
 
 
-**Phill now (5 Dec 2026, Day 110): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (kept through Project Homecoming, 12 Dec, `02` §1.39; 4,000 from 6 Dec, `02` §1.37; was 1,874; Unique Lifeform, ×6.0), Class **[Guardian of the Inviolable Choice]** (4,000; was 1,752; **[Unwritten Guardian of the Inviolable Choice]** from 12 Dec, `02` §1.39), Profession **[Architect of Unbound Horizons]** (4,000; was 1,996; **[Genesis Architect of Unbound Horizons]** from 12 Dec); **Fourth Circle**; **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]; second Authority [The Sovereignty Beyond the Foundations of All Becoming] (12 Dec, Project Homecoming). Chosen: Aven, Clara, Novi.
+**Phill now (5 Dec 2026, Day 110): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (kept through Project Homecoming, 12 Dec, `02` §1.39; 4,000 from 6 Dec, `02` §1.37; was 1,874; Unique Lifeform, ×6.0), Class **[Guardian of the Inviolable Choice]** (4,000; was 1,752; **[Unwritten Guardian of the Inviolable Choice]** from 12 Dec, `02` §1.39), Profession **[Architect of Unbound Horizons]** (4,000; was 1,996; **[Genesis Architect of Unbound Horizons]** from 12 Dec); **Fourth Circle**; **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul], plus the acquired [The Bloodline Beyond the Foundations of Infinite Becoming] (12 Dec); Authority [The Inviolable Freedom of Being]; second Authority [The Sovereignty Beyond the Foundations of All Becoming] (12 Dec, Project Homecoming). Chosen: Aven, Clara, Novi.
 
 **How this sheet is organised:** each track lists **every skill he holds now**, whatever grade it was gained at. Skills gained at A-grade, S-grade and divinity are all simply his Class, Profession or Race skills. When a skill evolved, the new skill **replaces** the old entry and names its predecessor; the old skill no longer exists (the full chain is in [History of skill changes](#history-of-skill-changes)). The System confirmed at each evolution that existing skills not evolved are kept (`TX-ASC-20261203-082`, `-084`, `-092`).
 
@@ -1548,6 +1565,24 @@
 
 ---
 
+## The Bloodline Beyond the Foundations of Infinite Becoming
+
+*Acquired evolved Bloodline architecture: the hunter's adaptation carried beyond its original foundations into permanent, self-directed becoming.*
+
+<!--skill-fold--><details><summary>Bloodline architecture · acquired, Project Homecoming (click to expand)</summary>
+
+**Bloodline architecture** (acquired evolved; not one of the three Bloodlines and uses no slot; rarity not stated). Came with Project Homecoming (12 Dec, `02` §1.39). Path (Simulation Run 02): it began as [Sovereign of the Hunt] in its **original induction state**, "none of its later evolutions or accumulated adaptations ... imported" (1024) → adapted throughout the run → evolved independently → named at 1318 ("Additional Bloodline architecture"). The evolution is not in the export (Gap C, 1236 → 1237); 1240 awards Records for "Independent Bloodline refinement" and the title [The Blood Beyond Its Own Origin].
+
+- **Does (source):** the Run 02 Bloodline developed adaptations toward problems he could not yet solve: causal perception (1024–1026); adaptations taken from attainable successful possibilities through [The Answer Beyond Possibility] (1028); reproducing principles he no longer had (1034, 1058); and research-driven improvements to his Race ("Your Bloodline's discoveries can inform permanent improvements to your racial architecture whilst retaining its independence", 1164). Title [The Blood Beyond Its Own Origin] (1240): "developed your Bloodline beyond its originating architecture whilst preserving its authentic identity and accumulated development"; unique effect **Intrinsic Becoming**, "Enhances permanent Bloodline adaptation and independent intrinsic advancement". Simulation trials: "Bloodline alone — Dominant" against Godking and Primordial models (1290); it answered the Viper's divine toxins (1244).
+- **Does (the evolved form; assistant-drafted from the name and lineage, pending owner confirmation):** the hunter's adaptation is no longer limited to the threat in front of him or to what he survives. He can direct adaptation deliberately, from research, understanding and attainable possibilities; adaptations he chooses to keep become permanent intrinsic advancement; and the Bloodline can refine the foundations it adapts from, so its development has no fixed end ("Infinite Becoming").
+- **Relationships:** independent of [Sovereign of the Hunt], which is preserved as it was (1356: "Original Bloodline — Preserved"; "Acquired evolved Bloodline architecture — Retained"; 1366: "Independently retained"). With the seven and the second Authority it forms [The Trinity of Infinite Sovereignty] (1238, 1356; title [Three Infinities, One Existence], 1240).
+- **Limits (inherited from the lineage, 1028 and 1366):** neither impossibility nor insufficient existential foundations can be overcome by intent alone; it acquires no foreign Bloodlines, skills, Authority or future memories; unsupported adaptations may fade, and unsafe ones can still hurt him.
+</details><!--/skill-fold-->
+
+[↑ Back to index](#quick-index)
+
+---
+
 ## The Self-Sown Voice
 
 *Perceive and communicate directly with botanical life.*
@@ -1750,7 +1785,7 @@ Not System skills: **eight intrinsic divine faculties** that came with the divin
 **Rarity:** Authority (second; independent of [The Inviolable Freedom of Being]). Came with Project Homecoming (12 Dec, `02` §1.39). Path (Simulation Run 02): nascent Authority development (1080) → **[The Sovereignty of What Was, Is, and May Yet Be]**, established at F-grade, Human 65, "Divine ascension — Not required", "Existential foundation: Self-substantiated" (1084) → this, named at 1318. The evolution itself is not in the export (Gap C, 1236 → 1237); 1240 assesses Records for "your independent Authority and Bloodline evolutions".
 
 - **Does (source, 1082–1084):** Causal and Temporal Dominion in three expressions. **Historical Dominion:** historical continuity, established causal identities, previous states, and the relationships connecting past events to their consequences. **Present Dominion:** presently manifested conditions, causal dependencies, ongoing transitions and local temporal relationships. **Prospective Dominion:** attainable possibilities, unrealised outcomes, and the causal conditions through which they may become reality. The three work as one ("interconnected aspects of existence rather than isolated temporal states"). Motto: "The past is not beyond reach. The present is not beyond change. The possible is not condemned to remain unrealised."
-- **Does (the evolved form; assistant-drafted from the name and lineage, pending owner confirmation):** extends that dominion from states and causes to the **foundations through which anything becomes**: the conditions and principles that let a thing come to be, change or advance. Where he understands those foundations, he can assert over them as he does over past, present and possibility.
+- **Does (the evolved form; drafted by the assistant from the name and lineage, owner-confirmed 12 Dec):** extends that dominion from states and causes to the **foundations through which anything becomes**: the conditions and principles that let a thing come to be, change or advance. Where he understands those foundations, he can assert over them as he does over past, present and possibility.
 - **Grows:** it refines itself through genuine opposition ([The Sovereign Beyond Opposition], 1094: "Adaptive Authority development — Established"; [The Sovereignty of Opposition-Driven Ascendancy], 1210) and through its own principles (title [The Authority That Defines Itself], 1240: "an Authority capable of refining the foundational principles governing its own existence and advancement"; unique effect Self-Authored Sovereignty).
 - **Relationships:** independent of the original Authority and of the seven Absolutes (1356, 1360: "Second Authority retained"). With the seven and the evolved Bloodline it forms [The Trinity of Infinite Sovereignty]: three independent foundations that can advance each other without depending on each other (1238, 1356; title [Three Infinities, One Existence], 1240). The Causality aspect of [Beyond Every Horizon] "sits under" it.
 - **Limits (source, 1082):** not omnipotence over time or causality. Its reach grows with existential weight, understanding, supporting Records and the ability to overcome opposing foundations. Opposing Authority can resist it. Growth needs genuine, not trivial, opposition, and it never takes another being's Authority (1094).
