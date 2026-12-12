@@ -12,7 +12,8 @@
       "CHR-jake",
       "CHR-villy",
       "CHR-mira",
-      "CHR-artemis"
+      "CHR-artemis",
+      "CHR-zomo"
     ],
     "endpoint": "TX-ASC-20261212-001#1366"
   },
@@ -1774,6 +1775,15 @@
       "sheet": "character_sheets/Independent_Multiverse_Tea_Table.md"
     },
     {
+      "id": "CHR-zomo",
+      "name": "Zomo",
+      "aliases": [
+        "Vilastromoz",
+        "independent Vilastromoz"
+      ],
+      "sheet": "02_Phill_Stat_Sheet.md"
+    },
+    {
       "id": "CHR-independent-villy",
       "name": "Local Villy",
       "aliases": [],
@@ -1961,7 +1971,8 @@
         "CHR-jake",
         "CHR-villy",
         "CHR-mira",
-        "CHR-artemis"
+        "CHR-artemis",
+        "CHR-zomo"
       ]
     },
     {

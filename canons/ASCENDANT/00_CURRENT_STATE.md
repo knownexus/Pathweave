@@ -14,15 +14,15 @@
 
 **Location:** Willowmere.
 
-Phill's home in the Order (owner-confirmed 12 Dec). Phill's multiverse-liberation work is under way (Clara, Villy, Jake, Mira and Artemis with Phill and Umbra; Zomo, the independent Vilastromoz, may be present). The exact room and the last message's detail: read `TX-ASC-20261212-001` 1360–1366, which is the real endpoint.
+Phill's home in the Order (owner-confirmed 12 Dec). Phill's multiverse-liberation work is under way (Clara, Villy, Jake, Mira and Artemis with Phill and Umbra; Zomo, the independent Vilastromoz, is present (owner-confirmed)). The exact room and the last message's detail: read `TX-ASC-20261212-001` 1360–1366, which is the real endpoint.
 
 The place is INFERRED (the chat names the class, not the hall). Willowmere is the household's residence at the Order; the lake there holds Villi.
 
-**Time:** **93rd era, Year 18, Day 112, 19:00 MST** — NOT an end time: this is the clock Phill gave for the START of the 12 Dec export (the in-chat message "19:00"). The export's length is not known, so the real end clock is later; Phill to confirm or correct. Previous time: Day 111, 14:00 MST (confirmed by Phill, 7 Dec, after the sync). Context: the lecture was at 10:00; lunch followed; the class ran through sandwiches and a practice match; the instructor is invited to dinner at 19:00.
+**Time:** **93rd era, Year 18, Day 112, 22:00 MST** (confirmed by Phill, 12 Dec, after the sync; the export started at 19:00). Previous time: Day 111, 14:00 MST (confirmed by Phill, 7 Dec, after the sync). Context: the lecture was at 10:00; lunch followed; the class ran through sandwiches and a practice match; the instructor is invited to dinner at 19:00.
 
 **Privacy:** family only; ordinary names. At the Order, strangers still know only the personas (`00_ORDER_PERSONAS.md`). The instructor, the opposing party and the students know only Make Make, Stab Stab, Pew Pew, Mix Mix, Bonk Bonk and Plan Plan (Team Team). Duskleaf now knows Phill is a god (Fourth Circle, two days) from the Day 111 lunch.
 
-**Present:** Phill, Umbra, Clara, Jake, Villy, Mira and Artemis.
+**Present:** Phill, Umbra, Clara, Jake, Villy, Mira, Artemis and Zomo.
 
 (Roster follows the export's last page; read `TX-ASC-20261212-001` 1350–1366 to confirm who is in the room.)
 
@@ -37,7 +37,7 @@ scene:
   checkpoint: ALT-CP-20261212-096
   location_id: LOC-willowmere-estate
   focus_body: BODY-make-make
-  present: [CHR-phill, CHR-umbra, CHR-clara, CHR-jake, CHR-villy, CHR-mira, CHR-artemis]
+  present: [CHR-phill, CHR-umbra, CHR-clara, CHR-jake, CHR-villy, CHR-mira, CHR-artemis, CHR-zomo]
   endpoint: TX-ASC-20261212-001#1366
 ```
 
@@ -57,7 +57,7 @@ scene:
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Make Make | 1,024 | 1 | Willowmere | 1:1 | Umbra, Clara, Jake, Villy, Mira, Artemis | Day 112 evening: home after the liberation work and the gods' negotiations | focus | `TX-ASC-20261212-001 1366` |
+| Phill – Make Make | 1,024 | 1 | Willowmere | 1:1 | Umbra, Clara, Jake, Villy, Mira, Artemis, Zomo | Day 112, 22:00 MST: evening: home after the liberation work and the gods' negotiations | focus | `TX-ASC-20261212-001 1366` |
 | Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | — | divine body at the Order residence while the Make Make avatar is out | paused | `TX-ASC-20261205-050 0022` |
 | Phill – Bill | 2,048 | 1 | Courtyard Twelve | 1:1 | Ingrid, Erik, Lyrien | at home with Team Anxiety after the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
