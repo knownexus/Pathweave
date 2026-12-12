@@ -1411,7 +1411,7 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Jake:** check status for the Bloodline evolution; the thirty loaned skills and [Stride Through Cause and Connection]; Haven trip.
 - **Records:** quantify Make's direct credit, Phill's avatar credit and the patronage return.
 - **Mix Mix:** three independent potions for Seraveth.
-- **Posting:** 17,000,000 Credits and 850,000 (Jake's) payments, 67,070 AC and the teaching income are not yet posted to `finances/`; the Eidolon "luminous filament" form and voice are proposals awaiting approval.
+- **Posting:** posted 12 Dec (owner: "just pay it"): PAY-017 (17,000,000 MC), PAY-018 (Jake's 850,000, not Phill's), ACA-001/002 (the teaching income and the gift to Clara; 67,070 AC) in `finances/`; the Eidolon "luminous filament" form and voice are proposals awaiting approval.
 - **Two runs of the 7 Dec spar:** `CAP-ASC-20261207-000190`/`-000191` hold a different run (lash and siphon); not promoted.
 
 
