@@ -7,7 +7,7 @@
 | Kind | Love song |
 | Written by | Phill |
 | For | Artemis (Goddess Artemis, "Lu") |
-| Style | Orchestral folk; an Elven harp and lyrical strings in the bridge, a sweeping orchestral folk final chorus, and an outro of soft harp and intimate vocals (from the section labels). |
+| Style | Romantic Elven orchestral folk ballad, warm expressive male baritone, elegant Celtic harp, lyrical violin, wooden flute, acoustic lute, sweeping symphonic strings and ethereal choral harmonies. Mythical woodland beauty, adventurous romance, affectionate humour, joyful fellowship and enduring love. Graceful memorable melody, natural lyrical phrasing, intimate storytelling verses, soaring romantic chorus, delicate instrumental bridge, magnificent yet tender orchestral finale. Timeless high-fantasy atmosphere, lilting 6/8 rhythm, 92 BPM. Warm, joyful and emotionally sincere rather than tragic or melancholic. (owner style note, 12 Dec 2026) |
 | Lyrics source | The owner's own text, given out of play on 12 Dec 2026 (owner request, `ALT-SYNC-20261212-217`). It has no transcript source yet. |
 
 Part of the music folder: [index](00_MUSIC_INDEX.md).
