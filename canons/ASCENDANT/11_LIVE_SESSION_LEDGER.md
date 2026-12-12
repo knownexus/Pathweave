@@ -29,7 +29,7 @@ These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIV
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261212-096`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261212-210` (Authority confirmed; Bloodline); earlier `-201`..`-209` (Homecoming follow-ups, rotated above); earlier `ALT-SYNC-20261212-195` and `ALT-SYNC-20261209-194` (PARTIAL; entries below); earlier `-193`..`-190` (rotated above). Older source gaps, the ten named coverage repairs and the indexing backlog remain.
+- Latest sync attempt: `ALT-SYNC-20261212-211` (Bloodline confirmed; Regalia); earlier `-201`..`-210` (Homecoming follow-ups, rotated above); earlier `ALT-SYNC-20261212-195` and `ALT-SYNC-20261209-194` (PARTIAL; entries below); earlier `-193`..`-190` (rotated above). Older source gaps, the ten named coverage repairs and the indexing backlog remain.
 - Next checkpoint sequence: `097`
 - Pending/PARTIAL ASCENDANT checkpoints: the earlier source-incomplete late-evening entry remains PENDING; GAP-ASC-20261205-001 is resolved; older source gaps remain unresolved. The Day 110 facts are merged (`ALT-SYNC-20261205-189`); exact attribute totals after [The Liberator of Unrecognised Existence] are an open item (`02` §1.36). CP093 and CP094 are merged (`ALT-SYNC-20261206-190`). Only resume point: ALT-CP-20261206-094 in 00_CURRENT_STATE.md.
 - Pending named coverage-repair items tracked here: `10`
@@ -154,9 +154,10 @@ These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIV
 - ALT-SYNC-20261212-207 — Race kept as Eidolon (MERGED) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261212-207.md` (Git blob `75b840755925e81e4b1dc255ed6e5d56f7a9815a`)
 - ALT-SYNC-20261212-208 — three Homecoming items dismissed (MERGED) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261212-208.md` (Git blob `91174988274043d984af5ad6229d9d6188038155`)
 - ALT-SYNC-20261212-209 — second Authority documented (MERGED) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261212-209.md` (Git blob `03a751f6261f68394e351a097bb008eb93401717`)
+- ALT-SYNC-20261212-210 — Authority confirmed; Bloodline documented (MERGED) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261212-210.md` (Git blob `8c86e59535e2bbded8407e51dcaf7b20fdd356ec`)
 
-## ALT-SYNC-20261212-210 — second Authority confirmed; Bloodline documented (owner, 12 Dec)
-**Status:** MERGED. Owner confirmed the second Authority's drafted reach. [The Bloodline Beyond the Foundations of Infinite Becoming] written to `02` §1.39 and the skills reference; its evolved reach is assistant-drafted, PENDING owner confirmation. `-209` rotated.
+## ALT-SYNC-20261212-211 — Bloodline confirmed; Regalia documented (owner, 12 Dec)
+**Status:** MERGED. Owner confirmed the Bloodline's drafted reach (kept separate, as the source has it). [Regalia of the Infinitely Self-Authoring Sovereign] written to `02` §1.9; its fit with his existing equipment is assistant-proposed, PENDING owner confirmation. `-210` rotated.
 
 ## ALT-SYNC-20261212-195 — 12 Dec export "Inspect Story Transcript" (`TX-ASC-20261212-001`; Day 112, 19:00 MST onward)
 **Status:** PARTIAL (older source-incomplete entries, the ten coverage repairs and the indexing backlog stay open; Homecoming reconciliation PENDING). Source `TX-ASC-20261212-001`: the owner's 70-part export merged in order (1,366 messages, none removed). It continues exactly from `TX-ASC-20261209-001` message 2098 (verified in chat, 0012) and is **unsaved**; no checkpoint was written. **Owner clock: Day 112, 19:00 MST at the start (0005).** The end time and place are unstated (Willowmere observation chamber after Project Homecoming), so **no scene or registry change; resume point stays `ALT-CP-20261207-095`**. This also answers the clock-time question from `ALT-SYNC-20261209-194`; a checkpoint still needs the end-of-export time. **Targets (updated):** `02_Phill_Stat_Sheet.md` (§1.38 and the currency line only), `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `08_Retcons_and_Corrections.md`, `10_World_Glossary.md`, `character_sheets/current/{Jake_Thayne,Clara}_Character_Sheet.md`, `00_CURRENT_STATE.md`, this ledger.
