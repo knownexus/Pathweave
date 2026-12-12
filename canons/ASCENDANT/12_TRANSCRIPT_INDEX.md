@@ -1056,8 +1056,8 @@ High-value common-ancestry package:
 | 1000 | `TX-ASC-20261003-001` | 2026-10-03 | NonCanon — 3 Oct 2026: Floor 95 opener, /noncanon promotion, Artemis's confession, through the Hubris backlash experiment | 1295 retained messages in 13 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 1000 | `TX-ASC-20261206-002` | 2026-12-06 | Pathweave — 6 Dec 2026: Tonken's tea table onward | 514 retained messages in 5 shard(s); auto-imported export; 2 immediate repeats removed; indexed in callback 459; not yet promoted to canon (no `[[checkpoint]]`/`[[sync]]` in the chat) |
 | 1000 | `TX-ASC-20261207-001` | 2026-12-07 | Pathweave — 7 Dec 2026: Day 110 restoration class to Day 111 Fundamentals of Party Combat | 839 retained messages in 9 shard(s); auto-imported export; 0 immediate repeats removed; indexed in callback 460; promoted by `ALT-SYNC-20261207-191` |
-| 1000 | `TX-ASC-20261207-002` | 2026-12-07 | Live capture CAP-ASC-20261207-000190 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 1000 | `TX-ASC-20261207-003` | 2026-12-07 | Live capture CAP-ASC-20261207-000191 | 14 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 1000 | `TX-ASC-20261207-002` | 2026-12-07 | Live capture CAP-ASC-20261207-000190 | 16 retained messages in 1 shard(s); immutable live capture chunk; indexed in callback 471 (`ALT-INDEX-20261212-068`) |
+| 1000 | `TX-ASC-20261207-003` | 2026-12-07 | Live capture CAP-ASC-20261207-000191 | 14 retained messages in 1 shard(s); immutable live capture chunk; indexed in callback 471 (`ALT-INDEX-20261212-068`) |
 | 1000 | `TX-ASC-20261209-001` | 2026-12-09 | Pathweave options | 2098 retained messages in 21 shard(s); auto-imported export; 6 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 1000 | `TX-ASC-20261212-001` | 2026-12-12 | Inspect Story Transcript | 1366 retained messages in 14 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 

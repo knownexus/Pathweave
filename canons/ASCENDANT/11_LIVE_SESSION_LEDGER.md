@@ -149,8 +149,11 @@ These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive
 - ALT-SYNC-20261207-193 — backlog indexing deltas promoted: ears and the Eidolon reveal (7 Dec) (PARTIAL record; every fact MERGED) → same archive
 - ALT-INDEX-20261207-059 through ALT-INDEX-20261207-067 — callbacks 462–470, `TX-ASC-20261121-024`, `-20261123-001` and `TX-ASC-20261205-051`..`-076` (MERGED / MERGED-EQUIVALENT; historical) → same archive
 
-## ALT-CP-20261207-095 — Fundamentals of Party Combat: the duel request (7 Dec, Day 111)
-**Status:** MERGED in the same commit as `ALT-SYNC-20261207-191` (state and registry written together). Endpoint `TX-ASC-20261207-001` msg 0839: Phill asks the party-combat instructor for a duel; the instructor agrees and asks the conditions. Location: the Order's party-combat training hall (`LOC-order-party-combat-training-hall`, INFERRED). Present: Phill (Make Make), Umbra (Stab Stab), Jake (Pew Pew), Villy (Mix Mix), Valdemar (Bonk Bonk) and Gudrun (Plan Plan), with the instructor. Time: Day 111, 14:00 MST (the chat gives no clock; confirmed by Phill after the sync). Registry: `BODY-make-make` moved to the hall, `with` Umbra, Jake, Villy, Valdemar and Gudrun, last message `TX-ASC-20261207-001 0839`. No new bodies.
+## Rotated records (12 Dec, fourth batch), one line per verbatim archive
+These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261212-068.md` (Git blob `d3956618750caa16bf8650f9496dba2ab5cb08d4`). Their facts are merged into the authority files; none is a resume point.
+
+- ALT-CP-20261207-095 — Fundamentals of Party Combat: the duel request (7 Dec, Day 111) (MERGED; historical, not a resume point) → same archive
+- ALT-INDEX-20261212-068 — `TX-ASC-20261207-002`, `-003` and `TX-ASC-20261209-001` messages 0001–0049 (callback 471; `FIGHT-ASC-0251`, `-0252`; `EXP-ASC-0535`; MERGED-EQUIVALENT; `indexed_through: 49`) → same archive
 
 ## ALT-CP-20261212-096 — Willowmere, the end of the 12 Dec export (Day 112)
 **Status:** MERGED (a checkpoint written with its sync, `ALT-SYNC-20261212-195`; owner confirmed the clock, Zomo's presence, Aldren Voss and the export-as-canon on 12 Dec). Endpoint `TX-ASC-20261212-001` msg 1366; location Willowmere (`LOC-willowmere-estate`), Phill's home in the Order, on the owner's say-so (12 Dec). Time: Day 112, 22:00 MST (owner-confirmed; the export began at 19:00). Present: Phill, Umbra, Clara, Jake, Villy, Mira, Artemis, Zomo. Registry: `BODY-make-make` moved to Willowmere. Part A and §1.2 of `02` now carry Reconciliation 11 (owner: "yes, reconcile").

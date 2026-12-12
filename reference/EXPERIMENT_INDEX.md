@@ -5264,3 +5264,13 @@ Related: EXP-ASC-0533
 Tags: #caleb #disclosure #chosen #day110 #post-cp090
 Source: callback 470.
 
+## EXP-ASC-0535 — Teaching the "anti-mage tank": the instructor asks to be Make's student
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-001_messages-0001-0100.md msg 0034 — "“Forty thousand?” The instructor looks genuinely surp"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-001_messages-0001-0100.md msg 0040 — "The instructor takes your hand and shakes it firmly."
+Kind: proposal · Status: proposed (a lesson schedule is to be set over the 19:00 dinner) · Who: Phill (Make Make); the instructor · Watching: Team Team
+Location: the Order's party-combat training hall
+Question: Can the free-form mana manipulation from the duel (siphoning an opponent's shield, matching signatures, feedback loops) be taught as a defence for a tank and his party?
+Result: Make says he would teach resistance to everything he used and how to protect others from it (an "anti-mage tank"); about 30,000 mana was saved by not using the instructor's. The instructor offers defensive-combat instruction in return and takes him on as a regular student.
+Related: FIGHT-ASC-0252
+Tags: #teaching #anti-mage-tank #instructor #post-cp095
+Source: callback 471.

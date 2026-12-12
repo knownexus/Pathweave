@@ -2500,3 +2500,23 @@ Outcome: no reality manipulation and no Transcendences: archery with [Archery Be
 Related: EXP-ASC-0522
 Tags: #spar #phill #jake #alternative-jake #s-grade #post-cp092
 Source: callback 461.
+
+## FIGHT-ASC-0251 — Make Make vs. the party-combat instructor (capture run): the equalised-attribute friendly spar
+Start: TX-ASC-20261207-002 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-002/shard-001_messages-0001-0016.md msg 0008 — "my sandwich..."
+End:   TX-ASC-20261207-003 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-003/shard-001_messages-0001-0014.md msg 0007 — "*I shake it*"
+Kind: spar · Status: complete (the instructor concedes a point after the shield flail and the pulled-construct trip) · Who: Phill (Make Make, D-grade avatar) vs. the party-combat instructor (B-grade in this run, attributes equalised, techniques independent) · Watching: Umbra (Stab Stab, holding the sandwich), Jake (Pew Pew), Villy, Valdemar, Gudrun
+Location: the Order's party-combat training hall
+Outcome: Make wins with an expanding shield bubble, a three-missile sequence, a fog-and-block trap, a lash that siphons the shield's mana, and a shield flail plus a pulled block behind the calves. The instructor asks him to teach mana manipulation and wants a rematch. A different run of the same CP095 message from the one in `TX-ASC-20261209-001` (see `FIGHT-ASC-0252`; owner ruled the export canon on 12 Dec; these captures stay unpromoted evidence).
+Related: FIGHT-ASC-0252
+Tags: #spar #make-make #party-combat #instructor #capture-run #post-cp095
+Source: callback 471.
+
+## FIGHT-ASC-0252 — Make Make vs. Aldren Voss (C-grade): the unequalised friendly spar
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-001_messages-0001-0100.md msg 0009 — "Yes sir *I smile*"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-001_messages-0001-0100.md msg 0030 — "You seize the dissipating golden mana before it can fully"
+Kind: spar · Status: complete (Voss concedes after the lightning armour; Plan Plan calls the stop) · Who: Phill (Make Make, D-grade avatar, about 40,000 of 100,000 mana left) vs. the instructor (C-grade, unequalised attributes, abilities allowed; surrender, mana sparks upwards or an observer's call ends it) · Watching: Umbra, Jake, Villy, Valdemar, Gudrun (Plan Plan referees)
+Location: the Order's party-combat training hall
+Outcome: Make uses only free-form mana until his first skill, [Shadow Step] (0027): a frequency-matched mist that feeds on the instructor's aura, a copied-signature missile barrage, a feedback loop on his shield, a palm strike that overloads his armour, then the dismissed armour turned into lightning. The instructor concedes, becomes Make's student ("an anti-mage tank") and is invited to dinner at 19:00. Canon run (owner, 12 Dec).
+Related: FIGHT-ASC-0251, EXP-ASC-0535
+Tags: #spar #make-make #party-combat #aldren-voss #c-grade #shadow-step #post-cp095
+Source: callback 471.
