@@ -130,7 +130,7 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 - **Affection:** she loves headpats and a little fuss.
 - **Chocolate:** "here and there"; Phill brings it.
 - **Dresses:** she chooses her own (compare the dress-shopping date above).
-- **Pottery and handmade mugs:** part of their life together. She had wanted to try pottery after seeing Phill's mug (Currentization, `ALT-SYNC-20261102-081`).
+- **Pottery and handmade mugs:** a hobby she has been considering but has not taken up yet (owner ruling, 12 Dec). She first wanted to try it after seeing Phill's mug (Currentization, `ALT-SYNC-20261102-081`).
 - **With Phill:** walks without a plan, archery wagers (some lost), cuddles late at night, and ordinary evenings together.
 
 **Songs (music folder, 12 Dec 2026):** [`music/15_A_World_of_Your_Own.md`](../../music/15_A_World_of_Your_Own.md) (not yet performed).

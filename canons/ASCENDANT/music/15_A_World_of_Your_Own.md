@@ -24,7 +24,7 @@ Part of the music folder: [index](00_MUSIC_INDEX.md).
 - **Alibi** (Verse V, Outro): Art's Vex fox plush, Phill's gift. Squeezing a hidden spot plays a recorded "I love you, Art" in Phill's voice (`10_World_Glossary.md`; `TX-ASC-20261102-026`). She hides her tears in it and asked him to say "I love you" more often (Relationship Map).
 - [Mira](../character_sheets/current/Mira_Character_Sheet.md) (Verse IV): Art and Mira's own relationship and their conspiring. Mira set the terms of the relationship and fully supports it (Relationship Map).
 - Phill as a god ("rather nice to be a god", Verse III): `02_Phill_Stat_Sheet.md` Part A.
-- **Owner-confirmed canon (12 Dec 2026):** Art adores fluffy foxes, headpats, being fussed over and chocolate (Verse III). She chooses her own dresses (see her dress-shopping date with Phill), and pottery and handmade mugs are part of their life together (Verse VI). She also enjoys walks without a plan, archery wagers and late-night cuddles (Verse VI). All of these are recorded on [Art's sheet](../character_sheets/current/Art_Character_Sheet.md).
+- **Owner-confirmed canon (12 Dec 2026):** Art adores fluffy foxes, headpats, being fussed over and chocolate (Verse III). She chooses her own dresses (see her dress-shopping date with Phill), and pottery and handmade mugs are a hobby she has been considering (Verse VI). She also enjoys walks without a plan, archery wagers and late-night cuddles (Verse VI). All of these are recorded on [Art's sheet](../character_sheets/current/Art_Character_Sheet.md).
 
 ## Lyrics
 
