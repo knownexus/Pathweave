@@ -2,11 +2,11 @@
 
 # Phill — The Seven Absolute Skills
 
-**Status: CANON (owner-confirmed 12 Dec 2026: "promote them to the stat sheet and skills reference").** Source: the seven skills and 58 aspects established in-session at `TX-ASC-20261212-001` msg 1366 (owner: "Make them"), together with the simulation's upgrade record that built them (msgs 1040-1242). Authority order: `02_Phill_Stat_Sheet.md` §1.39 lists the seven skills and their aspects and wins on any conflict; `Phill_Skills_Reference.md` mirrors the short form; **this file is the full description of each aspect.** Examples tagged **(could)** are illustrations of what an aspect can do, not events. The 228 constituents are audited in `Phill_Absolute_Constituent_Audit.md` (`ALT-SYNC-20261212-202`). Still outstanding: skill-slot accounting. Ledger: `ALT-SYNC-20261212-201`.
+**Status: CANON (owner-confirmed 12 Dec 2026: "promote them to the stat sheet and skills reference").** Source: the seven skills and 58 aspects established in-session at `TX-ASC-20261212-001` msg 1366 (owner: "Make them"), together with the simulation's upgrade record that built them (msgs 1040-1242). Authority order: `02_Phill_Stat_Sheet.md` §1.39 lists the seven skills and their aspects and wins on any conflict; `Phill_Skills_Reference.md` mirrors the short form; **this file is the full description of each aspect.** Examples tagged **(could)** are illustrations of what an aspect can do, not events. The constituents are audited in `Phill_Absolute_Constituent_Audit.md` (227 distinct; the System counted 228). Where each former skill went, and the slot count: `Phill_Skill_Slot_Accounting.md` (`ALT-SYNC-20261212-204`). Ledger: `ALT-SYNC-20261212-201`.
 
 ## Read this first: how strong these are
 
-These seven skills are what the simulated Phill (S999, mortal, about 1.03 sextillion effective attributes) built over Simulation Run 02, compressed into seven Absolute skills and brought home. Every one of the 228 abilities inside them was individually evolved to **Absolute**, a rarity above Transcendent, without divine ascension. In the simulation's own tests:
+These seven skills are what the simulated Phill (S999, mortal, about 1.03 sextillion effective attributes) built over Simulation Run 02, compressed into seven Absolute skills and brought home. Every one of the abilities inside them (228 by the System's count, 227 distinct) was individually evolved to **Absolute**, a rarity above Transcendent, without divine ascension. In the simulation's own tests:
 
 - **Concealment:** complete against every divine Circle up to and including Godkings, passive or active. Against Primordials: complete when passive.
 - **Finality:** ends fights against Godkings **immediately** in every tested model. Against Primordials: immediate in some models.
@@ -806,7 +806,7 @@ Those are simulation adjudications, not real fights. The source marks real Primo
 
 ## Open questions (owner)
 1. Confirm these seven as canon and promote them to `Phill_Skills_Reference.md` and `02`.
-2. Skill-slot accounting. The 228-constituent audit (`Phill_Absolute_Constituent_Audit.md`) leaves one owner ruling: the duplicate [The Architecture of Unbounded Cognition]. The 46 constituents the export never names were owner-named on 12 Dec (codes `P-…`).
+2. Done 12 Dec: the constituent audit (`Phill_Absolute_Constituent_Audit.md`; 46 owner-named slots; the 1178 [The Architecture of Unbounded Cognition] ruled a duplicate, so 227 distinct) and the skill-slot accounting (`Phill_Skill_Slot_Accounting.md`; 79 registered skills before, 18 after). Still open: how future Class and Profession skill offers fit the seven.
 3. Strike any "(could)" example you don't want as canon wording.
 
 ---

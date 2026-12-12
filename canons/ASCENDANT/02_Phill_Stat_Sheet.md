@@ -144,7 +144,7 @@ Pools (native only): Health 4,465,520 (Vitality ×10); Mana 5,581,888 (Wisdom ×
 
 ### A4. Skills at a glance
 
-- **Current architecture (12 Dec, owner-confirmed; §1.39): the Seven Absolute skills.** [The Unwritten Hunt] (Class: Desolation, Finality, Godfall, Archery, Arsenal, Opposition, Dominion, Pursuit, Soulwound, Reinforcement); [Inviolable Existence] (Class: Aegis, Restoration, Sanctuary, Continuity, Manifestation, Liberation, Personhood, Preservation); [Beyond the Veil] (Class: Concealment, Knowability, Unwitnessed Action, Shadow, Assassination, Privacy); [Genesis Unbound] (Profession: Artifice, Immaterial Craft, Principle, Worldmaking, Bloodline Forge, Living Legacy, Independent Creation, Workshop, Embodiment); [The Infinite Mind] (Profession: Cognition, Identification, Analysis, Instinct, Precognition, Discovery, Prospective Research, Athenaeum, Language); [Beyond Every Horizon] (Class: Stride, Space, Time, Causality, Possibility, The Answer, Passage); [The Freedom to Become] (Profession: Ascendancy, Apotheosis, Origin, Architecture, Expression, Convergence, Covenant, Potential, Sovereignty). Invocation `[Skill: Aspect + Aspect]`; full aspect descriptions in `skill_sheets/Phill_Seven_Absolute_Skills.md`. **The Transcendence, Class and Profession lists below are now historical lineage:** their active functionality is incorporated into the seven skills (msg 1366) and their names stay for reference, not as separate invocations. Race skills, Bloodlines, Blessing skills, divine faculties and both Authorities remain independent.
+- **Current architecture (12 Dec, owner-confirmed; §1.39): the Seven Absolute skills.** [The Unwritten Hunt] (Class: Desolation, Finality, Godfall, Archery, Arsenal, Opposition, Dominion, Pursuit, Soulwound, Reinforcement); [Inviolable Existence] (Class: Aegis, Restoration, Sanctuary, Continuity, Manifestation, Liberation, Personhood, Preservation); [Beyond the Veil] (Class: Concealment, Knowability, Unwitnessed Action, Shadow, Assassination, Privacy); [Genesis Unbound] (Profession: Artifice, Immaterial Craft, Principle, Worldmaking, Bloodline Forge, Living Legacy, Independent Creation, Workshop, Embodiment); [The Infinite Mind] (Profession: Cognition, Identification, Analysis, Instinct, Precognition, Discovery, Prospective Research, Athenaeum, Language); [Beyond Every Horizon] (Class: Stride, Space, Time, Causality, Possibility, The Answer, Passage); [The Freedom to Become] (Profession: Ascendancy, Apotheosis, Origin, Architecture, Expression, Convergence, Covenant, Potential, Sovereignty). Invocation `[Skill: Aspect + Aspect]`; full aspect descriptions in `skill_sheets/Phill_Seven_Absolute_Skills.md`. **The Transcendence, Class and Profession lists below are now historical lineage:** their active functionality is incorporated into the seven skills (msg 1366) and their names stay for reference, not as separate invocations. Race skills, Bloodlines, Blessing skills, [A Moment Without End] (Divine, standalone; granted by Clara 9 Dec), divine faculties and both Authorities remain independent. Registered skills: 79 before the restructure, 18 after (`skill_sheets/Phill_Skill_Slot_Accounting.md`).
 
 Lineage below: consolidated 4 Dec 2026 from A-grade to divinity (full entries: `skill_sheets/Phill_Skills_Reference.md`).
 - **Transcendences (14, §1.3):** [Desolation of Connection], [Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Precognative Analysis], [Wounds the Soul Remembers], [Identify Beyond Names], [The Answer Beyond Possibility] (evolved from [The Hunter's Answer], 5 Dec), [The Forged Origin], [That Which Was Shall Be Again], [The Principle That Becomes Reality], [Understanding Beyond the Known], [Existence Beyond Necessity].
@@ -176,7 +176,7 @@ Lineage below: consolidated 4 Dec 2026 from A-grade to divinity (full entries: `
 | Need | Section |
 |---|---|
 | Full attribute method and history | §1.2 |
-| **Current skills: the Seven Absolutes** | §1.39; `skill_sheets/Phill_Seven_Absolute_Skills.md` |
+| **Current skills: the Seven Absolutes** | §1.39; `skill_sheets/Phill_Seven_Absolute_Skills.md`; constituents `skill_sheets/Phill_Absolute_Constituent_Audit.md`; slots `skill_sheets/Phill_Skill_Slot_Accounting.md` |
 | Transcendent skill detail (lineage) | §1.3 |
 | Class and Profession skill tables | §1.4, §1.5 |
 | All titles | `skill_sheets/Phill_Titles_Reference.md` (formerly §1.6) |
@@ -1247,9 +1247,26 @@ After dinner at home, Phill and Umbra each presented Novi with the True Blessing
 
 **Scale (simulation adjudications, not real fights).** Concealment complete against every Circle up to Godking; Finality immediate against Godking in every tested model; Godfall 100/100 against all ten Circles; Aegis withstood simultaneous attacks on every defensive layer; real Primordial encounters marked unverified by the source.
 
-**228-constituent audit (12 Dec, `ALT-SYNC-20261212-202`):** `skill_sheets/Phill_Absolute_Constituent_Audit.md`. The count reconciles: 2 Sacred + 127 Divine + 99 Transcendent = 228 (msg 1238). 173 are named on acquisition and 9 more in later messages. 46 fall in three source gaps where the export shows the count rise but not the names: msgs 1118→1120 (+9 T, +22 D), 1134→1138 (+1 T, +2 D) and 1236→1237 (+21 T, a missing exchange). Only 20 have a recorded Absolute name. [The Architecture of Unbounded Cognition] is acquired twice (msgs 1111 and 1178); owner ruling needed. **Owner-named (12 Dec, "confirm all"):** each of the 46 now has a name, coded `P-A01`..`P-C18`. 21 are Divine alternatives the System offered in Run 02 and never showed taken; 25 are new. All 228 are now named.
+**228-constituent audit (12 Dec, `ALT-SYNC-20261212-202`):** `skill_sheets/Phill_Absolute_Constituent_Audit.md`. The count reconciles: 2 Sacred + 127 Divine + 99 Transcendent = 228 (msg 1238). 173 are named on acquisition and 9 more in later messages. 46 fall in three source gaps where the export shows the count rise but not the names: msgs 1118→1120 (+9 T, +22 D), 1134→1138 (+1 T, +2 D) and 1236→1237 (+21 T, a missing exchange). Only 20 have a recorded Absolute name. [The Architecture of Unbounded Cognition] is listed twice (msgs 1111 and 1178); **owner ruling 12 Dec: duplicate**, so the canon holds **227 distinct** constituents (2 Sacred, 126 Divine, 99 Transcendent). The System's tallies counted it twice, and in-world names containing "228" keep their names. **Owner-named (12 Dec, "confirm all"):** each of the 46 now has a name, coded `P-A01`..`P-C18`. 21 are Divine alternatives the System offered in Run 02 and never showed taken; 25 are new. All 227 are now named.
 
-**Still open.** (1) Owner ruling on the duplicate name; (2) skill-slot accounting; (3) the in-session restructuring's numerical reconciliation against Reconciliation 11 and the Homecoming totals (`11` `ALT-HOMECOMING-20261212-197`).
+**Skill-slot accounting (12 Dec, `ALT-SYNC-20261212-204`):** `skill_sheets/Phill_Skill_Slot_Accounting.md`. Registered skills fall from **79 to 18**:
+
+| | Before 1366 | After 1366 |
+| --- | --- | --- |
+| Transcendences | 14 | 0 |
+| Class skills | 30 | 4 |
+| Profession skills | 23 | 3 |
+| Homecoming skill | 1 | 0 |
+| Race skills | 8 | 8 |
+| Skills kept from Blessings | 2 | 2 |
+| [A Moment Without End] | 1 | 1 |
+
+- The four Class skills are [The Unwritten Hunt], [Inviolable Existence], [Beyond the Veil] and [Beyond Every Horizon]. The three Profession skills are [Genesis Unbound], [The Infinite Mind] and [The Freedom to Become].
+- Bloodlines stay at 3.
+- The 58 aspects, the constituents and the 67 former skills use no slot (msgs 1362, 1366).
+- Six former skills crossed between Class and Profession; they are recorded as eligible under 1366.
+
+**Still open.** (1) How future Class and Profession skill offers fit the seven (as an eighth registered skill or as a new aspect); the source does not say; (2) the in-session restructuring's numerical reconciliation against Reconciliation 11 and the Homecoming totals (`11` `ALT-HOMECOMING-20261212-197`).
 
 ## SECTION 2 — History
 

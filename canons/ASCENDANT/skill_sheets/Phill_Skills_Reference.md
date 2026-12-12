@@ -98,6 +98,7 @@
 | [\[The Thousandfold Soul\]](#the-thousandfold-soul) | Unique | Bloodline (Forged) |
 | [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Divine | From [Holder of a Primordial's True Blessing] (kept after the Blessing culminated) |
 | [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) | Divine | From Umbra's True Blessing (kept after it culminated) |
+| [\[A Moment Without End\]](#a-moment-without-end) | Divine | Standalone (granted by Clara, 9 Dec) |
 | [\[Presence Beyond the Horizon\]](#presence-beyond-the-horizon) | Intrinsic divine faculty | Divine faculty |
 | [\[Sanctuary of Self-Determination\]](#sanctuary-of-self-determination) | Intrinsic divine faculty | Divine faculty |
 | [\[The Open Path\]](#the-open-path) | Intrinsic divine faculty | Divine faculty |
@@ -137,7 +138,7 @@
 
 </details>
 
-<details><summary>Divine (39)</summary>
+<details><summary>Divine (40)</summary>
 
 | Skill | Purpose |
 | --- | --- |
@@ -180,6 +181,7 @@
 | [\[The Abyss That Remembers You\]](#the-abyss-that-remembers-you) | Defend against appraisal by reflecting distorted Records back to observers. |
 | [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Conceal or selectively present identity, status and Records. |
 | [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) | Create interactive shadow representations of accessible phenomena for study. |
+| [\[A Moment Without End\]](#a-moment-without-end) | Create an invitation-only sanctuary with adjustable time for shared comfort. |
 
 </details>
 
@@ -424,6 +426,14 @@
 
 </details>
 
+<details><summary>Standalone (1)</summary>
+
+| Skill | Purpose |
+| --- | --- |
+| [\[A Moment Without End\]](#a-moment-without-end) | Create an invitation-only sanctuary with adjustable time for shared comfort. |
+
+</details>
+
 <details><summary>Shared architecture (1)</summary>
 
 | Skill | Purpose |
@@ -447,7 +457,7 @@
 
 ## The Seven Absolute skills (current, 12 Dec)
 
-*Owner-confirmed 12 Dec 2026; `02` §1.39 wins on conflict. Source `TX-ASC-20261212-001` msg 1366. One line per aspect: what it does at full strength, and its source-stated limits. Full descriptions with scale, examples and combinations: `Phill_Seven_Absolute_Skills.md`. The 228 constituents they hold: `Phill_Absolute_Constituent_Audit.md`.*
+*Owner-confirmed 12 Dec 2026; `02` §1.39 wins on conflict. Source `TX-ASC-20261212-001` msg 1366. One line per aspect: what it does at full strength, and its source-stated limits. Full descriptions with scale, examples and combinations: `Phill_Seven_Absolute_Skills.md`. The constituents they hold (227 distinct; the System counted 228): `Phill_Absolute_Constituent_Audit.md`. Where each former skill went, and the slot count (79 registered skills before, 18 after): `Phill_Skill_Slot_Accounting.md`.*
 
 **Invocation:** `[Skill: Aspect + Aspect]`; aspects combine across skills. **Costs:** no mandatory sacrifice; ordinary costs of the action. **Shared:** every aspect is independently accessible, self-developing and may evolve on its own; no predetermined qualitative ceiling.
 
@@ -1591,6 +1601,22 @@
 [↑ Back to index](#quick-index)
 
 ---
+
+[↑ Back to index](#quick-index)
+
+---
+
+## A Moment Without End
+
+*Create an invitation-only sanctuary with adjustable time for shared comfort.*
+
+<!--skill-fold--><details><summary>Divine · Standalone (granted by Clara, 9 Dec) (click to expand)</summary>
+
+**Standalone** · **Rarity:** Divine · granted 9 Dec by Clara from his existing Records (`TX-ASC-20261209-001`, shard 021; "No class or profession skill has been replaced"). Kept standalone by the 12 Dec restructure (`TX-ASC-20261212-001` msg 1366); its temporal mechanisms may cooperate with [Beyond Every Horizon] (msg 1360).
+
+- **Does:** creates an independent sanctuary "shaped by the desire to share comfort, companionship and uninterrupted time". It furnishes itself to each occupant's preferences, with manual changes available to him, and conflicting preferences coexist through separate local adjustments. The passage of time inside can be adjusted according to his understanding, Records and available resources.
+- **Limits:** entry requires invitation; occupants are always free to leave; it imposes no emotional state and does not compromise anyone's autonomy. Spatial, temporal and environmental stability scale with his capabilities. Maximum dilation, capacity and resource costs are untested (source note at grant).
+</details><!--/skill-fold-->
 
 [↑ Back to index](#quick-index)
 

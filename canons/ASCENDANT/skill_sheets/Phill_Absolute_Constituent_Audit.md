@@ -11,7 +11,9 @@
 
 ## Result
 
-**The count reconciles.** 2 Sacred + 127 Divine + 99 Transcendent = 228. This matches msg 1238, which reports "228/228 preserved" and gives "Before" counts of 2, 127 and 99.
+**The System's count reconciles.** 2 Sacred + 127 Divine + 99 Transcendent = 228. This matches msg 1238, which reports "228/228 preserved" and gives "Before" counts of 2, 127 and 99.
+
+**227 distinct constituents (owner ruling, 12 Dec).** The owner ruled that the second listing of [The Architecture of Unbounded Cognition] (msg 1178) is a duplicate of the first (msg 1111). The System's tallies counted it twice, so the canon holds **2 Sacred + 126 Divine + 99 Transcendent = 227** distinct constituents. In-world names that contain "228", such as [The Sovereign of 228 Absolutes] and [The Convergence of 228 Independently Becoming Absolutes], keep the names the System gave them. Row numbers stay 1–228, and row 119 is marked as the duplicate.
 
 **173 constituents are named when acquired.** Each named batch matches the System's running count exactly.
 
@@ -56,11 +58,11 @@
 
 ## Flags for the owner
 
-1. **⚑ The same name is acquired twice.** [The Architecture of Unbounded Cognition] appears at two points:
+1. **⚑ The same name is acquired twice (RESOLVED 12 Dec: duplicate).** [The Architecture of Unbounded Cognition] appears at two points:
    - as the level-100 Profession selection (msgs 1111–1112);
    - in the A-grade Divine set (msgs 1176–1178).
 
-   The 1178 count needs both (+16 D, 95 → 111). Either the System reused the name for a different skill, or the export gives the wrong name for one of them. The audit keeps both rows until you rule.
+   The 1178 count needs both (+16 D, 95 → 111). The 1176 offer describes it as "Further develops cognitive capacity and distributed conceptual processing", a development of the skill he already held. The owner ruled it a duplicate: one constituent (row 43). Row 119 stays in the table only as a record of the System's double count.
 2. **The gaps (RESOLVED 12 Dec).** The owner confirmed all proposed names and placements ("confirm all"). The five reserve names and the two alternates were not used.
 3. **Offered but never acquired, so not constituents:**
    - [Ascendant Legion of One]
@@ -82,7 +84,7 @@
 
    Each now has owner-named ones: P-C18 (Precognition), P-C12 (Language), P-C13 and P-C14 (Architecture).
 
-Skill-slot accounting is a separate item and remains open.
+Skill-slot accounting is done separately in `Phill_Skill_Slot_Accounting.md`.
 
 ## Owner-named constituents for the 46 source-gap slots (confirmed 12 Dec)
 
@@ -233,7 +235,7 @@ Key:
 - **Msg** is where the constituent is acquired, or the span of a gap.
 - **Later forms** lists any recorded evolution and the Absolute name from 1238.
 - **Aspect(s)** is the assistant's sort, and stays provisional until the owner confirms it.
-- **⚑** marks the duplicate name (Flag 1).
+- **⚑** marks the duplicate name (Flag 1). Row 119 is the duplicate listing and is not counted.
 - **`P-…`** marks an owner-named slot: the export shows the slot but not its name.
 
 | # | Rarity | Msg | Batch | Name as acquired | Later forms | Aspect(s) |
@@ -356,7 +358,7 @@ Key:
 | 116 | Divine | 1178 | A-grade Divine | [The Convergence of Sovereign Finalities] | Absolute form not named in 1238 | Arsenal |
 | 117 | Divine | 1178 | A-grade Divine | [The Architect of Retrospective Ascendancy] | Absolute form not named in 1238 | Ascendancy |
 | 118 | Divine | 1178 | A-grade Divine | [The Forge of Unending Records] | Absolute form not named in 1238 | Living Legacy |
-| 119 | Divine | 1178 | A-grade Divine | [The Architecture of Unbounded Cognition] ⚑ | Absolute form not named in 1238 | Cognition |
+| 119 | — (duplicate) | 1178 | A-grade Divine | [The Architecture of Unbounded Cognition] ⚑ | **Duplicate listing of row 43** (owner ruling 12 Dec); not a separate constituent | — |
 | 120 | Divine | 1178 | A-grade Divine | [The Genesis of Convergent Discovery] | Absolute form not named in 1238 | Discovery |
 | 121 | Divine | 1178 | A-grade Divine | [The Architect of Recursive Eternity] | Absolute form not named in 1238 | Time |
 | 122 | Divine | 1178 | A-grade Divine | [The Workshop Beyond Temporal Dependence] | Absolute form not named in 1238 | Workshop |
@@ -513,7 +515,7 @@ The owner-named slots give each of the three at least one (see "Note on real-Pat
 | Genesis Unbound | Independent Creation | 11 | 52, 69, 72, 83, 99, 108, 124, 154, 155, 187, 191 |
 | Genesis Unbound | Workshop | 9 | 13, 20, 21, 55, 100, 122, 190, 202, 204 |
 | Genesis Unbound | Embodiment | 4 | 23, 54, 94, 182 |
-| The Infinite Mind | Cognition | 5 | 15, 43, 119, 166, 190 |
+| The Infinite Mind | Cognition | 4 | 15, 43, 166, 190 |
 | The Infinite Mind | Identification | 2 | 27, 180 |
 | The Infinite Mind | Analysis | 5 | 8, 51, 106, 136, 180 |
 | The Infinite Mind | Instinct | 3 | 143, 179, 195 |
