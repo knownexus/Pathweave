@@ -1247,7 +1247,9 @@ After dinner at home, Phill and Umbra each presented Novi with the True Blessing
 
 **Scale (simulation adjudications, not real fights).** Concealment complete against every Circle up to Godking; Finality immediate against Godking in every tested model; Godfall 100/100 against all ten Circles; Aegis withstood simultaneous attacks on every defensive layer; real Primordial encounters marked unverified by the source.
 
-**Still open.** (1) The 228-constituent migration audit (provisional mapping in the skill sheet's Appendix); (2) skill-slot accounting; (3) the in-session restructuring's numerical reconciliation against Reconciliation 11 and the Homecoming totals (`11` `ALT-HOMECOMING-20261212-197`).
+**228-constituent audit (12 Dec, `ALT-SYNC-20261212-202`):** `skill_sheets/Phill_Absolute_Constituent_Audit.md`. The count reconciles: 2 Sacred + 127 Divine + 99 Transcendent = 228 (msg 1238). 173 are named on acquisition and 9 more in later messages. 46 fall in three source gaps where the export shows the count rise but not the names: msgs 1118→1120 (+9 T, +22 D), 1134→1138 (+1 T, +2 D) and 1236→1237 (+21 T, a missing exchange). Only 20 have a recorded Absolute name. [The Architecture of Unbounded Cognition] is acquired twice (msgs 1111 and 1178); owner ruling needed.
+
+**Still open.** (1) Owner rulings on the audit's unnamed slots and the duplicate name; (2) skill-slot accounting; (3) the in-session restructuring's numerical reconciliation against Reconciliation 11 and the Homecoming totals (`11` `ALT-HOMECOMING-20261212-197`).
 
 ## SECTION 2 — History
 

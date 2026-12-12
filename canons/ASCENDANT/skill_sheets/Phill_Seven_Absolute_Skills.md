@@ -2,7 +2,7 @@
 
 # Phill — The Seven Absolute Skills
 
-**Status: CANON (owner-confirmed 12 Dec 2026: "promote them to the stat sheet and skills reference").** Source: the seven skills and 58 aspects established in-session at `TX-ASC-20261212-001` msg 1366 (owner: "Make them"), together with the simulation's upgrade record that built them (msgs 1040-1242). Authority order: `02_Phill_Stat_Sheet.md` §1.39 lists the seven skills and their aspects and wins on any conflict; `Phill_Skills_Reference.md` mirrors the short form; **this file is the full description of each aspect.** Examples tagged **(could)** are illustrations of what an aspect can do, not events. Still outstanding: the 228-constituent migration audit (the **Appendix** mapping is provisional) and skill-slot accounting. Ledger: `ALT-SYNC-20261212-201`.
+**Status: CANON (owner-confirmed 12 Dec 2026: "promote them to the stat sheet and skills reference").** Source: the seven skills and 58 aspects established in-session at `TX-ASC-20261212-001` msg 1366 (owner: "Make them"), together with the simulation's upgrade record that built them (msgs 1040-1242). Authority order: `02_Phill_Stat_Sheet.md` §1.39 lists the seven skills and their aspects and wins on any conflict; `Phill_Skills_Reference.md` mirrors the short form; **this file is the full description of each aspect.** Examples tagged **(could)** are illustrations of what an aspect can do, not events. The 228 constituents are audited in `Phill_Absolute_Constituent_Audit.md` (`ALT-SYNC-20261212-202`). Still outstanding: skill-slot accounting. Ledger: `ALT-SYNC-20261212-201`.
 
 ## Read this first: how strong these are
 
@@ -806,13 +806,13 @@ Those are simulation adjudications, not real fights. The source marks real Primo
 
 ## Open questions (owner)
 1. Confirm these seven as canon and promote them to `Phill_Skills_Reference.md` and `02`.
-2. The 228-constituent migration audit and skill-slot accounting (the Appendix is a starting point).
+2. Skill-slot accounting. The 228-constituent audit (`Phill_Absolute_Constituent_Audit.md`) leaves two owner rulings: the 46 constituents the export never names, and the duplicate [The Architecture of Unbounded Cognition].
 3. Strike any "(could)" example you don't want as canon wording.
 
 ---
 
-## Appendix — provisional constituent mapping (assistant, for the audit)
-The simulation never assigned constituents to aspects. This table is the assistant's sort by name and description from msgs 1040-1242. Benchmarks: msgs 1202 (concealment), 1204-1206 (finality), 1208-1210 (Godfall), 1212-1214 (Aegis), 1244 (Godking/Primordial readiness), 1248 (time). "(n)" means the record names it without a description. Aspects with no simulation source: Language, Precognition. Aspects with thin sources: Archery, Soulwound, Shadow, Instinct, Bloodline Forge, Embodiment, Potential.
+## Appendix — aspect index (supporting material)
+The per-constituent list, with rarity, message and Absolute name, is `Phill_Absolute_Constituent_Audit.md`; it wins over this table on any constituent. This table also lists supporting material that is not a constituent: titles, characteristics, projects and real-Path lineage. The simulation never assigned constituents to aspects. This table is the assistant's sort by name and description from msgs 1040-1242. Benchmarks: msgs 1202 (concealment), 1204-1206 (finality), 1208-1210 (Godfall), 1212-1214 (Aegis), 1244 (Godking/Primordial readiness), 1248 (time). "(n)" means the record names it without a description. Aspects with no simulation source: Language, Precognition. Aspects with thin sources: Archery, Soulwound, Shadow, Instinct, Bloodline Forge, Embodiment, Potential.
 
 | Aspect | Constituents (old → Absolute form where recorded) |
 | --- | --- |

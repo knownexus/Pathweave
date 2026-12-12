@@ -447,7 +447,7 @@
 
 ## The Seven Absolute skills (current, 12 Dec)
 
-*Owner-confirmed 12 Dec 2026; `02` §1.39 wins on conflict. Source `TX-ASC-20261212-001` msg 1366. One line per aspect: what it does at full strength, and its source-stated limits. Full descriptions with scale, examples and combinations: `Phill_Seven_Absolute_Skills.md`.*
+*Owner-confirmed 12 Dec 2026; `02` §1.39 wins on conflict. Source `TX-ASC-20261212-001` msg 1366. One line per aspect: what it does at full strength, and its source-stated limits. Full descriptions with scale, examples and combinations: `Phill_Seven_Absolute_Skills.md`. The 228 constituents they hold: `Phill_Absolute_Constituent_Audit.md`.*
 
 **Invocation:** `[Skill: Aspect + Aspect]`; aspects combine across skills. **Costs:** no mandatory sacrifice; ordinary costs of the action. **Shared:** every aspect is independently accessible, self-developing and may evolve on its own; no predetermined qualitative ceiling.
 
