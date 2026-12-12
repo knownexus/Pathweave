@@ -806,13 +806,13 @@ Those are simulation adjudications, not real fights. The source marks real Primo
 
 ## Open questions (owner)
 1. Confirm these seven as canon and promote them to `Phill_Skills_Reference.md` and `02`.
-2. Skill-slot accounting. The 228-constituent audit (`Phill_Absolute_Constituent_Audit.md`) leaves two owner rulings: the proposed names for the 46 constituents the export never names (codes `P-…`), and the duplicate [The Architecture of Unbounded Cognition].
+2. Skill-slot accounting. The 228-constituent audit (`Phill_Absolute_Constituent_Audit.md`) leaves one owner ruling: the duplicate [The Architecture of Unbounded Cognition]. The 46 constituents the export never names were owner-named on 12 Dec (codes `P-…`).
 3. Strike any "(could)" example you don't want as canon wording.
 
 ---
 
 ## Appendix — aspect index (supporting material)
-The per-constituent list, with rarity, message and Absolute name, is `Phill_Absolute_Constituent_Audit.md`; it wins over this table on any constituent. This table also lists supporting material that is not a constituent: titles, characteristics, projects and real-Path lineage. The simulation never assigned constituents to aspects. This table is the assistant's sort by name and description from msgs 1040-1242. Benchmarks: msgs 1202 (concealment), 1204-1206 (finality), 1208-1210 (Godfall), 1212-1214 (Aegis), 1244 (Godking/Primordial readiness), 1248 (time). "(n)" means the record names it without a description. Aspects with no simulation source: Language, Precognition. Aspects with thin sources: Archery, Soulwound, Shadow, Instinct, Bloodline Forge, Embodiment, Potential.
+The per-constituent list, with rarity, message and Absolute name, is `Phill_Absolute_Constituent_Audit.md`; it wins over this table on any constituent. This table also lists supporting material that is not a constituent: titles, characteristics, projects and real-Path lineage. The simulation never assigned constituents to aspects. This table is the assistant's sort by name and description from msgs 1040-1242. Benchmarks: msgs 1202 (concealment), 1204-1206 (finality), 1208-1210 (Godfall), 1212-1214 (Aegis), 1244 (Godking/Primordial readiness), 1248 (time). "(n)" means the record names it without a description. Aspects with no source-named constituent: Language, Precognition (each now has an owner-named one, 12 Dec). Aspects with thin sources: Archery, Soulwound, Shadow, Instinct, Bloodline Forge, Embodiment, Potential (most gained owner-named constituents; see the audit).
 
 | Aspect | Constituents (old → Absolute form where recorded) |
 | --- | --- |
@@ -853,11 +853,11 @@ The per-constituent list, with rarity, message and Absolute name, is `Phill_Abso
 | Identification | Eye of Conceptual Perfection (n); Self Beyond the Possibility of Impersonation |
 | Analysis | Understanding Beyond the Known → Understanding Beyond Its Own Sovereignty; Understanding Beyond the Sovereignty of Opposition; Foundation That Fails; Understanding Without Limit (n) |
 | Instinct | adaptive-countermeasure lines of Godfall and Aegis; Cognition That Need Never Be Overwhelmed |
-| Precognition | none (real-Path aspect) |
+| Precognition | real-Path aspect; owner-named constituent [The Future Beyond the Foundations of Uncertainty] (audit P-C18) |
 | Discovery | Discovery Beyond the Necessity of Sequence → Beyond the Foundations of Sequential Understanding; Discovery That Refines Discovery; Discovery Beyond the Necessity of Ignorance; Genesis of Autonomous Research → Genesis That Authors Its Own Discovery; Genesis of Independent Discovery (n); Genesis of Convergent Discovery (n); Architecture of Infinite Inquiry (n) |
 | Prospective Research | Genesis Nexus prospective research; That Which Could Be Shall Become (prospective side) |
 | Athenaeum | Unwitnessed Athenaeum; Sovereignty Beyond the Foundations of Truth; Truth That Need Not Cross the Boundary; Recursive Genesis Network |
-| Language | none (real-Path aspect) |
+| Language | real-Path aspect; owner-named constituent [The Meaning Beyond the Necessity of Language] (audit P-C12) |
 | Stride | Stride Beyond the Causal Horizon → Passage That Authors Its Own Continuity |
 | Space | Hunt Beyond Spatial Dominion (n); Architect of Unbounded Temporal Depth (n) |
 | Time | Artisan Beyond Time; Genesis Beyond the Sovereignty of Time → Genesis of Self-Transcending Eternity; Eternity That Begets Eternity; Artisan of Nested Eternities (n); Eternity Beyond Temporal Architecture (n); Sovereign Artisan of All Moments (n); Hunter Who Exists Beyond the Moment (n) |
