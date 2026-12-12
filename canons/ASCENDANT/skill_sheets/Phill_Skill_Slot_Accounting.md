@@ -15,8 +15,8 @@
 | Category | Before 1366 | After 1366 | Basis |
 | --- | --- | --- | --- |
 | Transcendences | 14 | 0 | Folded into the seven as lineage (1366) |
-| Class skills ([Guardian of the Inviolable Choice]) | 30 | **4** | [The Unwritten Hunt], [Inviolable Existence], [Beyond the Veil] and [Beyond Every Horizon], each "Absolute · Class Skill" (1366) |
-| Profession skills ([Architect of Unbound Horizons]) | 23 | **3** | [Genesis Unbound], [The Infinite Mind] and [The Freedom to Become], each "Absolute · Profession Skill" (1366) |
+| Class skills ([Guardian of the Inviolable Choice], now [Unwritten Guardian of the Inviolable Choice]) | 30 | **4** | [The Unwritten Hunt], [Inviolable Existence], [Beyond the Veil] and [Beyond Every Horizon], each "Absolute · Class Skill" (1366) |
+| Profession skills ([Architect of Unbound Horizons], now [Genesis Architect of Unbound Horizons]) | 23 | **3** | [Genesis Unbound], [The Infinite Mind] and [The Freedom to Become], each "Absolute · Profession Skill" (1366) |
 | Homecoming skill [The Sovereignty of Infinitely Self-Authoring Existence] | 1 | 0 | "Registered skill slots: 1" (1356); "Your consolidated skill's designation disappears from the active interface" (1366) |
 | Race skills ([Eidolon of Unbound Becoming]) | 8 | 8 | "Racial skills and intrinsic growth: Retained"; passive effects must not be lost (1360, 1366) |
 | Skills kept from Blessings ([Shroud of the Primordial], [The Shadow Cast by All Things]) | 2 | 2 | "Blessing-derived skill provenance: Retained" (1366). Their compatible functionality informs [Beyond the Veil] without consuming them (1360). |

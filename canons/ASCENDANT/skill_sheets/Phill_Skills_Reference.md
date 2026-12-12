@@ -446,7 +446,7 @@
 <!--skill-views:end-->
 
 
-**Phill now (5 Dec 2026, Day 110): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (4,000 from 6 Dec, `02` §1.37; was 1,874; Unique Lifeform, ×6.0), Class **[Guardian of the Inviolable Choice]** (4,000; was 1,752), Profession **[Architect of Unbound Horizons]** (4,000; was 1,996); **Fourth Circle**; **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. Chosen: Aven, Clara, Novi.
+**Phill now (5 Dec 2026, Day 110): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (4,000 from 6 Dec, `02` §1.37; was 1,874; Unique Lifeform, ×6.0), Class **[Guardian of the Inviolable Choice]** (4,000; was 1,752; **[Unwritten Guardian of the Inviolable Choice]** from 12 Dec, `02` §1.39), Profession **[Architect of Unbound Horizons]** (4,000; was 1,996; **[Genesis Architect of Unbound Horizons]** from 12 Dec); **Fourth Circle**; **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. Chosen: Aven, Clara, Novi.
 
 **How this sheet is organised:** each track lists **every skill he holds now**, whatever grade it was gained at. Skills gained at A-grade, S-grade and divinity are all simply his Class, Profession or Race skills. When a skill evolved, the new skill **replaces** the old entry and names its predecessor; the old skill no longer exists (the full chain is in [History of skill changes](#history-of-skill-changes)). The System confirmed at each evolution that existing skills not evolved are kept (`TX-ASC-20261203-082`, `-084`, `-092`).
 
@@ -763,7 +763,7 @@
 
 <!--category-fold--><details open><summary><b>View class skills (30 entries)</b></summary>
 
-**[Guardian of the Inviolable Choice]** (Divine, level 1,346). Path of the Class: Relentless Hunter (Ch. 1) → … → [Relentless Hunter of the Living Principle] (B) → [Assassin of the Unseen Conclusion] (A, 21 Nov) → [Assassin of the Unwritten Future] (S, 3 Dec) → [Guardian of the Inviolable Choice] (Divine, 3 Dec). Thirty Class skills, alphabetical ([Sanctuary Beyond the Reach of Harm] added 5 Dec). The Class-born Transcendences ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Wounds the Soul Remembers]) are under Transcendences.
+**[Guardian of the Inviolable Choice]** (Divine, level 1,346). Path of the Class: Relentless Hunter (Ch. 1) → … → [Relentless Hunter of the Living Principle] (B) → [Assassin of the Unseen Conclusion] (A, 21 Nov) → [Assassin of the Unwritten Future] (S, 3 Dec) → [Guardian of the Inviolable Choice] (Divine, 3 Dec) → **[Unwritten Guardian of the Inviolable Choice]** (Divine, 12 Dec, Project Homecoming; `02` §1.39). Thirty Class skills, alphabetical ([Sanctuary Beyond the Reach of Harm] added 5 Dec). The Class-born Transcendences ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Wounds the Soul Remembers]) are under Transcendences.
 
 ### Archery Beyond the Foundations of Existence
 
@@ -1136,7 +1136,7 @@
 
 <!--category-fold--><details open><summary><b>View profession skills (23 entries)</b></summary>
 
-**[Architect of Unbound Horizons]** (Divine, level 1,544). Path: … → [Crafter of Unbound Worth] (B, 1 Nov) → [Maker of Independent Foundations] (A, 21 Nov) → [Architect of Unbound Potential] (S, 3 Dec) → [Architect of Unbound Horizons] (Divine, 3 Dec). Twenty-three Profession skills, alphabetical. The Profession-born Transcendences ([That Which Was Shall Be Again], [The Principle That Becomes Reality]) are under Transcendences. The A-grade selections were [The Heir Without a Chain] (now [The Creation That Surpasses Its Maker]), [A Principle Given Form] (now the 12th Transcendence), [The Shape of the Untouchable] (now [The Craft of the Immaterial World]) and [The Form That Carries No Shape] (selection 4's result notification is not on page; its offer text is used).
+**[Architect of Unbound Horizons]** (Divine, level 1,544). Path: … → [Crafter of Unbound Worth] (B, 1 Nov) → [Maker of Independent Foundations] (A, 21 Nov) → [Architect of Unbound Potential] (S, 3 Dec) → [Architect of Unbound Horizons] (Divine, 3 Dec) → **[Genesis Architect of Unbound Horizons]** (Divine, 12 Dec, Project Homecoming; `02` §1.39). Twenty-three Profession skills, alphabetical. The Profession-born Transcendences ([That Which Was Shall Be Again], [The Principle That Becomes Reality]) are under Transcendences. The A-grade selections were [The Heir Without a Chain] (now [The Creation That Surpasses Its Maker]), [A Principle Given Form] (now the 12th Transcendence), [The Shape of the Untouchable] (now [The Craft of the Immaterial World]) and [The Form That Carries No Shape] (selection 4's result notification is not on page; its offer text is used).
 
 ### Architecture Beyond the Foundations of Reality
 
