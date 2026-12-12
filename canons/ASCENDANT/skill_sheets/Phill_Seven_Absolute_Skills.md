@@ -806,7 +806,7 @@ Those are simulation adjudications, not real fights. The source marks real Primo
 
 ## Open questions (owner)
 1. Confirm these seven as canon and promote them to `Phill_Skills_Reference.md` and `02`.
-2. Skill-slot accounting. The 228-constituent audit (`Phill_Absolute_Constituent_Audit.md`) leaves two owner rulings: the 46 constituents the export never names, and the duplicate [The Architecture of Unbounded Cognition].
+2. Skill-slot accounting. The 228-constituent audit (`Phill_Absolute_Constituent_Audit.md`) leaves two owner rulings: the proposed names for the 46 constituents the export never names (codes `P-…`), and the duplicate [The Architecture of Unbounded Cognition].
 3. Strike any "(could)" example you don't want as canon wording.
 
 ---

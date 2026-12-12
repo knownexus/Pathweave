@@ -6,6 +6,7 @@
 - **Authority:** `02_Phill_Stat_Sheet.md` §1.39 wins, then `Phill_Skills_Reference.md`, then `Phill_Seven_Absolute_Skills.md`, then this file.
 - **What comes from the export:** rarity, message number, batch and every name. Each name was checked by string search against the export.
 - **What the assistant added:** the **Aspect(s)** column. The simulation never assigned constituents to aspects, so that column stays provisional until the owner confirms it.
+- **Proposed names (12 Dec, PENDING owner):** every one of the 46 unnamed slots now carries a proposed name, marked `P-…`; see "Proposed names for the 46 unnamed slots". None is canon until the owner confirms it.
 - **Ledger:** `ALT-SYNC-20261212-202`.
 
 ## Result
@@ -60,10 +61,7 @@
    - in the A-grade Divine set (msgs 1176–1178).
 
    The 1178 count needs both (+16 D, 95 → 111). Either the System reused the name for a different skill, or the export gives the wrong name for one of them. The audit keeps both rows until you rule.
-2. **The gaps.** There are three options:
-   - leave the 46 unnamed slots as recorded source gaps (the total stays 228 either way);
-   - name them yourself;
-   - ask the assistant to propose names from the gap batches' context. Gap A is the C-grade evolution and the Class 130–150 and Profession 160–190 selections. Gap B is the B-grade assassin-Class research. Gap C is the missing exchange before 1237.
+2. **The gaps.** The assistant has proposed a name for each of the 46 unnamed slots (below; PENDING). You can confirm them all, confirm some, rename any by its code, or leave slots as recorded source gaps. The total stays 228 either way.
 3. **Offered but never acquired, so not constituents:**
    - [Ascendant Legion of One]
    - [The Hunt That Outlives Its Battlefield]
@@ -83,6 +81,128 @@
    - Architecture is built from the Dominion of Architecture and intrinsic characteristics, not from constituents.
 
 Skill-slot accounting is a separate item and remains open.
+
+## Proposed names for the 46 unnamed slots (assistant, PENDING owner)
+
+The owner asked for proposals on 12 Dec. Nothing here changes a count, a rarity or the Absolute evolution: every slot already exists and became Absolute at 1238. Only the names, and where noted the placement, are proposed. They come in three tiers by strength of evidence.
+
+### Placement of the six gap constituents named later
+
+These names are in the source; only which gap they belong to is proposed.
+
+- **Gap B:**
+  - [The Victory That Need Never Have Been] (T). It is first named at 1146, in the integration of the assassin Class with prospective restoration. That matches refinement III of the B-grade research at 1136, "Sovereignty over Attainable Conclusions".
+  - [The Hunt of Convergent Transcendence] (Divine slot). The 1136 design lists "Convergence Beyond Form: unified application of compatible Transcendent principles", and 1148 names this skill as supporting exactly that, together with the assassin Class.
+- **Gap A:** the other four: [Discovery Beyond the Necessity of Sequence], [The Principle Beyond Its Own Limit], [Creation Beyond the Prescribed Outcome] (all T) and [The Genesis of Autonomous Research] (D).
+
+### Tier 1: Gap C's private three (already named)
+
+No proposal is needed. They support the reading of Gap C: msg 1236 ends by naming three outstanding Homecoming avenues (passive endpoint authentication, complete convergence preparation, independent escape architecture). The three private foundations in 1238's table (identity, threshold, destination) line up with them. So the missing exchange carried that work out.
+
+### Tier 2: Gap A's 21 unnamed Divine slots (names the System offered)
+
+**Basis.** Each selection level offered three options. Phill took one and then repeatedly reclaimed the alternatives through [That Which Could Be Shall Become], while [Beyond the Paths Not Taken] kept them perceptible (1076, 1094, 1113–1114, 1133–1134). After those reclaims, **26 Divine alternatives** offered at msgs 1054, 1072, 1090 and 1110 were still unclaimed. Gap A sits where finishing that pattern would fall: after the last D-grade reclaim (1114) and before the C-grade menus (1130), whose options are all new names. The proposal uses 21 of the 26.
+
+**Held in reserve (5).** Each closely duplicates a skill he already had. Swap any of them in if you prefer:
+
+| Offered | Name | Why held back |
+| --- | --- | --- |
+| 1054 | [The Unwritten Battlefield] | overlaps [The Dominion of the Unwritten Battlefield] |
+| 1054 | [Sovereignty of the Living Hunt] | overlaps [The Authority of the Living Hunt] |
+| 1054 | [The Self-Refining Workshop] | overlaps [The Workshop That Creates Itself] |
+| 1072 | [The Artisan Beyond Temporal Boundaries] | overlaps [The Artisan Beyond Time] and [The Battlefield Beyond Time] |
+| 1090 | [The Hunter Across All Moments] | overlaps [The Hunter Who Exists Beyond the Moment] and [The Hunt Across Unwritten Histories] |
+
+The five Sacred alternatives at 1054 are excluded, because the Sacred count never moves from 2.
+
+| Code | Offered | Name | Aspect(s) |
+| --- | --- | --- | --- |
+| P-A07 | 1054, Class 10 | [Arrows Beyond the Inevitable] | Archery |
+| P-A08 | 1054, Class 30 | [The Arsenal of Unwritten Victory] | Arsenal |
+| P-A09 | 1054, Profession 10 | [The Forge of Attainable Completion] | Artifice, Restoration |
+| P-A10 | 1054/1072, Profession 30/60 | [The Foundation Without Dependency] | Independent Creation |
+| P-A11 | 1054/1072, Profession 30/70 | [The Forge of Earned Possibility] | Artifice |
+| P-A12 | 1072, Profession 50 | [The Infinite Material Palette] | Artifice, Principle |
+| P-A13 | 1072, Profession 60 | [The Architecture of Distributed Creation] | Workshop, Cognition |
+| P-A14 | 1072, Profession 80 | [The Genesis of Independent Foundations] | Independent Creation, Worldmaking |
+| P-A15 | 1072, Profession 80 | [The Artisan of Living Principles] | Principle, Living Legacy |
+| P-A16 | 1072, Profession 90 | [The Genesis of Unbounded Horizons] | Worldmaking |
+| P-A17 | 1090, Class 60 | [The Defence That Need Never Fail] | Aegis |
+| P-A18 | 1090, Class 80 | [The Hunt That Refines Itself] | Pursuit, Instinct |
+| P-A19 | 1090, Class 80 | [The End Before the Beginning] | Causality, Aegis |
+| P-A20 | 1110, Class 100 | [The Hunt Across Unwritten Histories] | Pursuit, Causality |
+| P-A21 | 1110, Class 100 | [The Sovereign's Absolute Continuity] | Continuity, Manifestation |
+| P-A22 | 1110, Class 110 | [The Dominion That Denies Defeat] | Aegis, Dominion |
+| P-A23 | 1110, Profession 100 | [The Genesis of Sovereign Realities] | Worldmaking, Sovereignty |
+| P-A24 | 1110, Profession 100 | [The Forge of Unwritten Masterpieces] | Artifice |
+| P-A25 | 1110, Profession 110 | [The Continuity of Unending Creation] | Workshop |
+| P-A26 | 1110, Profession 110 | [The Artisan Beyond Scale] | Artifice, Space |
+| P-A27 | 1110, Profession 130 | [The Architecture of Infinite Workshops] | Workshop |
+
+### Tier 3: new names (25)
+
+These names do not appear in the export. They follow the run's naming style for each stage:
+
+- "X Beyond Y" and "X That Y" at C- and B-grade;
+- "Beyond the Foundations of", "Beyond the Necessity of" and "That Authors Its Own" at S-grade.
+
+Where the context allows, they go to aspects the source leaves thin or empty.
+
+**Gap A, 6 Transcendent.** Context: the D-grade Class [Sovereign of the Hunt Beyond Causality] and Profession [Genesis Sovereign of Attainable Existence], heading into the C-grade evolution and the racial characteristic [Existential Authorship] (1120).
+
+| Code | Name | Aspect(s) | Basis |
+| --- | --- | --- | --- |
+| P-A01 | [The Wound That Outlasts Its Cause] | Soulwound | injuries that persist once their cause is severed; fits the D-grade Class [Sovereign of the Hunt Beyond Causality] |
+| P-A02 | [The Arrow That Has Already Arrived] | Archery, Causality | a shot whose arrival precedes its release; same Class |
+| P-A03 | [The Instinct Beyond Deliberation] | Instinct | understanding acting faster than thought; the hunt-refinement line of 1090 |
+| P-A04 | [The Eye Beyond Concealed Foundations] | Identification, Analysis | perceives what a thing rests on even when hidden; follows [The Eye of Conceptual Perfection] |
+| P-A05 | [The Sanctuary Beyond Hostile Causality] | Sanctuary | ground that hostile causes cannot reach; the Profession's attainable-existence line |
+| P-A06 | [The Form Beyond Prescribed Existence] | Embodiment | bodies and beings built outside their prescribed form; fits the C-grade racial characteristic [Existential Authorship] |
+
+**Gap B, 1 Divine.** Context: the B-grade assassin-Class research at 1136.
+
+| Code | Name | Aspect(s) | Basis |
+| --- | --- | --- | --- |
+| P-B01 | [The Assassin Beyond Manifested Presence] | Assassination, Manifestation | refinement I at 1136 (Independence from Manifestation) of the B-grade assassin Class |
+
+**Gap C, 18 Transcendent.** This reconstructs the missing exchange from 1238 and 1240:
+
+- It originated the Dominions of Ascendancy and Origin. Neither is named before 1238, and 1240 credits "three new domains"; the third is Architecture, realised at 1238.
+- It refined the Authority, the Bloodline and the Trinity (1240's progression table).
+- The Regalia contributed "Eighteen Transcendent developments" (1240).
+
+The proposal gives six to each new domain and folds the Authority, Bloodline, Trinity and Regalia refinements into them.
+
+| Code | Name | Aspect(s) | Basis |
+| --- | --- | --- | --- |
+| P-C01 | [The Ascendancy Beyond the Foundations of Grade] | Ascendancy | Dominion of Ascendancy (originated in the missing exchange) |
+| P-C02 | [The Becoming That Authors Its Own Threshold] | Ascendancy, Potential | Dominion of Ascendancy |
+| P-C03 | [The Apotheosis That Authors Its Own Rarity] | Apotheosis | Dominion of Ascendancy; prepares the Absolute evolution |
+| P-C04 | [The Potential Beyond the Necessity of Inheritance] | Potential | Dominion of Ascendancy |
+| P-C05 | [The Lineage That Authors Its Own Inheritance] | Bloodline Forge | 1240 "Independent Bloodline refinement" |
+| P-C06 | [The Sovereignty Beyond the Necessity of Divine Ascension] | Sovereignty, Apotheosis | 1240 title [The Mortal Who Became Absolute] |
+| P-C07 | [The Origin Beyond the Necessity of Precedent] | Origin | Dominion of Origin (originated in the missing exchange) |
+| P-C08 | [The Expression Beyond the Foundations of Medium] | Expression | Dominion of Origin |
+| P-C09 | [The Principle That Authors Its Own Foundations] | Principle | Dominion of Origin |
+| P-C10 | [The Covenant That Authors Its Own Continuance] | Covenant | Dominion of Origin |
+| P-C11 | [The Authority Beyond the Foundations of Its Own Definition] | Sovereignty | 1240 "Independent Authority refinement"; title [The Authority That Defines Itself] |
+| P-C12 | [The Meaning Beyond the Necessity of Language] | Language | Dominion of Origin; see note on real-Path aspects |
+| P-C13 | [The Architecture That Authors Its Own Restructuring] | Architecture | Dominion of Architecture (realised at 1238) |
+| P-C14 | [The Integration Beyond the Possibility of Loss] | Architecture, Preservation | Dominion of Architecture; lossless restructuring |
+| P-C15 | [The Convergence Beyond the Necessity of Dependence] | Convergence | 1240 "Trinity of Infinite Sovereignty refinement" |
+| P-C16 | [The Trinity Beyond the Foundations of Separation] | Convergence | 1240 "Trinity of Infinite Sovereignty refinement" |
+| P-C17 | [The Equipment That Shares Its Bearer's Becoming] | Living Legacy | 1240 Regalia: "Eighteen Transcendent developments" |
+| P-C18 | [The Future Beyond the Foundations of Uncertainty] | Precognition | Absolute research; see note on real-Path aspects |
+
+### Note on real-Path aspects
+
+P-C12 (Language) and P-C18 (Precognition) would give two real-Path aspects a simulated constituent for the first time. If you want those aspects to stay purely real-Path, use these alternates instead:
+- P-C12: [The Sovereignty of Self-Authored Domains] (Origin).
+- P-C18: [The Horizon Beyond Every Prescribed Domain] (Expression).
+
+### How to rule
+
+Any of these works: "confirm all"; "confirm tiers 1–2"; "use the alternates for P-C12 and P-C18"; "swap P-A12 for [The Self-Refining Workshop]"; or rename by code. Confirmed names move into the table as source-gap constituents named by the owner, and `02` §1.39 is updated.
 
 ## Running count (System tables)
 
@@ -116,6 +236,7 @@ Key:
 - **Later forms** lists any recorded evolution and the Absolute name from 1238.
 - **Aspect(s)** is the assistant's sort, and stays provisional until the owner confirms it.
 - **⚑** marks the duplicate name (Flag 1).
+- **`P-…`** marks a proposed name for an unnamed slot (PENDING owner). Its aspects are marked "(proposed)".
 
 | # | Rarity | Msg | Batch | Name as acquired | Later forms | Aspect(s) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -292,131 +413,135 @@ Key:
 | 171 | Divine | 1226 | S-grade Divine | [The Genesis of Reciprocally Transcending Sovereignties] | Absolute form not named in 1238 | Convergence |
 | 172 | Transcendent | 1232 | Project Homecoming (private) | [The Sovereignty Beyond the Separation of Self] (offered as [The Sovereignty of Unbroken Self-Convergence]) | **Absolute:** The Self That Authors Its Own Unbroken Continuity | Preservation, Passage |
 | 173 | Transcendent | 1236 | Project Homecoming (private) | [The Sovereignty Beyond the Foundations of Truth] (offered as [The Sovereignty of Unmediated Truth]) | **Absolute:** The Truth Beyond the Necessity of Witness | Athenaeum |
-| 174 | Transcendent | 1118→1138 | GAP A or B (named later, msg 1146) | [The Victory That Need Never Have Been] | Finality Beyond the Sovereignty of Possibility (1150); **Absolute:** Finality That Authors the Foundations of Its Own Attainability | Finality |
-| 175 | Transcendent | 1118→1138 | GAP A or B (named later, msg 1144) | [Discovery Beyond the Necessity of Sequence] | **Absolute:** Discovery Beyond the Foundations of Sequential Understanding | Discovery |
-| 176 | Transcendent | 1118→1138 | GAP A or B (named later, msg 1156) | [The Principle Beyond Its Own Limit] | Absolute form not named in 1238 | Principle |
-| 177 | Transcendent | 1118→1138 | GAP A or B (named later, msg 1156) | [Creation Beyond the Prescribed Outcome] | Absolute form not named in 1238 | Possibility |
-| 178 | Divine | 1118→1138 | GAP A or B (named later, msg 1238 (Phase II, Divine)) | [The Genesis of Autonomous Research] | **Absolute:** The Genesis That Authors Its Own Discovery | Discovery |
-| 179 | Divine (rarity not stated) | 1118→1138 | GAP A or B (named later, msg 1148 (rarity not stated)) | [The Hunt of Convergent Transcendence] | Absolute form not named | Convergence |
-| 180 | Transcendent | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 181 | Transcendent | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 182 | Transcendent | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 183 | Transcendent | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 184 | Transcendent | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 185 | Transcendent | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 186 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 187 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 188 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 189 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 190 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 191 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 192 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 193 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 194 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 195 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 196 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 197 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 198 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 199 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 200 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 201 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 202 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 203 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 204 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 205 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 206 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
-| 207 | Divine | 1118→1138 | GAP A or B | *unnamed in the export* | — | — |
+| 174 | Transcendent | 1118→1120 | GAP A (placement proposed; named at 1144) | [Discovery Beyond the Necessity of Sequence] | **Absolute:** Discovery Beyond the Foundations of Sequential Understanding | Discovery |
+| 175 | Transcendent | 1118→1120 | GAP A (placement proposed; named at 1156) | [The Principle Beyond Its Own Limit] | Absolute form not named in 1238 | Principle |
+| 176 | Transcendent | 1118→1120 | GAP A (placement proposed; named at 1156) | [Creation Beyond the Prescribed Outcome] | Absolute form not named in 1238 | Possibility |
+| 177 | Transcendent | 1118→1120 | GAP A | *unnamed in the export* → **proposed (new):** [The Wound That Outlasts Its Cause] `P-A01` | — | Soulwound (proposed) |
+| 178 | Transcendent | 1118→1120 | GAP A | *unnamed in the export* → **proposed (new):** [The Arrow That Has Already Arrived] `P-A02` | — | Archery, Causality (proposed) |
+| 179 | Transcendent | 1118→1120 | GAP A | *unnamed in the export* → **proposed (new):** [The Instinct Beyond Deliberation] `P-A03` | — | Instinct (proposed) |
+| 180 | Transcendent | 1118→1120 | GAP A | *unnamed in the export* → **proposed (new):** [The Eye Beyond Concealed Foundations] `P-A04` | — | Identification, Analysis (proposed) |
+| 181 | Transcendent | 1118→1120 | GAP A | *unnamed in the export* → **proposed (new):** [The Sanctuary Beyond Hostile Causality] `P-A05` | — | Sanctuary (proposed) |
+| 182 | Transcendent | 1118→1120 | GAP A | *unnamed in the export* → **proposed (new):** [The Form Beyond Prescribed Existence] `P-A06` | — | Embodiment (proposed) |
+| 183 | Divine | 1118→1120 | GAP A (placement proposed; named at 1238 (Phase II, Divine)) | [The Genesis of Autonomous Research] | **Absolute:** The Genesis That Authors Its Own Discovery | Discovery |
+| 184 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1054, Class 10):** [Arrows Beyond the Inevitable] `P-A07` | — | Archery (proposed) |
+| 185 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1054, Class 30):** [The Arsenal of Unwritten Victory] `P-A08` | — | Arsenal (proposed) |
+| 186 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1054, Profession 10):** [The Forge of Attainable Completion] `P-A09` | — | Artifice, Restoration (proposed) |
+| 187 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1054/1072, Profession 30/60):** [The Foundation Without Dependency] `P-A10` | — | Independent Creation (proposed) |
+| 188 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1054/1072, Profession 30/70):** [The Forge of Earned Possibility] `P-A11` | — | Artifice (proposed) |
+| 189 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1072, Profession 50):** [The Infinite Material Palette] `P-A12` | — | Artifice, Principle (proposed) |
+| 190 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1072, Profession 60):** [The Architecture of Distributed Creation] `P-A13` | — | Workshop, Cognition (proposed) |
+| 191 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1072, Profession 80):** [The Genesis of Independent Foundations] `P-A14` | — | Independent Creation, Worldmaking (proposed) |
+| 192 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1072, Profession 80):** [The Artisan of Living Principles] `P-A15` | — | Principle, Living Legacy (proposed) |
+| 193 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1072, Profession 90):** [The Genesis of Unbounded Horizons] `P-A16` | — | Worldmaking (proposed) |
+| 194 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1090, Class 60):** [The Defence That Need Never Fail] `P-A17` | — | Aegis (proposed) |
+| 195 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1090, Class 80):** [The Hunt That Refines Itself] `P-A18` | — | Pursuit, Instinct (proposed) |
+| 196 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1090, Class 80):** [The End Before the Beginning] `P-A19` | — | Causality, Aegis (proposed) |
+| 197 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1110, Class 100):** [The Hunt Across Unwritten Histories] `P-A20` | — | Pursuit, Causality (proposed) |
+| 198 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1110, Class 100):** [The Sovereign's Absolute Continuity] `P-A21` | — | Continuity, Manifestation (proposed) |
+| 199 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1110, Class 110):** [The Dominion That Denies Defeat] `P-A22` | — | Aegis, Dominion (proposed) |
+| 200 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1110, Profession 100):** [The Genesis of Sovereign Realities] `P-A23` | — | Worldmaking, Sovereignty (proposed) |
+| 201 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1110, Profession 100):** [The Forge of Unwritten Masterpieces] `P-A24` | — | Artifice (proposed) |
+| 202 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1110, Profession 110):** [The Continuity of Unending Creation] `P-A25` | — | Workshop (proposed) |
+| 203 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1110, Profession 110):** [The Artisan Beyond Scale] `P-A26` | — | Artifice, Space (proposed) |
+| 204 | Divine | 1118→1120 | GAP A | *unnamed in the export* → **proposed (offered 1110, Profession 130):** [The Architecture of Infinite Workshops] `P-A27` | — | Workshop (proposed) |
+| 205 | Transcendent | 1134→1138 | GAP B (placement proposed; named at 1146) | [The Victory That Need Never Have Been] | Finality Beyond the Sovereignty of Possibility (1150); **Absolute:** Finality That Authors the Foundations of Its Own Attainability | Finality |
+| 206 | Divine (rarity not stated) | 1134→1138 | GAP B (placement proposed; named at 1148 (rarity not stated)) | [The Hunt of Convergent Transcendence] | Absolute form not named in 1238 | Convergence |
+| 207 | Divine | 1134→1138 | GAP B | *unnamed in the export* → **proposed (new):** [The Assassin Beyond Manifested Presence] `P-B01` | — | Assassination, Manifestation (proposed) |
 | 208 | Transcendent | 1236→1238 | GAP C, private (named only in 1238's private table) | [Sovereignty Beyond the Foundations of Identity] | **Absolute:** The Sovereignty of Irreducible and Unbroken Selfhood | Preservation, Continuity |
 | 209 | Transcendent | 1236→1238 | GAP C, private (named only in 1238's private table) | [Threshold Beyond the Necessity of Passage] | **Absolute:** The Threshold That Authors Its Own Traversability | Passage |
 | 210 | Transcendent | 1236→1238 | GAP C, private (named only in 1238's private table) | [Existence Beyond the Necessity of a Destination] | **Absolute:** The Existence That Authors Its Own Independent Actuality | Passage, Continuity |
-| 211 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 212 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 213 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 214 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 215 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 216 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 217 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 218 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 219 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 220 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 221 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 222 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 223 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 224 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 225 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 226 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 227 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
-| 228 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* | — | — |
+| 211 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Ascendancy Beyond the Foundations of Grade] `P-C01` | — | Ascendancy (proposed) |
+| 212 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Becoming That Authors Its Own Threshold] `P-C02` | — | Ascendancy, Potential (proposed) |
+| 213 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Apotheosis That Authors Its Own Rarity] `P-C03` | — | Apotheosis (proposed) |
+| 214 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Potential Beyond the Necessity of Inheritance] `P-C04` | — | Potential (proposed) |
+| 215 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Lineage That Authors Its Own Inheritance] `P-C05` | — | Bloodline Forge (proposed) |
+| 216 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Sovereignty Beyond the Necessity of Divine Ascension] `P-C06` | — | Sovereignty, Apotheosis (proposed) |
+| 217 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Origin Beyond the Necessity of Precedent] `P-C07` | — | Origin (proposed) |
+| 218 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Expression Beyond the Foundations of Medium] `P-C08` | — | Expression (proposed) |
+| 219 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Principle That Authors Its Own Foundations] `P-C09` | — | Principle (proposed) |
+| 220 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Covenant That Authors Its Own Continuance] `P-C10` | — | Covenant (proposed) |
+| 221 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Authority Beyond the Foundations of Its Own Definition] `P-C11` | — | Sovereignty (proposed) |
+| 222 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Meaning Beyond the Necessity of Language] `P-C12` | — | Language (proposed) |
+| 223 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Architecture That Authors Its Own Restructuring] `P-C13` | — | Architecture (proposed) |
+| 224 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Integration Beyond the Possibility of Loss] `P-C14` | — | Architecture, Preservation (proposed) |
+| 225 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Convergence Beyond the Necessity of Dependence] `P-C15` | — | Convergence (proposed) |
+| 226 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Trinity Beyond the Foundations of Separation] `P-C16` | — | Convergence (proposed) |
+| 227 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Equipment That Shares Its Bearer's Becoming] `P-C17` | — | Living Legacy (proposed) |
+| 228 | Transcendent | 1236→1238 | GAP C | *unnamed in the export* → **proposed (new):** [The Future Beyond the Foundations of Uncertainty] `P-C18` | — | Precognition (proposed) |
 
 ## Aspect index
 
 This index counts constituents per aspect from the table above. Supporting material that is not a constituent appears in `Phill_Seven_Absolute_Skills.md` under "Appendix — aspect index". That material includes titles, characteristics, projects and real-Path lineage.
 
-Note on the aspects with "none":
+Counts show source-named constituents first, then proposed ones in brackets; proposed rows carry `*` in the row list.
+
+Without the proposals, three aspects have no constituent:
 
 - Precognition and Language rest on the real Path.
 - Architecture rests on the Dominion of Architecture and the 1238 characteristics.
 
+The proposals give each of the three at least one (see "Note on real-Path aspects").
+
 | Skill | Aspect | Constituents | Row numbers |
 | --- | --- | --- | --- |
 | The Unwritten Hunt | Desolation | 6 | 4, 10, 29, 39, 60, 141 |
-| The Unwritten Hunt | Finality | 12 | 78, 87, 91, 102, 111, 130, 131, 132, 133, 149, 158, 174 |
+| The Unwritten Hunt | Finality | 12 | 78, 87, 91, 102, 111, 130, 131, 132, 133, 149, 158, 205 |
 | The Unwritten Hunt | Godfall | 11 | 78, 79, 101, 112, 134, 135, 136, 137, 138, 139, 156 |
-| The Unwritten Hunt | Archery | 3 | 34, 40, 56 |
-| The Unwritten Hunt | Arsenal | 7 | 42, 56, 67, 68, 113, 116, 162 |
+| The Unwritten Hunt | Archery | 3 (+2 proposed) | 34, 40, 56, 178*, 184* |
+| The Unwritten Hunt | Arsenal | 7 (+1 proposed) | 42, 56, 67, 68, 113, 116, 162, 185* |
 | The Unwritten Hunt | Opposition | 11 | 6, 12, 19, 38, 79, 92, 104, 145, 148, 151, 158 |
-| The Unwritten Hunt | Dominion | 7 | 36, 49, 59, 66, 89, 159, 163 |
-| The Unwritten Hunt | Pursuit | 6 | 1, 25, 26, 31, 33, 61 |
-| The Unwritten Hunt | Soulwound | 1 | 30 |
+| The Unwritten Hunt | Dominion | 7 (+1 proposed) | 36, 49, 59, 66, 89, 159, 163, 199* |
+| The Unwritten Hunt | Pursuit | 6 (+2 proposed) | 1, 25, 26, 31, 33, 61, 195*, 197* |
+| The Unwritten Hunt | Soulwound | 1 (+1 proposed) | 30, 177* |
 | The Unwritten Hunt | Reinforcement | 3 | 32, 37, 165 |
-| Inviolable Existence | Aegis | 7 | 11, 143, 144, 145, 147, 151, 161 |
-| Inviolable Existence | Restoration | 3 | 5, 22, 146 |
-| Inviolable Existence | Sanctuary | 1 | 142 |
-| Inviolable Existence | Continuity | 8 | 28, 73, 90, 135, 140, 150, 208, 210 |
-| Inviolable Existence | Manifestation | 4 | 23, 35, 41, 157 |
+| Inviolable Existence | Aegis | 7 (+3 proposed) | 11, 143, 144, 145, 147, 151, 161, 194*, 196*, 199* |
+| Inviolable Existence | Restoration | 3 (+1 proposed) | 5, 22, 146, 186* |
+| Inviolable Existence | Sanctuary | 1 (+1 proposed) | 142, 181* |
+| Inviolable Existence | Continuity | 8 (+1 proposed) | 28, 73, 90, 135, 140, 150, 198*, 208, 210 |
+| Inviolable Existence | Manifestation | 4 (+2 proposed) | 23, 35, 41, 157, 198*, 207* |
 | Inviolable Existence | Liberation | 3 | 142, 148, 160 |
 | Inviolable Existence | Personhood | 4 | 28, 72, 124, 154 |
-| Inviolable Existence | Preservation | 3 | 73, 172, 208 |
+| Inviolable Existence | Preservation | 3 (+1 proposed) | 73, 172, 208, 224* |
 | Beyond the Veil | Concealment | 4 | 57, 85, 103, 128 |
 | Beyond the Veil | Knowability | 3 | 57, 77, 127 |
 | Beyond the Veil | Unwitnessed Action | 3 | 109, 126, 129 |
 | Beyond the Veil | Shadow | 2 | 86, 114 |
-| Beyond the Veil | Assassination | 4 | 80, 88, 110, 115 |
+| Beyond the Veil | Assassination | 4 (+1 proposed) | 80, 88, 110, 115, 207* |
 | Beyond the Veil | Privacy | 1 | 125 |
-| Genesis Unbound | Artifice | 12 | 14, 16, 18, 44, 45, 62, 76, 81, 93, 97, 123, 170 |
+| Genesis Unbound | Artifice | 12 (+5 proposed) | 14, 16, 18, 44, 45, 62, 76, 81, 93, 97, 123, 170, 186*, 188*, 189*, 201*, 203* |
 | Genesis Unbound | Immaterial Craft | 4 | 2, 7, 50, 97 |
-| Genesis Unbound | Principle | 5 | 7, 70, 75, 83, 176 |
-| Genesis Unbound | Worldmaking | 8 | 17, 46, 65, 71, 74, 95, 98, 168 |
-| Genesis Unbound | Bloodline Forge | 1 | 53 |
-| Genesis Unbound | Living Legacy | 5 | 22, 62, 69, 76, 118 |
-| Genesis Unbound | Independent Creation | 9 | 52, 69, 72, 83, 99, 108, 124, 154, 155 |
-| Genesis Unbound | Workshop | 6 | 13, 20, 21, 55, 100, 122 |
-| Genesis Unbound | Embodiment | 3 | 23, 54, 94 |
-| The Infinite Mind | Cognition | 4 | 15, 43, 119, 166 |
-| The Infinite Mind | Identification | 1 | 27 |
-| The Infinite Mind | Analysis | 4 | 8, 51, 106, 136 |
-| The Infinite Mind | Instinct | 1 | 143 |
-| The Infinite Mind | Precognition | 0 | none: see note |
-| The Infinite Mind | Discovery | 7 | 82, 96, 120, 153, 167, 175, 178 |
+| Genesis Unbound | Principle | 5 (+3 proposed) | 7, 70, 75, 83, 175, 189*, 192*, 219* |
+| Genesis Unbound | Worldmaking | 8 (+3 proposed) | 17, 46, 65, 71, 74, 95, 98, 168, 191*, 193*, 200* |
+| Genesis Unbound | Bloodline Forge | 1 (+1 proposed) | 53, 215* |
+| Genesis Unbound | Living Legacy | 5 (+2 proposed) | 22, 62, 69, 76, 118, 192*, 227* |
+| Genesis Unbound | Independent Creation | 9 (+2 proposed) | 52, 69, 72, 83, 99, 108, 124, 154, 155, 187*, 191* |
+| Genesis Unbound | Workshop | 6 (+3 proposed) | 13, 20, 21, 55, 100, 122, 190*, 202*, 204* |
+| Genesis Unbound | Embodiment | 3 (+1 proposed) | 23, 54, 94, 182* |
+| The Infinite Mind | Cognition | 4 (+1 proposed) | 15, 43, 119, 166, 190* |
+| The Infinite Mind | Identification | 1 (+1 proposed) | 27, 180* |
+| The Infinite Mind | Analysis | 4 (+1 proposed) | 8, 51, 106, 136, 180* |
+| The Infinite Mind | Instinct | 1 (+2 proposed) | 143, 179*, 195* |
+| The Infinite Mind | Precognition | 0 (+1 proposed) | 228* |
+| The Infinite Mind | Discovery | 7 | 82, 96, 120, 153, 167, 174, 183 |
 | The Infinite Mind | Prospective Research | 1 | 5 |
 | The Infinite Mind | Athenaeum | 1 | 173 |
-| The Infinite Mind | Language | 0 | none: see note |
+| The Infinite Mind | Language | 0 (+1 proposed) | 222* |
 | Beyond Every Horizon | Stride | 1 | 9 |
-| Beyond Every Horizon | Space | 2 | 34, 63 |
+| Beyond Every Horizon | Space | 2 (+1 proposed) | 34, 63, 203* |
 | Beyond Every Horizon | Time | 7 | 18, 33, 46, 48, 107, 121, 169 |
-| Beyond Every Horizon | Causality | 2 | 39, 68 |
-| Beyond Every Horizon | Possibility | 5 | 3, 130, 149, 159, 177 |
+| Beyond Every Horizon | Causality | 2 (+3 proposed) | 39, 68, 178*, 196*, 197* |
+| Beyond Every Horizon | Possibility | 5 | 3, 130, 149, 159, 176 |
 | Beyond Every Horizon | The Answer | 1 | 3 |
 | Beyond Every Horizon | Passage | 5 | 71, 150, 172, 209, 210 |
-| The Freedom to Become | Ascendancy | 7 | 64, 84, 105, 117, 152, 164, 165 |
-| The Freedom to Become | Apotheosis | 1 | 81 |
-| The Freedom to Become | Origin | 2 | 108, 155 |
-| The Freedom to Become | Architecture | 0 | none: see note |
-| The Freedom to Become | Expression | 2 | 47, 56 |
-| The Freedom to Become | Convergence | 4 | 132, 162, 171, 179 |
-| The Freedom to Become | Covenant | 1 | 58 |
-| The Freedom to Become | Potential | 1 | 53 |
-| The Freedom to Become | Sovereignty | 2 | 24, 160 |
+| The Freedom to Become | Ascendancy | 7 (+2 proposed) | 64, 84, 105, 117, 152, 164, 165, 211*, 212* |
+| The Freedom to Become | Apotheosis | 1 (+2 proposed) | 81, 213*, 216* |
+| The Freedom to Become | Origin | 2 (+1 proposed) | 108, 155, 217* |
+| The Freedom to Become | Architecture | 0 (+2 proposed) | 223*, 224* |
+| The Freedom to Become | Expression | 2 (+1 proposed) | 47, 56, 218* |
+| The Freedom to Become | Convergence | 4 (+2 proposed) | 132, 162, 171, 206, 225*, 226* |
+| The Freedom to Become | Covenant | 1 (+1 proposed) | 58, 220* |
+| The Freedom to Become | Potential | 1 (+2 proposed) | 53, 212*, 214* |
+| The Freedom to Become | Sovereignty | 2 (+3 proposed) | 24, 160, 200*, 216*, 221* |
 
 ## Method
 
