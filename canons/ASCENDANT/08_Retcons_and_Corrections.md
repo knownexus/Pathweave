@@ -876,3 +876,11 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Clara's level.** The assistant proposed S-grade level 940, then 999; the owner replaced both: level 150 D-grade (1008–1018, ruling above).
 - **The checkpoint pause (1338).** The assistant paused `[[checkpoint]]` over a "transcript coverage" concern. The export is the full exact visible record from `CP095` to the end, so no GAP is needed; the checkpoint was never written.
 - **Scene/stat conflict handled.** The 5 Dec rule that Jake is B-grade and restricting himself held at the duel; the thirty borrowed skills and [Stride Through Cause and Connection] are loans. No change to `02`.
+
+## Corrections and drift — ALT-SYNC-20261212-195 (`TX-ASC-20261212-001`, 12 Dec export)
+- **Mira has no tail** (0143, corrected from the assistant's drift; her sheet says "no tail in normal elf form"). Wood elf, expressive ears.
+- **Clara calls Phill "big brother", never "Daddy"** (0751; assistant slip corrected); Umbra is Phill's "little moon" (owner).
+- **Racial level:** racial level is the average of Class and Profession, not awarded separately (owner correction, 1121); D-grade skill selections come every 20 levels, not 10 (1123); the assistant's earlier grade thresholds were wrong and were redone.
+- **One Chosen per god:** only Phill is an exception (owner, 0372).
+- **Villy's equipment:** Vilastromoz's staff, weapons and affinities are canon (assistant re-grounded, 1261); the simulation's Vilastromoz opened without them in error.
+- **Simulation caveat:** Simulation Run 02 events are a Clara-run simulation; only what Phill carried home by Project Homecoming (ruled by the owner at 1313) and the independent Vilastromoz are persistent. The simulated Phill's stats are not copied to `02` Part A.
