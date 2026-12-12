@@ -1,6 +1,6 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
-# The Vex Inc anthem (untitled; refrain "Tomorrow starts with us")
+# Tomorrow Starts With Us — The Vex Inc Anthem
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@
 | Written by | Phill |
 | For | Vex Inc |
 | Style | "Definitely a lot more Earth Corporate than the others" (0101); bright, contemporary. |
-| Lyrics source | `TX-ASC-20261212-001` message 0103 (Phill's own lyrics; no title given in the source) — [shard-002](../transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-002_messages-0101-0200.md) |
+| Lyrics source | `TX-ASC-20261212-001` message 0103 (Phill's own lyrics; the title was given by the owner on 12 Dec 2026, after the refrain) — [shard-002](../transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-002_messages-0101-0200.md) |
 
 Part of the music folder: [index](00_MUSIC_INDEX.md).
 

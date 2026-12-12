@@ -20,7 +20,7 @@ This folder is a **reference mirror**. Lyrics are copied exactly from the transc
 | 6 | **Where the Shadows Dwell — The Court's Anthem** | Phill | The Court of Shadows | Day 112, 0073 | `06_Where_the_Shadows_Dwell.md` |
 | 7 | **We Rise Again — The Anthem of Valhal** | Phill | Valhal | Day 112, 0081 | `07_We_Rise_Again.md` |
 | 8 | **Anthem of the Order of the Malefic Viper** | Phill | The Order (Villy) | Day 112, 0085 | `08_Anthem_of_the_Order_of_the_Malefic_Viper.md` |
-| 9 | **The Vex Inc anthem** (untitled; "Tomorrow starts with us") | Phill | Vex Inc | Day 112, 0103 | `09_Vex_Inc_Anthem.md` |
+| 9 | **Tomorrow Starts With Us** (the Vex Inc anthem) | Phill | Vex Inc | Day 112, 0103 | `09_Tomorrow_Starts_With_Us.md` |
 | 10 | **Beyond Every Horizon** | Phill | The Unbound Horizons | Day 112, 0151 | `10_Beyond_Every_Horizon.md` |
 | 11 | **We Haven't Died Yet — The Anthem of Team Anxiety** | Team Anxiety | Team Anxiety | 28 Nov, `TX-ASC-20261128-007` | `11_We_Havent_Died_Yet.md` |
 | 12 | **Till Death Do Us Part** | Anxious Melody (Bill) | — | 30 Nov, `TX-ASC-20261130-045`/`-047` | `12_Till_Death_Do_Us_Part.md` |
@@ -82,6 +82,6 @@ These are real songs, so no lyrics are kept here.
 ## Caveats
 
 - Lyrics for songs 1–10 are the owner's own text from his chat messages. Songs 11–13 were written in play and agreed by the owner.
-- The Vex Inc anthem has no title in the source. Its refrain is used as a label until the owner names it.
+- The Vex Inc anthem had no title in the source; the owner named it **Tomorrow Starts With Us** on 12 Dec 2026, after its refrain.
 - The Order anthem was performed twice (0085, 0147) with identical lyrics.
 - Real-world lyrics are never copied into this folder.

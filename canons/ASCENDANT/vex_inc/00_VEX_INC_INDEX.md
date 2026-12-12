@@ -67,4 +67,4 @@ Authority attaches to the **role and accepted delegation**, not to friendship, r
 ## Public description to the Academy friends — ALT-SYNC-20261029-057
 Phill described Vex Inc to Lysa, Daren, Charlie, Eli and Vi on 29 Oct as producing books, security consultation, training courses, waterparks, weapons and armour manufacturing, infrastructure design and a social network (Vex-chat). Informal statement, not a charter change (`TX-ASC-20261029-006`).
 
-**Songs (music folder, 12 Dec 2026):** [`music/09_Vex_Inc_Anthem.md`](../music/09_Vex_Inc_Anthem.md) (the company anthem).
+**Songs (music folder, 12 Dec 2026):** [`music/09_Tomorrow_Starts_With_Us.md`](../music/09_Tomorrow_Starts_With_Us.md) (the company anthem, "Tomorrow Starts With Us").
