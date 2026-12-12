@@ -132,3 +132,5 @@ Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
 
 ## 6 December 2026 — `ALT-SYNC-20261206-190` (`TX-ASC-20261206-001`..`-002`; callback 459)
 - **Counterpart only:** the independent multiverse's Eve received Phill's experiences through a one-directional covenant, was offered individuality (undecided), built autonomous maintenance with him and the Wyrmgod, and wants to meet the home Eve. The home Eve is unchanged; Phill will raise a meeting with her.
+
+**Songs (music folder, 12 Dec 2026):** [`music/16_The_Wind_Among_Your_Leaves.md`](../../music/16_The_Wind_Among_Your_Leaves.md) (not yet performed).
