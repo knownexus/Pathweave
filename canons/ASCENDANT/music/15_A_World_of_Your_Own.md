@@ -7,7 +7,7 @@
 | Kind | Love song |
 | Written by | Phill |
 | For | Art (formerly Young Artemis), "my pretty little elf" |
-| Style | Romantic. The bridge is gentle and intimate, the final chorus is for the full romantic ensemble, and the outro is soft piano and acoustic strings (from the section labels). |
+| Style | Warm romantic acoustic folk ballad with delicate high-fantasy influences, affectionate expressive male, fingerpicked acoustic guitar, gentle piano, lyrical violin, Celtic harp and soft string harmonies. Tender domestic romance, playful affectionate storytelling, quiet intimacy, personal discovery and joyful companionship. Sweet memorable chorus, subtle humour in the verses, emotionally sincere bridge, uplifting orchestral final chorus and intimate spoken outro. Natural conversational singing, clear diction. Warm and hopeful rather than melancholic or tragic. (owner style note, 12 Dec 2026) |
 | Lyrics source | The owner's own text, given out of play on 12 Dec 2026 (owner request, `ALT-SYNC-20261212-217`). It has no transcript source yet. |
 
 Part of the music folder: [index](00_MUSIC_INDEX.md).
@@ -24,7 +24,7 @@ Part of the music folder: [index](00_MUSIC_INDEX.md).
 - **Alibi** (Verse V, Outro): Art's Vex fox plush, Phill's gift. Squeezing a hidden spot plays a recorded "I love you, Art" in Phill's voice (`10_World_Glossary.md`; `TX-ASC-20261102-026`). She hides her tears in it and asked him to say "I love you" more often (Relationship Map).
 - [Mira](../character_sheets/current/Mira_Character_Sheet.md) (Verse IV): Art and Mira's own relationship and their conspiring. Mira set the terms of the relationship and fully supports it (Relationship Map).
 - Phill as a god ("rather nice to be a god", Verse III): `02_Phill_Stat_Sheet.md` Part A.
-- The fox, headpats and chocolate (Verse III) and the dresses, pottery and handmade mugs (Verse VI) are the owner's lines. They were not checked against a transcript.
+- **Owner-confirmed canon (12 Dec 2026):** Art adores fluffy foxes, headpats, being fussed over and chocolate (Verse III). She chooses her own dresses (see her dress-shopping date with Phill), and pottery and handmade mugs are part of their life together (Verse VI). She also enjoys walks without a plan, archery wagers and late-night cuddles (Verse VI). All of these are recorded on [Art's sheet](../character_sheets/current/Art_Character_Sheet.md).
 
 ## Lyrics
 
