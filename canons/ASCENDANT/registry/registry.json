@@ -2,18 +2,20 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261207-095",
-    "location_id": "LOC-order-party-combat-training-hall",
+    "checkpoint": "ALT-CP-20261212-096",
+    "location_id": "LOC-willowmere-estate",
     "focus_body": "BODY-make-make",
     "present": [
       "CHR-phill",
       "CHR-umbra",
+      "CHR-clara",
       "CHR-jake",
       "CHR-villy",
-      "CHR-valdemar",
-      "CHR-gudrun"
+      "CHR-mira",
+      "CHR-artemis",
+      "CHR-zomo"
     ],
-    "endpoint": "TX-ASC-20261207-001#0839"
+    "endpoint": "TX-ASC-20261212-001#1366"
   },
   "locations": [
     {
@@ -1773,6 +1775,15 @@
       "sheet": "character_sheets/Independent_Multiverse_Tea_Table.md"
     },
     {
+      "id": "CHR-zomo",
+      "name": "Zomo",
+      "aliases": [
+        "Vilastromoz",
+        "independent Vilastromoz"
+      ],
+      "sheet": "02_Phill_Stat_Sheet.md"
+    },
+    {
       "id": "CHR-independent-villy",
       "name": "Local Villy",
       "aliases": [],
@@ -1951,15 +1962,17 @@
       "threads": 1024,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-order-party-combat-training-hall",
+      "location": "LOC-willowmere-estate",
       "mode": "focus",
-      "last_message": "TX-ASC-20261207-001 0839",
+      "last_message": "TX-ASC-20261212-001 1366",
       "with": [
         "CHR-umbra",
+        "CHR-clara",
         "CHR-jake",
         "CHR-villy",
-        "CHR-valdemar",
-        "CHR-gudrun"
+        "CHR-mira",
+        "CHR-artemis",
+        "CHR-zomo"
       ]
     },
     {

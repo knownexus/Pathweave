@@ -1411,5 +1411,17 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Jake:** check status for the Bloodline evolution; the thirty loaned skills and [Stride Through Cause and Connection]; Haven trip.
 - **Records:** quantify Make's direct credit, Phill's avatar credit and the patronage return.
 - **Mix Mix:** three independent potions for Seraveth.
-- **Posting:** 17,000,000 Credits and 850,000 (Jake's) payments, 67,070 AC and the teaching income are not yet posted to `finances/`; the Eidolon "luminous filament" form and voice are proposals awaiting approval.
+- **Posting:** posted 12 Dec (owner: "just pay it"): PAY-017 (17,000,000 MC), PAY-018 (Jake's 850,000, not Phill's), ACA-001/002 (the teaching income and the gift to Clara; 67,070 AC) in `finances/`; the Eidolon "luminous filament" form and voice are proposals awaiting approval.
 - **Two runs of the 7 Dec spar:** `CAP-ASC-20261207-000190`/`-000191` hold a different run (lash and siphon); not promoted.
+
+
+## From the 12 Dec export (`ALT-SYNC-20261212-195`, `TX-ASC-20261212-001`)
+- **Liberation initiative:** the offer stays open; requests continue; policy for those whose bonds were punishments (accountability stays); Vex Inc distribution deal with Elaris; Phill's manifestation with Tharion; Rhazek's wagered slaves; Dravok's agreement not to obstruct; any god's complaint goes to Clara.
+- **Ilyssia:** introductory meeting with Aeon on the morning of Day 113; Legal & Governance Executive job description and probationary terms; she and Art.
+- **Villy:** the Order's slaves and the compensation plan; independent Vilastromoz (Zomo) at Willowmere and his wish to meet Saelira and Aven (Villy was told and agreed); a better name.
+- **Project Homecoming reconciliation:** exact combined statistics, class and profession names, growth schedules, the 228-constituent audit and skill-slot accounting for the seven Absolutes (confirmed 12 Dec, `02` §1.39), the second Authority, the Regalia and the new Bloodline architecture; per-manifestation attribute ceilings (Clara's suggestion); `02` Part A and §1.2 still show Reconciliation 10.
+- **Phill's Records:** Tenth Circle reached; Eighth Circle breakthroughs and the 73.708tn RU left are assistant-modelled.
+- **Jake:** 374 / 386 / 362; he declines Records from Phill; borrowed-skill loans from `ALT-SYNC-20261209-194`.
+- **Mira:** the plant-speaking covenant; Phill told Artemis he had caught up.
+- **Songs:** wedding reception song ("Even Shadows Have a Home"); anthems for the Court, Valhal, the Order and Vex Inc.
+- **Day 113:** Aeon and Ilyssia in the morning; the end time of Day 112 is not stated.

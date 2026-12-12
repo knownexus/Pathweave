@@ -30,7 +30,8 @@
 
 | Account | Denomination | Balance | Status |
 |---|---|---:|---|
-| PT-MC | MC | 37,698,330,026,297,999,823,018 | 750,000,000,000 owner-established opening, less PAY-004 to PAY-016, plus LIC-006 (6 Dec) (30 Nov–4 Dec), plus AUD-001 to AUD-006, LIC-001 to LIC-005, SVC-001 and SVC-002 (System earnings, 3 Dec), less GH-001 (1 sextillion MC to Genesis Holdings); liquid |
+| PT-MC | MC | 37,698,330,026,297,982,823,018 | 750,000,000,000 owner-established opening, less PAY-004 to PAY-017, plus LIC-006 (6 Dec) (30 Nov–4 Dec), plus AUD-001 to AUD-006, LIC-001 to LIC-005, SVC-001 and SVC-002 (System earnings, 3 Dec), less GH-001 (1 sextillion MC to Genesis Holdings); liquid |
+| PT-AC | AC (Academy Credits) | 67,070 | Make Make's black Academy token, kept separate from MC and UC93: 24,990 AC (2 Dec) plus ACA-001 teaching income, less ACA-002 (the gift to Clara) and unitemised lessons and dinner treated as settled; the owner accepted 67,070 AC (12 Dec) |
 | PT-UC93 | UC93 | 69,675,100,000 | 90,000,000,000 owner-established opening, less PAY-001 to PAY-003; liquid |
 | PT-MAT | MC appraisal | 277,908,655,000,000 | 275,420,000,000,000 owner-approved itemisation, plus MAT-001 and MAT-002 purchases, less the EXC-001 trade; not liquid |
 

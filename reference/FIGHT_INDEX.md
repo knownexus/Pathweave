@@ -2500,3 +2500,89 @@ Outcome: no reality manipulation and no Transcendences: archery with [Archery Be
 Related: EXP-ASC-0522
 Tags: #spar #phill #jake #alternative-jake #s-grade #post-cp092
 Source: callback 461.
+
+## FIGHT-ASC-0251 — Make Make vs. the party-combat instructor (capture run): the equalised-attribute friendly spar
+Start: TX-ASC-20261207-002 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-002/shard-001_messages-0001-0016.md msg 0008 — "my sandwich..."
+End:   TX-ASC-20261207-003 canons/ASCENDANT/transcripts/sessions/2026-12-07/TX-ASC-20261207-003/shard-001_messages-0001-0014.md msg 0007 — "*I shake it*"
+Kind: spar · Status: complete (the instructor concedes a point after the shield flail and the pulled-construct trip) · Who: Phill (Make Make, D-grade avatar) vs. the party-combat instructor (B-grade in this run, attributes equalised, techniques independent) · Watching: Umbra (Stab Stab, holding the sandwich), Jake (Pew Pew), Villy, Valdemar, Gudrun
+Location: the Order's party-combat training hall
+Outcome: Make wins with an expanding shield bubble, a three-missile sequence, a fog-and-block trap, a lash that siphons the shield's mana, and a shield flail plus a pulled block behind the calves. The instructor asks him to teach mana manipulation and wants a rematch. A different run of the same CP095 message from the one in `TX-ASC-20261209-001` (see `FIGHT-ASC-0252`; owner ruled the export canon on 12 Dec; these captures stay unpromoted evidence).
+Related: FIGHT-ASC-0252
+Tags: #spar #make-make #party-combat #instructor #capture-run #post-cp095
+Source: callback 471.
+
+## FIGHT-ASC-0252 — Make Make vs. Aldren Voss (C-grade): the unequalised friendly spar
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-001_messages-0001-0100.md msg 0009 — "Yes sir *I smile*"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-001_messages-0001-0100.md msg 0030 — "You seize the dissipating golden mana before it can fully"
+Kind: spar · Status: complete (Voss concedes after the lightning armour; Plan Plan calls the stop) · Who: Phill (Make Make, D-grade avatar, about 40,000 of 100,000 mana left) vs. the instructor (C-grade, unequalised attributes, abilities allowed; surrender, mana sparks upwards or an observer's call ends it) · Watching: Umbra, Jake, Villy, Valdemar, Gudrun (Plan Plan referees)
+Location: the Order's party-combat training hall
+Outcome: Make uses only free-form mana until his first skill, [Shadow Step] (0027): a frequency-matched mist that feeds on the instructor's aura, a copied-signature missile barrage, a feedback loop on his shield, a palm strike that overloads his armour, then the dismissed armour turned into lightning. The instructor concedes, becomes Make's student ("an anti-mage tank") and is invited to dinner at 19:00. Canon run (owner, 12 Dec).
+Related: FIGHT-ASC-0251, EXP-ASC-0535
+Tags: #spar #make-make #party-combat #aldren-voss #c-grade #shadow-step #post-cp095
+Source: callback 471.
+
+## FIGHT-ASC-0253 — Phill vs. Jake: a hunters' contest with Phill replicating Jake's Path (9 Dec)
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-018_messages-1701-1800.md msg 1735 — "so i dont use my own abilities, but i can do effecti"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-018_messages-1701-1800.md msg 1768 — "*Jake stretches experimentally as his injuries disap"
+Kind: spar · Status: complete (Phill heals Jake) · Who: Phill (an S-grade manifestation, equal attributes, using only a model of Jake's skills and the sphere artefact) vs. Jake Thayne · Watching: Villy, Gudrun, Umbra, Clara, Caleb
+Location: a training reality in the Willowmere sanctuary
+Outcome: Conditions at 1723–1734. Phill uses [One Step], [Arcane Powershot], [Arcane Awakening] at 100% and a spatially displaced arrow; Jake's Bloodline warns him but he is overwhelmed. Jake critiques the result.
+Related: EXP-ASC-0545
+Tags: #spar #jake #phill #hunt #post-cp095
+Source: callback 472.
+
+## FIGHT-ASC-0254 — Jake (borrowed skills) vs. Phill: the skill-loan spar (9 Dec)
+Start: TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-020_messages-1901-2000.md msg 1930 — "*Gudrun looks between you both.* **Gudrun:** Same st"
+End:   TX-ASC-20261209-001 canons/ASCENDANT/transcripts/sessions/2026-12-09/TX-ASC-20261209-001/shard-021_messages-2001-2098.md msg 2025 — "*I offer jake my hand, smiling genuinely* Yeah, the "
+Kind: spar · Status: complete (Phill offers a hand; the stopping conditions are met) · Who: Jake Thayne (no Bloodline, no own skills, B-grade cognition, using Phill's lent Class skills) vs. Phill · Watching: Gudrun (referee), Caleb, Clara
+Location: a training reality
+Outcome: Jake spends much of the bout experimenting with the loaned skills; Phill advises him afterwards to commit harder and to think about how each skill was evolved. Phill ends it with a desolation wave and a teleport-and-heal on standby.
+Related: EXP-ASC-0546
+Tags: #spar #jake #phill #skill-loan #post-cp095
+Source: callback 472.
+
+## FIGHT-ASC-0255 — Phill vs. Vaeroth (God of Dominion and Hierarchy): the Authority duel (12 Dec)
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-004_messages-0301-0400.md msg 0309 — "So if i can prove myself superior to you, you'll shu"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-004_messages-0301-0400.md msg 0328 — "*The severed connections are restored. Vaeroth's man"
+Kind: duel · Status: complete (Vaeroth withdraws his complaint) · Who: Phill (Fourth Circle in the narrative, God of Freedom and Unbound Potential) vs. Vaeroth, Seventh Circle · Watching: Villy, Umbra, Jake, Clara
+Location: a temporary reality beside Villy's pool
+Outcome: Phill's Authority unravels the relationship Vaeroth imposes, severs his mana and divine energy, and one reinforced punch ends it. He restores everything and Vaeroth yields.
+Tags: #duel #vaeroth #seventh-circle #liberation #post-cp095
+Source: callback 473.
+
+## FIGHT-ASC-0256 — Phill vs. Kharvoss (God of Conquest and Martial Dominion): the unarmed fight (12 Dec)
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-007_messages-0601-0700.md msg 0626 — "*The temporary reality unfolds beside the pool like "
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-007_messages-0601-0700.md msg 0638 — "*Kharvoss flexes all four arms, finding his movement"
+Kind: duel · Status: complete (Phill heals him and ends it) · Who: Phill (unarmed) vs. Kharvoss, Seventh Circle, four arms · Watching: Valdemar, Jake, Umbra, Villy, Clara
+Location: a temporary battlefield reality beside the pool
+Outcome: [The Hunt Answers All Opposition] and [Reinforcement of the Living Hunt] turn his blows into counters; Phill tests a composite technique ([Desolation of the Living Symphony], Clara notes it).
+Tags: #duel #kharvoss #seventh-circle #unarmed #post-cp095
+Source: callback 473.
+
+## FIGHT-ASC-0257 — Phill vs. Sarynth (God of Predation): the hunt in a 100 km reality (12 Dec)
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-007_messages-0601-0700.md msg 0699 — "*I create another temporary reality 100km across wit"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-008_messages-0701-0800.md msg 0710 — "*Sarynth turns as Phill appears beside the spectator"
+Kind: duel · Status: complete (Phill finds and strikes her in under a second) · Who: Phill (two short swords, one skill from Jake's Bloodline copy) vs. Sarynth, Seventh Circle · Watching: Villy, Jake, Umbra, Clara
+Location: a 100 km temporary reality of woodland, jungle and swamp
+Outcome: Rules: Phill may use 1 item or ability, Sarynth any number; an imminent killing blow evacuates the loser. Phill locates her through causal disturbances 37 km away and strikes across the distance; Sarynth calls it humbling.
+Tags: #hunt #sarynth #seventh-circle #predation #post-cp095
+Source: callback 473.
+
+## FIGHT-ASC-0258 — Phill vs. Dravok (God of Absolute Command): the glaive duel (12 Dec)
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-008_messages-0701-0800.md msg 0761 — "yes, i agree *I stand up, and create another arena r"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-008_messages-0701-0800.md msg 0800 — "*Dravok's injuries disappear as Phill restores him. "
+Kind: duel · Status: complete (Phill wins the glaive 'Dave') · Who: Phill (Tenth Circle in the export) vs. Dravok, Eighth Circle · Watching: Villy, Umbra, Mira, Clara
+Location: a temporary arena reality
+Outcome: Terms: if Phill wins he takes Dravok's glaive. Dravok's recall command fails; Phill turns it on him, uses the blunt end of the glaive (named Dave), and ends it with a flick between the legs, then heals him. Dravok apologises and joins the pool party.
+Tags: #duel #dravok #eighth-circle #glaive-dave #post-cp095
+Source: callback 473.
+
+## FIGHT-ASC-0259 — Phill (simulation Run 02) vs. Vilastromoz: the cleared objective (12 Dec)
+Start: TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-013_messages-1201-1300.md msg 1256 — "*You step outside your workshop area, addressing the"
+End:   TX-ASC-20261212-001 canons/ASCENDANT/transcripts/sessions/2026-12-12/TX-ASC-20261212-001/shard-013_messages-1201-1300.md msg 1274 — "*Vilastromoz looks at his staff, then at the spot wh"
+Kind: trial · Status: complete (the simulated Vilastromoz surrenders) · Who: The simulated Phill (S-grade, mortal, about 1.03 sextillion effective attributes) vs. the simulated Vilastromoz (Primordial) · Watching: Villy, Umbra, Jake, Artemis, Clara and Mira in the observation chamber
+Location: the simulation's workshop meadow
+Outcome: Passive defences intercept his toxic principles; Phill cuts him once and he surrenders: the original experimental objective is met. The conversation about existential risk and Project Exodus follows (1275–1306).
+Related: EXP-ASC-0551, EXP-ASC-0553
+Tags: #simulation #vilastromoz #primordial #run-02 #post-cp095
+Source: callback 473.

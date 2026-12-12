@@ -807,3 +807,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Music lounge** — the Willowmere extension on the garden side built on Day 112; family instruments (17,000,000 Credits) delivered when it is ready.
 - **Pseudo-path-bound training equipment** — Phill's training weapons that reflect "incorrectness" relative to what the wearer wants to achieve.
 - **Non-reality marbles / a-temporal training reality** — Phill's isolated realities used to evolve Jake's Bloodline (about six subjective years); Jake's Bloodline now senses non-real things and causal change.
+
+
+## Additions — ALT-SYNC-20261212-195 (`TX-ASC-20261212-001`)
+- **Universal Liberation Initiative** — Phill's System-announced offer (Day 112, 400 billion RU) to sever any slave or servitude bond for anyone who asks; slavery stays legal, freedom is the individual's choice; sanctuary in his divine realm. **Tenets of the Unbound Horizons** are inscribed on a pedestal at its entrance.
+- **Gods met on Day 112 (assistant-generated):** Serathis (Sacred Obligation, 5th Circle), Merath (Prosperous Exchange, 6th), Elaris (Cultivation and Abundance, 6th), Tharion (Craftsmanship and Living Artifice, 6th), Avelisse (Justice and Restitution, 6th), Caeltharis (Diplomatic Accord, 6th), Maltheris (Imperial Supremacy, 6th), Rhazek (Unyielding Victory, 6th), Vaeroth (Dominion and Hierarchy, 7th), Kharvoss (Conquest and Martial Dominion, 7th), Sarynth (Predation, 7th), Dravok (Absolute Command, 8th), **Ilyssia** (Equitable Agreements; Vex Inc Legal & Governance Executive candidate). Not to be confused with **Seraveth** (the Patient Brewer, `ALT-SYNC-20261209-194`).
+- **Professor Moustachio** — Villy's fake-moustache consultant persona at the liberation negotiations (Villy as himself, hidden from the gods).
+- **Dave** — Dravok's glaive, now Phill's (it "prefers" him: freedom, identity and voluntary choice).
+- **Simulation Run 02 / Project Exodus / Project Homecoming** — Clara's simulation of an F-grade Phill; Exodus gave the simulated Vilastromoz an independent Truesoul (he is now a person at Willowmere, jokingly "Zomo"/Zomortsaliv; family name Vilas); Homecoming rejoined the simulated Phill to Phill (PENDING reconciliation, `02` §1.38).
+- **Jk (Standard Jake)** — an optional display unit for Phill's attributes (Jake's combined effective attributes).
