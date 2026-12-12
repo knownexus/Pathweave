@@ -108,6 +108,7 @@
 | [\[No Path Is a Prison\]](#no-path-is-a-prison) | Intrinsic divine faculty | Divine faculty |
 | [\[Freedom Without Allegiance\]](#freedom-without-allegiance) | Intrinsic divine faculty | Divine faculty |
 | [\[The Inviolable Freedom of Being\]](#the-inviolable-freedom-of-being) | Authority | Authority |
+| [\[The Sovereignty Beyond the Foundations of All Becoming\]](#the-sovereignty-beyond-the-foundations-of-all-becoming) | Authority | Authority (second; Project Homecoming) |
 | [\[Convergence Without Horizons\]](#convergence-without-horizons) | Shared progression architecture | Shared architecture |
 </details><!--/idx-fold-->
 
@@ -240,11 +241,12 @@
 
 </details>
 
-<details><summary>Authority (1)</summary>
+<details><summary>Authority (2)</summary>
 
 | Skill | Purpose |
 | --- | --- |
 | [\[The Inviolable Freedom of Being\]](#the-inviolable-freedom-of-being) | Exercise divine Authority to protect freedom, identity and voluntary choice. |
+| [\[The Sovereignty Beyond the Foundations of All Becoming\]](#the-sovereignty-beyond-the-foundations-of-all-becoming) | Second Authority: dominion over what was, is and may yet be, and over the foundations through which things become. |
 
 </details>
 
@@ -402,11 +404,12 @@
 
 </details>
 
-<details><summary>Authority (1)</summary>
+<details><summary>Authority (2)</summary>
 
 | Skill | Purpose |
 | --- | --- |
 | [\[The Inviolable Freedom of Being\]](#the-inviolable-freedom-of-being) | Exercise divine Authority to protect freedom, identity and voluntary choice. |
+| [\[The Sovereignty Beyond the Foundations of All Becoming\]](#the-sovereignty-beyond-the-foundations-of-all-becoming) | Second Authority: dominion over what was, is and may yet be, and over the foundations through which things become. |
 
 </details>
 
@@ -446,7 +449,7 @@
 <!--skill-views:end-->
 
 
-**Phill now (5 Dec 2026, Day 110): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (kept through Project Homecoming, 12 Dec, `02` §1.39; 4,000 from 6 Dec, `02` §1.37; was 1,874; Unique Lifeform, ×6.0), Class **[Guardian of the Inviolable Choice]** (4,000; was 1,752; **[Unwritten Guardian of the Inviolable Choice]** from 12 Dec, `02` §1.39), Profession **[Architect of Unbound Horizons]** (4,000; was 1,996; **[Genesis Architect of Unbound Horizons]** from 12 Dec); **Fourth Circle**; **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]. Chosen: Aven, Clara, Novi.
+**Phill now (5 Dec 2026, Day 110): Divine**, [God of Freedom and Unbound Potential], "The Unbound". Race **[Eidolon of Unbound Becoming]** (kept through Project Homecoming, 12 Dec, `02` §1.39; 4,000 from 6 Dec, `02` §1.37; was 1,874; Unique Lifeform, ×6.0), Class **[Guardian of the Inviolable Choice]** (4,000; was 1,752; **[Unwritten Guardian of the Inviolable Choice]** from 12 Dec, `02` §1.39), Profession **[Architect of Unbound Horizons]** (4,000; was 1,996; **[Genesis Architect of Unbound Horizons]** from 12 Dec); **Fourth Circle**; **14 Transcendences**; Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul]; Authority [The Inviolable Freedom of Being]; second Authority [The Sovereignty Beyond the Foundations of All Becoming] (12 Dec, Project Homecoming). Chosen: Aven, Clara, Novi.
 
 **How this sheet is organised:** each track lists **every skill he holds now**, whatever grade it was gained at. Skills gained at A-grade, S-grade and divinity are all simply his Class, Profession or Race skills. When a skill evolved, the new skill **replaces** the old entry and names its predecessor; the old skill no longer exists (the full chain is in [History of skill changes](#history-of-skill-changes)). The System confirmed at each evolution that existing skills not evolved are kept (`TX-ASC-20261203-082`, `-084`, `-092`).
 
@@ -1624,9 +1627,9 @@
 
 ## Divine faculties and Authority
 
-<!--category-fold--><details open><summary><b>View divine faculties and authority (10 entries)</b></summary>
+<!--category-fold--><details open><summary><b>View divine faculties and authority (11 entries)</b></summary>
 
-Not System skills: **eight intrinsic divine faculties** that came with the divine identity at ascension (3 Dec), plus the Authority and the shared progression architecture. They use no skill slot and are distinct from the Class and Profession skills.
+Not System skills: **eight intrinsic divine faculties** that came with the divine identity at ascension (3 Dec), plus the two Authorities and the shared progression architecture. They use no skill slot and are distinct from the Class and Profession skills.
 
 ### Presence Beyond the Horizon
 
@@ -1736,6 +1739,21 @@ Not System skills: **eight intrinsic divine faculties** that came with the divin
 - **Limits:** an Authority, not a skill; it does not override explicit consent or genuine jurisdiction.
 - **Long-standing uses (from the Nascent and [Sovereignty of Choice] stages):** direct expression of his Record-derived standing through understanding and intent — friction, gravity, inertia and entropy changes, moving objects, persistent instructions, anchoring constructs to his claim, contesting foreign assertions (Standing, Relevance, Scope, Premise, Choice); levels gained via Authority; creation by assertion (Professor Ribbit, objects with inherent properties; consent governs); severing any external authority's ability to impose itself on his own existence (27 Nov; his own existence only); evolving another willing person's skill by a grade without resistance (28 Nov); inducting a construct as an independent System subject (1 Dec); disputing a skill's definition so the System reassesses it (1 Dec). Causal rejection is easiest on his own body, harder on others, eased by their consent.
 - **Old limits still apply:** poor understanding, competing Authority, superior Records or Domains and System restrictions can defeat it; not universal jurisdiction or a right to reject any disliked consequence.
+</details><!--/skill-fold-->
+
+### The Sovereignty Beyond the Foundations of All Becoming
+
+*Second Authority: dominion over what was, is and may yet be, and over the foundations through which things become.*
+
+<!--skill-fold--><details><summary>Authority · Authority (second; Project Homecoming) (click to expand)</summary>
+
+**Rarity:** Authority (second; independent of [The Inviolable Freedom of Being]). Came with Project Homecoming (12 Dec, `02` §1.39). Path (Simulation Run 02): nascent Authority development (1080) → **[The Sovereignty of What Was, Is, and May Yet Be]**, established at F-grade, Human 65, "Divine ascension — Not required", "Existential foundation: Self-substantiated" (1084) → this, named at 1318. The evolution itself is not in the export (Gap C, 1236 → 1237); 1240 assesses Records for "your independent Authority and Bloodline evolutions".
+
+- **Does (source, 1082–1084):** Causal and Temporal Dominion in three expressions. **Historical Dominion:** historical continuity, established causal identities, previous states, and the relationships connecting past events to their consequences. **Present Dominion:** presently manifested conditions, causal dependencies, ongoing transitions and local temporal relationships. **Prospective Dominion:** attainable possibilities, unrealised outcomes, and the causal conditions through which they may become reality. The three work as one ("interconnected aspects of existence rather than isolated temporal states"). Motto: "The past is not beyond reach. The present is not beyond change. The possible is not condemned to remain unrealised."
+- **Does (the evolved form; assistant-drafted from the name and lineage, pending owner confirmation):** extends that dominion from states and causes to the **foundations through which anything becomes**: the conditions and principles that let a thing come to be, change or advance. Where he understands those foundations, he can assert over them as he does over past, present and possibility.
+- **Grows:** it refines itself through genuine opposition ([The Sovereign Beyond Opposition], 1094: "Adaptive Authority development — Established"; [The Sovereignty of Opposition-Driven Ascendancy], 1210) and through its own principles (title [The Authority That Defines Itself], 1240: "an Authority capable of refining the foundational principles governing its own existence and advancement"; unique effect Self-Authored Sovereignty).
+- **Relationships:** independent of the original Authority and of the seven Absolutes (1356, 1360: "Second Authority retained"). With the seven and the evolved Bloodline it forms [The Trinity of Infinite Sovereignty]: three independent foundations that can advance each other without depending on each other (1238, 1356; title [Three Infinities, One Existence], 1240). The Causality aspect of [Beyond Every Horizon] "sits under" it.
+- **Limits (source, 1082):** not omnipotence over time or causality. Its reach grows with existential weight, understanding, supporting Records and the ability to overcome opposing foundations. Opposing Authority can resist it. Growth needs genuine, not trivial, opposition, and it never takes another being's Authority (1094).
 </details><!--/skill-fold-->
 
 ### Convergence Without Horizons
