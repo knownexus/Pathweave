@@ -111,3 +111,5 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 - Learned Phill is a god, has two Chosen ("impossible") and that Clara is the System. "Hello fellow god."
 - **Levels (assistant-generated at the owner's request; confirmed by the owner, 5 Dec):** Race 10,426 / Class 11,284 / Profession 9,568; **Tenth Circle — Godqueen**; ~3.24 billion effective attributes; ascended after the Seventh Era, stalled four eras at the Ninth Circle, Godqueen recently in the 93rd era with Villy's elixir.
 - Order persona **Bow Bow** (solves every problem, including doors, with archery). Hunted in the Void with Phill; studies his evolved archery with Jake ("Oh, Phill"); wants to examine it after his assessment.
+
+**Songs (music folder, 12 Dec 2026):** [`music/14_My_Luthien_My_Lu.md`](../../music/14_My_Luthien_My_Lu.md) (not yet performed).

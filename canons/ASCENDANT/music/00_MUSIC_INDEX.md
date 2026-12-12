@@ -25,6 +25,8 @@ This folder is a **reference mirror**. Lyrics are copied exactly from the transc
 | 11 | **We Haven't Died Yet — The Anthem of Team Anxiety** | Team Anxiety | Team Anxiety | 28 Nov, `TX-ASC-20261128-007` | `11_We_Havent_Died_Yet.md` |
 | 12 | **Till Death Do Us Part** | Anxious Melody (Bill) | — | 30 Nov, `TX-ASC-20261130-045`/`-047` | `12_Till_Death_Do_Us_Part.md` |
 | 13 | **The Ballad of the Silly Hunter** | Anxious Melody (Bill) | Jake | 30 Nov, `TX-ASC-20261130-045`/`-048` | `13_The_Ballad_of_the_Silly_Hunter.md` |
+| 14 | **My Lúthien, My Lu** | Phill | Artemis ("Lu") | Not yet performed (owner text, 12 Dec 2026) | `14_My_Luthien_My_Lu.md` |
+| 15 | **A World of Your Own** | Phill | Art ("my pretty little elf") | Not yet performed (owner text, 12 Dec 2026) | `15_A_World_of_Your_Own.md` |
 
 **Anxious Melody** is Team Anxiety's band: Bill on rebec, Ingrid on dulcimer, Erik on lute and Lyrien on flute. The band first appears under that name in `TX-ASC-20261130-041`. Bill is Phill's separate persona; the band does not know (`character_sheets/current/Bill_Character_Sheet.md`).
 
@@ -66,9 +68,11 @@ These are real songs, so no lyrics are kept here.
 |---|---|---|
 | Umbra and the Court of Shadows | 1, 4, 6 | `character_sheets/current/Umbra_Character_Sheet.md`, `court_of_shadows/` |
 | Villy and the Order of the Malefic Viper | 2, 4, 8, 13 | `character_sheets/current/Villy_Character_Sheet.md` |
-| Jake Thayne and Sylphie | 2, 3, 4, 13 | `character_sheets/current/Jake_Thayne_Character_Sheet.md`, `character_sheets/Sylphie_Character_Sheet.md` |
+| Jake Thayne and Sylphie | 2, 3, 4, 13, 14 | `character_sheets/current/Jake_Thayne_Character_Sheet.md`, `character_sheets/Sylphie_Character_Sheet.md` |
 | Caleb, Maja and Adam | 3, 4 | `character_sheets/current/{Caleb_Thayne,Maja,Adam}_Character_Sheet.md` |
-| Mira | 5, 9 | `character_sheets/current/Mira_Character_Sheet.md` |
+| Artemis | 14 | `character_sheets/current/Goddess_Artemis_Character_Sheet.md`, `03_Relationship_Map.md` (Beren and Lúthien) |
+| Art (and Alibi) | 15 | `character_sheets/current/Art_Character_Sheet.md`, `03_Relationship_Map.md` |
+| Mira | 5, 9, 15 | `character_sheets/current/Mira_Character_Sheet.md` |
 | Phill | 1, 4, 10 | `character_sheets/current/Phill_Character_Sheet.md`, `02_Phill_Stat_Sheet.md` |
 | Valhal, Valdemar and Gudrun | 4, 7 | `valhal/`, `character_sheets/current/{Valdemar,Gudrun}_Character_Sheet.md` |
 | Vex Inc | 9 | `vex_inc/` |
@@ -81,7 +85,7 @@ These are real songs, so no lyrics are kept here.
 
 ## Caveats
 
-- Lyrics for songs 1–10 are the owner's own text from his chat messages. Songs 11–13 were written in play and agreed by the owner.
+- Lyrics for songs 1–10 are the owner's own text from his chat messages; songs 14 and 15 are owner text given out of play and not yet performed. Songs 11–13 were written in play and agreed by the owner.
 - The Vex Inc anthem had no title in the source; the owner named it **Tomorrow Starts With Us** on 12 Dec 2026, after its refrain.
 - The Order anthem was performed twice (0085, 0147) with identical lyrics.
 - Real-world lyrics are never copied into this folder.
