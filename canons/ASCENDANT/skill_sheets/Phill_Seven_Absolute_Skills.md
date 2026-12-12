@@ -1,8 +1,8 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
-# Phill — The Seven Absolute Skills (clarified draft, rev. 3)
+# Phill — The Seven Absolute Skills
 
-**Status: DRAFT, not authority.** Source: the seven skills and 58 aspects established in-session at `TX-ASC-20261212-001` msg 1366 (owner: "Make them", 12 Dec 2026), together with the simulation's upgrade record that built them (msgs 1040-1242). Nothing here changes `02_Phill_Stat_Sheet.md` or `Phill_Skills_Reference.md` until the owner confirms it. The 228-constituent migration audit is still outstanding; the provisional constituent mapping is in the **Appendix**.
+**Status: CANON (owner-confirmed 12 Dec 2026: "promote them to the stat sheet and skills reference").** Source: the seven skills and 58 aspects established in-session at `TX-ASC-20261212-001` msg 1366 (owner: "Make them"), together with the simulation's upgrade record that built them (msgs 1040-1242). Authority order: `02_Phill_Stat_Sheet.md` §1.39 lists the seven skills and their aspects and wins on any conflict; `Phill_Skills_Reference.md` mirrors the short form; **this file is the full description of each aspect.** Examples tagged **(could)** are illustrations of what an aspect can do, not events. Still outstanding: the 228-constituent migration audit (the **Appendix** mapping is provisional) and skill-slot accounting. Ledger: `ALT-SYNC-20261212-201`.
 
 ## Read this first: how strong these are
 

@@ -8,11 +8,11 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 5 Dec 2026, Day 110 (`ALT-SYNC-20261205-189`: the three evolutions of that morning, [Archery Beyond the Foundations of Existence], [The Answer Beyond Possibility] and [Covenants Beyond the Foundations of Existence], are written out below; the new Class skill [Sanctuary Beyond the Reach of Harm] came on 5 Dec); **fully consolidated** from A-grade to divinity on 4 Dec: every track lists only skills he holds now; evolved skills are gone from the lists and recorded in [History of skill changes](#history-of-skill-changes).
+**Current through:** 12 Dec 2026, Day 112 (`ALT-SYNC-20261212-201`): **Phill's skills are now the Seven Absolute skills** (next section). The Transcendence, Class and Profession entries further down are **historical lineage**, incorporated into the seven and kept for reference, not as separate invocations; Race, Bloodline, Blessing skills, divine faculties and Authority entries remain current. Earlier: 5 Dec 2026, Day 110 (`ALT-SYNC-20261205-189`: the three evolutions of that morning, [Archery Beyond the Foundations of Existence], [The Answer Beyond Possibility] and [Covenants Beyond the Foundations of Existence], are written out below; the new Class skill [Sanctuary Beyond the Reach of Harm] came on 5 Dec); **fully consolidated** from A-grade to divinity on 4 Dec: every track lists only skills he holds now; evolved skills are gone from the lists and recorded in [History of skill changes](#history-of-skill-changes).
 
 ## Quick index
 
-**Sections:** [Transcendences](#transcendences) · [Class](#class-skills) · [Profession](#profession-skills) · [Race](#race-skills) · [Bloodlines and Blessing skills](#sovereign-of-the-hunt) · [Divine faculties and Authority](#divine-faculties-and-authority) · [Not System skills](#not-system-skills) · [History of skill changes](#history-of-skill-changes)
+**Sections:** [**The Seven Absolute skills (current)**](#the-seven-absolute-skills-current-12-dec) · [Transcendences](#transcendences) · [Class](#class-skills) · [Profession](#profession-skills) · [Race](#race-skills) · [Bloodlines and Blessing skills](#sovereign-of-the-hunt) · [Divine faculties and Authority](#divine-faculties-and-authority) · [Not System skills](#not-system-skills) · [History of skill changes](#history-of-skill-changes)
 
 <!--idx-fold--><details open><summary><b>Quick index table</b> (click to collapse)</summary>
 
@@ -445,7 +445,118 @@
 
 ---
 
+## The Seven Absolute skills (current, 12 Dec)
+
+*Owner-confirmed 12 Dec 2026; `02` §1.39 wins on conflict. Source `TX-ASC-20261212-001` msg 1366. One line per aspect: what it does at full strength, and its source-stated limits. Full descriptions with scale, examples and combinations: `Phill_Seven_Absolute_Skills.md`.*
+
+**Invocation:** `[Skill: Aspect + Aspect]`; aspects combine across skills. **Costs:** no mandatory sacrifice; ordinary costs of the action. **Shared:** every aspect is independently accessible, self-developing and may evolve on its own; no predetermined qualitative ceiling.
+
+### 1. [The Unwritten Hunt] — Absolute Class
+*Every fight, from the first shot to the last. Cut anything, end anything reachable, kill gods.*
+
+- **Desolation** (*cut any relationship in existence*): Desolation severs relationships between things and leaves both ends intact. The relationship can be physical, magical, spiritual, causal, temporal, conceptual or existential. Nothing is inherently exempt, whether existence, divinity, Authority or established truth. A cut stays cut, with no upkeep, until Phill chooses to restore it. **Limits:** a consequence can be redirected only once it exists, so damage already taken cannot be redirected. Cutting "fatal" from "death" does not heal the wound. A target's real conceptual resistance and existential weight still count.
+- **Finality** (*reach the ending without fighting the fight*): Finality realises a genuinely attainable outcome directly, without performing the intermediate steps. It can also **widen what counts as attainable.** It changes the conditions that block an outcome, opens routes that skip normal cause and effect, and resolves contradictory prerequisites. Several endings can be realised at once. **Limits:** the outcome must really be attainable through his capabilities. Declaring it does nothing. Finality can't turn a logically or existentially impossible outcome into a guaranteed one. It can't ignore genuinely superior opposition.
+- **Godfall** (*the god-killing toolkit*): Godfall fights divinity on its own terms. It attacks the **principles** an Authority runs on, not just the Authority's output. It neutralises divine power and removes the advantages a god gets purely from rank. **Limits:** Godfall never takes another being's Authority, Records, divinity or identity. Repeated, trivial opposition doesn't give endless growth.
+- **Archery** (*the bow as a discipline, not a weapon*): Archery is mastery of the shot through any medium: physical, magical, spiritual, spatial or conceptual. It needs no bow if anything else will serve. Every projectile is programmable. **Limits:** force and energy are split between projectiles, not copied. One shot split into a thousand carries a thousandth of the force each.
+- **Arsenal** (*every weapon, one fighter*): Arsenal is combat mastery that is not locked to any weapon. Blades, bows, fists, shadows, magic and constructs run as one continuous sequence. Phill can take an enemy's technique apart and rebuild it as his own. **Limits:** ordinary combat costs only.
+- **Opposition** (*their strength becomes his*): whatever an opponent commits becomes leverage. That includes force, mana, a defence, soul pressure, exercised Authority and Records-backed resistance. The opposition also makes him permanently stronger. **Limits:** the opposition must be real. The aspect doesn't invent a response the enemy never made, steal Authority, or grow from repetitive, trivial opposition.
+- **Dominion** (*the battlefield obeys him*): Dominion builds combat realities whose laws are his hunting principles. It contests the rules of a hostile reality he is fighting in. **Limits:** bounded by his available power, understanding and the principles opposing him.
+- **Pursuit** (*nothing he hunts escapes*): Pursuit locks on, tracks and stays on a target across any compatible boundary: distance, reality, concealment or time. It hunts along *attainable* paths, not only visible ones. **Limits:** none stated beyond power and opposition.
+- **Soulwound** (*injuries that healing cannot fix*): Soulwound binds a wound to the target's soulshape and Truesoul, so that ordinary healing **reproduces or reopens it**. **Limits:** Soulwound can't create injuries, doesn't give unrestricted Truesoul access and doesn't automatically bypass a target's soul protections.
+- **Reinforcement** (*body and weapon at impossible output*): Reinforcement strengthens bodies and manifested structures along their actual load paths. Phill can switch instantly between efficient sustained effort and extreme bursts, and he turns force he endures into motion or counterattack. **Limits:** force and resources aren't duplicated.
+
+**Signature combinations:** `[Archery + Desolation]`: a shot that cuts whatever it hits. `[Finality + Godfall]`: a god's defeat made the attainable ending. `[Pursuit + Finality]` (with Unwitnessed Action): the hunt that ends before anyone knows it started.
+
+### 2. [Inviolable Existence] — Absolute Class
+*He cannot be unmade, and neither can what he protects. Defence, restoration, continuity, and freedom for others.*
+
+- **Aegis** (*protection that never needs him awake*): Aegis is a layered, redundant, self-improving defence against every category of harm: physical, magical, spiritual, conceptual, causal, temporal and existential. It runs **without awareness or reaction.** It contests whether his defeat is attainable at all. **Limits:** truly unknown sovereign principles beyond anything tested are met with adaptive resistance, which the source marks unverified. Voluntary contact, healing and consensual change pass through by design.
+- **Restoration** (*nothing he cares about stays lost*): Restoration brings back what was damaged, destroyed, dead or annihilated through its authentic identity, with no time reversal needed. It can also make real the **successful version of something that never existed**. **Limits:** a restored person is the original person, independent, and not a copy. A creation can come back with the Records of its success but without the knowledge of how it was made.
+- **Sanctuary** (*safe ground anywhere, for anyone he chooses*): Sanctuary creates independently maintained protective environments around himself or willing recipients. They keep people safe while those people still interact normally with the world. **Limits:** recipients control their participation and can leave. (The temporal sanctuary [A Moment Without End] is a separate, standalone skill.)
+- **Continuity** (*he survives the end of everything around him*): Continuity gives him redundant, independent foundations of his existence. His identity, mind, memories, abilities and Records survive the loss of any body, anchor or supporting reality. **Limits:** none stated beyond real compatibility in transitions.
+- **Manifestation** (*many of him, one self*): Manifestation runs several independently sustained manifestations of one authentic existence at once. Each can have its own form, focus and abilities, and all share one identity. **Limits:** manifestations don't duplicate his attributes, resources or Records.
+- **Liberation** (*break the chains on anyone who wants free*): Liberation finds and breaks imposed dependencies, compulsion, identity restrictions, stolen Records and anything else limiting a person's self-determination. It then builds a viable alternative so that freedom doesn't kill them. **Limits:** freedom includes the freedom to keep a relationship, duty or purpose. He gains no ownership over anyone he frees and doesn't decide their choices.
+- **Personhood** (*make the made into someone*): Personhood helps beings born of constructs, simulations, collectives or dependent realities become fully independent persons. It preserves who they already are. **Limits:** compatibility and consent are needed. The aspect doesn't assume every construct or simulation is conscious. A consciousness that emerges stays outside the creator's identity and control.
+- **Preservation** (*nothing lost in transition*): Preservation carries identities, abilities, Records, relationships, equipment and infrastructure through existential transitions intact. It authenticates who is crossing and blocks replacement or duplication. **Limits:** matching memories or an identical signature alone don't prove identity. Replacement, duplication and accidental assimilation are blocked.
+
+**Signature combinations:** `[Aegis + Continuity]`: effectively unkillable in tested models. `[Sanctuary + Liberation]`: free someone and keep them safe while they rebuild. `[Restoration + Personhood]`: bring someone back as their own independent self.
+
+### 3. [Beyond the Veil] — Absolute Class
+*He is seen only when he chooses, by whom he chooses, as much as he chooses. Even at full power, even by gods.*
+
+- **Concealment** (*invisible to gods, even at full output*): Concealment is intrinsic, selective concealment of everything about his presence: appearance, sound, scent, mana, hostility and magic. Power doesn't give him away. He can hide while exerting everything he has. **Limits:** genuinely superior conceptual perception can still see through it. It doesn't automatically beat every observer or erase existing relationships.
+- **Knowability** (*control what anyone can know about him*): Knowability is sovereign control over information about his existence: identity, abilities, Records, Truesoul and nature. It resists even **Authorities whose purpose is discovery, revelation and truth**. **Limits:** information he deliberately discloses stays available on the terms he set. It doesn't erase what others already know.
+- **Unwitnessed Action** (*acts with no trail*): Unwitnessed Action separates what he does from every trace of it: evidence, signature, origin and the chain of inference. Consequences happen, and nobody can tie them to him unless he wants them to. **Limits:** contestable by genuinely opposing principles.
+- **Shadow** (*darkness as a medium*): Shadow uses shadow and darkness as working materials for concealment, movement, observation, interaction and sustained constructs. They need not behave like optical shadows. **Limits:** none stated beyond opposing principles.
+- **Assassination** (*the mortal who kills gods unseen*): Assassination is the precise covert killing approach: authentic observation, structural analysis and exploited weakness. Intent, preparation and delivery are all concealed. The simulation rebuilt his Class around one goal: to make killing a god viable. **Limits:** Assassination doesn't guarantee victory, damage or passage through defences that are genuinely superior.
+- **Privacy** (*spaces even the System can't see*): Privacy creates sustained private spaces, channels, research environments and information systems. These are closed to anyone he hasn't authorised, including System-level and divine observation where his sovereignty suffices. **Limits:** none beyond what his sovereign capability can actually hold.
+
+**Signature combinations:** `[Knowability + Unwitnessed Action]`: unknowable and untraceable. `[Concealment + Assassination]` (with Finality): the god-kill nobody sees. `[Privacy + Athenaeum]`: secret research at time-dilated speed.
+
+### 4. [Genesis Unbound] — Absolute Profession
+*Create anything he understands, at any rarity, in any medium, including things that outgrow him.*
+
+- **Artifice** (*crafting with no rarity ceiling*): Artifice designs, builds, enchants, refines, repairs and transforms physical, magical, spiritual and conceptual artefacts from understanding, not recipes. He can originate **entirely new kinds of item function** and push items **past existing rarity classifications**. **Limits:** real materials and energy are still required.
+- **Immaterial Craft** (*build with ideas*): Immaterial Craft makes working creations out of information, relationships, processes, concepts, Records and principles. No physical substrate is needed. **Limits:** unsupported concepts and resources can't be conjured by declaring them.
+- **Principle** (*discovered laws as building material*): Principle uses discovered principles as the foundations of creations. They are the material itself, not enchantments laid on top. An improvement to one principle propagates to every compatible principle. **Limits:** requires genuine understanding and validation.
+- **Worldmaking** (*build realities, nest them, set their time*): Worldmaking designs and sustains independent realities with their own spatial, temporal, physical, magical, conceptual and existential laws. These realities run their own infrastructure, can persist without him and can outgrow their design. Realities can build further realities. **Limits:** opposing Authority and fundamentally incompatible conditions still apply.
+- **Bloodline Forge** (*create Bloodlines*): Bloodline Forge originates genuine Bloodlines by rebuilding an understood capability as an innate trait of a Truesoul. Each Bloodline has its own identity, Records and growth potential. **Limits:** this needs genuine understanding, real compatibility and the recipient's consent. No foreign Bloodline, Truesoul or identity is taken. The price is the earned knowledge, and it isn't consumed.
+- **Living Legacy** (*gear that grows with its bearer*): Living Legacy preserves, refines and passes on separable legacies. It makes equipment that develops alongside its bearer and shares discoveries without duplicating anything. **Limits:** the gear never overrides the bearer's Path or makes them dependent on it.
+- **Independent Creation** (*creations that surpass their creator*): Independent Creation gives creations real progression, qualitative evolution and the ability to make discoveries **beyond Phill's own skill**. The creator is no longer the ceiling. **Limits:** genuine research is still required. Non-conscious creations don't become people through autonomy alone, and conscious ones own their discoveries.
+- **Workshop** (*self-building, self-running production*): Workshop builds independently sustained crafting, manufacturing and experimental infrastructure. It is automated, parallel and non-sequential, and it improves its own operation. **Limits:** resources, capacity and unique Records are tracked honestly. Nothing is duplicated for free. (The Genesis Nexus is a separate, independent foundation.)
+- **Embodiment** (*build bodies and the foundations of being*): Embodiment constructs and transforms the foundations that sustain living, distributed, collective and multiversal existences. That includes personal faculties and intrinsic capabilities. **Limits:** compatibility, and consent when another person's existence is involved.
+
+**Signature combinations:** `[Principle + Worldmaking]`: a reality built on his own laws. `[Artifice + Independent Creation]`: gear that outgrows its maker. `[Workshop + Time]`: years of production per external hour.
+
+### 5. [The Infinite Mind] — Absolute Profession
+*A mind that multiplies, never overloads, sees the true future, and invents new ways to think.*
+
+- **Cognition** (*many minds, one self, never overwhelmed*): Cognition lets him split, combine and develop many cognitive processes inside one identity. His mind invents new ways of thinking and can't be overloaded. **Limits:** his innate cognitive capacity stays his own. The skill shapes how that capacity is used and expanded.
+- **Identification** (*know what anything is*): Identification recognises people, items, systems, phenomena, principles and relationships from accessible evidence. It labels exactly how sure he is. **Limits:** superior privacy and genuinely inaccessible information still stop it.
+- **Analysis** (*see the whole architecture and its weak points*): Analysis understands systems as interconnected wholes. It models abilities, intent, Records, dependencies and potential, and finds the vulnerabilities common to every plausible explanation. Its understanding is recursive and accelerates under pressure. **Limits:** models stay models. They don't become fact through confidence or computing power.
+- **Instinct** (*understanding compressed into reflex*): Instinct turns everything he has genuinely learned into immediate, self-revising instinct. **Limits:** instincts stay open to revision.
+- **Precognition** (*read the real future*): Precognition gets information from **the future that actually happens**, including the effects of his own knowing it. Random outcomes are included when they're part of the causal chain. **Limits:** It can't give a false concrete answer. Opposing Records can restrict it but never make delivered information false. It gives information, not control over outcomes or others' choices. His commitments about predicting Mira's, Art's and Eve's personal choices still stand. This aspect comes from the real Path. It is distinct from the simulation's prospective analysis.
+- **Discovery** (*invent new ways to discover*): Discovery investigates genuinely new principles beyond known explanations, without needing to go step by step. Every discovery improves the discovering itself. **Limits:** genuine research is still required, and knowledge isn't manufactured.
+- **Prospective Research** (*research the discoveries he hasn't made yet*): Prospective Research investigates attainable future discoveries, experiments and development paths. It sets up their conditions, validates them and brings back understood results. **Limits:** it doesn't manufacture unsupported knowledge or hand over finished inventions arbitrarily.
+- **Athenaeum** (*a self-running research institute*): Athenaeum is an autonomous, non-conscious research architecture. It is distributed across independent environments and time rates, runs experiments, validates them and improves its own methods. **Limits:** the research systems stay non-conscious.
+- **Language** (*understand and speak anything*): Language understands, develops and translates communication of every kind: linguistic, mathematical, magical, conceptual and existential. **Limits:** it gives no unrestricted access to thoughts or private knowledge.
+
+**Signature combinations:** `[Identification + Analysis]`: total read of an opponent. `[Athenaeum + Time + Privacy]`: secret research at a millionfold speed. `[Precognition + Possibility]`: the real future against every attainable alternative.
+
+### 6. [Beyond Every Horizon] — Absolute Class
+*Go anywhere, any when-rate, along any connection; rewrite what is possible.*
+
+- **Stride** (*travel along connections, not distance*): Stride moves through any legitimately accessible relationship: physical, spatial, magical, spiritual, causal or conceptual. It steps along the link between two people, objects or places instead of crossing the space between them. Its principles refine themselves beyond spatial, causal and temporal pathways. **Limits:** a connection doesn't give permission to enter protected spaces or move unwilling people.
+- **Space** (*geometry on command*): Space manipulates spatial relationships, geometry and distance, and builds sustained spatial structures. **Limits:** none stated beyond power and opposing principles.
+- **Time** (*millionfold dilation and climbing*): Time accelerates, decelerates, suspends and synchronises time, and builds independent temporal environments. Temporal architectures **improve their own acceleration with no preset ceiling** and can be nested. **Limits:** none stated beyond power and the attainable principles available.
+- **Causality** (*move cause and effect*): Causality manipulates accessible causal relationships: the timing, location and destination of events and consequences. It sits under his Authority over what was, is and may yet be. **Limits:** it doesn't duplicate force, energy or events. A deferred event keeps its own time progression unless separately altered.
+- **Possibility** (*make the impossible attainable*): Possibility explores possible histories, futures and alternative states, and finds real paths to a goal. It also **expands what is possible**, building the supporting principles that turn a previously unattainable outcome into an attainable one. **Limits:** possibility isn't certainty. The foundations must be genuinely achievable.
+- **The Answer** (*borrow from his own successful futures*): The Answer finds the versions of himself that succeed at a chosen goal and takes their adaptations into his Bloodline. That includes versions that need causal, temporal or existential developments he can really bring about. **Limits:** unsupported adaptations may fade, and unsafe ones can still hurt him. It never takes foreign Bloodlines, skills, Authority or future memories.
+- **Passage** (*travel between realities*): Passage traverses between independent realities and existential frameworks. It works even where no spatial, temporal or causal pathway exists, by building the supporting principles. It authenticates destinations and keeps travellers and their infrastructure intact. **Limits:** the destination must be genuinely compatible. Opposing principles count, and consent is required.
+
+**Signature combinations:** `[Stride + Causality]`: arrive before the effect does. `[Time + Workshop]`: centuries of work in an evening. `[Possibility + Finality]`: build the route to the impossible ending, then take it.
+
+### 7. [The Freedom to Become] — Absolute Profession
+*His growth answers to no system. Rewrite how he levels, evolve any ability beyond its tier, originate new powers, and keep everything.*
+
+- **Ascendancy** (*rewrite his own growth, retroactively*): Ascendancy researches and refines his own growth: schedules, attribute gains, intrinsic development and how Records turn into power. Improvements apply **retroactively**, rewriting past growth at the better rate, and keep working even when ordinary levelling is capped. **Limits:** it rests on authentic achievement only. Nothing is manufactured or counted twice.
+- **Apotheosis** (*evolve any ability past its tier*): Apotheosis researches and realises qualitative evolution of any skill, aspect, faculty or intrinsic trait, independently. That includes evolution beyond every established rarity class, with no godhood required. **Limits:** a new tier needs a real functional or foundational advance. Better naming doesn't count.
+- **Origin** (*create powers no system offers*): Origin creates genuinely new capabilities, disciplines, principles and ways of developing. It can make whole new aspects or domains when nothing existing fits a discovery, with no System offering required. **Limits:** it rests on genuine understanding.
+- **Architecture** (*rebuild his own power without losing anything*): Architecture lets him restructure, split, merge and refine conceptual architectures, his skills included, with **guaranteed zero loss** of function, potency, independence, Records or potential. **Limits:** no new mandatory dependencies, and severed prices stay severed.
+- **Expression** (*one principle, any medium*): Expression separates a capability's principle from how it was first implemented and expresses it through any compatible medium. **Limits:** the expressions must be genuinely compatible.
+- **Convergence** (*everything strengthens everything*): Convergence creates voluntary, reciprocal development between independent abilities, people, artefacts and systems. A gain in one feeds the others, with no shared point of failure and no forced merging. **Limits:** it never forces integration or costs anyone their individuality.
+- **Covenant** (*bonds that outlast their foundations*): Covenant builds sustained relationships between people, objects, principles, systems and realities. They can be consent-based exchanges, communication links, delegations of Authority or shared purposes, and they **survive changes to whatever first supported them**. **Limits:** it doesn't manufacture consent or grant powers the participants don't legitimately have. Existing covenants keep their exact terms.
+- **Potential** (*unlock what others could become*): Potential sees a person's unrealised potential and builds the foundation through which they can genuinely use it. It helps them find their own Path without choosing it for them. **Limits:** they keep independence and ownership, and can refuse, withdraw or choose otherwise.
+- **Sovereignty** (*his own foundations, no god required*): Sovereignty establishes independent foundational principles within his own legitimate sovereign scope. It contests imposed limits and reconciles opposing principles without either losing what defines it. **Limits:** it gives no unconditional superiority over anyone else's sovereignty.
+
+**Signature combinations:** `[Architecture + Apotheosis]`: rebuild and evolve any ability losslessly. `[Ascendancy + The Answer]`: grow toward a successful future self. `[Origin + Expression]`: a new power, usable in every medium.
+
+[↑ Back to index](#quick-index)
+
+---
 ## Transcendences
+
+*Historical lineage since 12 Dec (incorporated into the Seven Absolute skills above).*
 
 <!--category-fold--><details open><summary><b>View transcendences (14 entries)</b></summary>
 
@@ -637,6 +748,8 @@
 ---
 
 ## Class skills
+
+*Historical lineage since 12 Dec (incorporated into the Seven Absolute skills above).*
 
 <!--category-fold--><details open><summary><b>View class skills (30 entries)</b></summary>
 
@@ -1008,6 +1121,8 @@
 ---
 
 ## Profession skills
+
+*Historical lineage since 12 Dec (incorporated into the Seven Absolute skills above).*
 
 <!--category-fold--><details open><summary><b>View profession skills (23 entries)</b></summary>
 

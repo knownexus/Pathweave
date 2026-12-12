@@ -53,6 +53,7 @@
   - [1.35 5 December: Novi accepts both parents' True Blessings](#135-5-december-novi-accepts-both-parents-true-blessings)
   - [1.36 5 December (Day 110): DPA-000002, titles, classification, compensation and the independent System individuals](#136-5-december-day-110-dpa-000002-titles-classification-compensation-and-the-independent-system-individuals)
   - [1.37 6 December: the independent multiverse, DPA-000003, Fourth Circle, Lydia and the plushies](#137-6-december-the-independent-multiverse-dpa-000003-fourth-circle-lydia-and-the-plushies)
+  - [1.39 12 December: the Seven Absolute skills (owner-confirmed)](#139-12-december-the-seven-absolute-skills-owner-confirmed)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -143,7 +144,9 @@ Pools (native only): Health 4,465,520 (Vitality ×10); Mana 5,581,888 (Wisdom ×
 
 ### A4. Skills at a glance
 
-Consolidated 4 Dec 2026 from A-grade to divinity; each track lists only what he holds now (full entries: `skill_sheets/Phill_Skills_Reference.md`).
+- **Current architecture (12 Dec, owner-confirmed; §1.39): the Seven Absolute skills.** [The Unwritten Hunt] (Class: Desolation, Finality, Godfall, Archery, Arsenal, Opposition, Dominion, Pursuit, Soulwound, Reinforcement); [Inviolable Existence] (Class: Aegis, Restoration, Sanctuary, Continuity, Manifestation, Liberation, Personhood, Preservation); [Beyond the Veil] (Class: Concealment, Knowability, Unwitnessed Action, Shadow, Assassination, Privacy); [Genesis Unbound] (Profession: Artifice, Immaterial Craft, Principle, Worldmaking, Bloodline Forge, Living Legacy, Independent Creation, Workshop, Embodiment); [The Infinite Mind] (Profession: Cognition, Identification, Analysis, Instinct, Precognition, Discovery, Prospective Research, Athenaeum, Language); [Beyond Every Horizon] (Class: Stride, Space, Time, Causality, Possibility, The Answer, Passage); [The Freedom to Become] (Profession: Ascendancy, Apotheosis, Origin, Architecture, Expression, Convergence, Covenant, Potential, Sovereignty). Invocation `[Skill: Aspect + Aspect]`; full aspect descriptions in `skill_sheets/Phill_Seven_Absolute_Skills.md`. **The Transcendence, Class and Profession lists below are now historical lineage:** their active functionality is incorporated into the seven skills (msg 1366) and their names stay for reference, not as separate invocations. Race skills, Bloodlines, Blessing skills, divine faculties and both Authorities remain independent.
+
+Lineage below: consolidated 4 Dec 2026 from A-grade to divinity (full entries: `skill_sheets/Phill_Skills_Reference.md`).
 - **Transcendences (14, §1.3):** [Desolation of Connection], [Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Precognative Analysis], [Wounds the Soul Remembers], [Identify Beyond Names], [The Answer Beyond Possibility] (evolved from [The Hunter's Answer], 5 Dec), [The Forged Origin], [That Which Was Shall Be Again], [The Principle That Becomes Reality], [Understanding Beyond the Known], [Existence Beyond Necessity].
 - **Class — [Guardian of the Inviolable Choice] (30, §1.4):** Divine [Archery Beyond the Foundations of Existence] (evolved from the Mythical [Archery of the Unwritten Hunt], 5 Dec), [Sanctuary Beyond the Reach of Harm] (5 Dec), [Desolation of the Inevitable], [The Principle of Unrestricted Expression], [Silence Beyond the Witness], [Freedom of Expression], [Desolation of the Closed Path], [The Unseen Architecture of Opposition], [The Sanctuary No Will May Violate], [The Freedom to Become], [The World Beyond Opposition], [A Future Worth Preserving], [Protection Beyond Presence], [No Existence Owes Its Freedom], [Sovereign Arcana of Desolation], [The Hunt That Transcends the Journey], [The Killing Ground Without Horizon], [Avatars of the Unbroken Self], [The Hunt Has No Prescribed Form], [The Hunt Proves Its Own Reach]; Sacred [Arrows of the Unmaking Horizon], [Fangs of the Ruined Foundation], [The Unbroken War of a Thousand Fangs], [The Arsenal That Has Not Chosen]; Mythical [Desolate Horizon], [Desolation of the Supporting Link], [Reinforcement of the Living Hunt], [The Hunt Does Not End]; Legendary [Continuity of the Hunt], [Mark of the Relentless Hunter].
 - **Profession — [Architect of Unbound Horizons] (23, §1.5):** Divine [Covenants Beyond the Foundations of Existence] (evolved from the Sacred [Covenants of Living Connection], 5 Dec), [Architecture Beyond the Foundations of Reality], [Comprehension of the Foundational Whole], [Understanding Without Inheritance], [Foundations Without a Prescribed Horizon], [Foundations of the Unwritten Future], [Knowledge That Outlives Its Pioneer], [The Creation That Surpasses Its Maker], [The Craft of the Immaterial World], [Unity Without Surrender], [The Workshop of Infinite Inquiry], [The Language Beneath Creation], [The Forge of Unbounded Existence], [The Foundations of Another's Path], [The Open Workshop of Creation], [The Form That Carries No Shape]; Sacred [Equipment That Walks Beside the Path]; Mythical [Form Follows the Living Legacy], [Legacy of Worthy Prey], [Perfect Desolate Separation], [Records of the Worthy Hunt], [Workshop of the Unbound Maker]; Legendary [Harmonization of Material and Record].
@@ -173,7 +176,8 @@ Consolidated 4 Dec 2026 from A-grade to divinity; each track lists only what he 
 | Need | Section |
 |---|---|
 | Full attribute method and history | §1.2 |
-| Transcendent skill detail | §1.3 |
+| **Current skills: the Seven Absolutes** | §1.39; `skill_sheets/Phill_Seven_Absolute_Skills.md` |
+| Transcendent skill detail (lineage) | §1.3 |
 | Class and Profession skill tables | §1.4, §1.5 |
 | All titles | `skill_sheets/Phill_Titles_Reference.md` (formerly §1.6) |
 | Bloodline, Divine, Covenant | §1.7, §1.8, §1.8b |
@@ -407,6 +411,8 @@ Consolidated 4 Dec 2026 from A-grade to divinity; each track lists only what he 
 
 ### 1.3 Transcendent abilities
 
+*Since 12 Dec this section is **historical lineage**: its active functionality is incorporated into the Seven Absolute skills (§1.39) and the names stay for reference, not as separate invocations.*
+
 **Count (4 Dec): FOURTEEN** — [Existence Beyond Necessity] (14th, §1.33). **Count (3 Dec): thirteen** — [The Principle That Becomes Reality] (12th, §1.31) and **[Understanding Beyond the Known]** (13th, §1.32). Earlier note — **Count: eleven** ([That Which Was Shall Be Again] added 26 Nov, §1.21; ten before; [The Forged Origin] added 20 Nov). Ordering of the later ones: [Precognative Analysis] sixth, [Wounds the Soul Remembers] seventh, [Instincts of the Unwritten Hunt] eighth, [Stride Through Cause and Connection] ninth, [The Forged Origin] tenth.
 
 #### Mechanical update (10 Oct)
@@ -551,6 +557,8 @@ these are conservative mechanical deltas from the 4 Oct checkpoint. That checkpo
 
 ### 1.4 Class skills — [Guardian of the Inviolable Choice] (Divine, level 1,752)
 
+*Since 12 Dec this section is **historical lineage**: its active functionality is incorporated into the Seven Absolute skills (§1.39) and the names stay for reference, not as separate invocations.*
+
 **Consolidated 4 Dec 2026** from A-grade to divinity: every Class skill Phill **holds now**, whatever grade it was gained at (A-grade, S-grade and divine skills are all simply his Class skills). Evolved skills are replaced by their successors; the old ones no longer exist (chain in `skill_sheets/Phill_Skills_Reference.md`, "History of skill changes"). Class path: [Relentless Hunter of the Living Principle] (B) → [Assassin of the Unseen Conclusion] (A, 21 Nov) → [Assassin of the Unwritten Future] (S, 3 Dec) → [Guardian of the Inviolable Choice] (Divine, 3 Dec). The Class-born Transcendences ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [The Hunt Answers All Opposition], [Wounds the Soul Remembers]) are in §1.3. Removed as outdated: [The Hunt Takes What Is Given] (became the Transcendence, Ch. 51), [The End That Consumes Its Roads], [The Silence Before the Knife], [The Arsenal of Unrestricted Expression].
 
 | Skill | Rarity | Function |
@@ -587,6 +595,8 @@ these are conservative mechanical deltas from the 4 Oct checkpoint. That checkpo
 | [The World Beyond Opposition] | DIVINE | **retrospective S-grade package, 3 Dec.** Investigates the conditions that make opposing principles incompatible; where genuine compatibility is possible he isolates the relationships responsible for the opposition so conflicting principles can coexist without either surrendering its defining properties. Compatible with his conceptual Desolation and independent… |
 
 ### 1.5 Profession skills — [Architect of Unbound Horizons] (Divine, level 1,996)
+
+*Since 12 Dec this section is **historical lineage**: its active functionality is incorporated into the Seven Absolute skills (§1.39) and the names stay for reference, not as separate invocations.*
 
 **Consolidated 4 Dec 2026:** every Profession skill Phill holds now, from every grade. Profession path: [Crafter of Unbound Worth] (B, 1 Nov) → [Maker of Independent Foundations] (A, 21 Nov) → [Architect of Unbound Potential] (S, 3 Dec) → [Architect of Unbound Horizons] (Divine, 3 Dec). The Profession-born Transcendences ([That Which Was Shall Be Again], [The Principle That Becomes Reality]) are in §1.3. Removed as outdated: [Appraisal of Form, Record, Path, and Function], [The Heir Without a Chain], [A Principle Given Form], [The Shape of the Untouchable], [The First Stone of a Sovereign Work], [Interface Without Assimilation], [Architecture of the Shadowbound World] (its full text is kept in `skill_sheets/Architecture_of_the_Shadowbound_World.md`). Note: [Foundations of the Unwritten Future] evolved from [The Architecture of Attainable Possibility], **not** from [Foundations Without a Prescribed Horizon] (corrected 4 Dec; `TX-ASC-20261203-092`).
 
@@ -1211,6 +1221,34 @@ After dinner at home, Phill and Umbra each presented Novi with the True Blessing
 
 **Open.** Titles and skill evolutions from the visit; compensation for Lydia's and Eve's independence; the Wyrmgod research; the RU figures remain assistant-modelled (`09`).
 
+### 1.39 12 December: the Seven Absolute skills (owner-confirmed)
+
+*Source `TX-ASC-20261212-001` msg 1366 (the restructuring, owner: "Make them"), built from Simulation Run 02's upgrade record (1040-1242). **Owner-confirmed 12 Dec 2026** ("promote them to the stat sheet and skills reference"). Ledger `ALT-SYNC-20261212-201`. Full descriptions, scale and examples: `skill_sheets/Phill_Seven_Absolute_Skills.md`; short form: `skill_sheets/Phill_Skills_Reference.md`.*
+
+**What changed.** Through the Dominion of Architecture, Phill's former ordinary and Transcendent skills and the 228 Absolute constituents brought home by Project Homecoming were restructured into **seven independently sustained Absolute skills with 58 named aspects**. The old consolidated skill is replaced, not kept as an eighth overarching skill. Former skill names and evolutionary lineages stay available for reference (§1.3-§1.5) but are no longer separate invocations. **Two independent Authorities; 0 mandatory sacrifices.**
+
+| # | Skill | Track | Aspects |
+|---|---|---|---|
+| 1 | [The Unwritten Hunt] | Absolute Class | 10: Desolation, Finality, Godfall, Archery, Arsenal, Opposition, Dominion, Pursuit, Soulwound, Reinforcement |
+| 2 | [Inviolable Existence] | Absolute Class | 8: Aegis, Restoration, Sanctuary, Continuity, Manifestation, Liberation, Personhood, Preservation |
+| 3 | [Beyond the Veil] | Absolute Class | 6: Concealment, Knowability, Unwitnessed Action, Shadow, Assassination, Privacy |
+| 4 | [Genesis Unbound] | Absolute Profession | 9: Artifice, Immaterial Craft, Principle, Worldmaking, Bloodline Forge, Living Legacy, Independent Creation, Workshop, Embodiment |
+| 5 | [The Infinite Mind] | Absolute Profession | 9: Cognition, Identification, Analysis, Instinct, Precognition, Discovery, Prospective Research, Athenaeum, Language |
+| 6 | [Beyond Every Horizon] | Absolute Class | 7: Stride, Space, Time, Causality, Possibility, The Answer, Passage |
+| 7 | [The Freedom to Become] | Absolute Profession | 9: Ascendancy, Apotheosis, Origin, Architecture, Expression, Convergence, Covenant, Potential, Sovereignty |
+
+**Invocation.** `[Skill: Aspect + Aspect]` (for example `[The Unwritten Hunt: Archery + Desolation]`); aspects of different skills may be combined (`[The Unwritten Hunt: Archery] + [Beyond Every Horizon: Causality]`); a whole skill may be invoked by name when the application is clear from the action.
+
+**Shared characteristics (intrinsic to every one of the seven; no central skill sustains them).** Fractal Independence (every aspect independently accessible); Absolute Inheritance (functionality, potency and Records preserved); Intent-Directed Synthesis; Autonomous Development; Architectural Continuity; Optional Interdependence; Independent Ascendancy (each aspect may evolve independently); Self-Authoring Architecture (new aspects may originate from genuine discoveries); Unbounded Becoming (no predetermined qualitative ceiling); Sovereign Configuration.
+
+**Costs.** No mandatory sacrifice on any skill; previously severed prices stay severed. Ordinary costs of what is actually done (power, materials, understanding, genuine prerequisites) still apply.
+
+**Outside the seven (independent).** [The Inviolable Freedom of Being] (original Authority); [The Sovereignty Beyond the Foundations of All Becoming] (second Authority); Bloodlines [Sovereign of the Hunt], [The Self-Sown Voice], [The Thousandfold Soul] and the acquired evolved Bloodline architecture; divine faculties; [Convergence Without Horizons]; racial skills and intrinsic growth (§1.5b); blessing-derived skill provenance; [A Moment Without End] (standalone); the Absolute Regalia, Absolute Wellspring and Genesis Nexus; existing covenants and blessings unchanged.
+
+**Scale (simulation adjudications, not real fights).** Concealment complete against every Circle up to Godking; Finality immediate against Godking in every tested model; Godfall 100/100 against all ten Circles; Aegis withstood simultaneous attacks on every defensive layer; real Primordial encounters marked unverified by the source.
+
+**Still open.** (1) The 228-constituent migration audit (provisional mapping in the skill sheet's Appendix); (2) skill-slot accounting; (3) the in-session restructuring's numerical reconciliation against Reconciliation 11 and the Homecoming totals (`11` `ALT-HOMECOMING-20261212-197`).
+
 ## SECTION 2 — History
 
 All dated addenda formerly here (the CP024 correction, index discoveries and the older "currentization" notes), the superseded attribute tables and the old §1.13 currentization text were **moved verbatim** to `reference/phill/Phill_Stat_Sheet_History.md` (13 Nov). Their current content is folded into Section 1 (§1.14, §1.15) and Part A. References to "Section 2 item N" mean the numbered entries in that file.
@@ -1224,4 +1262,4 @@ All dated addenda formerly here (the CP024 correction, index discoveries and the
 
 **Assimilation and Reconciliation 11 (0752–0754).** Race, Class and Profession **10,346 each, Tenth Circle, Godking**; total levels gained 19,038; Free Points allocated 91,382,400 (unallocated 0); fixed base growth 548,294,400; **remaining Record Reserve 73.708tn RU**. Effective attributes (equipment +60,217 unchanged): Strength 752,925,518; Agility 752,925,518; Endurance 752,925,519; Vitality 752,925,516; Toughness 752,925,514; Wisdom 772,900,785; Intelligence 756,806,618; Perception 752,925,518; Willpower 768,342,326; **combined 6,815,602,832** (+4,520,121,220 over Reconciliation 10's 2,295,481,612). Health 7,529,255,160; Mana 10,627,385,794; Stamina 8,658,643,469. Display unit option: 1 Jk (Jake's combined attributes).
 
-**Simulation Run 02 and Project Homecoming (quantified 12 Dec by the assistant, see the Homecoming totals paragraph in Part A; the seven Absolute skills of 1366 still unconfirmed) (0944–1340; `11` entry `ALT-SYNC-20261212-195`).** The owner ruled the merger into persistent continuity (1313): one Phill; original divine progression retained (10,346 each); new: Absolute skill [The Sovereignty of Infinitely Self-Authoring Existence] (228 constituent abilities, 11 domains), second Authority, extra Bloodline architecture, Regalia (11 pieces), Wellspring, Genesis Nexus, banked progression and titles; effective attributes preliminary about 1.03 sextillion (about 114 quintillion each). **Combined statistics, class and profession names, growth schedules and overlapping Records were never reconciled** (the assistant said so, 1313), and the seven Absolute skills of the closing restructure (1366) have not been confirmed. Owner asked for the reconciliation on 12 Dec: Part A carries Reconciliation 11, and the Homecoming totals were then calculated (≈1.0392 × 10²¹ combined effective attributes; method in Part A); growth schedules, class and profession names and overlapping Records remain unreconciled.
+**Simulation Run 02 and Project Homecoming (quantified 12 Dec by the assistant, see the Homecoming totals paragraph in Part A; the seven Absolute skills of 1366 confirmed 12 Dec, §1.39) (0944–1340; `11` entry `ALT-SYNC-20261212-195`).** The owner ruled the merger into persistent continuity (1313): one Phill; original divine progression retained (10,346 each); new: Absolute skill [The Sovereignty of Infinitely Self-Authoring Existence] (228 constituent abilities, 11 domains), second Authority, extra Bloodline architecture, Regalia (11 pieces), Wellspring, Genesis Nexus, banked progression and titles; effective attributes preliminary about 1.03 sextillion (about 114 quintillion each). **Combined statistics, class and profession names, growth schedules and overlapping Records were never reconciled** (the assistant said so, 1313), and the seven Absolute skills of the closing restructure (1366) have not been confirmed. Owner asked for the reconciliation on 12 Dec: Part A carries Reconciliation 11, and the Homecoming totals were then calculated (≈1.0392 × 10²¹ combined effective attributes; method in Part A); growth schedules, class and profession names and overlapping Records remain unreconciled.
