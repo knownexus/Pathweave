@@ -24,6 +24,8 @@
 
 **Beast market (Day 110 afternoon, 7 Dec export, `ALT-SYNC-20261207-191`; `TX-ASC-20261207-001`):** PAY-015 (800 MC, the river serpent Villi) and PAY-016 (1,200 MC, Pockets, a gift to Art); 2,000 MC in all. PT-MC is now **37,698,330,026,297,999,823,018 MC**. The kebabs and all other spending in that export had no stated price and are not posted.
 
+**Universal Liberation Initiative and Tenth Circle (12 Dec story event, `TX-ASC-20261212-001`; owner request 12 Dec to post the 12 Dec items):** Record Reserve only, no cash. RU-001 (−400bn RU, the Initiative's administrative infrastructure, 0168–0170), RU-002 (+6,600tn RU, RA-000005), RU-003 (−186tn RU, individual interventions) and RU-004 (−6,465tn RU, assimilation to 10,346 each): **IRR 73,708,000,000,000 RU**. PT-MC, PT-UC93 and PT-AC are unchanged. Merath's 1.7496 quadrillion MC settlement is paid by his consortium to the liberated individuals, not to Phill; the emergency food was waived as humanitarian aid with no assessed cost (memoranda in `01_TRANSACTION_LEDGER.md`).
+
 **Finished commercial reserve (30 Nov 2026):** owner-approved existing personally crafted equipment, 5,343 sale units, 50,551,901,500,000 MC provisional retail appraisal; separate PT-EQ account, no cash or raw material movement.
 
 ## Current reconciled position
@@ -32,6 +34,7 @@
 |---|---|---:|---|
 | PT-MC | MC | 37,698,330,026,297,982,823,018 | 750,000,000,000 owner-established opening, less PAY-004 to PAY-017, plus LIC-006 (6 Dec) (30 Nov–4 Dec), plus AUD-001 to AUD-006, LIC-001 to LIC-005, SVC-001 and SVC-002 (System earnings, 3 Dec), less GH-001 (1 sextillion MC to Genesis Holdings); liquid |
 | PT-AC | AC (Academy Credits) | 67,070 | Make Make's black Academy token, kept separate from MC and UC93: 24,990 AC (2 Dec) plus ACA-001 teaching income, less ACA-002 (the gift to Clara) and unitemised lessons and dinner treated as settled; the owner accepted 67,070 AC (12 Dec) |
+| IRR | RU (Records, not currency) | 73,708,000,000,000 | Independent Record Reserve (opened 5 Dec at 300tn RU); last reconciled 125,108,000,000,000 RU before 12 Dec; less RU-001 (400bn, Universal Liberation Initiative), plus RU-002 (RA-000005 accrual), less RU-003 and RU-004 (the Tenth Circle assimilation); as of 0754. Never added to MC or UC93; Project Homecoming's Records were not valued in RU |
 | PT-UC93 | UC93 | 69,675,100,000 | 90,000,000,000 owner-established opening, less PAY-001 to PAY-003; liquid |
 | PT-MAT | MC appraisal | 277,908,655,000,000 | 275,420,000,000,000 owner-approved itemisation, plus MAT-001 and MAT-002 purchases, less the EXC-001 trade; not liquid |
 
