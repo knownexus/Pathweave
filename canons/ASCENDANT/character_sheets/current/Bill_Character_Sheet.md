@@ -26,3 +26,5 @@
 
 ## 30 November (evening) — ALT-SYNC-20261130-171
 - Brewing class (alchemy; the herbs and a tree through his Bloodline; Happy Hops), the mana theory department with Iona Stoneleaf, cake under the picnic tree, the sofa nap and Fuck, Marry, Kill, the songs "Till Death Do Us Part" and The Ballad of the Silly Hunter, and Anxious Melody's debut at the Valhal tavern; duet with Phill (Navarra); Hilda talked to Lyrien. Callbacks 362–370.
+
+**Songs (music folder, 12 Dec 2026):** [`music/11_We_Havent_Died_Yet.md`](../../music/11_We_Havent_Died_Yet.md); [`music/12_Till_Death_Do_Us_Part.md`](../../music/12_Till_Death_Do_Us_Part.md); [`music/13_The_Ballad_of_the_Silly_Hunter.md`](../../music/13_The_Ballad_of_the_Silly_Hunter.md).

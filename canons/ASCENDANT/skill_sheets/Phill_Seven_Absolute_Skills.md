@@ -2,11 +2,11 @@
 
 # Phill — The Seven Absolute Skills
 
-**Status: CANON (owner-confirmed 12 Dec 2026: "promote them to the stat sheet and skills reference").** Source: the seven skills and 58 aspects established in-session at `TX-ASC-20261212-001` msg 1366 (owner: "Make them"), together with the simulation's upgrade record that built them (msgs 1040-1242). Authority order: `02_Phill_Stat_Sheet.md` §1.39 lists the seven skills and their aspects and wins on any conflict; `Phill_Skills_Reference.md` mirrors the short form; **this file is the full description of each aspect.** Examples tagged **(could)** are illustrations of what an aspect can do, not events. Still outstanding: the 228-constituent migration audit (the **Appendix** mapping is provisional) and skill-slot accounting. Ledger: `ALT-SYNC-20261212-201`.
+**Status: CANON (owner-confirmed 12 Dec 2026: "promote them to the stat sheet and skills reference").** Source: the seven skills and 58 aspects established in-session at `TX-ASC-20261212-001` msg 1366 (owner: "Make them"), together with the simulation's upgrade record that built them (msgs 1040-1242). Authority order: `02_Phill_Stat_Sheet.md` §1.39 lists the seven skills and their aspects and wins on any conflict; `Phill_Skills_Reference.md` mirrors the short form; **this file is the full description of each aspect.** Examples tagged **(could)** are illustrations of what an aspect can do, not events. The constituents are audited in `Phill_Absolute_Constituent_Audit.md` (227 distinct; the System counted 228). Where each former skill went, and the slot count: `Phill_Skill_Slot_Accounting.md` (`ALT-SYNC-20261212-204`). Ledger: `ALT-SYNC-20261212-201`.
 
 ## Read this first: how strong these are
 
-These seven skills are what the simulated Phill (S999, mortal, about 1.03 sextillion effective attributes) built over Simulation Run 02, compressed into seven Absolute skills and brought home. Every one of the 228 abilities inside them was individually evolved to **Absolute**, a rarity above Transcendent, without divine ascension. In the simulation's own tests:
+These seven skills are what the simulated Phill (S999, mortal, about 1.03 sextillion effective attributes) built over Simulation Run 02, compressed into seven Absolute skills and brought home. Every one of the abilities inside them (228 by the System's count, 227 distinct) was individually evolved to **Absolute**, a rarity above Transcendent, without divine ascension. In the simulation's own tests:
 
 - **Concealment:** complete against every divine Circle up to and including Godkings, passive or active. Against Primordials: complete when passive.
 - **Finality:** ends fights against Godkings **immediately** in every tested model. Against Primordials: immediate in some models.
@@ -806,13 +806,13 @@ Those are simulation adjudications, not real fights. The source marks real Primo
 
 ## Open questions (owner)
 1. Confirm these seven as canon and promote them to `Phill_Skills_Reference.md` and `02`.
-2. The 228-constituent migration audit and skill-slot accounting (the Appendix is a starting point).
+2. Done 12 Dec: the constituent audit (`Phill_Absolute_Constituent_Audit.md`; 46 owner-named slots; the 1178 [The Architecture of Unbounded Cognition] ruled a duplicate, so 227 distinct) and the skill-slot accounting (`Phill_Skill_Slot_Accounting.md`; 79 registered skills before, 18 after). Owner ruling 12 Dec: future Class and Profession skill offers become new aspects of the seven (no new registered skill).
 3. Strike any "(could)" example you don't want as canon wording.
 
 ---
 
-## Appendix — provisional constituent mapping (assistant, for the audit)
-The simulation never assigned constituents to aspects. This table is the assistant's sort by name and description from msgs 1040-1242. Benchmarks: msgs 1202 (concealment), 1204-1206 (finality), 1208-1210 (Godfall), 1212-1214 (Aegis), 1244 (Godking/Primordial readiness), 1248 (time). "(n)" means the record names it without a description. Aspects with no simulation source: Language, Precognition. Aspects with thin sources: Archery, Soulwound, Shadow, Instinct, Bloodline Forge, Embodiment, Potential.
+## Appendix — aspect index (supporting material)
+The per-constituent list, with rarity, message and Absolute name, is `Phill_Absolute_Constituent_Audit.md`; it wins over this table on any constituent. This table also lists supporting material that is not a constituent: titles, characteristics, projects and real-Path lineage. The simulation never assigned constituents to aspects. This table is the assistant's sort by name and description from msgs 1040-1242. Benchmarks: msgs 1202 (concealment), 1204-1206 (finality), 1208-1210 (Godfall), 1212-1214 (Aegis), 1244 (Godking/Primordial readiness), 1248 (time). "(n)" means the record names it without a description. Aspects with no source-named constituent: Language, Precognition (each now has an owner-named one, 12 Dec). Aspects with thin sources: Archery, Soulwound, Shadow, Instinct, Bloodline Forge, Embodiment, Potential (most gained owner-named constituents; see the audit).
 
 | Aspect | Constituents (old → Absolute form where recorded) |
 | --- | --- |
@@ -853,11 +853,11 @@ The simulation never assigned constituents to aspects. This table is the assista
 | Identification | Eye of Conceptual Perfection (n); Self Beyond the Possibility of Impersonation |
 | Analysis | Understanding Beyond the Known → Understanding Beyond Its Own Sovereignty; Understanding Beyond the Sovereignty of Opposition; Foundation That Fails; Understanding Without Limit (n) |
 | Instinct | adaptive-countermeasure lines of Godfall and Aegis; Cognition That Need Never Be Overwhelmed |
-| Precognition | none (real-Path aspect) |
+| Precognition | real-Path aspect; owner-named constituent [The Future Beyond the Foundations of Uncertainty] (audit P-C18) |
 | Discovery | Discovery Beyond the Necessity of Sequence → Beyond the Foundations of Sequential Understanding; Discovery That Refines Discovery; Discovery Beyond the Necessity of Ignorance; Genesis of Autonomous Research → Genesis That Authors Its Own Discovery; Genesis of Independent Discovery (n); Genesis of Convergent Discovery (n); Architecture of Infinite Inquiry (n) |
 | Prospective Research | Genesis Nexus prospective research; That Which Could Be Shall Become (prospective side) |
 | Athenaeum | Unwitnessed Athenaeum; Sovereignty Beyond the Foundations of Truth; Truth That Need Not Cross the Boundary; Recursive Genesis Network |
-| Language | none (real-Path aspect) |
+| Language | real-Path aspect; owner-named constituent [The Meaning Beyond the Necessity of Language] (audit P-C12) |
 | Stride | Stride Beyond the Causal Horizon → Passage That Authors Its Own Continuity |
 | Space | Hunt Beyond Spatial Dominion (n); Architect of Unbounded Temporal Depth (n) |
 | Time | Artisan Beyond Time; Genesis Beyond the Sovereignty of Time → Genesis of Self-Transcending Eternity; Eternity That Begets Eternity; Artisan of Nested Eternities (n); Eternity Beyond Temporal Architecture (n); Sovereign Artisan of All Moments (n); Hunter Who Exists Beyond the Moment (n) |

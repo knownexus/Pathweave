@@ -17,7 +17,9 @@ If a skill sheet conflicts with File 02 or Mira's profile, a newer PENDING ledge
 - `Phill_Current_Mechanics.md` — current high-value mechanical snapshot, Transcendence count, stable cognition and title changes.
 - `Phill_Transcendences_and_Core_Path_Skills.md` — fast reference for current high-impact Path/Transcendent mechanics relevant to recent ASCENDANT play.
 - `Phill_Cognitive_Architecture.md` — current demonstrated thread capacity/architecture and modeling safeguards.
-- `Phill_Seven_Absolute_Skills.md` — CANON (owner-confirmed 12 Dec): Phill's current skills, the seven Absolute skills and 58 aspects (`TX-ASC-20261212-001` msg 1366), each with power, scale, examples, source limits and combinations; provisional constituent mapping in its Appendix. `02` §1.39 wins on conflict.
+- `Phill_Seven_Absolute_Skills.md` — CANON (owner-confirmed 12 Dec): Phill's current skills, the seven Absolute skills and 58 aspects (`TX-ASC-20261212-001` msg 1366), each with power, scale, examples, source limits and combinations; aspect index in its Appendix. `02` §1.39 wins on conflict.
+- `Phill_Absolute_Constituent_Audit.md` — AUDIT (12 Dec): all 228 constituents of the seven Absolutes (2 Sacred, 127 Divine, 99 Transcendent) with source message, batch, recorded evolutions and Absolute names, and a provisional aspect sort; the 46 source-gap slots are owner-named (`P-…`), and one 1178 listing is a duplicate (227 distinct).
+- `Phill_Skill_Slot_Accounting.md` — CANON (12 Dec): skill-slot accounting for the restructure (79 registered skills before, 18 after) and where each of the 67 former Transcendence, Class and Profession skills went.
 - `Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md` — shadow armour combined with shadow skin, the shadow-strand control experiments and the shadow-connection travel and passage experiments.
 - `Phill_Causal_Rejection_and_Save_State.md` — extent of causal rejection (severing causal past events to undo injuries and broken objects) and the modular save state, with tested range and untested limits.
 

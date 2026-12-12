@@ -313,3 +313,5 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 ## 6 December 2026 — `ALT-SYNC-20261206-190` (`TX-ASC-20261206-001`..`-002`; callback 459)
 - **Home Umbra:** watched the visit from the observation chamber; recorded Little Moon's voice; approves Phill dating her counterpart ("we'll navigate it together. I don't need you to promise me that nothing will happen"); wants to meet her; teases him about "joint custody" of Little Moon. "My wonderfully ridiculous husband-to-be."
 - **The independent multiverse's Umbra** (a counterpart; never met Phill before): Mistress of Shadows there, Caleb is one of her Judges; charmed by Little Moon ("That's my voice!"); first date with Phill; calls him "sweetheart", "my lovely menace"; keeps a covenant gem as a pendant; plans a picnic. Portrayal: `Independent_Multiverse_Tea_Table.md`.
+
+**Songs (music folder, 12 Dec 2026):** [`music/01_Even_Shadows_Have_a_Home.md`](../../music/01_Even_Shadows_Have_a_Home.md); [`music/06_Where_the_Shadows_Dwell.md`](../../music/06_Where_the_Shadows_Dwell.md); [`music/04_The_God_Who_Wouldnt_Sit_Still.md`](../../music/04_The_God_Who_Wouldnt_Sit_Still.md) (co-writer).

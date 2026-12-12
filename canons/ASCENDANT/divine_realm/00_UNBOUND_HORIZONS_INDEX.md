@@ -28,3 +28,5 @@ Phill's divine ascension (3 Dec) needed no divine realm; on 4 Dec, after giving 
 ## Where this folder is referenced
 
 `02_Phill_Stat_Sheet.md` §1.33, `00_CURRENT_STATE.md`, `10_World_Glossary.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `registry/locations.yaml` (`LOC-the-unbound-horizons` and its regions), `reference/world/Divine_Realm_Homes.md`, `genesis/11_Reality_Classes_Sizes_Pricing_Durability_and_Upgrades.md`, `character_sheets/current/Clara_Character_Sheet.md`.
+
+**Songs (music folder, 12 Dec 2026):** [`music/10_Beyond_Every_Horizon.md`](../music/10_Beyond_Every_Horizon.md) (the realm anthem).

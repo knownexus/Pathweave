@@ -44,3 +44,5 @@
 | Vi / Vierna | Umbra |
 | Charlie | Jake Thayne |
 | Eli / Elias | Caleb Thayne, a real Judge of the Court |
+
+**Songs (music folder, 12 Dec 2026):** [`music/06_Where_the_Shadows_Dwell.md`](../music/06_Where_the_Shadows_Dwell.md) (the Court's anthem).
