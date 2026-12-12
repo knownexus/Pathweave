@@ -806,7 +806,7 @@ Those are simulation adjudications, not real fights. The source marks real Primo
 
 ## Open questions (owner)
 1. Confirm these seven as canon and promote them to `Phill_Skills_Reference.md` and `02`.
-2. Done 12 Dec: the constituent audit (`Phill_Absolute_Constituent_Audit.md`; 46 owner-named slots; the 1178 [The Architecture of Unbounded Cognition] ruled a duplicate, so 227 distinct) and the skill-slot accounting (`Phill_Skill_Slot_Accounting.md`; 79 registered skills before, 18 after). Still open: how future Class and Profession skill offers fit the seven.
+2. Done 12 Dec: the constituent audit (`Phill_Absolute_Constituent_Audit.md`; 46 owner-named slots; the 1178 [The Architecture of Unbounded Cognition] ruled a duplicate, so 227 distinct) and the skill-slot accounting (`Phill_Skill_Slot_Accounting.md`; 79 registered skills before, 18 after). Owner ruling 12 Dec: future Class and Profession skill offers become new aspects of the seven (no new registered skill).
 3. Strike any "(could)" example you don't want as canon wording.
 
 ---

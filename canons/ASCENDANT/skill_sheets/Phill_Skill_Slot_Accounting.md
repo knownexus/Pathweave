@@ -40,7 +40,10 @@
 3. **[Instincts of the Unwritten Hunt].** The 1360 proposal put it under [The Unwritten Hunt]. The established version at 1366 places the Instinct aspect in [The Infinite Mind], and this table follows 1366.
 4. **[Covenants Beyond the Foundations of Existence].** It informs Covenant, but every existing covenant keeps its exact terms, permissions and withdrawal mechanisms (1360).
 5. **Race and Blessing skills.** They keep their own slots and their passive effects. Where they overlap an aspect (for example, [One Self Across Infinite Horizons] and Manifestation, or [Shroud of the Primordial] and Concealment), the function is shared, not moved.
-6. **Not yet decided: future skill offers.** The export does not say what happens when Phill's Class or Profession next offers a skill selection. It could become an eighth registered skill, or it could become a new aspect of one of the seven. Msg 1356 says the architecture allows "genuinely new capabilities to originate without requiring prescribed skill offerings or additional slots", and the shared characteristic Self-Authoring Architecture lets new aspects originate. But neither addresses System offers. This is recorded as an open question for the owner.
+6. **Future skill offers become new aspects (owner ruling, 12 Dec: "future skill offers become new aspects").** When Phill's Class or Profession offers a skill selection, the skill he takes becomes a new named aspect of one of the seven, not an eighth registered skill. It uses no slot, and the registered count stays at 18.
+   - **Which skill gets it:** the assistant's reading is that it joins whichever of the seven its function fits. Class or Profession track is no bar, as in the restructure.
+   - **What it inherits:** the seven skills' shared characteristics, including independent access and independent evolution.
+   - **Fit with the source:** this is consistent with msg 1356 ("genuinely new capabilities … without requiring prescribed skill offerings or additional slots") and with Self-Authoring Architecture.
 
 ## Where the 67 former skills went
 

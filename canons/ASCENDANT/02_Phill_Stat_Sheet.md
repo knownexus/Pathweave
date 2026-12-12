@@ -1266,7 +1266,9 @@ After dinner at home, Phill and Umbra each presented Novi with the True Blessing
 - The 58 aspects, the constituents and the 67 former skills use no slot (msgs 1362, 1366).
 - Six former skills crossed between Class and Profession; they are recorded as eligible under 1366.
 
-**Still open.** (1) How future Class and Profession skill offers fit the seven (as an eighth registered skill or as a new aspect); the source does not say; (2) the in-session restructuring's numerical reconciliation against Reconciliation 11 and the Homecoming totals (`11` `ALT-HOMECOMING-20261212-197`).
+**Future skill offers (owner ruling 12 Dec):** a skill taken from a future Class or Profession offer becomes a **new aspect** of whichever of the seven it fits, not an eighth registered skill. It uses no slot, so registered skills stay at 18.
+
+**Still open.** (1) The in-session restructuring's numerical reconciliation against Reconciliation 11 and the Homecoming totals (`11` `ALT-HOMECOMING-20261212-197`).
 
 ## SECTION 2 — History
 
