@@ -133,4 +133,10 @@ Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
 ## 6 December 2026 — `ALT-SYNC-20261206-190` (`TX-ASC-20261206-001`..`-002`; callback 459)
 - **Counterpart only:** the independent multiverse's Eve received Phill's experiences through a one-directional covenant, was offered individuality (undecided), built autonomous maintenance with him and the Wyrmgod, and wants to meet the home Eve. The home Eve is unchanged; Phill will raise a meeting with her.
 
+## Likes and shared life with Phill — owner ruling, 12 Dec 2026 (`ALT-SYNC-20261212-222`)
+- These details are canon by owner ruling. Their source is the song `music/16_The_Wind_Among_Your_Leaves.md`.
+- **Foxes:** for all that Nevermore's trials inspire fear, she loves a little fluffy fox (Phill in his fox form) and scratching at his ears.
+- **"I am choosing you":** Eve told Phill this, freely and without being asked. It is the sweetest thing she has said to him. Their bond is chosen, not owed: "Yours by choice".
+- **Quiet evenings:** she lays aside her burdens and has nothing to prove, and they spend quiet evenings with "nothing but us there". These sit alongside their nights in the library.
+
 **Songs (music folder, 12 Dec 2026):** [`music/16_The_Wind_Among_Your_Leaves.md`](../../music/16_The_Wind_Among_Your_Leaves.md) (not yet performed).

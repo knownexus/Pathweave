@@ -23,7 +23,7 @@ Part of the music folder: [index](00_MUSIC_INDEX.md).
 - **Pancakes "hard enough to stun"** (Verse III): her first pancake, "Pancrete", Specimen 001 for the Order of the Malefic Viper's Materials Archive. Pancake lessons from Phill are planned (`10_World_Glossary.md`; Eve's sheet).
 - **"Nights within the library"** (Verse VI): their non-sexual night in the library (Eve's sheet).
 - **"Not the hand that guides your branches"** (chorus) and Verse IV: her own desires beyond her ancient purpose. This matches the sheet's rule that Eve and Nevermore are one person with her own choices.
-- **Owner lines not yet found in canon:** her love of "a little fluffy fox" and having his ears scratched (Verse III); her words "I am choosing you" (Bridge); and their quiet evenings together (Verse V). These are not yet recorded on her sheet.
+- **Owner-confirmed canon (12 Dec 2026):** her love of "a little fluffy fox" and scratching at his ears (Verse III); her words "I am choosing you" (Bridge); their quiet evenings together (Verse V). All three are recorded on [Eve's sheet](../character_sheets/current/Nevermore_Eve_Character_Sheet.md).
 
 ## Lyrics
 
