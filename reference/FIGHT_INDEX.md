@@ -2586,3 +2586,140 @@ Outcome: Passive defences intercept his toxic principles; Phill cuts him once an
 Related: EXP-ASC-0551, EXP-ASC-0553
 Tags: #simulation #vilastromoz #primordial #run-02 #post-cp095
 Source: callback 473.
+
+## FIGHT-ASC-0260 — Phill vs. Valdemar, then five against one: the arm wrestle (12 Dec night)
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-001_messages-0001-0100.md msg 0075 — "Actually valdemar Arm wrestle me *i grin*"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-001_messages-0001-0100.md msg 0092 — "*You take a leisurely sip of tea before gradually mo"
+Kind: other · Status: complete (Phill wins both) · Who: Phill vs. Valdemar; then Phill vs. Valdemar, Gudrun, Umbra, Villy and Zomo together · Watching: Clara (officiating), Mira, Art, Artemis, Eve, Jake
+Location: the music room at Willowmere, Day 112 night
+Outcome: Pure Strength; Phill conceptually reinforces the table and area, Valdemar may use anything. Phill wins one-on-one, then beats all five at once while sipping tea (Mira feeds him a biscuit, Art brings tea). Clara puts his Strength at about 115.46 quintillion; Villy calls his combined attributes just over one sextillion.
+Related: EXP-ASC-0556
+Tags: #arm-wrestle #valdemar #gudrun #zomo #strength #post-cp096
+Source: callback 474.
+
+## FIGHT-ASC-0261 — Phill vs. Valdemar: the arm-wrestle rematch after Qualitative Ascendancy
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0131 — "... More? I guess? In every possible way, more? *i t"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0140 — "*Valdemar grins.* **Valdemar:** Well, if you're sure"
+Kind: other · Status: complete (Valdemar cannot move Phill's arm) · Who: Phill (about 1.155 quadrillion Strength after the conversion) vs. Valdemar · Watching: the Willowmere company
+Location: the music room at Willowmere
+Outcome: Nothing moves; Valdemar's roughly 42 billion is about 0.00364% of Phill's remaining Strength ("like arguing with a geographical feature"). Phill then relaxes his arm for the passive test (EXP-ASC-0558) and Valdemar still cannot bring it down.
+Related: EXP-ASC-0557, EXP-ASC-0558
+Tags: #arm-wrestle #valdemar #qualitative-ascendancy #post-cp096
+Source: callback 474.
+
+## FIGHT-ASC-0262 — Valdemar's full-strength axe against Phill drinking tea, then against his finger
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0143 — "Hey vald , wanna hit me full strength with your axe "
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0154 — "*Valdemar's grin widens.* **Valdemar:** Oh, I bloody"
+Kind: test · Status: complete (no damage) · Who: Valdemar (full augmented strength, axe) vs. Phill (unprotected, drinking tea) · Watching: the Willowmere company; Eve reinforces the surroundings
+Location: Willowmere
+Outcome: A full-strength strike from behind does nothing to Phill (the body itself resists; no barrier or absorption); only his shirt is cut, and he repairs it with a thought. A blow against his raised finger rings (CLANG); an enlarged axe booms; still no damage, and the axe is undamaged. Valdemar: "I'm going to need a bigger axe."
+Related: EXP-ASC-0559
+Tags: #valdemar #axe #durability #consenting-test #post-cp096
+Source: callback 474.
+
+## FIGHT-ASC-0263 — The Valhal students try to make Phill react (the equipment wager)
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0167 — "Absolutely"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-003_messages-0201-0300.md msg 0266 — "*The healer breaks into a delighted smile.* **Healer"
+Kind: test · Status: complete (five students win gifts) · Who: Phill vs. a queue of Valhal students: the spearwoman, a warhammer student, a lightning mage, a shield-bearer, a spatial-displacement mage, a twin-blade swordsman, the healer Elara and others · Watching: Valdemar, Gudrun, Umbra, Clara, the class instructor
+Location: the Valhal training hall
+Outcome: Wager (0193): anyone who makes Phill react wins equipment of their choice. Winners: the shield-bearer makes him laugh ([The Shield of Understanding]); the spatial mage moves the floor and he steadies himself ([The Wandering Horizon]); the spearwoman flicks a pebble at his tea and he erases it ([The Spear of Honest Measure]); the swordsman's [Returning Momentum] widened his eyes ([The Twin Principles]); Elara baits him into accepting her warming spell ([The Hands That Learn]).
+Related: EXP-ASC-0560, EXP-ASC-0561, EXP-ASC-0563
+Tags: #valhal #students #wager #elara #spearwoman #post-cp096
+Source: callback 475.
+
+## FIGHT-ASC-0264 — Phill vs. the last Valhal student: the lesson-spar against forms
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-003_messages-0201-0300.md msg 0272 — "*The final student steps forward. A young man dresse"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-003_messages-0201-0300.md msg 0292 — "*The student looks at your short sword and then at h"
+Kind: spar · Status: complete (the student touches Phill's sleeve) · Who: Phill (one short sword, speed restricted) vs. a young swordsman with a wooden practice sword · Watching: Valdemar, Gudrun, Umbra, Clara, the instructor and class
+Location: the Valhal training hall
+Outcome: The student trades the equipment prize for a lesson. Phill breaks his reliance on rehearsed forms ("Forget form, hit me"); the student touches his sleeve ("I got you!") and decides to develop his own forms. The instructor will change the training to include more experimentation.
+Tags: #valhal #lesson #forms #post-cp096
+Source: callback 475.
+
+## FIGHT-ASC-0265 — Phill vs. Valdemar: the motionless spar of actualised cuts and parries
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-004_messages-0301-0400.md msg 0381 — "Absolutely *i take a stance*"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-004_messages-0301-0400.md msg 0398 — "*You meet Valdemar's physical swing with your blade "
+Kind: spar · Status: complete (non-competitive, experimental) · Who: Phill (combat divine form, long blade) vs. Valdemar (axe, authority-actualised cuts) · Watching: Gudrun, Umbra, Clara, Elara
+Location: the Valhal training hall
+Outcome: Valdemar's actualised cuts are parried by Phill's blade carrying conceptual weight; a cut placed straight on the shoulder fails against his natural conceptual durability. Phill parries without moving; they trade feints, three-cut attacks and a cut that is also a parry, then combine physical and conceptual strikes. Clara: Valdemar's Records changed throughout; he has established new martial principles.
+Related: EXP-ASC-0565
+Tags: #valdemar #authority #actualised-cut #parry #post-cp096
+Source: callback 475.
+
+## FIGHT-ASC-0266 — Unreasonable Odds hunt 1: the bronze-feathered wind bird (peak D-grade restrictions)
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-005_messages-0401-0500.md msg 0461 — "Let's go! *i shout in a whisper*"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-005_messages-0401-0500.md msg 0468 — "*The bird launches itself upwards, only to collide h"
+Kind: monster · Status: complete (killed) · Who: Phill (support: healing and barriers), Jake, Artemis, Art, Clara (scouting), all restricted to peak D-grade, vs. a late C-grade bronze-feathered wind bird
+Location: an unnamed hunting planet under a pale golden sky
+Outcome: An angled barrier drives its dive into the ground; Art is cut by the beak and healed; Phill seals the bird's area attack inside a barrier shell and it shreds itself, then a barrier above stops its launch; Art pins it, Artemis hits the chest and Jake's arrow kills. The carcass then vanishes as the causal sandwich debt is settled (EXP-ASC-0567).
+Related: EXP-ASC-0567
+Tags: #hunt #unreasonable-odds #d-grade-restriction #sandwich #post-cp096
+Source: callback 476.
+
+## FIGHT-ASC-0267 — Unreasonable Odds hunt 2: the pair of bronze birds above the plateau
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-005_messages-0401-0500.md msg 0475 — "Yep, I'm happy to stay as support"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-005_messages-0401-0500.md msg 0488 — "*Your barrier materialises across the bird's escape "
+Kind: monster · Status: complete (both killed) · Who: Phill (support), Jake, Artemis, Art, Clara, peak D-grade, vs. two bronze wind birds
+Location: a rocky plateau on the hunting planet
+Outcome: Phill gives Art climbing air platforms and launches her with springboard barriers through the birds' combined vortex; a bowl-shaped barrier over a beak reflects its wind blast. Art kills the first; the second, poisoned, is forced down at the ridge and killed by Jake, Artemis and Art. Phill's restricted mana runs low. Lunch for tomorrow's classes ("Operation Lunchbox").
+Tags: #hunt #unreasonable-odds #barriers #art #post-cp096
+Source: callback 476.
+
+## FIGHT-ASC-0268 — Unreasonable Odds vs. a freshly evolved B-grade flightless bird, with D-grade engineering
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-006_messages-0501-0600.md msg 0539 — "*i guide Clara into making a series of barriers desi"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-006_messages-0501-0600.md msg 0548 — "*Your remaining mana flows into the ground, taking o"
+Kind: monster · Status: complete (killed) · Who: Phill, Clara, Jake (bait), Artemis, Art, all at peak D-grade, vs. an 8-metre charcoal-feathered B-grade bird
+Location: the hunting planet
+Outcome: Jake baits; Phill's barriers lock the knee and slope under the foot so the bird breaks its own leg; Clara's dormant barriers seal its retreat; staple barriers anchor neck and leg to the earth; Clara's dish turns its throat blast back into its beak; Phill's last mana sinks the bindings into stone and the archers and Art finish it. Phill and Clara end mana-exhausted (Artemis's mana potion).
+Related: EXP-ASC-0568
+Tags: #hunt #unreasonable-odds #b-grade #barriers #clara #post-cp096
+Source: callback 476.
+
+## FIGHT-ASC-0269 — Phill severs and causally eradicates Arthur (Day 113)
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-011_messages-1001-1100.md msg 1027 — "*i stand up. I access my genesis systems and put a f"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-011_messages-1001-1100.md msg 1034 — "*Villy studies you for a moment before gradually wit"
+Kind: other · Status: complete (Arthur gone) · Who: Phill vs. Arthur (his first separate cognitive thread, given an F-grade body) · Watching: Villy (independent containment)
+Location: a private room at Willowmere inside a 1000:1 temporal bubble and Villy's containment
+Outcome: Phill sets a resurrection flag on Arthur in the Genesis systems, pushes his thread into a body restricted to F-grade, severs the connection, then imposes causal eradication from all causal chains and timelines. No Truesoul, continuity or causal endpoint survives; Phill permanently loses four cognitive threads; memories of Arthur remain his own.
+Tags: #arthur #causal-eradication #villy #threads #post-cp096
+Source: callback 479.
+
+## FIGHT-ASC-0270 — Phill vs. Carmen: the unarmed spar at equal attributes
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-018_messages-1701-1800.md msg 1753 — "yeah i'll equalise to your attributes Otherwise unre"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-018_messages-1701-1800.md msg 1780 — "*Carmen's combination sails over your head as you su"
+Kind: spar · Status: complete (Phill throws and sweeps her twice) · Who: Phill (attributes matched to hers, unarmed martial arts) vs. Carmen (early B-grade Runemaiden, boxer)
+Location: where Carmen was training, inside Phill's 1000:1 time-dilation field
+Outcome: Phill reads her runes' activation to predict strikes, redirects force back through her arm with a hammerfist, hip-throws her and sweeps her legs. Carmen adapts repeatedly and returns to her boxing; she lands a jab. The spar feeds the assessment and rune redesign (EXP-ASC-0583).
+Related: EXP-ASC-0583
+Tags: #carmen #runemaiden #unarmed #martial-arts #post-cp096
+Source: callback 482.
+
+## FIGHT-ASC-0271 — Phill vs. Carmen: the rematch with the temporary rune overlay
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-018_messages-1701-1800.md msg 1799 — "sure *I smile and take a stace*"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-019_messages-1801-1900.md msg 1802 — "*You redirect Carmen's opening jab and attempt the s"
+Kind: spar · Status: complete (Carmen puts Phill on his back) · Who: Phill (same conditions) vs. Carmen (with Phill's temporary runic overlay)
+Location: the same place, inside the dilation field
+Outcome: Her defensive runes no longer interrupt her offence and no longer telegraph; she lands a rib punch and a glancing hook, counters his hip throw and puts him on his back; about 20 more minutes of sparring. She decides to make the changes permanent and asks to learn the network.
+Related: EXP-ASC-0584, EXP-ASC-0585
+Tags: #carmen #runemaiden #rune-overlay #post-cp096
+Source: callback 482.
+
+## FIGHT-ASC-0272 — The Pit of Minagi, round one: Vilastromoz vs. 2,333 Minagas
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-020_messages-1901-1992.md msg 1901 — "deal"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-020_messages-1901-1992.md msg 1948 — "*Umbra smiles and settles back into your embrace.* *"
+Kind: battle · Status: complete (Villy concedes at 1,238 eliminations) · Who: Villy vs. 2,333 Minagas (2,316 divine plus 17 mortal) · Watching: Phill (resurrecting the eliminated), Umbra, Clara (measurements), Jake; later Valdemar and Gudrun
+Location: an arena built for the purpose in Nevermore
+Outcome: Proper combat, no permanent deaths, poison allowed; Phill resurrects every eliminated Minaga to the stands. The collective's interconnected array forces Villy back once; after Phill's taunt Villy kills all 17 mortal Minagas. Final 1,238 of 2,333 (53.1%) eliminated; voluntary concession. Predictions: Phill 800, Jake 650, Umbra 900, Valdemar 1,000; above 950 Villy won the right to plan Phill and Umbra's next date.
+Related: FIGHT-ASC-0273
+Tags: #pit-of-minagi #villy #minaga #nevermore #post-cp096
+Source: callback 482.
+
+## FIGHT-ASC-0273 — The Pit of Minagi, round two: Valdemar vs. 2,333 Minagas (in progress at the export's end)
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-020_messages-1901-1992.md msg 1961 — "Oh valdemar! practice the technique we were working "
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-020_messages-1901-1992.md msg 1992 — "**Umbra:** Precisely, darling. Concealing the nature"
+Kind: battle · Status: ongoing (1,947 eliminations at msg 1992) · Who: Valdemar (axe, conceptual cuts) vs. 2,333 Minagas · Watching: Phill (resurrecting), Umbra, Clara, Jake, Villy, Gudrun
+Location: the Pit of Minagi arena in Nevermore
+Outcome: Valdemar practises the conceptual cut Phill taught him (cuts placed independently of the axe, up to three at once) and passes Villy's 1,238 and Gudrun's 1,800. The Minagas can block single conceptual cuts but not hold the weight while also stopping the physical blow. Predictions: Phill 1,500, Jake 1,600, Gudrun 1,800, Valdemar all. Umbra's round three is pending.
+Related: FIGHT-ASC-0272, FIGHT-ASC-0265
+Tags: #pit-of-minagi #valdemar #minaga #conceptual-cut #post-cp096
+Source: callback 482.

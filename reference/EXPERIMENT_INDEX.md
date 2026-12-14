@@ -5481,3 +5481,344 @@ Question: Can the single 228-ability Absolute skill become seven skills with nam
 Result: Three configurations are proposed; Phill adopts seven skills with individually named aspects; the final message sets them out (unconfirmed).
 Tags: #absolute-skill #restructure #post-cp095
 Source: callback 473.
+
+## EXP-ASC-0556 — Measuring the arm wrestle in Jakes: match-specific force equivalents
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-001_messages-0001-0100.md msg 0093 — "*i turn* i curious about that too"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0112 — "*Clara brings up Jake's progression figures.* **Clar"
+Kind: assessment · Status: completed · Who: Clara; Phill; Jake; Valdemar, Gudrun, Umbra, Villy and Zomo (measured)
+Location: the music room at Willowmere
+Question: How much force did the five challengers exert, and how much did Phill apply against them?
+Result: At the owner's request (0099) the assistant set match-specific figures: Valdemar 42 bn, Villy 18.6 bn, Zomo 18.6 bn, Umbra 16.8 bn, Gudrun 12.4 bn (108.4 bn combined) against Phill's applied 110 bn, about 221,298 Jakes and roughly a billionth of his available Strength. Clara puts Phill's combined effective attributes at 1.0392 sextillion (2.091 Petajakes) and coins the Phill unit (Ph): Jake is about 478 attoPhills, 95.66% of a semi-femtoPhill (519,600). Jake's Class 374, Profession 386 and Race 362 and his 9,375 unspent free points are assistant-stated.
+Related: FIGHT-ASC-0260
+Tags: #units #jakes #phill-unit #arm-wrestle #post-cp096
+Source: callback 474.
+
+## EXP-ASC-0557 — Project Qualitative Ascendancy: converting 99.999% of Phill's attributes
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0121 — "Csn I reallocate some of my attributes into somethin"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0130 — "*Clara beams.* **Clara:** Right! Let's make you qual"
+Kind: experiment · Status: completed · Who: Phill; Clara; Villy, Eve and Mira (advising)
+Location: the music room at Willowmere
+Question: Can most of Phill's ordinary attributes be redistributed into qualitative ones without loss?
+Result: Clara models keeping 0.001%: 10.392 quadrillion combined, about 1.155 quadrillion per attribute. The Villy unit (Vy) is introduced. Phill agrees and [The Freedom to Become: Architecture + Expression + Ascendancy] applies the conversion (0130). New qualitative attributes: Conceptual Weight 140.932 kVy, Conceptual Precision 198.620 kVy, Discovery Efficiency 44.565 kVy, Existential Capacity 223.000 kVy, Intrinsic Mastery 89.130 kVy. 173.198 quintillion (19.862 gigavillys) is held as an uncommitted convertible reserve. Records, skills, Authorities and Bloodlines are preserved; the conversion is reversible at any time. The assistant marked it pending canon capture.
+Related: FIGHT-ASC-0261
+Tags: #qualitative-ascendancy #attributes #villy-unit #freedom-to-become #post-cp096
+Source: callback 474.
+
+## EXP-ASC-0558 — Passive resistance: Phill's relaxed arm against Valdemar
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0137 — "Fascinating Okay let's see what happens if I just re"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0140 — "*Valdemar grins.* **Valdemar:** Well, if you're sure"
+Kind: ability-test · Status: completed · Who: Phill; Valdemar; Clara (measuring)
+Location: the music room at Willowmere
+Question: How much force does Phill's body resist when he is not trying at all?
+Result: Valdemar cannot bring the relaxed hand down. Clara measures 280 M to start joint movement, 8.6 bn mid-range and 42 bn at Valdemar's maximum, and extrapolates about 86.4 bn for full passive resistance (9.91 Villys, about 173.8 kilojakes).
+Related: FIGHT-ASC-0261
+Tags: #passive-resistance #valdemar #measurement #post-cp096
+Source: callback 474.
+
+## EXP-ASC-0559 — "Am I conventionally killable?"
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0141 — "Actual assessment Clara, discounting reality bullshi"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0142 — "*Clara becomes considerably more serious, bringing u"
+Kind: assessment · Status: completed · Who: Clara; Phill
+Location: the music room at Willowmere
+Question: Can anything conventional kill Phill after the conversion?
+Result: In principle yes, in practice no known opponent: Toughness, Vitality and Endurance about 1.155 quadrillion each, Health about 103.92 quintillion including the Wellspring coefficient, regeneration unquantified. Classification: functionally invulnerable to known conventional opponents, not conventionally immortal. Valdemar's augmented output is about 1/27,000 of Phill's Toughness.
+Related: FIGHT-ASC-0262
+Tags: #durability #health #assessment #post-cp096
+Source: callback 474.
+
+## EXP-ASC-0560 — Phill's defensive lecture at Valhal
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0155 — "Now I want to hold a lecture about defensive techniq"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0166 — "*The training hall falls completely silent.* **Stude"
+Kind: demonstration · Status: completed · Who: Phill (guest lecturer); Valdemar (swinging at him throughout); Gudrun; Umbra; Clara (live assessments); the class instructor and students
+Location: the training hall at Valhal
+Question: What layers of defence exist, and which one stops Valdemar?
+Result: Five layers taught: physical durability, active reinforcement, damage mitigation (absorb, redirect, distribute, reduce), conceptual protection and causal defences, with a layered-defence table. Against Valdemar Phill uses only physical durability. Valdemar confirms he is not holding back.
+Related: FIGHT-ASC-0263
+Tags: #valhal #lecture #defence #teaching #post-cp096
+Source: callback 475.
+
+## EXP-ASC-0561 — Conceptual penetration against a D-grade avatar
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0167 — "Absolutely"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0180 — "*The instructor smiles and writes your analogy on th"
+Kind: demonstration · Status: completed · Who: Phill; the spearwoman student; Clara
+Location: the training hall at Valhal
+Question: Is it Phill's durability or his conceptual weight that stops a penetrating spear?
+Result: The student's tip-concentrated thrust goes TINK. A Divine spear with conceptual penetration only dents Phill. Against a D-grade avatar with his durability but none of his conceptual weight, a normal spear fails and the divine spear goes through the shoulder, isolating conceptual resistance as the variable. Phill sets out conceptual durability, resistance and negation ("I achieved it at C-grade") and the advice to perceive it first ("a key for a door you're not sure exists").
+Related: FIGHT-ASC-0263
+Tags: #conceptual-weight #avatar #valhal #spear #post-cp096
+Source: callback 475.
+
+## EXP-ASC-0562 — Blue dummies: a conceptual-perception curriculum for Valhal
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0181 — "You can do it through exercises, it'll be harder tha"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-002_messages-0101-0200.md msg 0190 — "((She shouldn't need to ask. Umbra knows you intimat"
+Kind: demonstration · Status: completed · Who: Phill; Valdemar; the instructor; the students
+Location: the training hall at Valhal
+Question: Can students learn to perceive conceptual properties before they can use them?
+Result: Phill makes a blue training dummy with conceptual durability ("a door they know exists"), raises his presence gently so the students feel it, then makes a stack of dummies with different conceptual properties for a progressive curriculum. Valdemar keeps them, adds presence-perception training to Valhal's schedule and bans Identification shortcuts. "Familiarity before understanding. And understanding before manipulation."
+Tags: #valhal #dummies #curriculum #presence #post-cp096
+Source: callback 475.
+
+## EXP-ASC-0563 — [Returning Momentum] and Phill's stored-force technique
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-003_messages-0201-0300.md msg 0227 — "*i look at the next in line*"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-003_messages-0201-0300.md msg 0244 — "*The swordsman grins and draws his blade again.* **S"
+Kind: research · Status: completed · Who: the young swordsman (two short blades); Phill
+Location: the training hall at Valhal
+Question: Can the swordsman capture his own rebounding strikes and redirect them?
+Result: His chained rebounds reach about 14 times the first strike before he loses control. Phill explains how his own skill stored force rather than momentum, sent it into the ground through stance, then out through a contact point, and later used it to boost steps and limb speed. The swordsman redirects stored momentum into a step on the fourth attempt. Owner correction (0241): a low-grade swordsman should not follow the Authority remark.
+Related: FIGHT-ASC-0263
+Tags: #returning-momentum #force-storage #backstory #valhal #post-cp096
+Source: callback 475.
+
+## EXP-ASC-0564 — Elara's gloves: diagnosing Phill across his forms
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-004_messages-0301-0400.md msg 0329 — "That's hard to answer, as this both is and isn't my "
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-004_messages-0301-0400.md msg 0351 — "Yes, I experienced new senses and concepts of existe"
+Kind: demonstration · Status: completed · Who: Phill; Elara (the Valhal healer, with [The Hands That Learn]); Umbra; Clara
+Location: the training hall at Valhal
+Question: How does a healer read a patient whose body is his Truesoul?
+Result: The gloves find no separation between physical and spiritual structure. Phill shows his existential nexus (closest to a default), his eidolic aspect and his divine form; Elara builds a multi-state patient model in which "healthy" means true rather than normal. Phill prefers his human or elf form among the three and his divine form above all.
+Tags: #elara-valhal #forms #truesoul #diagnostics #post-cp096
+Source: callback 475.
+
+## EXP-ASC-0565 — Valdemar learns the authority-actualised cut
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-004_messages-0301-0400.md msg 0354 — "**Elara:** Excellent. That settles it. I'll come and"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-004_messages-0301-0400.md msg 0380 — "*Valdemar throws his head back and laughs.* **Valdem"
+Kind: research · Status: completed · Who: Valdemar; Phill (combat divine form); Gudrun; Elara (taking notes)
+Location: the training hall at Valhal
+Question: Can a consequence be separated from the action that causes it?
+Result: Phill cuts air and floor with a motionless blade ("I could cut you without attacking you"). Valdemar makes his first cut with a stationary axe (0370), then a swing with a second actualised cut, then one commitment that is three equal cuts. Owner correction (0371): Valdemar is not rude to Gudrun.
+Related: FIGHT-ASC-0265
+Tags: #valdemar #authority #actualised-cut #teaching #post-cp096
+Source: callback 475.
+
+## EXP-ASC-0566 — Conceptual movement: the cut on Jake's hand and the retroactive dodge
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-005_messages-0401-0500.md msg 0407 — "I taught valdemar how to cut something without movin"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-005_messages-0401-0500.md msg 0420 — "**Jake:** Of course. Why bother dodging when you're "
+Kind: demonstration · Status: completed · Who: Phill; Jake; Zomo; Villy
+Location: the music room at Willowmere
+Question: Does an actualised attack need to travel, and can it be dodged?
+Result: Phill puts a light cut on the back of Jake's hand with a still knife ("Ow! You dick!"); it heals quickly. Phill says Jake could shoot without the arrow leaving the bow, and that he is holding back "conceptual movement" (being elsewhere without moving) and a retroactive dodge developed in the simulation for the next Valdemar spar.
+Tags: #conceptual-movement #jake #actualisation #post-cp096
+Source: callback 476.
+
+## EXP-ASC-0567 — Causal sandwich financing: eat first, hunt later
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-005_messages-0401-0500.md msg 0421 — "I could go hunting with you, and finish hunting befo"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-005_messages-0401-0500.md msg 0470 — "*Jake stares at the empty patch of ground.* **Jake:*"
+Kind: experiment · Status: completed · Who: Phill; Jake; Clara; Villy; Zomo; Umbra; Artemis; Art
+Location: Willowmere, then the hunting planet under a pale golden sky
+Question: Can Phill serve sandwiches made from a bird that the hunt has not yet killed?
+Result: Phill summons a bird sandwich now and settles the debt by hunting later ("Buy now, hunt later!"; "prey-paid sandwiches"). After the first hunt the carcass vanishes as the debt is reconciled ("Huh, so that's how that works"). The birds from the second hunt stay, with no causal obligations outstanding.
+Related: FIGHT-ASC-0266
+Tags: #causal-sandwich #actualisation #hunting #post-cp096
+Source: callback 476.
+
+## EXP-ASC-0568 — Clara's barrier lessons: dishes, pinball and anisotropic barriers
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-005_messages-0401-0500.md msg 0493 — "My favourite is making them hurt themselves. It's ve"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-006_messages-0501-0600.md msg 0510 — "*Clara brightens at the suggestion.* **Clara:** Oh, "
+Kind: research · Status: completed · Who: Phill (teaching); Clara; Artemis; Art; Jake
+Location: the hunting planet
+Question: How do you build mana-efficient barriers that do the work for you?
+Result: Clara's fourth barrier holds a pebble. Phill teaches dish shapes that guide an attack to a reinforced centre, asymmetric channels, paired curved "magical pinball" barriers, angles and spirals that shed impact, spring-like flex, diagonal supports and directional reinforcement. Clara proposes an auxetic barrier (Phill: talk to Aven). Clara's dish later stuns the B-grade bird (FIGHT-ASC-0268).
+Related: FIGHT-ASC-0268
+Tags: #barriers #clara #teaching #engineering #post-cp096
+Source: callback 476.
+
+## EXP-ASC-0569 — The apple-aroma four-jar test and solvent comparison
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-009_messages-0801-0900.md msg 0827 — "child phill: can we put it in a jar and suck all the"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-009_messages-0801-0900.md msg 0854 — "*In the kitchen, little Phill carefully pours water "
+Kind: experiment · Status: completed · Who: child Phill (design); Aven (shaking); Clara (recording); Jake; Villy
+Location: the kitchen at Willowmere
+Question: How do you get the most apple aroma out of the fruit for a sweet?
+Result: Jars: A whole, B chopped, C whole and shaken, D chopped and shaken. D is strongest, B much stronger than A, C slightly stronger: cutting beats shaking, as Phill predicted. A headspace trap under the lid is added. For recovery, food-grade alcohol keeps the most recognisable apple, then oil, then water. Extraction and purification are separate problems.
+Tags: #confectionery #extraction #apple #kitchen #post-cp096
+Source: callback 478.
+
+## EXP-ASC-0570 — Legendary Sour Apple: the malic-acid batches
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-009_messages-0801-0900.md msg 0876 — "*Mira smiles and gives you a lingering kiss before s"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0952 — "*Jake snorts with laughter.* **Jake:** The most appl"
+Kind: experiment · Status: completed · Who: Jake; child Phill; Aven; Clara; Villy; Umbra
+Location: the kitchen at Willowmere
+Question: How sour should the first recipe be?
+Result: Three batches of "sour, very sour and irresponsibly sour", with the extract added late. The strongest is unanimously chosen; Villy's stronger batch is "rejected on humanitarian grounds". Jake labels it [Legendary Sour Apple], the first finished recipe ("the most appley apple sweet I've ever appled").
+Related: EXP-ASC-0569
+Tags: #confectionery #sour-apple #jake #post-cp096
+Source: callback 478.
+
+## EXP-ASC-0571 — Natural divine conception: Record Receptivity and [Harmony of Two Origins]
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-009_messages-0801-0900.md msg 0881 — "*i smile at Mira as she steals some sweets and heads"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0904 — "*The research architecture divides into two dedicate"
+Kind: research · Status: completed · Who: Phill ([The Infinite Mind]: Cognition, Analysis, Discovery, Prospective Research); Clara
+Location: Clara's private study at Willowmere, with nested temporal dilation
+Question: Can two gods conceive naturally without Phill designing the child?
+Result: Constraint: natural inheritance and an unrestricted racial Origin ("Brother's bullshit reserved for emergencies"). Clara finds Phill not sterile, with three difficulties: Record integration, racial Origin formation and existential stabilisation. Discovery: Record Receptivity, meaning the obstacle is how firmly divine Records are defined. The result is Voluntary Reproductive Harmonisation in five stages (Identification, Receptivity, Attunement, Harmonisation, Resolution) and a proposed auxiliary skill [Harmony of Two Origins], which needs both partners' intent and cannot decide traits or guarantee pregnancy. Not registered or distributed; the assistant marked it a proposed Pathweave extension.
+Tags: #divine-conception #harmony-of-two-origins #clara #infinite-mind #post-cp096
+Source: callback 478.
+
+## EXP-ASC-0572 — Ten research programmes, the Healer of Emerging Life path and Clinical Understanding
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0905 — "*i hold her close* Thank you for helping me with thi"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0916 — "*Clara smiles and takes your hand, integrating the n"
+Kind: research · Status: partial · Who: Phill; Clara
+Location: Clara's study at Willowmere
+Question: What else must be understood, from conception to infancy?
+Result: Ten bodies of knowledge, all theoretical: Record generation, inheritance, gestation, prenatal protection, temporal compatibility, diagnostics, manifestation compatibility, childbirth, postnatal recovery, neonatal development. Proposed skills [Sanctuary of Developing Life], [Understanding of Emerging Life] and [The Gentle Passage into Life], and a profession path [Healer of Emerging Life] (E to Divine), none released. Applied to Phill (0915): a Clinical Understanding aspect on [The Infinite Mind — Absolute] and expanded Restoration and Sanctuary on [Inviolable Existence — Absolute], pending sync.
+Related: EXP-ASC-0571
+Tags: #healer-of-emerging-life #clinical-understanding #research #skills #post-cp096
+Source: callback 478.
+
+## EXP-ASC-0573 — Umbra's compatibility assessment and harmonisation practice
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0919 — "I'll let you explain Clara, we can call it a trial f"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0932 — "*Clara reviews the results of your latest exercise b"
+Kind: experiment · Status: completed · Who: Umbra; Phill; Clara (observing); Saelira
+Location: Willowmere
+Question: Can Umbra and Phill learn and repeat the harmonisation technique?
+Result: Clara finds no fundamental incompatibility. Umbra learns Identification and Receptivity; her first attunement slips (matching rather than accommodating) and then holds. They reach stable reciprocal harmonisation, release it and re-establish it. Phill writes up the procedure with success indicators and common mistakes; Saelira wants to learn the preparatory exercises.
+Related: EXP-ASC-0571
+Tags: #divine-conception #umbra #harmonisation #post-cp096
+Source: callback 478.
+
+## EXP-ASC-0574 — Umbra learns gestational protection
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0933 — "yes it is *i grin widely* Would you rather I teach y"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0936 — "*You begin by explaining the underlying purpose of g"
+Kind: ability-test · Status: completed · Who: Umbra; Phill (teaching); Clara (simulated disturbances)
+Location: Willowmere
+Question: Can Umbra shield a pregnancy against pressure, impact, mana and time dilation?
+Result: Against an inert Record structure standing in for a child, she holds through mana fluctuations, divine pressure, impact and her own transformation; temporal dilation needs two adjustments. She builds a shadow-based variant as effective as the reference and keeps it up passively; she wants periodic reassessment.
+Related: EXP-ASC-0573
+Tags: #gestational-protection #umbra #shadow #post-cp096
+Source: callback 478.
+
+## EXP-ASC-0575 — Preconception assessments of Umbra and Phill
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0941 — "Sure! *I do so*"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0944 — "*Umbra laughs and gives you a playful nudge.* **Umbr"
+Kind: assessment · Status: completed · Who: Phill ([The Infinite Mind: Clinical Understanding]); Clara
+Location: Willowmere
+Question: Is anything in the way of conception?
+Result: Umbra: excellent, no contraindications, baseline set. Phill (assessed by Clara): Eidolic integrity, Truesoul, Bloodline stability and atemporal continuity excellent, no barriers. Preparations complete; the afternoon is private.
+Related: EXP-ASC-0574
+Tags: #divine-conception #clinical-understanding #assessment #post-cp096
+Source: callback 478.
+
+## EXP-ASC-0576 — Reconciling Phill's divine designation
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0959 — "*i grin* Oh Clara that reminds me, when my authoriti"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0964 — "*Clara smiles brightly.* **Clara:** Excellent! I'll "
+Kind: assessment · Status: completed · Who: Phill; Clara
+Location: the kitchen at Willowmere
+Question: Does "God of Freedom and Unbound Potential" still fit after Homecoming?
+Result: Clara maps eight domains and proposes "Unbound Becoming"; Phill notes that becoming leaves out reality, time, causality and knowledge. System: Phill becomes The Unbound, [God of Freedom, Knowledge and Unbound Existence], Tenth Circle Godking. Authorities are unchanged; the change is recognition, not new power (pending sync).
+Tags: #divine-identity #godking #designation #post-cp096
+Source: callback 478.
+
+## EXP-ASC-0577 — Fizzy strawberry: sample 7 to the layered fizz
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-010_messages-0901-1000.md msg 0991 — "Wonderful strawberry, good gentle fizz, would be nic"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-012_messages-1101-1200.md msg 1174 — "*Umbra rests her head against your shoulder as you e"
+Kind: experiment · Status: completed · Who: Jake; Aven; Clara; Villy; Valdemar; Gudrun
+Location: the kitchen at Willowmere
+Question: How do you make fizz that lasts, independently of sourness?
+Result: Sample 7 tastes of strawberry but the fizz is too short. Jake proposes layered fizz and Villy successively stronger layers. The longer-fizzing version succeeds as the second recipe (Valdemar tries it); Aven's improved strawberry beats sample 7. Variants proposed: raspberry (Gudrun) and blackcurrant (Villy).
+Related: EXP-ASC-0570
+Tags: #confectionery #fizzy-strawberry #jake #post-cp096
+Source: callback 479.
+
+## EXP-ASC-0578 — Actualising Valdemar's next ale
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-012_messages-1101-1200.md msg 1113 — "*I whisper to villy loud enough for valdemar to hear"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-012_messages-1101-1200.md msg 1122 — "*Valdemar takes another thoughtful sip, evidently al"
+Kind: demonstration · Status: completed · Who: Phill ([Beyond Every Horizon]); Valdemar; Gudrun
+Location: the lunch table at Willowmere
+Question: Can Phill pour the next brew Valdemar will finish and enjoy before he has brewed it?
+Result: A tankard appears: darker than amber with a copper sheen, roasted malt and fruit, a long finish. Gudrun prefers it to his current favourite. Valdemar refuses to be told how he makes it and treats it as a challenge against his future self. Phill also causally duplicates the amber-ale cask.
+Tags: #valdemar #ale #beyond-every-horizon #actualisation #post-cp096
+Source: callback 479.
+
+## EXP-ASC-0579 — The causal glass prank and its replay
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-013_messages-1201-1300.md msg 1295 — "Hold on a second, I need to cause an argument real q"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-014_messages-1301-1400.md msg 1346 — "*Villy's face lights up.* **Villy:** Oh, that's argu"
+Kind: demonstration · Status: completed · Who: Phill; Jake; Villy; Umbra
+Location: Willowmere
+Question: Can a glass be made to fall whenever Jake moves his arm, without touching the glass?
+Result: Phill edits the causal chain and the glass breaks ("My Perception is high enough…"). Later he reverses the fragments' causal state, replays it and shows there were no intermediate steps; Jake calls it causality manipulation and vows revenge. Owner (1318, 1347): the earlier tea-cup spill was Jake's own doing.
+Tags: #prank #causality #jake #glass #post-cp096
+Source: callback 480.
+
+## EXP-ASC-0580 — Renewable brioche
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-014_messages-1301-1400.md msg 1367 — "i could un-eat and re-eat my bun?"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-014_messages-1301-1400.md msg 1372 — "*Aven takes a tentative bite of her brioche. The mis"
+Kind: demonstration · Status: completed · Who: Phill; Umbra; Jake; Clara; Artemis
+Location: the kitchen at Willowmere
+Question: Can a bun restore itself only when it is eaten?
+Result: Phill restores Umbra's bun to its earlier state, then makes every bun restore as soon as a bite is taken; tearing does not trigger it. This comes despite Jake's ban on duplication, reversal and future batches. Proposals follow: "bread as a service" and a diet range in which excess beyond nutritional need vanishes.
+Tags: #brioche #restoration #confectionery #post-cp096
+Source: callback 480.
+
+## EXP-ASC-0581 — Spatial research exchange with Tortaros
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-016_messages-1501-1600.md msg 1543 — "i would be interested to know if you have insights o"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-016_messages-1501-1600.md msg 1556 — "*Tortaros smiles, visibly pleased by the invitation."
+Kind: research · Status: ongoing · Who: Tortaros (resurrected, peak S-grade spatial mage); Phill
+Location: Willowmere
+Question: How do spatial adjacency and inheritance interact with causality?
+Result: Tortaros explains making two places temporarily adjacent instead of teleporting, and inducing one structure to inherit another's geometry (unsolved: without reciprocal distortion). Phill separates interaction from spatial arrangement causally and suggests reproducing the property rather than borrowing it. Owner rulings: causality can move objects without spatial interaction, can stop a teleport by asserting destination = origin, and "causality appears to trump spatial manipulation". Tortaros will build spatial architectures that hold under causal interference and report back.
+Tags: #tortaros #spatial #causality #research #post-cp096
+Source: callback 481.
+
+## EXP-ASC-0582 — Petty rarity and Duskleaf's analysis
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-017_messages-1601-1700.md msg 1687 — "[Jake Thayne - Paradoxical god of heretics (Petty)]"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-018_messages-1701-1800.md msg 1714 — "*Jake stares at you for a second before bursting int"
+Kind: research · Status: ongoing · Who: Clara; Jake; Phill; Duskleaf
+Location: the Symposium in Nevermore; Duskleaf's workshop in the Order
+Question: Can a creator-exclusive cosmetic rarity carry intent, and can it be detected?
+Result: Clara creates Petty, for Jake's creations only, with no effect on quality or Records (Jake chooses what qualifies). Items include [Health Potion (Petty)] ("tastes fucking awful"), [Stamina Potion (Petty)], [Poison (Petty)], [Antidote (Petty)], and a proposed [Resurrection Potion (Petty)]. Phill hands Duskleaf the health potion unexplained: the structure is conventional and his hypothesis is spite in the Records or the alchemist's intent. He keeps it and asks Jake not to explain yet.
+Tags: #petty-rarity #duskleaf #jake #alchemy #post-cp096
+Source: callback 481.
+
+## EXP-ASC-0583 — Assessing Carmen's runic network
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-018_messages-1701-1800.md msg 1782 — "((Here's a comprehensive summary of what you've lear"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-018_messages-1701-1800.md msg 1792 — "*Carmen raises an eyebrow.* **Carmen:** Not B-grade?"
+Kind: assessment · Status: completed · Who: Phill; Carmen; the assistant (OOC tables)
+Location: Carmen's training ground, inside the 1000:1 dilation field
+Question: How does Carmen's runic network actually work, and where does it lose?
+Result: Mechanics mapped: sequential activation, force concentration, impact redistribution, energy recovery, reactive reinforcement, stabilisation. Limitations: telegraphing, latency, conflicting patterns, leakage at the wrist, dependence on footing. Phill's verdict: "a Runemaiden who knows boxing rather than a boxer empowered by being a Runemaiden". He proposes gauntlets and a redesign; Carmen wants control, natural evolution and her bond with Valdemar preserved. He shows scale models in mana threads.
+Related: FIGHT-ASC-0270
+Tags: #carmen #runemaiden #assessment #runes #post-cp096
+Source: callback 482.
+
+## EXP-ASC-0584 — Calibrating the temporary rune overlay
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-018_messages-1701-1800.md msg 1793 — "yes actually, though it will be a little awkward at "
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-018_messages-1701-1800.md msg 1798 — "*Carmen grins, pulls her training garments back on a"
+Kind: experiment · Status: completed · Who: Phill; Carmen; sensor-fitted automated dummies
+Location: the dilation field
+Question: How much does a redesigned network improve on her own, without altering it?
+Result: An overlay bypasses her runes. After a 40-minute baseline: striking force +38%, force recovery +124%, switching speed +187%, concurrent reinforcement +210%, sustained duration +92%; Stamina for the same output 46%; kinetic energy recovered 31% to 69.4%; transfer loss 28% to 3.2%; offence disrupted by impacts 37% to 2.1%; latency 24%; predictable pre-strike activation 8%. These are new experimental measurements.
+Related: FIGHT-ASC-0271
+Tags: #carmen #rune-overlay #measurement #post-cp096
+Source: callback 482.
+
+## EXP-ASC-0585 — Teaching Carmen runic architecture, with simulated injuries
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-019_messages-1801-1900.md msg 1803 — "sure thing *I smile* We have time *I gesture at the "
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-019_messages-1801-1900.md msg 1810 — "*Carmen runs a finger along her forearm, considering"
+Kind: research · Status: completed · Who: Phill (teaching); Carmen
+Location: the dilation field
+Question: Can a boxer learn to understand and maintain her own network?
+Result: Subjective hours cover structure, energy transmission, parallel architecture, conditional activation, resilience and adaptive development; Carmen revises her own experimental surface. A simulated-injury table covers single runes through loss of an arm. Owner (1807): without a mana pool she cannot make pure mana runes; options are Stamina-control armour or carved runes, and she chooses gauntlets with Stamina pathways, to be designed after the permanent upgrade.
+Related: FIGHT-ASC-0271
+Tags: #carmen #runes #teaching #post-cp096
+Source: callback 482.
+
+## EXP-ASC-0586 — Carmen's permanent runic upgrade
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-019_messages-1801-1900.md msg 1811 — "you happy with doing it for real? ((re-ground on whe"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-019_messages-1801-1900.md msg 1822 — "*You activate [The Infinite Mind: Analysis + Cogniti"
+Kind: experiment · Status: completed · Who: Phill; Carmen
+Location: the dilation field
+Question: Can the overlay's gains be made intrinsic without touching her Blessing or her bond with Valdemar?
+Result: With consent, using [The Infinite Mind: Analysis + Cognition], [The Freedom to Become: Covenant + Potential], [Genesis Unbound: Immaterial Craft + Principle + Embodiment] and [Inviolable Existence: Preservation]: striking +38%, switching +187%, concurrent +210%, sustained +92%, Stamina −54%, latency −76%. Valdemar's Blessing and bond, the divine-blood provenance, magic resistance, Soulshape and Records are preserved; nothing depends on Phill. Phill reveals he is a Godking and says he once killed Valdemar in a full fight.
+Related: EXP-ASC-0584
+Tags: #carmen #runes #upgrade #post-cp096
+Source: callback 482.
+
+## EXP-ASC-0587 — [Sovereignty of Mana Interaction] and the barrier tests
+Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-019_messages-1801-1900.md msg 1823 — "*I hug her* Hugging a naked runemaiden, not somethin"
+End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-019_messages-1801-1900.md msg 1848 — "*Carmen laughs and opens her arms, pulling you into "
+Kind: ability-test · Status: completed · Who: Phill; Carmen
+Location: the dilation field
+Question: Can Carmen hold a mana immunity she controls herself, and what still stops her?
+Result: Owner design: "mana immune with a mental dial", affected only by mana carrying Authority. Granted via [Genesis Unbound: Principle + Immaterial Craft] and [The Freedom to Become: Origin + Covenant]: the dial runs Natural, Partial, Immune (set to 96%), with Unaffected and Ignore modes and friend/neutral/hostile permissions; she is its exclusive owner. Tests on an S-grade-equivalent barrier: Unaffected, it ripples but holds; Ignore, she walks through; an Authority-infused barrier stops her at maximum. Phill then crafts [The Unwritten Fists], growth gauntlets from knuckles to upper arms.
+Related: EXP-ASC-0586
+Tags: #carmen #mana-immunity #sovereignty-of-mana-interaction #unwritten-fists #post-cp096
+Source: callback 482.
