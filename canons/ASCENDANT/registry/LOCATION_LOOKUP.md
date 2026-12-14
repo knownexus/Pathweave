@@ -16,7 +16,6 @@
 | `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | automated |
 | `BODY-umbra` | Phill – Umbra | `LOC-willowmere-estate` | the Order of the Malefic Viper > Willowmere | focus |
 | `BODY-make-make` | Phill – Make Make | `LOC-willowmere-estate` | the Order of the Malefic Viper > Willowmere | paused |
-| `BODY-combat` | Phill – Combat | `LOC-pit-of-minagi` | Nevermore > the Pit of Minagi | paused |
 | `BODY-mira-home` | Phill – Mira's home | `LOC-mira-home` | Mira's home | automated |
 | `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | automated |
 | `BODY-library` | Phill – Library | `LOC-phill-library` | Phill's private facility > the Library | automated |
@@ -32,7 +31,7 @@
 | `LOC-duskleaf-lab` | Duskleaf's laboratory | Duskleaf's lab | Duskleaf's laboratory | building | established | Phill – Duskleaf | TX-ASC-20261126-015..017; Reached by portal from Phill's alchemy lab; parent place not stated. |
 | `LOC-mira-home` | Mira's home | home with Mira; at home with Mira | Mira's home | building | established | Phill – Mira and Art, Phill – Mira's home | TX-ASC-20261125-004 0008 |
 | `LOC-nevermore` | Nevermore | the Nevermore | Nevermore | realm | established | — | canon |
-| `LOC-pit-of-minagi` | the Pit of Minagi | the Pit of Minagi arena; the arena in Nevermore | Nevermore > the Pit of Minagi | area | established | Phill – Combat | TX-ASC-20261213-001 1901..; TX-ASC-20261214-001 0001..0166; The arena the Minagas built in Nevermore for consenting lethal combat; Phill guarantees resurrection. |
+| `LOC-pit-of-minagi` | the Pit of Minagi | the Pit of Minagi arena; the arena in Nevermore | Nevermore > the Pit of Minagi | area | established | — | TX-ASC-20261213-001 1901..; TX-ASC-20261214-001 0001..0166; The arena the Minagas built in Nevermore for consenting lethal combat; Phill guarantees resurrection. |
 | `LOC-phill-facility` | Phill's private facility | Phill's facility; the research facility; Phill's private library and research facility; home away from home | Phill's private facility | building | established | — | reference/phill/Phill_Private_Library_and_Research_Facility.md |
 | `LOC-phill-alchemy-lab` | Phill's alchemy lab | Phill's personal laboratory; Phill's laboratory; Phill's personal lab | Phill's private facility > Phill's alchemy lab | room | established | Phill – temporal alchemy, Phill – Minaga | reference/phill/Phill_Private_Library_and_Research_Facility.md |
 | `LOC-phill-study` | Phill's study | the study; Phill's study in Phill's facility; Phill's facility study | Phill's private facility > Phill's study | room | established | — | reference/phill/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040; Owner correction 25 Nov: Phill and Aeon are in Phill's study, not Aeon's. Circular study with writing desks; Phill's Desolation dome can hold 300:1 inside it. |

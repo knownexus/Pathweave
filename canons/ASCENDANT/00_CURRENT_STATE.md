@@ -37,11 +37,11 @@ scene:
 ```
 **Exact endpoint** `TX-ASC-20261214-001` msg 0348 (Willowmere kitchen): Clara has offered Jake a pancake-making skill; Jake: "Only if it's Transcendent." Phill: "I could probably help with that." Jake: "Alright, Phill. How does one transcend the concept of a pancake?" Wait for Phill. Before this: the Day 113 Pit of Minagi, Mira's dinner and the conception night (`04` 14 Dec; callbacks 483–485).
 
-**Unresolved continuity:** see `05`, "From the 14 Dec export" and "From the 13 Dec export". Attributes: combined effective 10.392 quadrillion after Project Qualitative Ascendancy (`02` §1.40); the combat and Willowmere bodies are in the roster below.
+**Unresolved continuity:** see `05`, "From the 14 Dec export" and "From the 13 Dec export". Attributes: combined effective 10.392 quadrillion after Project Qualitative Ascendancy (`02` §1.40). The combat body was re-merged into the regular body (owner); the Willowmere body lives at Mira's home (roster below).
 
 ## Body roster and continuing context
 
-**Body roster** (one Phill; labels and rules `07a` §27; at least 120 octillion comfortable threads since 5 Dec, of which the roster allocates 1,493,544; at least 4 per body; 416 bodies):
+**Body roster** (one Phill; labels and rules `07a` §27; at least 120 octillion comfortable threads since 5 Dec, of which the roster allocates 493,544; at least 4 per body; 415 bodies):
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
@@ -56,13 +56,12 @@ scene:
 | Phill – Minaga | 4 | 1 | Phill's alchemy lab | 1:1 | Aeon | still in the lab | automated | `TX-ASC-20261126-013 0020` |
 | Phill – Caleb | 1,024 | 1 | the training hall | 300:1 | Caleb | Bloodline research | automated | `TX-ASC-20261126-012 0038` |
 | Phill – Mira and Art | 4,096 | 1 | Mira's home | 1:1 | Mira, Art | engagement dresses | automated | `TX-ASC-20261125-038 0004` |
-| Phill – Combat | 1,000,000 | 1 | the Pit of Minagi | 1:1 | Valdemar, Gudrun, Villy, Jake, Minaga | made in the arena on Day 113; beat Valdemar at matched attributes; whereabouts after 0165 not stated | paused | `TX-ASC-20261214-001 0165` |
 | Phill – Mira's home | 1,000 | 1 | Mira's home | 1:1 | Mira | lives with Mira from Day 113 evening; dedicated to the home and family | automated | `TX-ASC-20261214-001 0224` |
 | Phill – Eve | 2,048 | 1 | reading with Eve | 1:1 | Eve | VASC development | automated | `TX-ASC-20261125-039 0004` |
 | Phill – Library | 200,000 | 400 | the Library | 300:1 | — | alchemy research (Vanguard paused) | automated | `TX-ASC-20261203-011 0052` |
 | Phill – Tonken and Wardens | 79,232 | 1 | The Hearth Between Worlds | 1:1 | Tonken, Novi | domain ecology | automated | `TX-ASC-20261125-037 0002` |
 
-**Thread total:** 1,493,544 allocated to the roster above; his comfortable capacity is now **at least 120 octillion** (`EXP-ASC-0485`, `02` §1.34; ceiling not found), so the rest is unallocated. The D-grade avatar of Phill for the Make Make cover is `Phill – Make Make`, 1,024 threads (owner, 5 Dec 2026). The two gate bodies' 4,096 threads and the 1,024-thread Phill – Halvard body are taken from Phill – Valhal (inferred). Short-lived bodies (each girlfriend's cuddle, the hummingbird on Jake, Professor Squeaky, Phill – Nevermore on Derek) merged back; **the body with Umbra is the original** and stays unchanged. The miniature winged manifestation's threads are not stated. **Phill – Bill is a deliberately separate life**; he and Hilda are open to Team Anxiety.
+**Thread total:** 493,544 allocated to the roster above; his comfortable capacity is now **at least 120 octillion** (`EXP-ASC-0485`, `02` §1.34; ceiling not found), so the rest is unallocated. The D-grade avatar of Phill for the Make Make cover is `Phill – Make Make`, 1,024 threads (owner, 5 Dec 2026). The two gate bodies' 4,096 threads and the 1,024-thread Phill – Halvard body are taken from Phill – Valhal (inferred). Short-lived bodies (each girlfriend's cuddle, the hummingbird on Jake, Professor Squeaky, Phill – Nevermore on Derek) merged back; **the body with Umbra is the original** and stays unchanged. The miniature winged manifestation's threads are not stated. **Phill – Bill is a deliberately separate life**; he and Hilda are open to Team Anxiety.
 
 **Knowledge:** the engagement is public across the multiverse. **Clara is the System** is known to Phill, Umbra, Villy, Aven, Jake, Valdemar, Gudrun, Minaga, **Mira, Art, Artemis, Eve, Novi, Saelira and Caleb** (Day 110); Viridia heard jokes implying it; Elara is not stated to know; Elian is known only to Phill and Clara. **Phill is a god** is known to everyone present, including **Caleb** (Day 110: title and moniker shown; he does not know how Phill ascended, his Circle, the Void or Oras) (Viridia by napkin; Elara and her party in Nevermore). The three System-native individuals (Candidates 01–03) know Phill and Clara; the Order instructor and Willow know only "Make". **The System auditor role** is known at the table (Viridia learned it at dinner). The Order's staff and students (Liora, the faculty) know only "Professor Squeaky", an unidentifiable divine "void pet" of Jake's; Duskleaf has asked Villy about "the Void god in the Order". **Minaga** now knows of the A-grade death match (replay). Taren, Lysa, Orin, the Valhal baker and the Order's receptionist and examiner know only "Make"; Art used the alias Aria at the bakery. Edric's investment is private; Hadrik's party know Phill (not Bill); Erik, Lyrien, Ingrid and Maera do not know Bill is Phill. Eryth, Othar, Vaelith and Serath know the restoration Transcendence. Keth does not know "Jake – the student" is Phill. "The Maker" is **not** an established public epithet (owner correction).
 

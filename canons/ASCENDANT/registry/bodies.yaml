@@ -133,6 +133,7 @@ bodies:
       - {cp: ALT-CP-20261205-090, location: LOC-umbras-private-dining-room, note: "after telling Mira, Art, Artemis and Eve, the Void field trip (Void Base Camp, Vaelis, Oras; Phill beat Oras), 120 octillion threads, Elara's Divine Blessing, telling Novi and Terra: dinner in Umbra's private dining room with family, friends, Elara and Viridia; Aven holds the miniature winged Phill"}
       - {cp: ALT-CP-20261205-091, location: LOC-willowmere-estate, note: "the morning after the dinner Phill's divine body stayed at the Order residence while his D-grade avatar (Phill – Make Make) went to the soul magic lesson and lunch (5 Dec export); paused, allocation unchanged"}
       - {cp: ALT-CP-20261214-097, location: LOC-willowmere-estate, note: "Day 114, 07:00 MST (owner-set checkpoint time): the regular body, with Umbra, in the Willowmere kitchen at breakfast with Jake, Villy and Clara after the Pit of Minagi, Mira's dinner (via the Willowmere body) and the first natural conception attempt (14 Dec export). Becomes the focus; the Make Make avatar is paused."}
+      - {cp: ALT-CP-20261214-097, location: LOC-willowmere-estate, note: "the combat body (made in the Pit of Minagi) was re-merged into this body (owner, after the checkpoint request)"}
   - id: BODY-make-make
     label: Phill – Make Make
     threads: 1024
@@ -150,17 +151,6 @@ bodies:
       - {cp: ALT-CP-20261207-095, location: LOC-order-party-combat-training-hall, note: "Day 111, afternoon: Make Make with Team Team (Stab Stab, Pew Pew, Mix Mix, Bonk Bonk, Plan Plan) in the D-grade Fundamentals of Party Combat class; passed all six; practice match; Phill has just asked the instructor for a duel (7 Dec export). Time 14:00 MST, confirmed by Phill."}
       - {cp: ALT-CP-20261212-096, location: LOC-willowmere-estate, note: "Day 112, from 19:00 MST: home at Willowmere (Phill's home in the Order, owner-confirmed 12 Dec) at the end of the 12 Dec export (liberation of the multiverse, the gods, Phill at the Tenth Circle; Project Homecoming pending). Time 22:00 MST, confirmed by Phill (12 Dec)."}
       - {cp: ALT-CP-20261214-097, location: LOC-willowmere-estate, note: "paused at Willowmere while the regular body (Phill – Umbra) is the focus (14 Dec export; inferred: the export does not mention the avatar)"}
-  - id: BODY-combat
-    label: Phill – Combat
-    threads: 1000000
-    count: 1
-    time_rate: "1:1"
-    location: LOC-pit-of-minagi
-    mode: paused
-    last_message: TX-ASC-20261214-001 0165
-    with: [CHR-valdemar, CHR-gudrun, CHR-villy, CHR-jake, CHR-minaga]
-    history:
-      - {cp: ALT-CP-20261214-097, location: LOC-pit-of-minagi, note: "created in the arena at 0099 with a million threads; beat Valdemar at matched attributes (0105-0110); made the Willowmere body (0163); toasted 'friends, family and Jake' (0165). Its later whereabouts are not stated (the regular body and Umbra teleported home at 0227)"}
   - id: BODY-mira-home
     label: Phill – Mira's home
     threads: 1000

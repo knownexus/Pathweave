@@ -2017,23 +2017,6 @@
       ]
     },
     {
-      "id": "BODY-combat",
-      "label": "Phill – Combat",
-      "threads": 1000000,
-      "count": 1,
-      "time_rate": "1:1",
-      "location": "LOC-pit-of-minagi",
-      "mode": "paused",
-      "last_message": "TX-ASC-20261214-001 0165",
-      "with": [
-        "CHR-valdemar",
-        "CHR-gudrun",
-        "CHR-villy",
-        "CHR-jake",
-        "CHR-minaga"
-      ]
-    },
-    {
       "id": "BODY-mira-home",
       "label": "Phill – Mira's home",
       "threads": 1000,
