@@ -3,7 +3,7 @@
   "canon": "ASCENDANT",
   "scene": {
     "checkpoint": "ALT-CP-20261214-097",
-    "location_id": "LOC-willowmere-estate",
+    "location_id": "LOC-willowmere-kitchen",
     "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
@@ -970,7 +970,6 @@
         "the Willowmere estate",
         "Willowmere estate",
         "the Willowmere dining room",
-        "the Willowmere kitchen",
         "the Willowmere lounge"
       ],
       "parent": "LOC-order-of-the-malefic-viper",
@@ -979,6 +978,18 @@
       "source": "TX-ASC-20261202-006..010",
       "note": "The inner-member private estate the party took: six bedrooms, kitchen, gardens, balcony over a lake, workshops and cottages.",
       "path": "the Order of the Malefic Viper > Willowmere"
+    },
+    {
+      "id": "LOC-willowmere-kitchen",
+      "name": "Willowmere kitchen",
+      "aliases": [
+        "the Willowmere kitchen"
+      ],
+      "parent": "LOC-willowmere-estate",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261214-001 0348",
+      "path": "the Order of the Malefic Viper > Willowmere > Willowmere kitchen"
     },
     {
       "id": "LOC-villys-family-home",
@@ -1987,7 +1998,7 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-willowmere-estate",
+      "location": "LOC-willowmere-kitchen",
       "mode": "focus",
       "last_message": "TX-ASC-20261214-001 0348",
       "with": [

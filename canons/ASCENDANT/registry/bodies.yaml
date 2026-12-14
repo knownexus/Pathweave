@@ -110,7 +110,7 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-willowmere-estate
+    location: LOC-willowmere-kitchen
     mode: focus
     last_message: TX-ASC-20261214-001 0348
     with: [CHR-umbra, CHR-clara, CHR-jake, CHR-villy]
@@ -132,8 +132,8 @@ bodies:
       - {cp: ALT-CP-20261204-089, location: LOC-gentle-vast-cafe, note: "after Elian's and Clara's independence, Clara's True Blessing, the sandwiches quest, the Record reconciliation, the fourteenth Transcendence (+1,191 levels) and the construction of The Unbound Horizons; tea at the Gentle Vast café with everyone; Mira, Art, Artemis and Eve have just arrived"}
       - {cp: ALT-CP-20261205-090, location: LOC-umbras-private-dining-room, note: "after telling Mira, Art, Artemis and Eve, the Void field trip (Void Base Camp, Vaelis, Oras; Phill beat Oras), 120 octillion threads, Elara's Divine Blessing, telling Novi and Terra: dinner in Umbra's private dining room with family, friends, Elara and Viridia; Aven holds the miniature winged Phill"}
       - {cp: ALT-CP-20261205-091, location: LOC-willowmere-estate, note: "the morning after the dinner Phill's divine body stayed at the Order residence while his D-grade avatar (Phill – Make Make) went to the soul magic lesson and lunch (5 Dec export); paused, allocation unchanged"}
-      - {cp: ALT-CP-20261214-097, location: LOC-willowmere-estate, note: "Day 114, 07:00 MST (owner-set checkpoint time): the regular body, with Umbra, in the Willowmere kitchen at breakfast with Jake, Villy and Clara after the Pit of Minagi, Mira's dinner (via the Willowmere body) and the first natural conception attempt (14 Dec export). Becomes the focus; the Make Make avatar is paused."}
-      - {cp: ALT-CP-20261214-097, location: LOC-willowmere-estate, note: "the combat body (made in the Pit of Minagi) was re-merged into this body (owner, after the checkpoint request)"}
+      - {cp: ALT-CP-20261214-097, location: LOC-willowmere-kitchen, note: "Day 114, 07:00 MST (owner-set checkpoint time): the regular body, with Umbra, in the Willowmere kitchen at breakfast with Jake, Villy and Clara after the Pit of Minagi, Mira's dinner (via the Willowmere body) and the first natural conception attempt (14 Dec export). Becomes the focus; the Make Make avatar is paused."}
+      - {cp: ALT-CP-20261214-097, location: LOC-willowmere-kitchen, note: "the combat body (made in the Pit of Minagi) was re-merged into this body (owner, after the checkpoint request)"}
   - id: BODY-make-make
     label: Phill – Make Make
     threads: 1024

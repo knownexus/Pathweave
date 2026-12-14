@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261214-097` — Willowmere (the active scene): the kitchen at breakfast, Day 114, 07:00 MST (clock time set by the owner), after the Pit of Minagi rounds, Mira's dinner and the first natural conception attempt (the 14 Dec export). Phill is at the **Tenth Circle** (`02` §1.38) with Qualitative Ascendancy (`02` §1.40, §1.41). Earlier: `ALT-CP-20261212-096` (Willowmere, Day 112 night; archived at `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261212-096.md`).
+**Current checkpoint:** `ALT-CP-20261214-097` — Willowmere kitchen (the active scene): the kitchen at breakfast, Day 114, 07:00 MST (clock time set by the owner), after the Pit of Minagi rounds, Mira's dinner and the first natural conception attempt (the 14 Dec export). Phill is at the **Tenth Circle** (`02` §1.38) with Qualitative Ascendancy (`02` §1.40, §1.41). Earlier: `ALT-CP-20261212-096` (Willowmere, Day 112 night; archived at `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261212-096.md`).
 **Latest sync attempt:** `ALT-SYNC-20261214-224`, PARTIAL. It promoted the 14 Dec branch export `TX-ASC-20261214-001` (callbacks 483–485; indexed by `ALT-INDEX-20261214-071`); **still no checkpoint** (the saved state is CP096; see "Unsaved play"). Earlier `ALT-SYNC-20261213-223`, PARTIAL. It promoted the 13 Dec export `TX-ASC-20261213-001` (callbacks 474–482). **Unsaved play continues after CP096 (see "Unsaved play" below); there is no new checkpoint because the export gives no closing clock time.** Earlier: `ALT-SYNC-20261212-195` — PARTIAL: promoted the 12 Dec export `TX-ASC-20261212-001` (Day 112 from 19:00 MST: the liberation of the multiverse, the gods, Phill at the **Tenth Circle**, `02` §1.38; Project Homecoming PENDING; **no scene change, no checkpoint; resume stays CP095, ledger first**). Earlier `ALT-SYNC-20261209-194` — PARTIAL: imported and promoted the 9 Dec export `TX-ASC-20261209-001` (Day 111 afternoon to Day 112 night, unsaved play after CP095; Clara level 150 D-grade, Jake's Bloodline evolved, the music lounge; **no scene change, no new checkpoint; resume point stays CP095 until Phill gives a clock time; check the PENDING ledger entry first**). Earlier `ALT-SYNC-20261207-193` — PARTIAL: promoted the indexing-backlog deltas (Phill's ear measurements and who saw the pure Eidolon form on 21 Nov; no scene change); the indexing backlog is now empty. Earlier `ALT-SYNC-20261207-192` — PARTIAL: promoted the indexed `TX-ASC-20261206-001` deltas (callback 461; no scene change). Earlier `ALT-SYNC-20261207-191` — PARTIAL. Promoted the 7 Dec export `TX-ASC-20261207-001` (839 messages; callback 460): the Day 110 restoration class, Villi and Pockets, Day 111 morning and Make Make's first lecture, the hexagon experiments, Duskleaf learning Phill is a god, the Why seminar proposal, and Team Team's party-combat class. Older source gaps, the ten named coverage repairs and the indexing backlog remain.
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
 **Saved endpoint:** `TX-ASC-20261214-001` msg 0348, **Willowmere kitchen**, the last message of the 14 Dec export: Jake has just asked, "How does one transcend the concept of a pancake?" Previous endpoint: `TX-ASC-20261212-001` msg 1366 (Willowmere, CP096).
@@ -13,7 +13,7 @@
 
 ## Resume instruction — ALT-CP-20261214-097
 
-**Location:** Willowmere.
+**Location:** Willowmere kitchen.
 
 Phill's home in the Order. It is Day 114 morning: Jake cooked pancakes (one is stuck to the ceiling), Villy sits with tea, Umbra makes tea, Clara has come down in a dressing gown and slippers. Phill's regular body is with them; other family are home, some asleep (owner). Read `TX-ASC-20261214-001` 0307–0348 for the exact beat.
 
@@ -30,7 +30,7 @@ Mira is at her own house with the Willowmere body; other family are home at Will
 ```yaml
 scene:
   checkpoint: ALT-CP-20261214-097
-  location_id: LOC-willowmere-estate
+  location_id: LOC-willowmere-kitchen
   focus_body: BODY-umbra
   present: [CHR-phill, CHR-umbra, CHR-clara, CHR-jake, CHR-villy]
   endpoint: TX-ASC-20261214-001#0348
@@ -46,7 +46,7 @@ scene:
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
 | Phill – Make Make | 1,024 | 1 | Willowmere | 1:1 | Umbra, Clara, Jake, Villy, Mira, Artemis, Zomo | paused at Willowmere while the regular body is the focus (CP097) | paused | `TX-ASC-20261212-001 1366` |
-| Phill – Umbra | 2,048 | 1 | Willowmere | 1:1 | Umbra, Clara, Jake, Villy | Day 114, 07:00 MST: the regular body at the kitchen breakfast | focus | `TX-ASC-20261214-001 0348` |
+| Phill – Umbra | 2,048 | 1 | Willowmere kitchen | 1:1 | Umbra, Clara, Jake, Villy | Day 114, 07:00 MST: the regular body at the kitchen breakfast | focus | `TX-ASC-20261214-001 0348` |
 | Phill – Bill | 2,048 | 1 | Courtyard Twelve | 1:1 | Ingrid, Erik, Lyrien | at home with Team Anxiety after the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
 | Phill – Halvard | 1,024 | 1 | Halvard's shop | 1:1 | Halvard | the equipment commission discussion in a proper workspace | automated | `TX-ASC-20261130-002 0006` |
