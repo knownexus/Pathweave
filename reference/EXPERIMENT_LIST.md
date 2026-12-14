@@ -561,5 +561,37 @@
 | EXP-ASC-0553 | Project Exodus: moving the simulated Vilastromoz into the real multiverse | experiment | completed | The simulated Phill; the simulated Vilastromoz (Zomo); Clara; Villy | TX-ASC-20261212-001 #1291 |
 | EXP-ASC-0554 | Project Homecoming: merging the simulated Phill back into Phill | experiment | completed | Phill; Clara; Villy; Umbra; Mira; Zomo | TX-ASC-20261212-001 #1311 |
 | EXP-ASC-0555 | Restructuring the Absolute skill into seven specialised skills | proposal | ongoing | Phill; the assistant | TX-ASC-20261212-001 #1355 |
+| EXP-ASC-0556 | Measuring the arm wrestle in Jakes: match-specific force equivalents | assessment | completed | Clara; Phill; Jake; Valdemar, Gudrun, Umbra, Villy and Zomo (measured) | TX-ASC-20261213-001 #0093 |
+| EXP-ASC-0557 | Project Qualitative Ascendancy: converting 99.999% of Phill's attributes | experiment | completed | Phill; Clara; Villy, Eve and Mira (advising) | TX-ASC-20261213-001 #0121 |
+| EXP-ASC-0558 | Passive resistance: Phill's relaxed arm against Valdemar | ability-test | completed | Phill; Valdemar; Clara (measuring) | TX-ASC-20261213-001 #0137 |
+| EXP-ASC-0559 | "Am I conventionally killable?" | assessment | completed | Clara; Phill | TX-ASC-20261213-001 #0141 |
+| EXP-ASC-0560 | Phill's defensive lecture at Valhal | demonstration | completed | Phill (guest lecturer); Valdemar (swinging at him throughout); Gudrun; Umbra; Clara (live assessments); the class instructor and students | TX-ASC-20261213-001 #0155 |
+| EXP-ASC-0561 | Conceptual penetration against a D-grade avatar | demonstration | completed | Phill; the spearwoman student; Clara | TX-ASC-20261213-001 #0167 |
+| EXP-ASC-0562 | Blue dummies: a conceptual-perception curriculum for Valhal | demonstration | completed | Phill; Valdemar; the instructor; the students | TX-ASC-20261213-001 #0181 |
+| EXP-ASC-0563 | [Returning Momentum] and Phill's stored-force technique | research | completed | the young swordsman (two short blades); Phill | TX-ASC-20261213-001 #0227 |
+| EXP-ASC-0564 | Elara's gloves: diagnosing Phill across his forms | demonstration | completed | Phill; Elara (the Valhal healer, with [The Hands That Learn]); Umbra; Clara | TX-ASC-20261213-001 #0329 |
+| EXP-ASC-0565 | Valdemar learns the authority-actualised cut | research | completed | Valdemar; Phill (combat divine form); Gudrun; Elara (taking notes) | TX-ASC-20261213-001 #0354 |
+| EXP-ASC-0566 | Conceptual movement: the cut on Jake's hand and the retroactive dodge | demonstration | completed | Phill; Jake; Zomo; Villy | TX-ASC-20261213-001 #0407 |
+| EXP-ASC-0567 | Causal sandwich financing: eat first, hunt later | experiment | completed | Phill; Jake; Clara; Villy; Zomo; Umbra; Artemis; Art | TX-ASC-20261213-001 #0421 |
+| EXP-ASC-0568 | Clara's barrier lessons: dishes, pinball and anisotropic barriers | research | completed | Phill (teaching); Clara; Artemis; Art; Jake | TX-ASC-20261213-001 #0493 |
+| EXP-ASC-0569 | The apple-aroma four-jar test and solvent comparison | experiment | completed | child Phill (design); Aven (shaking); Clara (recording); Jake; Villy | TX-ASC-20261213-001 #0827 |
+| EXP-ASC-0570 | Legendary Sour Apple: the malic-acid batches | experiment | completed | Jake; child Phill; Aven; Clara; Villy; Umbra | TX-ASC-20261213-001 #0876 |
+| EXP-ASC-0571 | Natural divine conception: Record Receptivity and [Harmony of Two Origins] | research | completed | Phill ([The Infinite Mind]: Cognition, Analysis, Discovery, Prospective Research); Clara | TX-ASC-20261213-001 #0881 |
+| EXP-ASC-0572 | Ten research programmes, the Healer of Emerging Life path and Clinical Understanding | research | partial | Phill; Clara | TX-ASC-20261213-001 #0905 |
+| EXP-ASC-0573 | Umbra's compatibility assessment and harmonisation practice | experiment | completed | Umbra; Phill; Clara (observing); Saelira | TX-ASC-20261213-001 #0919 |
+| EXP-ASC-0574 | Umbra learns gestational protection | ability-test | completed | Umbra; Phill (teaching); Clara (simulated disturbances) | TX-ASC-20261213-001 #0933 |
+| EXP-ASC-0575 | Preconception assessments of Umbra and Phill | assessment | completed | Phill ([The Infinite Mind: Clinical Understanding]); Clara | TX-ASC-20261213-001 #0941 |
+| EXP-ASC-0576 | Reconciling Phill's divine designation | assessment | completed | Phill; Clara | TX-ASC-20261213-001 #0959 |
+| EXP-ASC-0577 | Fizzy strawberry: sample 7 to the layered fizz | experiment | completed | Jake; Aven; Clara; Villy; Valdemar; Gudrun | TX-ASC-20261213-001 #0991 |
+| EXP-ASC-0578 | Actualising Valdemar's next ale | demonstration | completed | Phill ([Beyond Every Horizon]); Valdemar; Gudrun | TX-ASC-20261213-001 #1113 |
+| EXP-ASC-0579 | The causal glass prank and its replay | demonstration | completed | Phill; Jake; Villy; Umbra | TX-ASC-20261213-001 #1295 |
+| EXP-ASC-0580 | Renewable brioche | demonstration | completed | Phill; Umbra; Jake; Clara; Artemis | TX-ASC-20261213-001 #1367 |
+| EXP-ASC-0581 | Spatial research exchange with Tortaros | research | ongoing | Tortaros (resurrected, peak S-grade spatial mage); Phill | TX-ASC-20261213-001 #1543 |
+| EXP-ASC-0582 | Petty rarity and Duskleaf's analysis | research | ongoing | Clara; Jake; Phill; Duskleaf | TX-ASC-20261213-001 #1687 |
+| EXP-ASC-0583 | Assessing Carmen's runic network | assessment | completed | Phill; Carmen; the assistant (OOC tables) | TX-ASC-20261213-001 #1782 |
+| EXP-ASC-0584 | Calibrating the temporary rune overlay | experiment | completed | Phill; Carmen; sensor-fitted automated dummies | TX-ASC-20261213-001 #1793 |
+| EXP-ASC-0585 | Teaching Carmen runic architecture, with simulated injuries | research | completed | Phill (teaching); Carmen | TX-ASC-20261213-001 #1803 |
+| EXP-ASC-0586 | Carmen's permanent runic upgrade | experiment | completed | Phill; Carmen | TX-ASC-20261213-001 #1811 |
+| EXP-ASC-0587 | [Sovereignty of Mana Interaction] and the barrier tests | ability-test | completed | Phill; Carmen | TX-ASC-20261213-001 #1823 |
 
-555 entries.
+587 entries.

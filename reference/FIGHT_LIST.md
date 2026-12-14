@@ -265,5 +265,19 @@
 | FIGHT-ASC-0257 | Phill vs. Sarynth (God of Predation): the hunt in a 100 km reality (12 Dec) | duel | Phill (two short swords, one skill from Jake's Bloodline copy) vs. Sarynth, Seventh Circle | TX-ASC-20261212-001 #0699 |
 | FIGHT-ASC-0258 | Phill vs. Dravok (God of Absolute Command): the glaive duel (12 Dec) | duel | Phill (Tenth Circle in the export) vs. Dravok, Eighth Circle | TX-ASC-20261212-001 #0761 |
 | FIGHT-ASC-0259 | Phill (simulation Run 02) vs. Vilastromoz: the cleared objective (12 Dec) | trial | The simulated Phill (S-grade, mortal, about 1.03 sextillion effective attributes) vs. the simulated Vilastromoz (Primordial) | TX-ASC-20261212-001 #1256 |
+| FIGHT-ASC-0260 | Phill vs. Valdemar, then five against one: the arm wrestle (12 Dec night) | other | Phill vs. Valdemar; then Phill vs. Valdemar, Gudrun, Umbra, Villy and Zomo together | TX-ASC-20261213-001 #0075 |
+| FIGHT-ASC-0261 | Phill vs. Valdemar: the arm-wrestle rematch after Qualitative Ascendancy | other | Phill (about 1.155 quadrillion Strength after the conversion) vs. Valdemar | TX-ASC-20261213-001 #0131 |
+| FIGHT-ASC-0262 | Valdemar's full-strength axe against Phill drinking tea, then against his finger | test | Valdemar (full augmented strength, axe) vs. Phill (unprotected, drinking tea) | TX-ASC-20261213-001 #0143 |
+| FIGHT-ASC-0263 | The Valhal students try to make Phill react (the equipment wager) | test | Phill vs. a queue of Valhal students: the spearwoman, a warhammer student, a lightning mage, a shield-bearer, a spatial-displacement mage, a twin-blade swordsman, the healer Elara and others | TX-ASC-20261213-001 #0167 |
+| FIGHT-ASC-0264 | Phill vs. the last Valhal student: the lesson-spar against forms | spar | Phill (one short sword, speed restricted) vs. a young swordsman with a wooden practice sword | TX-ASC-20261213-001 #0272 |
+| FIGHT-ASC-0265 | Phill vs. Valdemar: the motionless spar of actualised cuts and parries | spar | Phill (combat divine form, long blade) vs. Valdemar (axe, authority-actualised cuts) | TX-ASC-20261213-001 #0381 |
+| FIGHT-ASC-0266 | Unreasonable Odds hunt 1: the bronze-feathered wind bird (peak D-grade restrictions) | monster | Phill (support: healing and barriers), Jake, Artemis, Art, Clara (scouting), all restricted to peak D-grade, vs. a late C-grade bronze-feathered wind bird | TX-ASC-20261213-001 #0461 |
+| FIGHT-ASC-0267 | Unreasonable Odds hunt 2: the pair of bronze birds above the plateau | monster | Phill (support), Jake, Artemis, Art, Clara, peak D-grade, vs. two bronze wind birds | TX-ASC-20261213-001 #0475 |
+| FIGHT-ASC-0268 | Unreasonable Odds vs. a freshly evolved B-grade flightless bird, with D-grade engineering | monster | Phill, Clara, Jake (bait), Artemis, Art, all at peak D-grade, vs. an 8-metre charcoal-feathered B-grade bird | TX-ASC-20261213-001 #0539 |
+| FIGHT-ASC-0269 | Phill severs and causally eradicates Arthur (Day 113) | other | Phill vs. Arthur (his first separate cognitive thread, given an F-grade body) | TX-ASC-20261213-001 #1027 |
+| FIGHT-ASC-0270 | Phill vs. Carmen: the unarmed spar at equal attributes | spar | Phill (attributes matched to hers, unarmed martial arts) vs. Carmen (early B-grade Runemaiden, boxer) | TX-ASC-20261213-001 #1753 |
+| FIGHT-ASC-0271 | Phill vs. Carmen: the rematch with the temporary rune overlay | spar | Phill (same conditions) vs. Carmen (with Phill's temporary runic overlay) | TX-ASC-20261213-001 #1799 |
+| FIGHT-ASC-0272 | The Pit of Minagi, round one: Vilastromoz vs. 2,333 Minagas | battle | Villy vs. 2,333 Minagas (2,316 divine plus 17 mortal) | TX-ASC-20261213-001 #1901 |
+| FIGHT-ASC-0273 | The Pit of Minagi, round two: Valdemar vs. 2,333 Minagas (in progress at the export's end) | battle | Valdemar (axe, conceptual cuts) vs. 2,333 Minagas | TX-ASC-20261213-001 #1961 |
 
-259 fights.
+273 fights.
