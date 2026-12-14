@@ -46,7 +46,7 @@ A plain reference to every title Phill holds: what it does, what the System said
 | [Beyond the Language of Skills](#beyond-the-language-of-skills) | +15,000 Wis, +10,000 Int, +10% Wis/Int, +10% max Mana | Assessment 07, 3 Dec |
 | [Architect of Progression](#architect-of-progression) | +10,000 Wis/Int/Will, +10% Wis/Int/Will | Assessment 08, 3 Dec |
 | [Existence Beyond Its Origin](#existence-beyond-its-origin) | +20,000 Vit, +15,000 Wis/Will, +15% Vit/Wis/Will | Assessment 09 (revised), 3 Dec |
-| [Cuddlebound] | comfort and cuddling perks; no attributes | 3 Dec |
+| [Eternally Cuddlebound] | evolved from [Cuddlebound]: +25% comfort, cuddling immunity; no attributes | 13 Dec (Day 113) |
 | [More Elves] | better first impressions with elves; no attributes | 3 Dec (from [Elves]) |
 | [Overprotective Friend] | +5 Perception | from [Comforting Friend] |
 | [A Feast Beyond One's Grade] | none assigned | 2–3 Dec |
@@ -403,7 +403,9 @@ The seven culmination titles (assessments 03–09) were awarded together when he
 
 ## Social and small titles (3 Dec)
 
-- **[Cuddlebound]:** +5% comfort gained from consensual physical affection; minor resistance to discomfort from staying in one position while cuddling; people who share a strong bond with him find it slightly easier to tell when he needs affection rather than advice. No attributes.
+- **[Eternally Cuddlebound]** (evolved and accepted on Day 113, `TX-ASC-20261213-001` 0979; replaces [Cuddlebound]): +25% comfort from mutually welcomed affection; immune to physical discomfort from prolonged cuddling; enhanced emotional restoration; improved mutual recognition of emotional and affectionate needs; full compatibility with multiple manifestations and temporal dilation. No attributes; does not influence others' emotions or consent.
+- **[Divine, Heretic]** (Clara's commemorative title, Day 113, 1606): "You killed a god, good job 👍"; no effects; held retroactively by every living divine god-killer.
+- **[Cuddlebound]** (historical, before the evolution): +5% comfort gained from consensual physical affection; minor resistance to discomfort from staying in one position while cuddling; people who share a strong bond with him find it slightly easier to tell when he needs affection rather than advice. No attributes.
 - **[More Elves]** (evolved from [Elves]): further improved first impressions with elves; increased mutual recognition of sincere friendly intentions; existing friendships stay independent of the title. No attribute bonus.
 - **[Overprotective Friend]** (evolved from [Comforting Friend]): +5 Perception.
 - **[Appreciator of Sandwiches]** (Common; the divine quest [Sandwiches], 4 Dec): commemorative, no attribute bonuses. Held by Jake, Valdemar, Gudrun, Umbra, Clara, Aven, Villy and Minaga, **not** by Phill (he issued the quest and did not take it).

@@ -17,6 +17,7 @@ Part of the music folder: [index](00_MUSIC_INDEX.md).
 - Day 112, Willowmere living room: first performance (`TX-ASC-20261212-001` message 0019; reactions 0020)
 - Reprised for Mira with Umbra in his arms (0117; reactions 0118)
 - Phill hummed it afterwards (0063) and wants to sing it to Umbra at their wedding reception (0065)
+- Day 112, 22:00+, the Willowmere music room, by an orchestra of Phill's bodies, with audience commentary per verse (`TX-ASC-20261213-001` 0023–0024); Umbra: "you're still singing that at our wedding"
 
 ## References in the song
 

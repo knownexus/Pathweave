@@ -884,3 +884,15 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **One Chosen per god:** only Phill is an exception (owner, 0372).
 - **Villy's equipment:** Vilastromoz's staff, weapons and affinities are canon (assistant re-grounded, 1261); the simulation's Vilastromoz opened without them in error.
 - **Simulation caveat:** Simulation Run 02 events are a Clara-run simulation; only what Phill carried home by Project Homecoming (ruled by the owner at 1313) and the independent Vilastromoz are persistent. The simulated Phill's stats are not copied to `02` Part A.
+
+## Corrections and drift — ALT-SYNC-20261213-223 (`TX-ASC-20261213-001`, 13 Dec export)
+- **Owner corrections in play:** Umbra knows Phill enjoys teaching and would not ask (0189). A low-grade swordsman would not follow talk of Authority (0241). Elara would connect a hunter-alchemist called Jake with Jake Thayne (0311). Valdemar was not rude to Gudrun (0371; the line is re-read affectionately). Villy is not morally opposed to killing; he is pragmatic and protective (1021). Phill does not turn hunting into a research project: he hunts for the technique, the challenge and the company, "assassin flavoured" (1951).
+- **"Jacob" is Villy's nickname for Jake only** (5 Dec ruling): Mira (0102), Clara (0108–0112) and Artemis (0110) used it, which is drift. Villy's own uses (0104, 0116, 1078–1150, 1888–1920) are fine.
+- **Art is a wood elf, not a goddess**: Artemis's "three gods" and "the two goddesses" (0446, 0454) are drift.
+- **Jake is B-grade**: Valdemar's "favourite C-grade beer critic" (1106) is drift; Phill (0829) and Jake (1384) say B-grade.
+- **Jake and Artemis are partners, not married**: Artemis's "my wonderful, clever husband" (0720) is drift; Jake calls her his "girlfriend" (1316).
+- **Arthur's time in control:** the owner said "around 10 years" (1013), and the current account follows it; `01`'s earlier "about five years" is superseded.
+- **Vex icons:** 🦊 is Phill's alone. Its use for Villy (0614, 0616), Umbra and Mira (0702, 0812–0814), Valdemar and Gudrun (1104), Jake (1308–1310) and Tortaros (1558) is drift. Canon: Umbra 🌑, Villy 🐍, Jake 🦋, Art 🏹.
+- **Citation artefacts** in assistant prose ("PYG-KIT+2" 1402, "Fandom+2" 1460, "Read at ReadNovelEU+1" 1728) are noise, not story.
+- **Day 113 evening overlap:** Umbra's "fall asleep in your arms tonight" (0989) and Mira's dinner date the same evening are compatible only through multiple manifestations. Not a contradiction, but a scheduling note.
+- **Elara name collision:** "Elara of Valhal" (D-grade human healer, Major Blessing, 13 Dec) is a different person from Elara the Nevermore ranger (Divine Blessing). Always qualify the name.

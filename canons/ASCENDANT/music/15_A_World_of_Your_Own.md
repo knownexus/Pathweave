@@ -14,7 +14,7 @@ Part of the music folder: [index](00_MUSIC_INDEX.md).
 
 ## Performances
 
-- None in play yet. It is written but not performed. Add the transcript locator here when Phill sings it.
+- **First performance:** Day 112 night, the Willowmere music room, for Art (`TX-ASC-20261213-001` 0031–0032; she asked for a recording and headpats; "that one took a while", 0035)
 
 ## References in the song
 

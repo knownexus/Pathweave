@@ -233,6 +233,7 @@ Those are simulation adjudications, not real fights. The source marks real Primo
   - (seen) Every god he beat (Vaeroth, Kharvoss, Dravok) was fully restored at the end.
   - (sim) Unchosen Transcendences were made real.
   - (could) Rebuild a destroyed city exactly as it was, minus the damage.
+- **Expanded 13 Dec** (`TX-ASC-20261213-001` 0915): reproductive, developmental and postnatal healing; heals to the current developmental state and keeps beneficial adaptations.
 - **Limits:** a restored person is the original person, independent, and not a copy. A creation can come back with the Records of its success but without the knowledge of how it was made.
 - **Pairs with:** Continuity, Possibility, Artifice.
 
@@ -245,6 +246,7 @@ Those are simulation adjudications, not real fights. The source marks real Primo
   - Keep the protection going across distance, time and reality separation.
   - Combine it with Time (a sped-up safe room), Privacy (an unobservable one) or Aegis layers.
 - **In use:** (could) His family goes into a reality where the air is poison and walks around unharmed. (could) A friend is protected from a god's mind-pressure without losing awareness of the room.
+- **Expanded 13 Dec** (0915): gestational protection, maternal-fetal temporal synchronisation, selective mana regulation and prenatal protection.
 - **Limits:** recipients control their participation and can leave. (The temporal sanctuary [A Moment Without End] is a separate, standalone skill.)
 - **Pairs with:** Aegis, Privacy, Time.
 
@@ -591,6 +593,12 @@ Those are simulation adjudications, not real fights. The source marks real Primo
 - **In use:** (could) Read a lost civilisation's runes. (could) Talk with a living concept.
 - **Limits:** it gives no unrestricted access to thoughts or private knowledge.
 - **Pairs with:** Covenant, Identification.
+
+### Clinical Understanding — *medicine for anyone, including gods* (added 13 Dec)
+- **Power:** Clinical Understanding gives individualised medical insight. It covers diagnostics, reproductive analysis, developmental assessment, maternal and prenatal diagnostics, hereditary analysis, therapeutic modelling and adaptive medical knowledge.
+- **In use:** (seen) The preconception assessment of Umbra, `[The Infinite Mind: Clinical Understanding + Identification + Analysis]` (`TX-ASC-20261213-001` 0941–0944; `EXP-ASC-0575`).
+- **Limits:** it separates confirmed findings from theoretical ones and respects privacy. Integrated at Phill's request; it uses no new skill slot.
+- **Pairs with:** Restoration, Sanctuary, Identification.
 
 **Signature combinations:** `[Identification + Analysis]`: total read of an opponent. `[Athenaeum + Time + Privacy]`: secret research at a millionfold speed. `[Precognition + Possibility]`: the real future against every attainable alternative.
 **Passive:** constant evidence reconciliation, autonomous cognitive refinement, memory continuity, integration of discoveries.

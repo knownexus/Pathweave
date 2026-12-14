@@ -50,3 +50,6 @@ At an introduction, he may be impatient or curious depending on what Villy says 
 
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - Messaged Villy on Vex-chat about Jake and "the Void god in the Order" and wants to meet the creature (owner-directed).
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
+- Phill handed him Jake's **[Health Potion (Petty)]** without explanation (1699–1712). Non-destructive analysis: conventional structure; his hypothesis is spite incorporated into the Records or the alchemist's intent. He keeps it in a sample holder and asked Jake not to explain until he has a hypothesis (`EXP-ASC-0582`).

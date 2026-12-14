@@ -18,3 +18,6 @@ Knows Phill is a god and her patron; met his friends at dinner. Not stated to kn
 
 ## Relationships
 Phill — patron (Divine Blessing, not Chosen); Eve — Nevermore's administrator, allowed the visit; Minaga — labyrinth host; her party.
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
+- **Name collision:** a different Elara, **Elara of Valhal** (D-grade human healer), received Phill's Major Blessing on Day 112 night; see `Elara_of_Valhal_Character_Sheet.md`. This sheet is the Nevermore ranger.

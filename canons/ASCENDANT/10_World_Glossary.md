@@ -817,3 +817,25 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Dave** — Dravok's glaive, now Phill's (it "prefers" him: freedom, identity and voluntary choice).
 - **Simulation Run 02 / Project Exodus / Project Homecoming** — Clara's simulation of an F-grade Phill; Exodus gave the simulated Vilastromoz an independent Truesoul (he is now a person at Willowmere, jokingly "Zomo"/Zomortsaliv; family name Vilas); Homecoming rejoined the simulated Phill to Phill (PENDING reconciliation, `02` §1.38).
 - **Jk (Standard Jake)** — an optional display unit for Phill's attributes (Jake's combined effective attributes).
+
+## Additions — ALT-SYNC-20261213-223 (`TX-ASC-20261213-001`)
+- **Qualitative Attributes / Project Qualitative Ascendancy** — Phill's second attribute sheet (Day 112): Conceptual Weight, Conceptual Precision, Discovery Efficiency, Existential Capacity, Intrinsic Mastery, and an uncommitted convertible reserve (`02` §1.40).
+- **Ph (the Phill)** — Clara's joke unit: Phill's combined effective attributes; Jake is about 478 attoPhills. **Vy (the Villy)** and **Jk (the Jake, ≈497,068)** — display units also used.
+- **Unreasonable Odds** — the hunting party of Artemis (leader), Jake (support), Art (missile), Clara (mage) and Phill (assassin); a weekly evening by royal decree; anthem *Unreasonable Odds* (song 17).
+- **The Butterfly Fortress** — the Willowmere pillow fort (Umbra's design; password and butterfly-token two-factor security).
+- **[Harmony of Two Origins]** — a proposed Divine auxiliary skill for natural divine conception by Voluntary Reproductive Harmonisation (Record Receptivity, five stages). Not registered.
+- **[Healer of Emerging Life]** — a proposed profession path for conception-to-infancy medicine (E-grade to Divine). Not released.
+- **Elara of Valhal** — a D-grade human healer student at Valhal; holds Phill's **[Major Blessing of The Unbound]** (skill [The Curiosity Beyond Known Horizons]) and the gloves [The Hands That Learn]; teaching Valdemar healing under the divine quest [Teaching the God of War]. Distinct from the Nevermore ranger Elara.
+- **Valhal gift items (Divine, growth-type):** [The Shield of Understanding], [The Wandering Horizon] (staff), [The Spear of Honest Measure], [The Twin Principles] (swords [Momentum] and [Force]), [The Hands That Learn] (gloves).
+- **Tortaros** — the Divine Heretic: a former peak S-grade spatial mage and Order branch leader, killed by Villy and resurrected by Phill on Day 113; now an independent spatial researcher.
+- **Kharveth Ossurian, God of Fractured Distances** — then a Second Circle deity, from whom Tortaros "contested" a spatial treasure he had to return (owner-authorised lore, 1484).
+- **[Divine, Heretic]** — Clara's commemorative title (no effects) for living divine beings with a confirmed god-kill. Distinct from **[Divine Heretic]** (the mortal title, which keeps its mechanics) and **[Divine-Heretic]** (a god whose heresy is foundational to their divinity; Jake is a candidate, not awarded).
+- **[Incidental Heretic]** — the Symposium's term for a god-killing that was incidental to the killer's path ([Accidental Heretic] is reserved for genuinely unintended deicide).
+- **The First Symposium on Divine Punctuation and Heretical Classification** — held by the All-God Legion (the Minagas) in Nevermore on Day 113; 2,333 attendees.
+- **Heresy against the Path of The Unbound** (Phill's doctrine): a **Heretic** freely deprives another of freedom; a **Heretic and Victim of Heresy** deprives themself of it by self-imposed compulsory devotion; a **Victim of Heresy** has had it taken. Freely given commitments (marriage, contracts, Blessings) are not heresy.
+- **Petty** — a creator-exclusive cosmetic rarity for Jake's creations only (Jake decides which); no effect on quality or Records. Ladder joke: Inferior → Petty → Common … Divine.
+- **The Pit of Minagi** — an arena built by the Minagas in Nevermore for consenting lethal combat against all 2,333 Minagas, with resurrection guaranteed by Phill. Round one: Villy, 1,238 (concession).
+- **Carmen** — an early B-grade Runemaiden and pre-integration professional boxer, empowered by Valdemar's blood and Blessing; Jake's casual partner and sparring rival.
+- **[Sovereignty of Mana Interaction]** — Carmen's intrinsic conceptual faculty: a mana-rejection dial (Natural, Partial, Immune), Unaffected and Ignore modes, and per-source permissions; only mana carrying Authority can contest it.
+- **[The Unwritten Fists]** — Carmen's growth gauntlets from Phill: knuckles to upper arms, owner-configurable, with a kinetic reservoir and Stamina-based inscriptions.
+- **Risk-o-meter** (already canon, `02` §1.30: Phill's gift to Gudrun): Gudrun reads hers on Valdemar in the Pit ("Having fun" rather than "Being careless") and says she worries less (1975).

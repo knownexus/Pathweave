@@ -1,0 +1,261 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261213-001
+canon: ASCENDANT
+date: 2026-12-13
+title: Scene grounding error report
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+source_sha256: 854c3494a776bcc5a7810c584a56fc1476ca5354793cbb75a9612ca7f6aa0c01
+notes: |
+  Imported from upload Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0100.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 0
+    legacy_byte_end: 89321
+    git_blob: 87ef31b5db0c818b451dcb84642a3c10358aa8e2
+    bytes: 89321
+    sha256: fae67c4f23b156538e89bf852119296cfc881ed215f082ee23a99602750b1a8c
+    message_count: 100
+    messages_start: 0001
+    messages_end: 0100
+    boundary_reason: user-message-boundary
+  - sequence: 002
+    file: shard-002_messages-0101-0200.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 89321
+    legacy_byte_end: 168886
+    git_blob: 3d52c2c47149c4f74a8e6cf1884a76aeacc53a19
+    bytes: 79565
+    sha256: dee2f8ca0c5d1125ffa93fdb6abd5ce82d9877333129282bb2497f6a64d803b9
+    message_count: 100
+    messages_start: 0101
+    messages_end: 0200
+    boundary_reason: user-message-boundary
+  - sequence: 003
+    file: shard-003_messages-0201-0300.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 168886
+    legacy_byte_end: 235734
+    git_blob: e5eb4742481b8ee3c887da4bb25b8f6ad5f6e89b
+    bytes: 66848
+    sha256: dcb9e92b0a19bd576c3175daaed648b2c82dcca7751867159cc0634a79231906
+    message_count: 100
+    messages_start: 0201
+    messages_end: 0300
+    boundary_reason: user-message-boundary
+  - sequence: 004
+    file: shard-004_messages-0301-0400.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 235734
+    legacy_byte_end: 302017
+    git_blob: 2b7b19e86b2fb198bcb27aea3e283661ff3dac42
+    bytes: 66283
+    sha256: 0e34e76b2b7b1e021920a04a520ed9bb37fd904863bf7d2d387e93d20917a104
+    message_count: 100
+    messages_start: 0301
+    messages_end: 0400
+    boundary_reason: user-message-boundary
+  - sequence: 005
+    file: shard-005_messages-0401-0500.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 302017
+    legacy_byte_end: 349022
+    git_blob: 00948be27ecd45b92ee9761760541acdb14f694c
+    bytes: 47005
+    sha256: 29e6efabecadc96606813c5c01b4d43cbe86bf35fcd2cdf23c18de739c0293ef
+    message_count: 100
+    messages_start: 0401
+    messages_end: 0500
+    boundary_reason: user-message-boundary
+  - sequence: 006
+    file: shard-006_messages-0501-0600.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 349022
+    legacy_byte_end: 402925
+    git_blob: f08225caf52edb583903888cb374f209cbc1bacd
+    bytes: 53903
+    sha256: 70f19bd94807a2dfd4f44cb8b348166784616e35742066bdc4fcbab6b94e0903
+    message_count: 100
+    messages_start: 0501
+    messages_end: 0600
+    boundary_reason: user-message-boundary
+  - sequence: 007
+    file: shard-007_messages-0601-0700.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 402925
+    legacy_byte_end: 447105
+    git_blob: 6ceda946f75d9cff86a16830a408bf335efb1c46
+    bytes: 44180
+    sha256: 342405eb63238c7cf6326e7a424dff05030d4154d5853576518f34ecbc4e4364
+    message_count: 100
+    messages_start: 0601
+    messages_end: 0700
+    boundary_reason: user-message-boundary
+  - sequence: 008
+    file: shard-008_messages-0701-0800.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 447105
+    legacy_byte_end: 494289
+    git_blob: c09c73552cb633f092d085635068d1eceef9970a
+    bytes: 47184
+    sha256: cf14393afee5f69acdd82e048a880ca134bf531225d560a77e4400901de4b66f
+    message_count: 100
+    messages_start: 0701
+    messages_end: 0800
+    boundary_reason: user-message-boundary
+  - sequence: 009
+    file: shard-009_messages-0801-0900.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 494289
+    legacy_byte_end: 582777
+    git_blob: 66e14f54480e9d01f685f13a2e48adb59a96a4fa
+    bytes: 88488
+    sha256: afe496c77bcdea6ce2fe4191876ced5248c20f3f708c4658fa5b38348867e40e
+    message_count: 100
+    messages_start: 0801
+    messages_end: 0900
+    boundary_reason: user-message-boundary
+  - sequence: 010
+    file: shard-010_messages-0901-1000.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 582777
+    legacy_byte_end: 667658
+    git_blob: 15020518c312a02bbed3e3f30f8cd46debfa6691
+    bytes: 84881
+    sha256: 3ab5a2203f55cd0bcd3e1498cb937c43a2258e521f854ffa376943e17327094e
+    message_count: 100
+    messages_start: 0901
+    messages_end: 1000
+    boundary_reason: user-message-boundary
+  - sequence: 011
+    file: shard-011_messages-1001-1100.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 667658
+    legacy_byte_end: 730313
+    git_blob: 919aac80341a80e13c5223978ca8c40bf1bc2d8d
+    bytes: 62655
+    sha256: 16d34e3419bfbbba06f243b6a8791d0c7e4f7354e616a93b96d5bf1134816284
+    message_count: 100
+    messages_start: 1001
+    messages_end: 1100
+    boundary_reason: user-message-boundary
+  - sequence: 012
+    file: shard-012_messages-1101-1200.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 730313
+    legacy_byte_end: 776964
+    git_blob: bc24e79bc4cdd7711457a7880fe3779ee3a749d0
+    bytes: 46651
+    sha256: 93c51eb48c2e8e14688ecdfa26a582ca15bb8deab5a7a454df49aef90910c416
+    message_count: 100
+    messages_start: 1101
+    messages_end: 1200
+    boundary_reason: user-message-boundary
+  - sequence: 013
+    file: shard-013_messages-1201-1300.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 776964
+    legacy_byte_end: 817228
+    git_blob: 709c71d7ea9e29451f34a7f997724f0d3decd8cf
+    bytes: 40264
+    sha256: 4428afca7b19605bd3026ea75e90b15a117e03f5c1a8c42d8569a7d1a30f7efa
+    message_count: 100
+    messages_start: 1201
+    messages_end: 1300
+    boundary_reason: user-message-boundary
+  - sequence: 014
+    file: shard-014_messages-1301-1400.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 817228
+    legacy_byte_end: 856828
+    git_blob: 37a58f5564c69dc786c6089b93266e68db66eb77
+    bytes: 39600
+    sha256: f75883f9dc31d91810973cfbf76bc416b5f6dcad98d3c4ac64196688f46857c1
+    message_count: 100
+    messages_start: 1301
+    messages_end: 1400
+    boundary_reason: user-message-boundary
+  - sequence: 015
+    file: shard-015_messages-1401-1500.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 856828
+    legacy_byte_end: 909589
+    git_blob: 230ff9e90538fc92e5b5896bd4828056ff1219f4
+    bytes: 52761
+    sha256: 35b58b9d50389e9b2a3f787179f8deb4b5c9de55c39afe7ba37954dc58340b67
+    message_count: 100
+    messages_start: 1401
+    messages_end: 1500
+    boundary_reason: user-message-boundary
+  - sequence: 016
+    file: shard-016_messages-1501-1600.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 909589
+    legacy_byte_end: 971073
+    git_blob: 2714f7d74e48754e49f4522442313861f2d43132
+    bytes: 61484
+    sha256: 1e91fffd9f567246938077aec8953e1e51aece9f619821b6479737025ec2b18c
+    message_count: 100
+    messages_start: 1501
+    messages_end: 1600
+    boundary_reason: user-message-boundary
+  - sequence: 017
+    file: shard-017_messages-1601-1700.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 971073
+    legacy_byte_end: 1029527
+    git_blob: 15430dd0b43d5df288f7be9a7ff28fda887007ea
+    bytes: 58454
+    sha256: a4c02670d54e17c6f205ed96e783fb81e72271292c62d04a70fca7314af09d59
+    message_count: 100
+    messages_start: 1601
+    messages_end: 1700
+    boundary_reason: user-message-boundary
+  - sequence: 018
+    file: shard-018_messages-1701-1800.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 1029527
+    legacy_byte_end: 1087051
+    git_blob: ca92417fd36c80126d1fdadfe650c4095425bb44
+    bytes: 57524
+    sha256: 6eddaee0dbeb98b88ea86443a0ba669999ffdcf4d10d753c2265fc47986c13d1
+    message_count: 100
+    messages_start: 1701
+    messages_end: 1800
+    boundary_reason: user-message-boundary
+  - sequence: 019
+    file: shard-019_messages-1801-1900.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 1087051
+    legacy_byte_end: 1145777
+    git_blob: 37eff18f4f9508333bfb4bef851d50d2191f2c6d
+    bytes: 58726
+    sha256: 39a7fea2befd5d1ad4952000554d1278a868c1875ddf1376e673573423198c60
+    message_count: 100
+    messages_start: 1801
+    messages_end: 1900
+    boundary_reason: user-message-boundary
+  - sequence: 020
+    file: shard-020_messages-1901-1992.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-13/Scene_grounding_error_report_2026-12-13T23-47-55-797Z.md
+    legacy_byte_start: 1145777
+    legacy_byte_end: 1190904
+    git_blob: c8f8ba00676818803443c792bb0c994b9c933537
+    bytes: 45127
+    sha256: e7fec3b44448b1d8f7454d62a27e74162a6ceec8e80bdab13e168ba9f676b13e
+    message_count: 92
+    messages_start: 1901
+    messages_end: 1992
+    boundary_reason: source-end

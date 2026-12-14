@@ -25,11 +25,14 @@ This folder is a **reference mirror**. Lyrics are copied exactly from the transc
 | 11 | **We Haven't Died Yet — The Anthem of Team Anxiety** | Team Anxiety | Team Anxiety | 28 Nov, `TX-ASC-20261128-007` | `11_We_Havent_Died_Yet.md` |
 | 12 | **Till Death Do Us Part** | Anxious Melody (Bill) | — | 30 Nov, `TX-ASC-20261130-045`/`-047` | `12_Till_Death_Do_Us_Part.md` |
 | 13 | **The Ballad of the Silly Hunter** | Anxious Melody (Bill) | Jake | 30 Nov, `TX-ASC-20261130-045`/`-048` | `13_The_Ballad_of_the_Silly_Hunter.md` |
-| 14 | **My Lúthien, My Lu** | Phill | Artemis ("Lu") | Not yet performed (owner text, 12 Dec 2026) | `14_My_Luthien_My_Lu.md` |
-| 15 | **A World of Your Own** | Phill | Art ("my pretty little elf") | Not yet performed (owner text, 12 Dec 2026) | `15_A_World_of_Your_Own.md` |
-| 16 | **The Wind Among Your Leaves** | Phill | Eve (Nevermore) | Not yet performed (owner text, 12 Dec 2026) | `16_The_Wind_Among_Your_Leaves.md` |
+| 14 | **My Lúthien, My Lu** | Phill | Artemis ("Lu") | Day 112 night, `TX-ASC-20261213-001` 0043 | `14_My_Luthien_My_Lu.md` |
+| 15 | **A World of Your Own** | Phill | Art ("my pretty little elf") | Day 112 night, `TX-ASC-20261213-001` 0031 | `15_A_World_of_Your_Own.md` |
+| 16 | **The Wind Among Your Leaves** | Phill | Eve (Nevermore) | Day 112 night, `TX-ASC-20261213-001` 0049 | `16_The_Wind_Among_Your_Leaves.md` |
+| 17 | **Unreasonable Odds** (party anthem) | Phill | Unreasonable Odds (Artemis, Jake, Art, Clara, Phill) | Day 112 night, the hunting planet, `TX-ASC-20261213-001` 0572 | `17_Unreasonable_Odds.md` |
 
 **Anxious Melody** is Team Anxiety's band: Bill on rebec, Ingrid on dulcimer, Erik on lute and Lyrien on flute. The band first appears under that name in `TX-ASC-20261130-041`. Bill is Phill's separate persona; the band does not know (`character_sheets/current/Bill_Character_Sheet.md`).
+
+**The Day 112 late-evening concert** (`TX-ASC-20261213-001` 0021–0054, the Willowmere music room): an ensemble of Phill's bodies played songs 1, 15, 2, 14, 16 and 5 for Umbra, Art, Villy, Artemis, Eve and Mira, the first performances of 14, 15 and 16.
 
 **The Day 112 song evening** (`TX-ASC-20261212-001` 0013–0152, Willowmere living room). Phill played first alone on lute and violin, and later with an ensemble of his own bodies. Mira joined at 0109 as head of marketing and heard most of the songs again. The evening ended with the pedestal of the **Tenets of the Unbound Horizons** (0155–0160). That is an inscription, not a song; see `04_Timeline.md` and `divine_realm/`.
 

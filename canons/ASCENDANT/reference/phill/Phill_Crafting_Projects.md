@@ -14,6 +14,9 @@
 
 | Creation | Made for / held by | Rarity | Status |
 |---|---|---|---|
+| **[The Unwritten Fists]** (growth gauntlets, knuckles to upper arms) | Carmen | Growth, Path-bound, owner-configurable (rarity not stated) | Done (13 Dec, Day 113; `EXP-ASC-0587`) |
+| **Valhal student gifts:** [The Shield of Understanding], [The Wandering Horizon] (staff), [The Spear of Honest Measure], [The Twin Principles] (swords [Momentum] and [Force]), [The Hands That Learn] (healing gloves) | the shield-bearer, the spatial mage, the spearwoman, the swordsman, Elara of Valhal | Divine, personalised growth-type | Done (Day 112 night; `FIGHT-ASC-0263`) |
+| **Pregnancy journals:** *The Daily Life of a Pregnant Goddess*; *The Expectant God* (cover titled by Umbra) | Umbra; Phill | Not established | Done (Day 113); Novi's journal planned |
 | Risk-o-meter (three personal devices) | Gudrun (Valdemar), Umbra (Phill), sent to Artemis (Jake) | Not established | Done; personal gifts (2 Dec, CAP-ASC-20261202-000181) |
 | Adventure cubes and shared network (six) | Phill, Umbra, Jake, Villy, Valdemar, Gudrun | Not established | Done (2 Dec, CAP-ASC-20261202-000181) |
 | [Water Jug (Divine)] | Willowmere household; used by Phill and Umbra | Divine, grade not established | Done (2 Dec, CAP-ASC-20261202-000181 0057–0058) |
@@ -1055,3 +1058,13 @@ See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pr
 - **Divine wooden spoon** for Jake (Divine–Divine materials, enchanted to remain a spoon; manufactured through Genesis).
 - **Filament samples** for Villy (test tube); a dropped filament grew into a **miniature winged Phill** (it is Phill, not a creation).
 - **Test of fundamental reasoning** (four crystalline objects) for Viridia's entrance applications.
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, callbacks 474–482)
+- **Valhal student gifts (0199–0270)**, all Divine and personalised growth-type ("Divine is his minimum"): **[The Shield of Understanding]** (Conceptual Apprenticeship, Progressive Revelation, Reciprocal Development, Adaptive Form, Independent Mastery); **[The Wandering Horizon]** (a wooden staff: Spatial Apprenticeship, Experimental Architecture, Progressive Revelation, Adaptive Channeling, Reciprocal Discovery); **[The Spear of Honest Measure]** (Revelation of Failure, Penetrative Inquiry, Experimental Feedback, Progressive Understanding, Adaptive Form, Independent Mastery, Research Durability); **[The Twin Principles]** ([Momentum]: Kinetic Insight, Retention Analysis, Directional Understanding; [Force]: Pressure Insight, Independent Delivery, Circulation Study); **[The Hands That Learn]** (healing gloves with a monthly Restorative Reserve, for Elara of Valhal).
+- **Valhal training aids (0181–0190):** a blue conceptual-durability dummy and a stack of dummies with varied conceptual properties (kept by Valdemar); a D-grade avatar of Phill's durability (demonstration).
+- **Elara of Valhal's travel device** to the Unbound Horizons (0305–0308).
+- **[The Unwritten Fists] (1843–1848):** [Genesis Unbound: Artifice + Immaterial Craft + Principle + Living Legacy]. Structural rigidity 89%, tactile feedback 100%, kinetic reservoir 75%, kinetic-energy recovery, directional force redistribution, automatic runic synchronisation, experimental Stamina-based inscriptions. It grows with Carmen, adapts to her path, self-repairs, needs no mana pool, works with her immunity and has no dependence on its creator; rigid on impact and flexible in motion; saved configurations. Paid for with a hug and a promise to embarrass Jake.
+- **Pregnancy journals (1235–1246):** for Umbra, black with silver embossing (*The Daily Life of a Pregnant Goddess*); for Phill, silver with black writing, titled by Umbra (*The Expectant God: Unlimited Power, Absolutely No Idea What I'm Doing — A Father's Journey Through Love, Causality and Emergency Cheesecake*). Private while writing; three pinky-promise rules. **Planned:** a journal for Novi, her design.
+- **Small works:** spatially expanded sweet bags (double the inside, same outside; 0627–0634); the self-restoring renewable brioche (1371); causal duplicates of Valdemar's amber-ale cask (1075–1086) and an actualised tankard of his next brew (1117–1122); butterfly pyjamas (0727–0734); a barrel of Valdemar's ale conjured for the Pit (1889).
+- **Not crafted (proposals):** Carmen's runic overlay was temporary and replaced by the permanent upgrade, a change to her own network, not an item.
+
