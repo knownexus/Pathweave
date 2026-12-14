@@ -26,6 +26,9 @@ This folder is a **reference mirror**. Money and ownership state is authoritativ
 | `12_Facility_Sizes_Proposal.md` | **Proposed** factory and workshop footprints, internal areas and production capacity (pasted late reply, not yet approved) |
 | `13_Genesis_Armour_and_Equipment_Collections_PROPOSED.md` | **Proposed, not ratified** (added 6 Dec 2026 from the non-canon sandbox `Nontranscendent Form Comparison`): nine armour collections and nine equipment collections across six grades (54 + 54), class design specifications, review notes and open decisions |
 
+| [14_Genesis_Civilian_Expansion.md](14_Genesis_Civilian_Expansion.md) | Owner-approved E-grade storage, rarity standard, Genesis Living, consumer mana, bundles and policy; pending new product validation |
+| [15_Genesis_Product_Quick_Reference.md](15_Genesis_Product_Quick_Reference.md) | **Quick lookup:** all commercial catalogue products, direct cost vs retail, capacities, formulas and links to separate proposals |
+
 ## Related files elsewhere
 
 - Company account and journal: `finances/11_GENESIS_HOLDINGS.md`

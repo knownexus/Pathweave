@@ -48,6 +48,10 @@ Hand-written summary of every Genesis-related item, drawn from the source docume
 
 Seven brands: Genesis Spatial, Materials, Energy, Artisan, Textiles, Botanicals, Architecture. 32 validated high-grade materials, 8 Divine equipment designs, 12 botanicals. Full SKU tables in `04_Catalogue_GH-CAT-001.md`; validation in `05_Catalogue_Validation_GH-V002.md`. Launch priority scores: Materials 95, Spatial 95, Artisan 90, Energy 85, Architecture 85, Textiles 75, Botanicals 70.
 
+## Civilian expansion (owner approved 14 Dec 2026)
+
+[GH-CAT-002–004 / GH-STD-001 / GH-POL-001](14_Genesis_Civilian_Expansion.md): E-grade storage, rarity model, eighth brand Genesis Living, consumer energy and policy. New models pending validation, no sale or expenditure. [Product quick reference](15_Genesis_Product_Quick_Reference.md) consolidates the existing and new catalogues.
+
 ## Financial snapshot
 
 GH-MC 999,999,208,002,980,000,000 MC after 792 trillion MC of recorded expenditure; revenue 2.98bn MC (the first two sales, 3 Dec refresh); debt 0 (`finances/11_GENESIS_HOLDINGS.md`).
