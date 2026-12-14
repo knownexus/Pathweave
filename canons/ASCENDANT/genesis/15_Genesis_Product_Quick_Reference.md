@@ -71,6 +71,7 @@ Mana capacity is not charge count. For verified fixed mana draw per activation, 
 
 | SKU | Grade | Capacity | Retail MC  Direct cost MC |
 | --- | --- | --- | --- | ---: |
+| GS-E01 | E | 1 m³ | 2,250 | ~225 |
 | GS-R01 | D | 100 m³ | 225,000 | 48 V |
 | GS-R02 | C | 2,500 m³ | 22.5m | 2,400 V |
 | GS-R03 | B | 100,000 m³ | 1.35bn | 180,000 V |
@@ -83,6 +84,10 @@ Mana capacity is not charge count. For verified fixed mana draw per activation, 
 
 | SKU | Product | Grade | Capacity | Retail MC  Direct cost MC |
 | --- | --- | --- | --- | --- | ---: |
+| GS-E02 | Pocket Pouch | E | 250 L | 450 | ~45 |
+| GS-E03 | Everyday Backpack | E | 2 m³ | 1,200 | ~120 |
+| GS-E04 | Household Chest | E | 5 m³ | 2,750 | ~275 |
+| GS-E05 | Merchant Crate | E | 10 m³ | 4,500 | ~450 |
 | GS-C01 | Storage pouch | D | 25 m³ | 90,000 | ~23 |
 | GS-C02 | Expanded backpack | C | 500 m³ | 7.2m | ~1,080 |
 | GS-C03 | Merchant's chest | C | 5,000 m³ | 45m | ~6,750 |

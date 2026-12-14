@@ -43,10 +43,13 @@ Genesis Spatial — Personal, commercial and industrial storage ranges
 
 #### Personal spatial storage
 
+*Current-table annotation: GS-E01–05 are owner-approved additions of 14 December; new models pending validation. Other rows retain historical source values. See GH-STD-001 in the supplement for rarity factors.*
+
 All rings feature owner binding, mental access, selective retrieval, inventory categorisation and spatial isolation.
 
 | SKU | Grade | Capacity | Retail MC |
 | --- | --- | --- | --- |
+| GS-E01 | E | 1 m³ | 2,250 |
 | GS-R01 | D | 100 m³ | 225,000 |
 | GS-R02 | C | 2,500 m³ | 22.5m |
 | GS-R03 | B | 100,000 m³ | 1.35bn |
@@ -65,6 +68,10 @@ Available variants:
 
 | SKU | Product | Grade | Capacity | Retail MC |
 | --- | --- | --- | --- | --- |
+| GS-E02 | Pocket Pouch | E | 250 L | 450 |
+| GS-E03 | Everyday Backpack | E | 2 m³ | 1,200 |
+| GS-E04 | Household Chest | E | 5 m³ | 2,750 |
+| GS-E05 | Merchant Crate | E | 10 m³ | 4,500 |
 | GS-C01 | Storage pouch | D | 25 m³ | 90,000 |
 | GS-C02 | Expanded backpack | C | 500 m³ | 7.2m |
 | GS-C03 | Merchant's chest | C | 5,000 m³ | 45m |
