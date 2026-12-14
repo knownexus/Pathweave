@@ -105,3 +105,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 - Learned the realm, Phill's divinity, his Chosen and that Clara is the System. Order persona **Stalk Stalk** (an aspiring stalker who thinks she is stealthy; her first "BOO!" lands). Protected by [Sanctuary Beyond the Reach of Harm] in the Void. Marketing for Vex staffing (conditions) and DMA kits; will help design **Primordial-5**.
 
 **Songs (music folder, 12 Dec 2026):** [`music/05_Six_Years_and_a_Bucket_of_Water.md`](../../music/05_Six_Years_and_a_Bucket_of_Water.md); [`music/09_Tomorrow_Starts_With_Us.md`](../../music/09_Tomorrow_Starts_With_Us.md) (heard as head of marketing); [`music/15_A_World_of_Your_Own.md`](../../music/15_A_World_of_Your_Own.md) (Verse IV is about her and Art).
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
+- Happy for Phill and Umbra and a little wistful; she does not want a child just because Umbra is having one. **Dinner date at her house on the evening of Day 113** (cook together, wine, Phill brings cheesecake) to talk about "what you imagine for us" ("Marriage, perhaps. Children, possibly."). She was Auntie Mira at the Order and Butterfly Fortress; the fort password was "Chocolate Migrates near Mira". The "Jacob" in her line (0102) is drift.

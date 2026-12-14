@@ -16,6 +16,7 @@ Part of the music folder: [index](00_MUSIC_INDEX.md).
 
 - Day 112: the encore straight after Umbra's song (`TX-ASC-20261212-001` message 0025; reactions 0026–0028)
 - Replayed for Mira, introduced by name as "the long suffering primordial" (0121; reactions 0122)
+- Day 112 night, the Willowmere music room, for Villy with Zomo present (Zomo: "FOUR?!") (`TX-ASC-20261213-001` 0039–0040)
 
 ## References in the song
 

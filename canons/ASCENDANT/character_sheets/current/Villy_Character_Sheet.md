@@ -203,3 +203,7 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 - Opened the passage to the Void and led there; "no fucking imagination" at Void Base Camp; conceded Vaelis is sapient ("a recovering boundist"); shared Oras's signature; issued the Professor Squeaky **Visiting Research Fellow** token; Duskleaf asked him about "the Void god in the Order" ("Among other things"). Invited **Viridia** to dinner personally. Agreed to deconstructed-alchemy experiments with Phill (Derek stays outside); wants filament samples. Phill impersonated him (owner: Villy has no horns).
 
 **Songs (music folder, 12 Dec 2026):** [`music/02_The_Long_Suffering_Primordial.md`](../../music/02_The_Long_Suffering_Primordial.md); [`music/08_Anthem_of_the_Order_of_the_Malefic_Viper.md`](../../music/08_Anthem_of_the_Order_of_the_Malefic_Viper.md); [`music/04_The_God_Who_Wouldnt_Sit_Still.md`](../../music/04_The_God_Who_Wouldnt_Sit_Still.md) (co-writer).
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
+- Advised Phill father to father (Aven is about ten); held his own containment for the Arthur conversation and stood with Phill ("I'll stand with you"; not morally opposed to killing, owner 1021). Permitted Tortaros's resurrection and closed his employment. Holds **[Divine, Heretic]**. "Jacob" is his nickname for Jake alone.
+- **Pit of Minagi round one:** 1,238 of 2,333 Minagas, then a voluntary concession; above 950, so he plans Phill and Umbra's next date (they hunt their own dinner).

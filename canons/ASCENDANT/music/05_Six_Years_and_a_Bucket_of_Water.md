@@ -15,6 +15,7 @@ Part of the music folder: [index](00_MUSIC_INDEX.md).
 ## Performances
 
 - Day 112, after the Vex Inc replay (`TX-ASC-20261212-001` message 0125; reactions 0126)
+- Day 112 night, the Willowmere music room, "time to bully Mira" (`TX-ASC-20261213-001` 0053–0054); Mira "might throw another bucket over you"
 
 ## References in the song
 

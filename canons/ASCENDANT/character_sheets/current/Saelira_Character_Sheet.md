@@ -16,3 +16,6 @@
 
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - At the dinner in Umbra's private dining room; learned that **Clara is the System** ("Well. That explains rather a lot"). Laughed at Phill's Villy impression; Phill-as-Aven asked her for a sister.
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
+- Villy's wife. Joined the Order outing and the Butterfly Fortress sleepover. Counselled Artemis (certainty is too high a standard) and Umbra (pregnancy, balancing with Vilas's path). She wants to learn the harmonisation exercises from Phill's documentation.

@@ -21,3 +21,6 @@
 
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - Protected in the Void by [Sanctuary Beyond the Reach of Harm]; taught Vaelis games; received the **crystalline polyhedron** Phill made from the language principles; built XOR/XNOR gates and a T flip-flop in crystals; appointed herself to the DMA kits. Phill knelt to tell her how proud he is. Wants a sister; holds the **miniature winged Phill** at the endpoint ("Love you, Uncle Phill"); her goal is discovering things others think they know.
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
+- About ten (Villy, 0999). At the Order sweetshop, bookshop (dragon books) and Butterfly Fortress; chief shaker in the four-jar test; her improved strawberry beat sample 7. Calls Phill "Uncle Phill" and Clara her friend (Clara trying a 13–14 appearance to explore with her).

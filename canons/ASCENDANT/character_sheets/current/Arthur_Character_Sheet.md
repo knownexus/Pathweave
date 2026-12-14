@@ -4,7 +4,10 @@
 
 **Authority:** fast-reference mirror only; `01_Character_Bible.md` and `02_Phill_Stat_Sheet.md` control. First on page in `TX-ASC-20261030-003`/`-004` (ALT-SYNC-20261030-060).
 
-## What he is
+## Status (13 Dec): ERADICATED — Arthur no longer exists
+On Day 113, inside Villy's containment and with Villy watching, Phill flagged Arthur against resurrection through the Genesis systems, moved his thread into an F-grade body, severed it and **causally eradicated** him (`TX-ASC-20261213-001` 1019–1034; `FIGHT-ASC-0269`; callback 479). No Truesoul, continuity or recoverable causal endpoint remains; "Even I couldn't bring him back." Phill permanently lost four cognitive threads and keeps his own memories of Arthur. Arthur opened his eyes in his own body once before the end; there was no conversation ("Is there anything you still need from him?" "No."). Knowledge: Villy and Umbra know (told 1051–1066). The rest of this sheet is **historical**. Phill's owner-voice account on 13 Dec puts Arthur's control at **around ten years** (1013), superseding "about five years" below.
+
+## What he was
 - **Phill's first thread** and former separate personality: it took over after Phill's attempt to drown himself in his pre-System life and held control for about **five years** until Phill felt safe enough to return (Phill, owner voice). Described by Phill as "me without emotions or empathy": logical, efficient, pragmatic, interested in success, money, authority and options. Phill met him as a thread; they argued; Phill locked him in a prison in his soul space ("the vault"), where he is conscious but cannot see out.
 - Appears only when Phill chooses to let him take the lead. On page: instant change, cold predator expression, flat voice; refuses "mate" ("I'm not your mate"); does not want friends he has not judged worth his attention but can pretend; says he is "not angry; emotions are pointless".
 

@@ -367,3 +367,10 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - **Voice in scenes:** cheeky and warm ("I think you're cute"; "Try not to be too distracted by my awesomeness tomorrow"), tender about Sim-Jake ("that kind of thing doesn't go away, it just gets easier"), "Official viper merch".
 
 **Songs (music folder, 12 Dec 2026):** [`music/00_MUSIC_INDEX.md`](../../music/00_MUSIC_INDEX.md) (all his songs); [`music/04_The_God_Who_Wouldnt_Sit_Still.md`](../../music/04_The_God_Who_Wouldnt_Sit_Still.md) (written for him).
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
+- Designation now **The Unbound — [God of Freedom, Knowledge and Unbound Existence]**, Tenth Circle Godking (0963). Combined effective attributes **10.392 quadrillion** after Project Qualitative Ascendancy (reversible), with five Qualitative Attributes and a 173.198-quintillion reserve (`02` §1.40). New aspect Clinical Understanding; Restoration and Sanctuary expanded; title [Eternally Cuddlebound].
+- **Arthur is gone** (causally eradicated, Day 113; four threads lost); Phill feels "lighter than I have in over a century" (`01`).
+- **He and Umbra are trying for a child before the wedding** (decided 0859–0868; journals; Luna; no foresight of the child). Mira date on the evening of Day 113.
+- Teaching: the Valhal defensive lecture and five Divine gifts; Valdemar's authority-actualised and conceptual cuts; Clara's barriers; Carmen's runes. Hunts with **Unreasonable Odds** (party role: assassin; anthem song 17). Pre-System: three sisters and ten nieces and nephews; martial arts training; music for no one. Owner: not a researcher when hunting (1951).
+- Two bodies on Day 113 morning (a twelve-year-old in the kitchen, an adult with Umbra). Vex icon 🦊 is his alone.

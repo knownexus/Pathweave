@@ -14,7 +14,7 @@ Part of the music folder: [index](00_MUSIC_INDEX.md).
 
 ## Performances
 
-- None in play yet. It is written but not performed. Add the transcript locator here when Phill sings it.
+- **First performance:** Day 112 night, the Willowmere music room, for Artemis with Jake beside her (`TX-ASC-20261213-001` 0043–0044; Artemis: "Fluttermis receives proper credit"; Jake: "Long live the butterflies.")
 
 ## References in the song
 

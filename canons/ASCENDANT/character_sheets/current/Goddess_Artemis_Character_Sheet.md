@@ -113,3 +113,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 - Order persona **Bow Bow** (solves every problem, including doors, with archery). Hunted in the Void with Phill; studies his evolved archery with Jake ("Oh, Phill"); wants to examine it after his assessment.
 
 **Songs (music folder, 12 Dec 2026):** [`music/14_My_Luthien_My_Lu.md`](../../music/14_My_Luthien_My_Lu.md) (not yet performed).
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
+- Leader and huntress of **Unreasonable Odds**; "godqueen" by royal decree for an afternoon. Played "Mummy" at the Order and found she can now picture children; she will ask Jake privately on the evening of Day 113 and will not treat a "no" as failure. "Husband" (0720) is drift; they are partners.

@@ -1745,6 +1745,31 @@
       "sheet": "character_sheets/current/Elara_Character_Sheet.md"
     },
     {
+      "id": "CHR-elara-valhal",
+      "name": "Elara of Valhal",
+      "aliases": [
+        "Elara (Valhal)",
+        "the Valhal healer"
+      ],
+      "sheet": "character_sheets/current/Elara_of_Valhal_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-carmen",
+      "name": "Carmen",
+      "aliases": [
+        "the Runemaiden"
+      ],
+      "sheet": "character_sheets/current/Carmen_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-tortaros",
+      "name": "Tortaros",
+      "aliases": [
+        "the Divine Heretic"
+      ],
+      "sheet": "character_sheets/current/Tortaros_Character_Sheet.md"
+    },
+    {
       "id": "CHR-liora-order",
       "name": "Liora (Order student)",
       "aliases": [],

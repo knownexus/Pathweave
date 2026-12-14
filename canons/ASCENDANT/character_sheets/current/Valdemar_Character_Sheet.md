@@ -89,3 +89,7 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 5 December 2026 — `ALT-SYNC-20261205-186` (sources `TX-ASC-20261205-001`..`-050`, callbacks 443–454; canon play)
 - Wanted the next turn after Phill; **fought Oras** outside Void Base Camp after finishing his cake (Oras leading, both wounded) and left it **unfinished** for dinner ("YOU WILL BE WHEN WE SPAR TOMORROW!"). Unlimited portions at the restaurant. **Spar with Phill on 6 Dec.**
+
+## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
+- Lost the arm wrestle (about 42 bn, "84 kilojakes"); his full augmented axe could not hurt Phill ("Valdemar can defeat a shirt"). Learned the **authority-actualised cut** at Valhal: cuts with a stationary axe, three cuts from one commitment, then a motionless spar. Clara: his Records gained "genuinely new martial principles". Then the **conceptual cut** in the Pit (cuts placed independently of the axe, three at once).
+- Wants to join a hunt as a D-grade **healer**, trained by **Elara of Valhal** (quest accepted). Brewing challenge against his future self (the actualised next ale). Pit of Minagi round two: 1,947 at the export's end. Carmen is his Runemaiden; she is invited to a drink with him to talk runes. Phill told Carmen he once killed Valdemar in a full fight and brought him back.

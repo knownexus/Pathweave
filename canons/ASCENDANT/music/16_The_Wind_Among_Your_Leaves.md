@@ -14,7 +14,7 @@ Part of the music folder: [index](00_MUSIC_INDEX.md).
 
 ## Performances
 
-- None in play yet. It is written but not performed. Add the transcript locator here when Phill sings it.
+- **First performance:** Day 112 night, the Willowmere music room, for Eve; Phill titled it "the wind amongst your leaves" (`TX-ASC-20261213-001` 0047–0050; "Mine by choice. And yours by mine.")
 
 ## References in the song
 
