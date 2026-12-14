@@ -2714,12 +2714,52 @@ Related: FIGHT-ASC-0273
 Tags: #pit-of-minagi #villy #minaga #nevermore #post-cp096
 Source: callback 482.
 
-## FIGHT-ASC-0273 — The Pit of Minagi, round two: Valdemar vs. 2,333 Minagas (in progress at the export's end)
+## FIGHT-ASC-0273 — The Pit of Minagi, round two: Valdemar vs. 2,333 Minagas (Valdemar wins, 2,333 of 2,333)
 Start: TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-020_messages-1901-1992.md msg 1961 — "Oh valdemar! practice the technique we were working "
 End:   TX-ASC-20261213-001 canons/ASCENDANT/transcripts/sessions/2026-12-13/TX-ASC-20261213-001/shard-020_messages-1901-1992.md msg 1992 — "**Umbra:** Precisely, darling. Concealing the nature"
-Kind: battle · Status: ongoing (1,947 eliminations at msg 1992) · Who: Valdemar (axe, conceptual cuts) vs. 2,333 Minagas · Watching: Phill (resurrecting), Umbra, Clara, Jake, Villy, Gudrun
+Kind: battle · Status: complete (Valdemar eliminates all 2,333; continued in `TX-ASC-20261214-001` msgs 0001–0022) · Who: Valdemar (axe, conceptual cuts) vs. 2,333 Minagas · Watching: Phill (resurrecting), Umbra, Clara, Jake, Villy, Gudrun
 Location: the Pit of Minagi arena in Nevermore
-Outcome: Valdemar practises the conceptual cut Phill taught him (cuts placed independently of the axe, up to three at once) and passes Villy's 1,238 and Gudrun's 1,800. The Minagas can block single conceptual cuts but not hold the weight while also stopping the physical blow. Predictions: Phill 1,500, Jake 1,600, Gudrun 1,800, Valdemar all. Umbra's round three is pending.
-Related: FIGHT-ASC-0272, FIGHT-ASC-0265
+Outcome: Valdemar practises the conceptual cut Phill taught him (cuts placed independently of the axe, up to three at once) and passes Villy's 1,238 and Gudrun's 1,800. The Minagas can block single conceptual cuts but not hold the weight while also stopping the physical blow. Predictions: Phill 1,500, Jake 1,600, Gudrun 1,800, Valdemar all. Final results board: Valdemar 2,333, Vilastromoz 1,238, Minagas permanently lost 0; Phill heals Valdemar afterwards. Rounds three and four: FIGHT-ASC-0275 and -0276.
+Related: FIGHT-ASC-0272, FIGHT-ASC-0265, FIGHT-ASC-0275
 Tags: #pit-of-minagi #valdemar #minaga #conceptual-cut #post-cp096
-Source: callback 482.
+Source: callbacks 482 and 483 (end: `TX-ASC-20261214-001` msg 0022 — "*Valdemar's accumulated injuries disappear, his depl").
+
+## FIGHT-ASC-0274 — Phill's durability test: Minaga's strongest divine instance, then all 2,316 divine Minagas combined
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-001_messages-0001-0100.md msg 0031 — "*I teleport into the middle of the arena* I'll jus"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-001_messages-0001-0100.md msg 0038 — "**Minaga:** Coordinated offensive magic it is, the"
+Kind: test · Status: complete · Who: Phill (natural attributes, standing still, no skills or Authority) vs. Minaga's strongest divine instance, then 2,316 divine Minagas acting as one
+Location: the Pit of Minagi arena in Nevermore
+Outcome: A concentrated divine blast, then a stronger focused one, then the combined working of every divine Minaga: Phill does not move or flinch. Asked whether his attributes changed, he says "slightly". Clara declines to disclose them. Minaga withdraws the option that let Phill keep his full attributes.
+Related: FIGHT-ASC-0275, EXP-ASC-0588
+Tags: #pit-of-minagi #minaga #durability #post-cp096
+Source: callback 483.
+
+## FIGHT-ASC-0275 — The Pit of Minagi, round three: Phill vs. 2,333 Minagas (restricted)
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-001_messages-0001-0100.md msg 0050 — "**Clara:** Three... two... one... BEGIN! *The time"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-001_messages-0001-0100.md msg 0056 — "*All 2,333 Minagas return to life, fully restored."
+Kind: battle · Status: complete (Phill wins, 00:54.87) · Who: Phill vs. 2,333 Minagas (2,316 divine plus 17 mortal) · Watching: Umbra, Clara (timing), Jake, Villy, Valdemar, Gudrun
+Location: the Pit of Minagi arena in Nevermore
+Outcome: Terms: attributes capped at the arithmetic mean of all 2,333 Minagas; physical combat and non-conceptual combat skills only; no magic, no conceptual attacks, no time pausing, no Authority attacks; Regalia without its attribute enhancements, [Finality without Precedence] and [Silence that Remains]. Phill uses [Beyond the Veil], [Beyond Every Horizon: Stride], [The Unwritten Hunt: Arsenal + Opposition] and [The Infinite Mind: Instinct + Analysis]. 212 eliminations at 6 s, 586 at 14 s, 1,312 at 29 s, 2,000 at 43 s; all 2,333 at 00:54.87 (42.52 per second). Predictions: Jake 12 min, Villy 8, Gudrun 18, Valdemar 5, Umbra 3 (winner), Clara 4:30; Phill abstained. Phill resurrects everyone.
+Related: FIGHT-ASC-0272, FIGHT-ASC-0273, FIGHT-ASC-0276
+Tags: #pit-of-minagi #phill #minaga #restricted-combat #post-cp096
+Source: callback 483.
+
+## FIGHT-ASC-0276 — The Pit of Minagi, round four: Umbra vs. 2,333 Minagas
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-001_messages-0001-0100.md msg 0074 — "*Umbra glances over her shoulder, smiling mischiev"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-001_messages-0001-0100.md msg 0094 — "*Gudrun smiles knowingly and returns her attention"
+Kind: battle · Status: complete (Umbra wins, 2,333 eliminations) · Who: Umbra (unrestricted, concealed) vs. 2,333 Minagas · Watching: Phill (resurrecting, then sharing his perception with everyone except the Minagas), Clara, Jake, Villy, Valdemar, Gudrun
+Location: the Pit of Minagi arena in Nevermore
+Outcome: Umbra vanishes; the Minagas cannot find her and fall in formation after formation (37, 89, 214, 412 eliminations early on). Phill finds her with his perception and shares it so the audience can watch (Gudrun: "she's almost dancing"). Phill resurrects the fallen repeatedly. Complete victory. Afterwards (msgs 0146–0148) Umbra asks him to ask her before sharing her perception of concealed techniques.
+Related: FIGHT-ASC-0275
+Tags: #pit-of-minagi #umbra #minaga #concealment #post-cp096
+Source: callback 483.
+
+## FIGHT-ASC-0277 — Phill vs. Valdemar at matched conventional attributes, unrestricted
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0105 — "deal ((Gudruns risk-o-meter immediately shifts))"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0110 — "*You activate [Inviolable Existence: Restoration],"
+Kind: duel · Status: complete (Phill wins in the first exchange; Valdemar restored) · Who: Phill's combat body (1,000,000 threads, qualitative attributes, skills and Authorities unrestricted) vs. Valdemar (matched conventional attributes, divine power, Authority, axe) · Watching: Umbra (in Phill's arms through the regular body), Villy, Gudrun, Clara, Jake, Minaga
+Location: the Pit of Minagi arena in Nevermore
+Outcome: Gudrun's Risk-o-meter reads "Extreme danger — Having fun: Yes" the moment Phill agrees. Valdemar's axe and three conceptual cuts meet [Inviolable Existence: Aegis + Continuity]; [Beyond Every Horizon: Time + Causality], [The Unwritten Hunt: Godfall + Opposition, Desolation, Finality], Stride and [Finality without Precedence] end the fight with Valdemar's death. Phill restores him with [Inviolable Existence: Restoration], Truesoul included; the meter reads Safe. Valdemar: "I couldn't even cut through your defences."
+Related: EXP-ASC-0589, EXP-ASC-0590, FIGHT-ASC-0265
+Tags: #valdemar #anti-primordial-technique #risk-o-meter #matched-attributes #post-cp096
+Source: callback 484.

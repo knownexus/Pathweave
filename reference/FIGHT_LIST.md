@@ -278,6 +278,10 @@
 | FIGHT-ASC-0270 | Phill vs. Carmen: the unarmed spar at equal attributes | spar | Phill (attributes matched to hers, unarmed martial arts) vs. Carmen (early B-grade Runemaiden, boxer) | TX-ASC-20261213-001 #1753 |
 | FIGHT-ASC-0271 | Phill vs. Carmen: the rematch with the temporary rune overlay | spar | Phill (same conditions) vs. Carmen (with Phill's temporary runic overlay) | TX-ASC-20261213-001 #1799 |
 | FIGHT-ASC-0272 | The Pit of Minagi, round one: Vilastromoz vs. 2,333 Minagas | battle | Villy vs. 2,333 Minagas (2,316 divine plus 17 mortal) | TX-ASC-20261213-001 #1901 |
-| FIGHT-ASC-0273 | The Pit of Minagi, round two: Valdemar vs. 2,333 Minagas (in progress at the export's end) | battle | Valdemar (axe, conceptual cuts) vs. 2,333 Minagas | TX-ASC-20261213-001 #1961 |
+| FIGHT-ASC-0273 | The Pit of Minagi, round two: Valdemar vs. 2,333 Minagas (Valdemar wins, 2,333 of 2,333) | battle | Valdemar (axe, conceptual cuts) vs. 2,333 Minagas | TX-ASC-20261213-001 #1961 |
+| FIGHT-ASC-0274 | Phill's durability test: Minaga's strongest divine instance, then all 2,316 divine Minagas combined | test | Phill (natural attributes, standing still, no skills or Authority) vs. Minaga's strongest divine instance, then 2,316 divine Minagas acting as one | TX-ASC-20261214-001 #0031 |
+| FIGHT-ASC-0275 | The Pit of Minagi, round three: Phill vs. 2,333 Minagas (restricted) | battle | Phill vs. 2,333 Minagas (2,316 divine plus 17 mortal) | TX-ASC-20261214-001 #0050 |
+| FIGHT-ASC-0276 | The Pit of Minagi, round four: Umbra vs. 2,333 Minagas | battle | Umbra (unrestricted, concealed) vs. 2,333 Minagas | TX-ASC-20261214-001 #0074 |
+| FIGHT-ASC-0277 | Phill vs. Valdemar at matched conventional attributes, unrestricted | duel | Phill's combat body (1,000,000 threads, qualitative attributes, skills and Authorities unrestricted) vs. Valdemar (matched conventional attributes, divine power, Authority, axe) | TX-ASC-20261214-001 #0105 |
 
-273 fights.
+277 fights.

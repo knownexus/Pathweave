@@ -593,5 +593,14 @@
 | EXP-ASC-0585 | Teaching Carmen runic architecture, with simulated injuries | research | completed | Phill (teaching); Carmen | TX-ASC-20261213-001 #1803 |
 | EXP-ASC-0586 | Carmen's permanent runic upgrade | experiment | completed | Phill; Carmen | TX-ASC-20261213-001 #1811 |
 | EXP-ASC-0587 | [Sovereignty of Mana Interaction] and the barrier tests | ability-test | completed | Phill; Carmen | TX-ASC-20261213-001 #1823 |
+| EXP-ASC-0588 | Clara displays Phill's attributes and the 99.999% exchange to Minaga | demonstration | completed | Clara; Phill; Minaga | TX-ASC-20261214-001 #0065 |
+| EXP-ASC-0589 | The Risk-o-meter reads the causal future (matched-attribute duel) | demonstration | completed | Phill; Gudrun; Valdemar; Villy; Minaga | TX-ASC-20261214-001 #0115 |
+| EXP-ASC-0590 | The anti-Primordial technique and Simulation Run 02 results (recounted) | simulation | completed (recounted; the original run is in earlier packages) | Phill; Villy; Valdemar; Minaga; Gudrun | TX-ASC-20261214-001 #0123 |
+| EXP-ASC-0591 | Proposed: Phill with one cognitive thread vs. the Minagas | proposal | proposed | Phill; Minaga; Villy | TX-ASC-20261214-001 #0139 |
+| EXP-ASC-0592 | Proposed: Jake (B-grade) vs. Minaga, with poisons | proposal | proposed | Jake; Minaga; Valdemar; Villy | TX-ASC-20261214-001 #0143 |
+| EXP-ASC-0593 | Phill and Umbra's first natural conception attempt | experiment | completed (adjudicated; unconfirmed in character) | Phill; Umbra | TX-ASC-20261214-001 #0287 |
+| EXP-ASC-0594 | Proposed: a multiversal competition for all Chosen | proposal | proposed | Phill; Umbra; Villy; Jake; Clara (to be consulted) | TX-ASC-20261214-001 #0323 |
+| EXP-ASC-0595 | Pancakes actualised from a future where Jake can cook | ability-test | completed | Phill; Jake; Clara; Villy; Umbra | TX-ASC-20261214-001 #0339 |
+| EXP-ASC-0596 | Proposed: a Transcendent pancake-making skill for Jake | proposal | proposed | Clara; Jake; Phill | TX-ASC-20261214-001 #0347 |
 
-587 entries.
+596 entries.

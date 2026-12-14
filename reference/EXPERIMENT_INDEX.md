@@ -5822,3 +5822,99 @@ Result: Owner design: "mana immune with a mental dial", affected only by mana ca
 Related: EXP-ASC-0586
 Tags: #carmen #mana-immunity #sovereignty-of-mana-interaction #unwritten-fists #post-cp096
 Source: callback 482.
+
+## EXP-ASC-0588 — Clara displays Phill's attributes and the 99.999% exchange to Minaga
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-001_messages-0001-0100.md msg 0065 — "Clara, would you mind? *I grin* Also include the r"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-001_messages-0001-0100.md msg 0066 — "*Clara grins and brings up your current attribute "
+Kind: demonstration · Status: completed · Who: Clara; Phill; Minaga
+Location: the Pit of Minagi spectator stands, Nevermore
+Question: What are Phill's attributes now, to explain why the combined Minaga attack did nothing?
+Result: Clara shows the recorded canon figures (`02` §1.40): Tenth Circle, Godking, combined effective conventional attributes 10.392 quadrillion (about 1.155 quadrillion each; Health about 103.92 quintillion), the Project Qualitative Ascendancy exchange (previous 1.0392 sextillion, 99.999% converted), the five Qualitative Attributes in kVy and a 173.198-quintillion reserve (19.862 gigavillys); the conversion is reversible. The assistant's OOC note says these are verified against `d5014ea`, not recalculated. Unit jokes follow: Jake is a "semi-attoPhill" and 1/1000th of a kiloJake.
+Related: FIGHT-ASC-0274, EXP-ASC-0557
+Tags: #qualitative-ascendancy #attributes #units #post-cp096
+Source: callback 483.
+
+## EXP-ASC-0589 — The Risk-o-meter reads the causal future (matched-attribute duel)
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0115 — "combat body: Did i hear you say the risk-o-meter c"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0120 — "*Gudrun looks at the little device with genuine ap"
+Kind: demonstration · Status: completed · Who: Phill; Gudrun; Valdemar; Villy; Minaga
+Location: the Pit of Minagi spectator stands, Nevermore
+Question: Why did the Risk-o-meter go from Safe to Extreme danger when Phill only agreed to fight?
+Result: Owner (msg 0117): it analyses the next few moments of causality for the target's state. Once Phill accepted the unrestricted duel the outcome was causally set. It needs no knowledge of the opponent's powers (Gudrun, 0118–0120). Only a greater authority over causality deliberately changing the immediate events could make it wrong.
+Related: FIGHT-ASC-0277
+Tags: #risk-o-meter #causality #gudrun #post-cp096
+Source: callback 484.
+
+## EXP-ASC-0590 — The anti-Primordial technique and Simulation Run 02 results (recounted)
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0123 — "combat body: *I look to minaga* ah, i can actually"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0130 — "*Villy nods thoughtfully.* **Villy:** Coordinating"
+Kind: simulation · Status: completed (recounted; the original run is in earlier packages) · Who: Phill; Villy; Valdemar; Minaga; Gudrun
+Location: the Pit of Minagi spectator stands, Nevermore
+Question: What was the technique that killed Valdemar, and how well did it work in simulation?
+Result: Owner: built to kill Villy in the "could Phill beat Villy with a week from F-grade" simulation (Simulation Run 02); it uses Phill's Authority and a second Authority developed for the purpose to dismantle every concept of defence and rewrite what it takes to kill the target, then actualises it. At his stats it killed every Primordial and god he knows in 99 of 100 scenarios in the first exchange. The single survivor of the first exchange was Aeon, using Phill's approximation of his Transcendence; Phill escaped via his a-temporal existence and Aeon died in the second. A coordinated group was never tested. Assistant OOC correction (0124): Villy saw the simulation, so his surprise was drift.
+Related: FIGHT-ASC-0277
+Tags: #simulation-run-02 #anti-primordial #aeon #post-cp096
+Source: callback 484.
+
+## EXP-ASC-0591 — Proposed: Phill with one cognitive thread vs. the Minagas
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0139 — "i'd be interested in trying with 1 thread at some "
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0140 — "**Minaga:** I'd genuinely enjoy that. Same average"
+Kind: proposal · Status: proposed · Who: Phill; Minaga; Villy
+Location: not set
+Question: Can the Minaga collective overcome Phill's martial skill when he must navigate with a single thread?
+Result: Minaga's terms: the same average attributes, physical combat and conventional combat skills, one cognitive thread; Villy adds no concealment and no Stride. No date or commitment; Valdemar wants to watch. Phill says he tracked each Minaga with its own thread in round three, so one thread would be harder.
+Related: FIGHT-ASC-0275
+Tags: #minaga #single-thread #proposal #post-cp096
+Source: callback 484.
+
+## EXP-ASC-0592 — Proposed: Jake (B-grade) vs. Minaga, with poisons
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0143 — "combat body: *clink* We should get jake involved i"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-002_messages-0101-0200.md msg 0144 — "**Jake:** Hang on. Involved as a spectator or as t"
+Kind: proposal · Status: proposed · Who: Jake; Minaga; Valdemar; Villy
+Location: not set
+Question: Can Jake take part in the arena contests at his own grade?
+Result: Minaga offers a B-grade instance; Villy wants Jake allowed his poisons; Valdemar will train him. Jake is wary of the training ("injuries build character", 0146) but agrees to train with Valdemar.
+Related: FIGHT-ASC-0275
+Tags: #jake #minaga #proposal #post-cp096
+Source: callback 484.
+
+## EXP-ASC-0593 — Phill and Umbra's first natural conception attempt
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-003_messages-0201-0300.md msg 0287 — "((continue the scene, keeping it romantic and inti"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-003_messages-0201-0300.md msg 0288 — "*Umbra draws you into her arms, kissing you tender"
+Kind: experiment · Status: completed (adjudicated; unconfirmed in character) · Who: Phill; Umbra
+Location: Willowmere, their bedroom, Day 113 night
+Question: Does the Reproductive Record Harmonisation technique Phill and Clara developed work when Umbra uses it herself, with no actualisation?
+Result: Umbra establishes the receptive state of her reproductive Records herself; no extraordinary intervention. OOC GM adjudication at the owner's instruction (reopening `TX-ASC-20261213-001` and `02` §1.40): the first attempt successfully initiates conception, with independent existential formation beginning naturally; no foresight, inheritance selection or acceleration. Newly adjudicated, not a guaranteed effect; canon gives no probability. Neither character has confirmed the outcome.
+Related: EXP-ASC-0571, EXP-ASC-0573, EXP-ASC-0574, EXP-ASC-0575
+Tags: #conception #umbra #harmonisation #post-cp096
+Source: callback 485.
+
+## EXP-ASC-0594 — Proposed: a multiversal competition for all Chosen
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-004_messages-0301-0348.md msg 0323 — "Maybe we should have a chosen competition"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-004_messages-0301-0348.md msg 0330 — "*Jake pauses, spatula halfway to the frying pan.* "
+Kind: proposal · Status: proposed · Who: Phill; Umbra; Villy; Jake; Clara (to be consulted)
+Location: the Willowmere kitchen, Day 114 morning
+Question: Can the Chosen of every god compete across disciplines?
+Result: Individual disciplines (combat, crafting, exploration, problem-solving, leadership) with an overall championship; grade differences accounted for; challenges that stop gods coaching. Novi could represent Phill and Umbra jointly; Aven may compete; Jake could face his niece. To be taken to Clara.
+Tags: #chosen-competition #novi #aven #proposal #post-cp096
+Source: callback 485.
+
+## EXP-ASC-0595 — Pancakes actualised from a future where Jake can cook
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-004_messages-0301-0348.md msg 0339 — "*i grin and create pancakes for them both* If it h"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-004_messages-0301-0348.md msg 0344 — "*Jake slowly lowers his fork.* **Jake:** You're te"
+Kind: ability-test · Status: completed · Who: Phill; Jake; Clara; Villy; Umbra
+Location: the Willowmere kitchen, Day 114 morning
+Question: Can the actualised-future method give Jake's pancakes a good outcome?
+Result: Phill gives Jake, Villy and Clara chocolate-chip and strawberry pancakes taken from the one-in-a-hundred future where Jake makes good ones. Searching the futures: about 87% of Jake's pancakes end questionably edible, 12% acceptable, about 1% good. Clara awards no Records for them.
+Tags: #jake #pancakes #futures #post-cp096
+Source: callback 485.
+
+## EXP-ASC-0596 — Proposed: a Transcendent pancake-making skill for Jake
+Start: TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-004_messages-0301-0348.md msg 0347 — "I could probably help with that"
+End:   TX-ASC-20261214-001 canons/ASCENDANT/transcripts/sessions/2026-12-14/TX-ASC-20261214-001/shard-004_messages-0301-0348.md msg 0348 — "*Jake looks at you, then at Clara.* **Jake:** You "
+Kind: proposal · Status: proposed · Who: Clara; Jake; Phill
+Location: the Willowmere kitchen, Day 114 morning
+Question: How does one transcend the concept of a pancake?
+Result: Clara offers a pancake-making skill; Jake: "only if it's Transcendent". Phill offers to help; Villy and Clara name it jokingly. Jake: "How does one transcend the concept of a pancake?" is the export's last line.
+Tags: #jake #pancakes #transcendence #proposal #post-cp096
+Source: callback 485.
