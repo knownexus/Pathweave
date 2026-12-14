@@ -839,3 +839,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **[Sovereignty of Mana Interaction]** — Carmen's intrinsic conceptual faculty: a mana-rejection dial (Natural, Partial, Immune), Unaffected and Ignore modes, and per-source permissions; only mana carrying Authority can contest it.
 - **[The Unwritten Fists]** — Carmen's growth gauntlets from Phill: knuckles to upper arms, owner-configurable, with a kinetic reservoir and Stamina-based inscriptions.
 - **Risk-o-meter** (already canon, `02` §1.30: Phill's gift to Gudrun): Gudrun reads hers on Valdemar in the Pit ("Having fun" rather than "Being careless") and says she worries less (1975).
+
+## Additions — ALT-SYNC-20261214-224 (`TX-ASC-20261214-001`)
+- **The Pit of Minagi — results (Day 113).** Round one Villy 1,238 (concession); round two Valdemar 2,333 of 2,333; round three Phill (restricted) 2,333 in 00:54.87; round four Umbra (unrestricted) 2,333. Minagas permanently lost: 0. Phill resurrected every eliminated Minaga.
+- **Minaga filter** — Phill's model of how Minaga thinks; he dedicated a thread to each Minaga through it in round three.
+- **Combat body / Willowmere body** — Phill's second (1,000,000 threads) and third (1,000 threads, now at Mira's house) bodies of Day 113.
+- **Anti-Primordial technique** — Phill's owner-described method (Authority plus a second Authority) of dismantling a target's concepts of defence, rewriting what it takes to kill it and actualising that result; 99% in simulation (`02` §1.41).
+- **Reproductive Record Harmonisation (first natural attempt)** — Umbra performed it herself on Day 113 night; the outcome (conception initiated) is an owner-instructed GM adjudication (`02` §1.41).
+- **[Daddy (Divine)]** — a joke title proposed by Umbra (0302). Not awarded.
+- **kiloJake, milliJake, semi-attoPhill** — joke units from Day 113 (0067–0070); see `08`.
+- **Pancrete** (already canon): Eve's pancake, archived as Specimen 001 (`character_sheets/00_VOICE_BLOCKS.md`).

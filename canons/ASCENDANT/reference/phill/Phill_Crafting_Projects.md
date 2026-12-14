@@ -1068,3 +1068,8 @@ See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pr
 - **Small works:** spatially expanded sweet bags (double the inside, same outside; 0627–0634); the self-restoring renewable brioche (1371); causal duplicates of Valdemar's amber-ale cask (1075–1086) and an actualised tankard of his next brew (1117–1122); butterfly pyjamas (0727–0734); a barrel of Valdemar's ale conjured for the Pit (1889).
 - **Not crafted (proposals):** Carmen's runic overlay was temporary and replaced by the permanent upgrade, a change to her own network, not an item.
 
+
+## 14 Dec 2026 (`ALT-SYNC-20261214-224`; `TX-ASC-20261214-001`, Day 113 late afternoon to Day 114 morning)
+- **Mira's house expansion (0198–0204):** a pencil sketch with Mira on Day 113 evening (greenhouse by the kitchen, library-study near the living area with wide doors, window seats in the study and the bedroom, family room, children's rooms, covered terrace, garden). A design sketch only; not built.
+- **Journals (0289–0294):** Phill's first page was written by shadow; both Day 113 first pages are in `reference/continuity/Day_113_Private_Family_Journals.md` (commit `f657caf`).
+- **Small works:** the Day 114 pancakes actualised from a future where Jake cooks well (0335–0340); an evening meal and shadow-baked bread (0231–0258).

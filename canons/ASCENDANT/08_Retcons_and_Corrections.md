@@ -896,3 +896,13 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Citation artefacts** in assistant prose ("PYG-KIT+2" 1402, "Fandom+2" 1460, "Read at ReadNovelEU+1" 1728) are noise, not story.
 - **Day 113 evening overlap:** Umbra's "fall asleep in your arms tonight" (0989) and Mira's dinner date the same evening are compatible only through multiple manifestations. Not a contradiction, but a scheduling note.
 - **Elara name collision:** "Elara of Valhal" (D-grade human healer, Major Blessing, 13 Dec) is a different person from Elara the Nevermore ranger (Divine Blessing). Always qualify the name.
+
+## Corrections and drift — ALT-SYNC-20261214-224 (`TX-ASC-20261214-001`, 14 Dec export)
+- **Villy was not surprised by the technique (owner, 0123; assistant OOC, 0124).** Villy witnessed Simulation Run 02 and the anti-Primordial technique's development; the earlier line in which his "what the fuck?" read as discovery is drift. His reaction is to seeing it work on a real Primordial at matched attributes.
+- **No gap between exports (owner, 14 Dec).** `TX-ASC-20261213-001` ends at Clara's 1,947 and this export's first Pit count is 2,031 (0004); the owner states nothing is missing. No GAP record exists for it. Do not reconstruct text between them.
+- **Unit jokes.** "Jake is a semi-attoPhill" (0067) conflicts with `10`'s earlier "about 478 attoPhills"; it is a joke, not a recalculation. Jk (about 497,068), Vy and Ph remain display units (`02` §1.40). "kiloJake" and "milliJake" are jokes.
+- **Intimacy and fade to black (owner, 0279–0282).** There is no automatic fade-to-black requirement (`07b` §B.1; `00j`); the scene was kept non-graphic and the mechanics adjudicated OOC.
+- **Conception outcome is OOC-adjudicated.** The first attempt's success was decided by the assistant at the owner's instruction (0288) and is not known in character; do not have Phill or Umbra act as though they know.
+- **Umbra's age.** "Ninety-one eras" (0238) is consistent with canon (Second Universe, 91+ eras).
+- **Phill's bodies.** "Regular body" is the one with Umbra; "combat body" (1,000,000 threads) and "Willowmere body" (1,000 threads) are Phill (not other people).
+- **Day 113 evening overlap (from the 13 Dec note).** Resolved: Mira's dinner (the Willowmere body) and Umbra's evening (the regular body) ran at once through multiple manifestations.

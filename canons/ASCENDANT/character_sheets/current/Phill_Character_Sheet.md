@@ -374,3 +374,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - **He and Umbra are trying for a child before the wedding** (decided 0859–0868; journals; Luna; no foresight of the child). Mira date on the evening of Day 113.
 - Teaching: the Valhal defensive lecture and five Divine gifts; Valdemar's authority-actualised and conceptual cuts; Clara's barriers; Carmen's runes. Hunts with **Unreasonable Odds** (party role: assassin; anthem song 17). Pre-System: three sisters and ten nieces and nephews; martial arts training; music for no one. Owner: not a researcher when hunting (1951).
 - Two bodies on Day 113 morning (a twelve-year-old in the kitchen, an adult with Umbra). Vex icon 🦊 is his alone.
+
+## 14 Dec 2026 (`ALT-SYNC-20261214-224`; `TX-ASC-20261214-001`, Day 113 late afternoon to Day 114 morning)
+- Combat body (1,000,000 threads) beat Valdemar at matched attributes; restricted round three at Minaga-mean attributes (00:54.87); durability test (`02` §1.41). He asks Umbra before sharing her concealed techniques. Living at Mira's house again from Day 113 evening; a dedicated body for the home and family; wants to be a stay-at-home dad. First natural conception attempt with Umbra (adjudicated successful, unconfirmed). Jokes with Jake: "Transcend a pancake", the futures search (87% / 12% / about 1%). Day 114, 07:00 MST, Willowmere.

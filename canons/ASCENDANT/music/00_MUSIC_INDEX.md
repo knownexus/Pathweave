@@ -94,3 +94,6 @@ These are real songs, so no lyrics are kept here.
 - The Vex Inc anthem had no title in the source; the owner named it **Tomorrow Starts With Us** on 12 Dec 2026, after its refrain.
 - The Order anthem was performed twice (0085, 0147) with identical lyrics.
 - Real-world lyrics are never copied into this folder.
+
+## 14 Dec 2026 (`ALT-SYNC-20261214-224`; `TX-ASC-20261214-001`, Day 113 late afternoon to Day 114 morning)
+- **Song 1, *Even Shadows Have a Home*, replayed** (Day 113 evening, Willowmere terrace, `TX-ASC-20261214-001` 0259): Phill's musician bodies play it for the dance with Umbra and then a second gentle song (0263; unnamed, no lyrics). No new songs.

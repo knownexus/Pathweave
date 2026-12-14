@@ -77,3 +77,6 @@ Sharp, amused, independent, comfortable challenging Phill and the rest of the bo
 
 ## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
 - Owner (1616): the collective shares cognition, but each Minaga has their own progression, Records and Truesoul. **2,316 divine Minagas** independently hold **[Divine, Heretic]**; 17 mortal Minagas joined to argue (2,333 total). Hosted **the First Symposium on Divine Punctuation and Heretical Classification** in Nevermore and built **the Pit of Minagi**. Round one: Villy, 1,238. Round two: Valdemar, in progress. They can block a single conceptual cut but cannot hold the weight while also stopping the physical blow, and want lessons in conceptual defence.
+
+## 14 Dec 2026 (`ALT-SYNC-20261214-224`; `TX-ASC-20261214-001`, Day 113 late afternoon to Day 114 morning)
+- Durability test: his strongest instance and then all 2,316 divine instances' combined working did nothing; withdrew the full-attributes option. Round three: eliminated by Phill in 00:54.87 ("I spent longer negotiating the restrictions"). Round four: Umbra. Proposed an open one-thread rematch; offered a B-grade instance for Jake with poisons. Says "all of me are retired for the afternoon".
