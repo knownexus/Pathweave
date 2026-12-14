@@ -1,5 +1,7 @@
 # Genesis civilian expansion — GH-CAT-002–004 / GH-STD-001 / GH-POL-001
 
+**Standalone reference mirror of the integrated supplement in [the main catalogue](04_Catalogue_GH-CAT-001.md).**
+
 **ASCENDANT only. Owner approved 14 December 2026 in OOC catalogue maintenance ("Add all of those").** Approved designs, list prices and policies; new models are pending individual manufacturing validation and independent System identification. No stock, sale, expenditure, deployment or change to personal equipment is asserted. Existing GH-CAT-001 and GH-V002 remain intact. See [quick reference](15_Genesis_Product_Quick_Reference.md).
 
 ## GH-CAT-002 — E-grade spatial storage
