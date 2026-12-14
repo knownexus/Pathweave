@@ -2,20 +2,17 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261212-096",
+    "checkpoint": "ALT-CP-20261214-097",
     "location_id": "LOC-willowmere-estate",
-    "focus_body": "BODY-make-make",
+    "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
       "CHR-umbra",
       "CHR-clara",
       "CHR-jake",
-      "CHR-villy",
-      "CHR-mira",
-      "CHR-artemis",
-      "CHR-zomo"
+      "CHR-villy"
     ],
-    "endpoint": "TX-ASC-20261212-001#1366"
+    "endpoint": "TX-ASC-20261214-001#0348"
   },
   "locations": [
     {
@@ -900,6 +897,20 @@
       "status": "established",
       "source": "canon",
       "path": "Nevermore"
+    },
+    {
+      "id": "LOC-pit-of-minagi",
+      "name": "the Pit of Minagi",
+      "aliases": [
+        "the Pit of Minagi arena",
+        "the arena in Nevermore"
+      ],
+      "parent": "LOC-nevermore",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261213-001 1901..; TX-ASC-20261214-001 0001..0166",
+      "note": "The arena the Minagas built in Nevermore for consenting lethal combat; Phill guarantees resurrection.",
+      "path": "Nevermore > the Pit of Minagi"
     },
     {
       "id": "LOC-court-of-shadows",
@@ -1977,9 +1988,14 @@
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-willowmere-estate",
-      "mode": "paused",
-      "last_message": "TX-ASC-20261205-050 0022",
-      "with": []
+      "mode": "focus",
+      "last_message": "TX-ASC-20261214-001 0348",
+      "with": [
+        "CHR-umbra",
+        "CHR-clara",
+        "CHR-jake",
+        "CHR-villy"
+      ]
     },
     {
       "id": "BODY-make-make",
@@ -1988,7 +2004,7 @@
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-willowmere-estate",
-      "mode": "focus",
+      "mode": "paused",
       "last_message": "TX-ASC-20261212-001 1366",
       "with": [
         "CHR-umbra",
@@ -1998,6 +2014,36 @@
         "CHR-mira",
         "CHR-artemis",
         "CHR-zomo"
+      ]
+    },
+    {
+      "id": "BODY-combat",
+      "label": "Phill – Combat",
+      "threads": 1000000,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-pit-of-minagi",
+      "mode": "paused",
+      "last_message": "TX-ASC-20261214-001 0165",
+      "with": [
+        "CHR-valdemar",
+        "CHR-gudrun",
+        "CHR-villy",
+        "CHR-jake",
+        "CHR-minaga"
+      ]
+    },
+    {
+      "id": "BODY-mira-home",
+      "label": "Phill – Mira's home",
+      "threads": 1000,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-mira-home",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261214-001 0224",
+      "with": [
+        "CHR-mira"
       ]
     },
     {

@@ -87,6 +87,7 @@ locations:
   - {id: LOC-viridias-office, name: Viridia's office, parent: LOC-order-of-the-malefic-viper, kind: room, status: established, source: "TX-ASC-20261126-019"}
   # ---- other realms (place-level detail not yet indexed; add children as scenes use them)
   - {id: LOC-nevermore, name: Nevermore, aliases: [the Nevermore], kind: realm, status: established, source: "canon"}
+  - {id: LOC-pit-of-minagi, name: the Pit of Minagi, aliases: [the Pit of Minagi arena, the arena in Nevermore], parent: LOC-nevermore, kind: area, status: established, source: "TX-ASC-20261213-001 1901..; TX-ASC-20261214-001 0001..0166", note: "The arena the Minagas built in Nevermore for consenting lethal combat; Phill guarantees resurrection."}
   - {id: LOC-court-of-shadows, name: the Court of Shadows, aliases: [Court of Shadows, the Court], kind: realm, status: established, source: "court_of_shadows/"}
   - {id: LOC-court-academy, name: the Court of Shadows Training Academy, aliases: [the Court's Academy, the Court Academy], parent: LOC-court-of-shadows, kind: building, status: established, source: "reference/academy/Court_of_Shadows_Training_Academy.md"}
   - {id: LOC-pantheon-of-life, name: the Pantheon of Life, aliases: [Pantheon of Life], kind: realm, status: established, source: "TX-ASC-20261124-029..030"}
