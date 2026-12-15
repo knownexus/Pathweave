@@ -47,3 +47,7 @@ The restoration-candidate reviews and CN-V043 case, the System audits and implem
 **4 Dec 2026 (`ALT-SYNC-20261204-184`, callback 442):** Phill adapted the Genesis Holdings automation architecture for **non-sapient service automatons** in his own divine realm, **The Unbound Horizons** (`../divine_realm/`); this is a one-off adaptation, not a Genesis product or sale. The realm was built by Phill's own abilities, not bought from Genesis (the Divine-grade reality tiers in `11_Reality_Classes…` are unaffected).
 
 **5 Dec 2026 (`ALT-SYNC-20261205-186`, callback 453):** a **wooden spoon of Divine–Divine materials, enchanted to remain a spoon**, was manufactured through Genesis for Jake (a gift; no price or account stated). Phill also told Novi that Genesis supplies Vex to undercut markets at every grade and that he sells planets and realities.
+
+## Merchant reference
+
+- [Small D-grade merchant — shop quick reference](16_D_Grade_Merchant_Shop_Reference.md): proposed opening inventory, retail/wholesale prices and recovery capacities; not a live transaction ledger.
