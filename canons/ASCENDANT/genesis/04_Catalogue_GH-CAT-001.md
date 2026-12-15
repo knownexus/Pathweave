@@ -4,6 +4,8 @@
 
 The original seven-family catalogue (Spatial, Materials, Energy, Artisan, Textiles, Botanicals, Architecture), pricing and customer policy, launch priorities. All prices are proposed retail launch prices in Multiversal Credits (MC); m = million, bn = billion, tn = trillion, qd = quadrillion, qn = quintillion. **First sale (3 Dec refresh, callback 428):** a custom Expedition Shelter sold to Jake Thayne at the 10%-off wholesale price of 2.88bn MC (retail 3.2bn); production time 5 seconds, stock 0. Gifts of a 4 × 3 m bath and a golden-duck textile collection were custom-ordered for him (no price recorded); the golden-duck items are not catalogue lines and are not for sale until Vex sells them. The customer policy follows in the next section (`-051`).
 
+**Recovery range:** see [Genesis Recovery](#genesis-recovery--d-grade-range-owner-approved-15-december-2026) for the approved D-grade recovery products.
+
 **Current catalogue:** eight approved brands. The owner-approved 14 December expansion (GH-CAT-002–004, GH-STD-001 and GH-POL-001) is integrated in full below the original historical source. For rapid prices, costs and specifications see [Genesis Product Quick Reference](15_Genesis_Product_Quick_Reference.md). The historical seven-brand counts below refer to the original ratification, not the current catalogue.
 
 **Provenance:** the text below is the story-established source, copied from the transcript shards named in each section with images, headers and transcript-tail notes removed and headings demoted one level. Where it disagrees with `00_CURRENT_STATE.md` or `finances/11_GENESIS_HOLDINGS.md`, those files win and this file is to be repaired. Out-of-character notes in double brackets are kept because they say what was proposed versus established.
@@ -946,3 +948,109 @@ Bundle rounding to nearest MC, halves up. No automatic stacking of discounts.
 No mandatory subscriptions or undisclosed creator dependency, monitoring or remote access. Independent repair and replaceable components; published grade accessibility, mana consumption and failure behaviour; transparent prices, legitimate ownership transfer, no artificial obsolescence, compatible independent accessories. Avoid predatory pricing; support local distributors and artisans. Passive functions should minimise mana; active functions require clearly documented supplied power. No consumer price is asserted to represent verified local purchasing power.
 
 Grade scope: G conventional/simple passive; F affordable single-purpose; E integrated domestic; D professional/heavy-duty; C commercial; B industrial; A advanced autonomous; S regional/high-performance; Divine bespoke foundational. No automatic upgrade of grade, rarity or effect. No changes to existing institutional tariffs.
+
+## Genesis Recovery — D-grade range (owner-approved 15 December 2026)
+
+Commercial range under Genesis Botanicals, with enchanted equipment supplied by existing Genesis manufacturing families. All rows D-grade. Approved design targets and retail MC; pending manufacturing validation and independent System Identify. Direct costs TBD pending measured inputs. No stock, expenditure or sale implied. Fixed resource points, not percentage of maximum. Combined elixirs cost 80% of three equivalent individual potions. Equal individual resource prices are a Genesis pricing decision, not a universal market rule. Absorption restrictions, activation rates, recharge efficiency and stacking limits require validation. Identical regeneration enchantments cannot stack without limit. Health/stamina reserves require compatible restorative substances or genuine resource transfer, not assumed 1:1 mana conversion. Active equipment requires supplied power; no free generation. No guaranteed soul restoration, resurrection or superior Records curse removal.
+
+### Individual recovery potions
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC |
+|---|---|---|---|---:|
+| Health Potion | D | Inferior | 500 health restored | 250 |
+| Stamina Potion | D | Inferior | 500 stamina restored | 250 |
+| Mana Potion | D | Inferior | 500 mana restored | 250 |
+| Health Potion | D | Common | 1500 health restored | 750 |
+| Stamina Potion | D | Common | 1500 stamina restored | 750 |
+| Mana Potion | D | Common | 1500 mana restored | 750 |
+| Health Potion | D | Uncommon | 3000 health restored | 1,800 |
+| Stamina Potion | D | Uncommon | 3000 stamina restored | 1,800 |
+| Mana Potion | D | Uncommon | 3000 mana restored | 1,800 |
+| Health Potion | D | Rare | 6000 health restored | 4,500 |
+| Stamina Potion | D | Rare | 6000 stamina restored | 4,500 |
+| Mana Potion | D | Rare | 6000 mana restored | 4,500 |
+| Health Potion | D | Epic | 12000 health restored | 12,000 |
+| Stamina Potion | D | Epic | 12000 stamina restored | 12,000 |
+| Mana Potion | D | Epic | 12000 mana restored | 12,000 |
+| Health Potion | D | Legendary | 25000 health restored | 35,000 |
+| Stamina Potion | D | Legendary | 25000 stamina restored | 35,000 |
+| Mana Potion | D | Legendary | 25000 mana restored | 35,000 |
+| Health Potion | D | Mythical | 50000 health restored | 95,000 |
+| Stamina Potion | D | Mythical | 50000 stamina restored | 95,000 |
+| Mana Potion | D | Mythical | 50000 mana restored | 95,000 |
+| Health Potion | D | Sacred | 100000 health restored | 250,000 |
+| Stamina Potion | D | Sacred | 100000 stamina restored | 250,000 |
+| Mana Potion | D | Sacred | 100000 mana restored | 250,000 |
+
+### Restoration elixirs
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC |
+|---|---|---|---|---:|
+| Genesis Restoration Elixir | D | Common | 1500 each health, stamina and mana | 1,800 |
+| Genesis Restoration Elixir | D | Uncommon | 3000 each health, stamina and mana | 4,320 |
+| Genesis Restoration Elixir | D | Rare | 6000 each health, stamina and mana | 10,800 |
+| Genesis Restoration Elixir | D | Epic | 12000 each health, stamina and mana | 28,800 |
+| Genesis Restoration Elixir | D | Legendary | 25000 each health, stamina and mana | 84,000 |
+| Genesis Restoration Elixir | D | Mythical | 50000 each health, stamina and mana | 228,000 |
+| Genesis Restoration Elixir | D | Sacred | 100000 each health, stamina and mana | 600,000 |
+
+### Passive recovery accessories
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC |
+|---|---|---|---|---:|
+| Ring of Vital Recovery | D | Rare | +15% natural health regeneration | 120,000 |
+| Greater Ring of Vital Recovery | D | Epic | +30% natural health regeneration | 280,000 |
+| Ring of Enduring Recovery | D | Rare | +15% natural stamina regeneration | 120,000 |
+| Greater Ring of Enduring Recovery | D | Epic | +30% natural stamina regeneration | 280,000 |
+| Ring of Arcane Recovery | D | Rare | +15% natural mana regeneration | 120,000 |
+| Greater Ring of Arcane Recovery | D | Epic | +30% natural mana regeneration | 280,000 |
+| Pendant of Restoration | D | Epic | +20% all natural regeneration | 450,000 |
+| Pendant of Greater Restoration | D | Legendary | +40% all natural regeneration | 1,200,000 |
+| Circlet of Meditation | D | Rare | +50% mana regeneration while meditating | 150,000 |
+| Bracelet of Recuperation | D | Rare | +50% stamina regeneration while resting | 150,000 |
+| Pendant of Recuperation | D | Rare | +50% health regeneration while resting | 150,000 |
+
+### Rechargeable recovery equipment
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC |
+|---|---|---|---|---:|
+| Vital Recovery Bracelet | D | Rare | 10,000 health reserve | 180,000 |
+| Greater Vital Recovery Bracelet | D | Epic | 50,000 health reserve | 650,000 |
+| Stamina Recovery Bracelet | D | Rare | 10,000 stamina reserve | 180,000 |
+| Greater Stamina Recovery Bracelet | D | Epic | 50,000 stamina reserve | 650,000 |
+| Mana Recovery Bracelet | D | Rare | 10,000 mana reserve | 180,000 |
+| Greater Mana Recovery Bracelet | D | Epic | 50,000 mana reserve | 650,000 |
+| Emergency Restoration Pendant | D | Epic | 10,000 each resource | 550,000 |
+| Greater Restoration Pendant | D | Legendary | 50,000 each resource | 2,400,000 |
+| Lifeguard Amulet | D | Epic | 25,000 health; automatic emergency activation | 750,000 |
+
+### Rest and recovery equipment
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC |
+|---|---|---|---|---:|
+| Recovery Bedroll | D | Rare | +25% all regeneration while resting | 65,000 |
+| Meditation Mat | D | Rare | +50% mana regeneration during meditation | 85,000 |
+| Recuperation Mattress | D | Epic | +75% health and stamina regeneration while resting | 240,000 |
+| Recovery Tent | D | Epic | +50% all regeneration; four occupants | 350,000 |
+| Restorative Bath | D | Epic | +100% health and stamina regeneration while immersed | 450,000 |
+| Recovery Wardstone | D | Epic | +30% all regeneration; 5 m radius | 280,000 |
+| Portable Recovery Station | D | Legendary | +100% all regeneration; six resting occupants | 1,800,000 |
+
+### Specialist consumables
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC |
+|---|---|---|---|---:|
+| Minor Antidote | D | Common | Compatible weak toxins | 1,200 |
+| General Antidote | D | Rare | Broad compatible poisons | 7,500 |
+| Greater Antidote | D | Epic | More resistant compatible poisons | 25,000 |
+| Clotting Salve | D | Uncommon | Accelerates wound closure | 1,500 |
+| Regenerative Salve | D | Rare | Supports tissue regeneration | 5,500 |
+| Regenerative Bandage | D | Rare | Sustained localised healing | 4,000 |
+| Burn Recovery Salve | D | Rare | Supports thermal injury recovery | 4,500 |
+| Boneknit Elixir | D | Epic | Supports fracture repair | 18,000 |
+| Sustenance Tablet | D | Uncommon | Concentrated nutrition | 800 |
+| Endurance Ration | D | Rare | Sustained stamina recovery during rest | 3,500 |
+| Mana Recovery Tea | D | Uncommon | Gradual mana recovery | 1,200 |
+| Restorative Meal | D | Rare | Gradual recovery of all three resources | 5,000 |
+| Purification Elixir | D | Epic | Removes compatible harmful foreign energies | 35,000 |
+| Emergency Stabilisation Elixir | D | Legendary | Stabilises severe injuries pending treatment | 120,000 |

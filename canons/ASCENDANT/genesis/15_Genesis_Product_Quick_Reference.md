@@ -15,6 +15,7 @@
 - [Botanicals](#6-genesis-botanicals)
 - [Architecture](#7-genesis-architecture)
 - [Civilian products](#genesis-living--consumer-energy)
+- [Genesis Recovery](#genesis-recovery--d-grade-range-owner-approved-15-december-2026)
 - [Other product and service registers](#other-product-and-service-registers)
 
 ## Calculation desk
@@ -599,3 +600,109 @@ See [bundle contents and policy](14_Genesis_Civilian_Expansion.md#household-bund
 
 Existing standard storage rings feature owner binding, mental access, selective retrieval, categorisation and isolation. Commercial containers support permissioned access; higher grades add regulated environments, automated accounting and freight interfaces. Gateways need authorised destinations and compatible infrastructure. GH-V002 allows compatible independent replacement of access interfaces and compartment expansion. No living occupancy or item-grade/load limit inferred. Consumer grades and safety policy in GH-CAT-003. Original grade/rarity prices for materials and products are explicit, not calculated by storage multipliers. Divine-grade pricing individually assessed.
 
+
+## Genesis Recovery — D-grade range (owner-approved 15 December 2026)
+
+Commercial range under Genesis Botanicals, with enchanted equipment supplied by existing Genesis manufacturing families. All rows D-grade. Approved design targets and retail MC; pending manufacturing validation and independent System Identify. Direct costs TBD pending measured inputs. No stock, expenditure or sale implied. Fixed resource points, not percentage of maximum. Combined elixirs cost 80% of three equivalent individual potions. Equal individual resource prices are a Genesis pricing decision, not a universal market rule. Absorption restrictions, activation rates, recharge efficiency and stacking limits require validation. Identical regeneration enchantments cannot stack without limit. Health/stamina reserves require compatible restorative substances or genuine resource transfer, not assumed 1:1 mana conversion. Active equipment requires supplied power; no free generation. No guaranteed soul restoration, resurrection or superior Records curse removal.
+
+### Individual recovery potions
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC | Direct cost MC |
+|---|---|---|---|---:|---:|
+| Health Potion | D | Inferior | 500 health restored | 250 | TBD |
+| Stamina Potion | D | Inferior | 500 stamina restored | 250 | TBD |
+| Mana Potion | D | Inferior | 500 mana restored | 250 | TBD |
+| Health Potion | D | Common | 1500 health restored | 750 | TBD |
+| Stamina Potion | D | Common | 1500 stamina restored | 750 | TBD |
+| Mana Potion | D | Common | 1500 mana restored | 750 | TBD |
+| Health Potion | D | Uncommon | 3000 health restored | 1,800 | TBD |
+| Stamina Potion | D | Uncommon | 3000 stamina restored | 1,800 | TBD |
+| Mana Potion | D | Uncommon | 3000 mana restored | 1,800 | TBD |
+| Health Potion | D | Rare | 6000 health restored | 4,500 | TBD |
+| Stamina Potion | D | Rare | 6000 stamina restored | 4,500 | TBD |
+| Mana Potion | D | Rare | 6000 mana restored | 4,500 | TBD |
+| Health Potion | D | Epic | 12000 health restored | 12,000 | TBD |
+| Stamina Potion | D | Epic | 12000 stamina restored | 12,000 | TBD |
+| Mana Potion | D | Epic | 12000 mana restored | 12,000 | TBD |
+| Health Potion | D | Legendary | 25000 health restored | 35,000 | TBD |
+| Stamina Potion | D | Legendary | 25000 stamina restored | 35,000 | TBD |
+| Mana Potion | D | Legendary | 25000 mana restored | 35,000 | TBD |
+| Health Potion | D | Mythical | 50000 health restored | 95,000 | TBD |
+| Stamina Potion | D | Mythical | 50000 stamina restored | 95,000 | TBD |
+| Mana Potion | D | Mythical | 50000 mana restored | 95,000 | TBD |
+| Health Potion | D | Sacred | 100000 health restored | 250,000 | TBD |
+| Stamina Potion | D | Sacred | 100000 stamina restored | 250,000 | TBD |
+| Mana Potion | D | Sacred | 100000 mana restored | 250,000 | TBD |
+
+### Restoration elixirs
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC | Direct cost MC |
+|---|---|---|---|---:|---:|
+| Genesis Restoration Elixir | D | Common | 1500 each health, stamina and mana | 1,800 | TBD |
+| Genesis Restoration Elixir | D | Uncommon | 3000 each health, stamina and mana | 4,320 | TBD |
+| Genesis Restoration Elixir | D | Rare | 6000 each health, stamina and mana | 10,800 | TBD |
+| Genesis Restoration Elixir | D | Epic | 12000 each health, stamina and mana | 28,800 | TBD |
+| Genesis Restoration Elixir | D | Legendary | 25000 each health, stamina and mana | 84,000 | TBD |
+| Genesis Restoration Elixir | D | Mythical | 50000 each health, stamina and mana | 228,000 | TBD |
+| Genesis Restoration Elixir | D | Sacred | 100000 each health, stamina and mana | 600,000 | TBD |
+
+### Passive recovery accessories
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC | Direct cost MC |
+|---|---|---|---|---:|---:|
+| Ring of Vital Recovery | D | Rare | +15% natural health regeneration | 120,000 | TBD |
+| Greater Ring of Vital Recovery | D | Epic | +30% natural health regeneration | 280,000 | TBD |
+| Ring of Enduring Recovery | D | Rare | +15% natural stamina regeneration | 120,000 | TBD |
+| Greater Ring of Enduring Recovery | D | Epic | +30% natural stamina regeneration | 280,000 | TBD |
+| Ring of Arcane Recovery | D | Rare | +15% natural mana regeneration | 120,000 | TBD |
+| Greater Ring of Arcane Recovery | D | Epic | +30% natural mana regeneration | 280,000 | TBD |
+| Pendant of Restoration | D | Epic | +20% all natural regeneration | 450,000 | TBD |
+| Pendant of Greater Restoration | D | Legendary | +40% all natural regeneration | 1,200,000 | TBD |
+| Circlet of Meditation | D | Rare | +50% mana regeneration while meditating | 150,000 | TBD |
+| Bracelet of Recuperation | D | Rare | +50% stamina regeneration while resting | 150,000 | TBD |
+| Pendant of Recuperation | D | Rare | +50% health regeneration while resting | 150,000 | TBD |
+
+### Rechargeable recovery equipment
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC | Direct cost MC |
+|---|---|---|---|---:|---:|
+| Vital Recovery Bracelet | D | Rare | 10,000 health reserve | 180,000 | TBD |
+| Greater Vital Recovery Bracelet | D | Epic | 50,000 health reserve | 650,000 | TBD |
+| Stamina Recovery Bracelet | D | Rare | 10,000 stamina reserve | 180,000 | TBD |
+| Greater Stamina Recovery Bracelet | D | Epic | 50,000 stamina reserve | 650,000 | TBD |
+| Mana Recovery Bracelet | D | Rare | 10,000 mana reserve | 180,000 | TBD |
+| Greater Mana Recovery Bracelet | D | Epic | 50,000 mana reserve | 650,000 | TBD |
+| Emergency Restoration Pendant | D | Epic | 10,000 each resource | 550,000 | TBD |
+| Greater Restoration Pendant | D | Legendary | 50,000 each resource | 2,400,000 | TBD |
+| Lifeguard Amulet | D | Epic | 25,000 health; automatic emergency activation | 750,000 | TBD |
+
+### Rest and recovery equipment
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC | Direct cost MC |
+|---|---|---|---|---:|---:|
+| Recovery Bedroll | D | Rare | +25% all regeneration while resting | 65,000 | TBD |
+| Meditation Mat | D | Rare | +50% mana regeneration during meditation | 85,000 | TBD |
+| Recuperation Mattress | D | Epic | +75% health and stamina regeneration while resting | 240,000 | TBD |
+| Recovery Tent | D | Epic | +50% all regeneration; four occupants | 350,000 | TBD |
+| Restorative Bath | D | Epic | +100% health and stamina regeneration while immersed | 450,000 | TBD |
+| Recovery Wardstone | D | Epic | +30% all regeneration; 5 m radius | 280,000 | TBD |
+| Portable Recovery Station | D | Legendary | +100% all regeneration; six resting occupants | 1,800,000 | TBD |
+
+### Specialist consumables
+
+| Product | Grade | Rarity | Effect / capacity | Retail MC | Direct cost MC |
+|---|---|---|---|---:|---:|
+| Minor Antidote | D | Common | Compatible weak toxins | 1,200 | TBD |
+| General Antidote | D | Rare | Broad compatible poisons | 7,500 | TBD |
+| Greater Antidote | D | Epic | More resistant compatible poisons | 25,000 | TBD |
+| Clotting Salve | D | Uncommon | Accelerates wound closure | 1,500 | TBD |
+| Regenerative Salve | D | Rare | Supports tissue regeneration | 5,500 | TBD |
+| Regenerative Bandage | D | Rare | Sustained localised healing | 4,000 | TBD |
+| Burn Recovery Salve | D | Rare | Supports thermal injury recovery | 4,500 | TBD |
+| Boneknit Elixir | D | Epic | Supports fracture repair | 18,000 | TBD |
+| Sustenance Tablet | D | Uncommon | Concentrated nutrition | 800 | TBD |
+| Endurance Ration | D | Rare | Sustained stamina recovery during rest | 3,500 | TBD |
+| Mana Recovery Tea | D | Uncommon | Gradual mana recovery | 1,200 | TBD |
+| Restorative Meal | D | Rare | Gradual recovery of all three resources | 5,000 | TBD |
+| Purification Elixir | D | Epic | Removes compatible harmful foreign energies | 35,000 | TBD |
+| Emergency Stabilisation Elixir | D | Legendary | Stabilises severe injuries pending treatment | 120,000 | TBD |
