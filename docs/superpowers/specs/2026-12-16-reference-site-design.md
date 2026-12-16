@@ -1,0 +1,95 @@
+# Pathweave reference site: design
+
+Date: 2026-12-16. Status: awaiting approval.
+
+## Intent
+One place, usable on a phone, to check reference information without opening several files:
+Vex Inc positions, equipment, skill descriptions, Genesis items and prices, timetables, instructors.
+
+## Goals
+- Search everything published from one box.
+- Filter the things that are really tables.
+- Stay current without hand-maintaining a second copy.
+
+## Non-goals
+- Editing from the site.
+- Logins, a server or a database.
+- ROOT canon, transcripts, ledgers, chapters and archives.
+
+## Anti-goals
+- Showing a wrong or silently incomplete answer.
+- Publishing a file that was not approved.
+- A broken site build blocking ordinary canon pushes.
+
+## Approaches
+| Option | Trade-off |
+|---|---|
+| Data files and a small custom site (chosen) | Light on a phone; each new table type needs a little code |
+| SQLite in the browser | Free-form queries; bigger download, awkward typing on a phone |
+| Documentation generator (MkDocs) | Very little code; no real filtering or dashboard |
+
+The chosen option was picked by the owner.
+
+## How it works
+Markdown (only thing edited) -> build script -> JSON data -> static site on GitHub Pages.
+- Code lives in `site/`. Node, matching `control/tools/extract_skills.mjs`.
+- A separate GitHub Actions workflow builds and deploys on pushes to `main` that change
+  published sources or `site/`. It is not part of the validation workflow.
+- Skills are extracted fresh in each build, reusing the existing extractor, so a stale
+  `data/skills.json` cannot reach the site.
+
+## Pages
+| Page | Shows | Filters |
+|---|---|---|
+| Home | Search box, section shortcuts, when the site was built and from which commit | |
+| Search | Matches across all published sheets, with section headings | |
+| Genesis | Items and prices | family, grade, price status |
+| Equipment | Stock lots and shop items | grade, type |
+| Skills and titles | Name, summary, full description | rarity, track, status |
+| People | Vex Inc posts (holder, vacant, offer pending), instructors, Court officials | organisation |
+| Timetables | A day or week for one person | person, block, week |
+| Sheet reader | Any published file, rendered | |
+
+## Rules for accuracy
+- Every record links to its source file and heading.
+- Status words are kept as written: verified (V), estimate (~), TBD, approved, proposed,
+  provisional. A price is never shown without its status where the source gives one.
+- Values are copied, never recalculated or filled in.
+- Where the source says one file overrides another, the site reads the winning file.
+- Each table parser checks the columns it expects. A mismatch or an empty result fails the
+  build, and the last good site stays up.
+
+## What gets published (all under canons/ASCENDANT/)
+Only these. Anything else, including new files, stays out until added to the list.
+- `genesis/15_Genesis_Product_Quick_Reference.md`
+- `genesis/16_D_Grade_Merchant_Shop_Reference.md`
+- `finances/10_PERSONAL_COMMERCIAL_EQUIPMENT.md`
+- `economy/04_Consumer_Prices_and_Services.md`
+- `skill_sheets/Phill_Skills_Reference.md`
+- `skill_sheets/Phill_Titles_Reference.md`
+- `vex_inc/02_BOARD_AND_GOVERNANCE.md`
+- `vex_inc/03_EXECUTIVE_POSITIONS_AND_RESPONSIBILITIES.md`
+- `court_of_shadows/03_Classes_and_Lecturers.md`
+- `court_of_shadows/04_Senior_Officials_and_Administration.md`
+- `reference/academy/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md`
+- `reference/academy/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`
+- `10_World_Glossary.md`
+
+Left out on purpose: private preferences, journals, character sheets, relationship map,
+treasury and holdings.
+
+Two listed files mention relationships: `vex_inc/02` (one line naming Phill's partners) and
+the glossary (a few entries, including relationship boundaries and an intimacy tally).
+
+The timetables reveal out-of-character secrets (who is under which cover identity).
+
+## Testing
+Parser tests against the real files, including counts and known values; a test that nothing
+outside the list reaches the build output; a check of the live site at phone width.
+
+## Left to the builder
+Visual design, Markdown and search libraries, JSON shapes, file layout inside `site/`.
+
+## One-time setup needing the owner
+Merging to `main` and enabling GitHub Pages (source: GitHub Actions). Both are confirmed
+with the owner first.
