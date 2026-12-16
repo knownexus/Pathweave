@@ -28,16 +28,18 @@ th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertic
 .sheet{max-width:72ch}.sheet table{display:block;overflow-x:auto}.sheet pre{overflow-x:auto}
 /* Price lines: grade on the edge, name left, price right. */
 .line{background:var(--card);border-bottom:1px solid var(--line);border-left:4px solid var(--g,var(--line))}
+button.line{width:100%;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 12px;text-align:left;color:var(--ink);font-size:1rem;border-width:0 0 1px 4px;border-style:solid;border-color:var(--line) var(--line) var(--line) var(--g,var(--line));border-radius:0;background:var(--card)}
+.item{display:grid}
+/* Relationship entries still open in place. */
 .line summary{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 12px;cursor:pointer;list-style:none}
 .line summary::-webkit-details-marker{display:none}
 .line[open] summary{background:#2b2540}
+.line .more{padding:2px 12px 10px}
+.line>.head{display:flex;justify-content:space-between;gap:12px;padding:8px 12px}
 .line .what,.line .cost{display:flex;flex-direction:column;min-width:0;line-height:1.35}
 .line .cost{text-align:right;flex:none;max-width:45%;font-variant-numeric:tabular-nums}
 .line .dim{font-size:.8rem}
-.line .more{padding:2px 12px 10px}
 a.person{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 12px;color:inherit;text-decoration:none}
-.line>.head{display:flex;justify-content:space-between;gap:12px;padding:8px 12px}
-.line .more.sheet{max-width:none}
 /* Folding sections and the modifiers panel. */
 .fold>summary{cursor:pointer;display:flex;align-items:center;gap:8px;list-style:none;border-bottom:1px solid var(--line);margin-bottom:8px}
 .fold>summary::-webkit-details-marker{display:none}
@@ -48,6 +50,8 @@ button{background:var(--card);color:var(--link);border:1px solid var(--line);bor
 button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
 dialog{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;width:min(720px,94vw);max-height:85vh;padding:14px 16px}
 dialog::backdrop{background:#000a}
+dialog h2{margin:8px 90px 8px 0}dialog h3{font-size:1.05rem;margin:18px 0 4px}
+dialog p{max-width:70ch}
 dialog form{position:sticky;top:0;text-align:right;height:0}
 /* Wide screens: lists and cards spread into columns. */
 @media (min-width:1000px){

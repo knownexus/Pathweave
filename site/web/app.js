@@ -1,4 +1,4 @@
-import {search, filterRows, escape as e, nameLinker, safeDecode, groupPrices} from './query.mjs';
+import {search, filterRows, escape as e, nameLinker, safeDecode, groupPrices, skillDetail} from './query.mjs';
 
 const main = document.getElementById('m'), input = document.getElementById('q');
 const meta = await load('meta.json', {cache: 'no-store'});
@@ -47,17 +47,17 @@ ${modsButton}<div class="dim">${e(p.section)}. ${src(p.source)}</div></div>`;
 function priceLine(p) {
   const facts = [p.grade && `grade ${p.grade}`, p.rarity, ...Object.entries(p.extra).slice(0, 1).map(([k, v]) => `${k.toLowerCase()} ${v}`), p.sku].filter(Boolean).join(', ');
   const cost = p.cost == null ? '' : row('Direct cost', `${e(p.cost)} <span class="${STATUS[p.costStatus][0]}">(${STATUS[p.costStatus][1]})</span>`);
-  return `<details class="line ${gradeClass(p.grade)}"><summary><span class="what"><b>${e(p.name)}</b><span class="dim">${e(facts)}</span></span><span class="cost"><b>${e(p.price)}</b><span class="dim">${e(p.priceLabel)}</span></span></summary>
-<div class="more"><p>${p.description ? e(p.description) : '<span class="dim">No description written.</span>'}</p>
-${Object.entries(p.extra).map(([k, v]) => row(k, e(v))).join('')}${cost}${modsButton}<br>${src(p.source)}</div></details>`;
+  return `<div class="item"><button type="button" class="line ${gradeClass(p.grade)}" data-open><span class="what"><b>${e(p.name)}</b><span class="dim">${e(facts)}</span></span><span class="cost"><b>${e(p.price)}</b><span class="dim">${e(p.priceLabel)}</span></span></button>${popup(p.name, `<p class="dim">${e(facts)}</p><p>${p.description ? e(p.description) : '<span class="dim">No description written.</span>'}</p>
+${row(p.priceLabel, `<b>${e(p.price)}</b>`)}${Object.entries(p.extra).map(([k, v]) => row(k, e(v))).join('')}${cost}<p>${e(p.section)}. ${src(p.source)}</p>${modsButton}`)}</div>`;
 }
 // Sections start folded so the page reads as an index; a filter opens what it found.
 const priceList = (rows, narrowed) => `<div class="tools">${modsButton}${foldAll}</div>${groupPrices(rows).map(g => fold(`${g.section} (${g.rows.length})`, `<div class="lines">${g.rows.map(priceLine).join('')}</div>`, narrowed)).join('')}`;
+// Longer text opens over the page, so the list behind it keeps its shape.
+const popup = (title, html) => `<template data-title="${e(title)}">${html}</template>`;
 const skillCard = s => `<div class="card"><div class="row"><b>${e(s.name)}</b><span class="dim">${e([s.rarity, s.track, s.status === 'current' ? '' : s.status].filter(Boolean).join(', '))}</span></div>
 <p>${e(s.summary ?? s.description ?? '')}</p>
-<details><summary>Full description</summary>${[s.description, s.limits && `Limits: ${s.limits}`, s.cost && `Cost: ${s.cost}`].filter(Boolean).map(t => `<p>${e(t)}</p>`).join('')}
-${s.details.map(d => `<p>${d.label ? `<b>${e(d.label)}.</b> ` : ''}${e(d.text)}</p>`).join('')}${s.aspects.map(a => `<p><b>${e(a.name)}</b> ${e(a.tagline ?? '')}<br>${e(a.description ?? '')}</p>`).join('')}</details>${src(s.source)}</div>`;
-const titleCard = t => `<div class="card"><b>${e(t.name)}</b><p>${e(t.effect)}</p><div class="dim">${e(t.earned)}</div>${t.detail ? `<details><summary>Full text</summary><p style="white-space:pre-wrap">${e(t.detail.replace(/\*+/g, ''))}</p></details>` : ''}${src(t.source)}</div>`;
+<div><button type="button" data-open>Full description</button>${popup(s.name, `<p class="dim">${e([s.rarity, s.track, s.status === 'current' ? '' : s.status].filter(Boolean).join(', '))}</p>${skillDetail(s)}<p>${src(s.source)}</p>`)}</div>${src(s.source)}</div>`;
+const titleCard = t => `<div class="card"><b>${e(t.name)}</b><p>${e(t.effect)}</p><div class="dim">${e(t.earned)}</div>${t.detail ? `<div><button type="button" data-open>Full text</button>${popup(t.name, `<div class="sheet">${t.detail}</div><p>${src(t.source)}</p>`)}</div>` : ''}${src(t.source)}</div>`;
 const postCard = p => `<a class="card" href="#/post/${p.id}">${row(p.post, p.holder ? `<b>${e(p.holder)}</b>` : `<b class="warn">${p.offered ? 'Vacant, offer pending' : 'Vacant'}</b>`)}<div class="dim">${e(p.org)}</div></a>`;
 const staffCard = s => `<a class="card" href="${who(resolve(s.name) ?? s.name)}"><div class="row"><b>${e(s.name)}</b><span class="dim">${e(s.org)}${s.provisional ? ', provisional name' : ''}</span></div><div>${e(s.post)}</div></a>`;
 const personCard = c => `<a class="card ${gradeClass(c.grade)}" href="${who(c.name)}"><div class="row"><b>${e(c.name)}</b><span class="dim">${e([c.level && `level ${c.level}${c.levelInvented ? ' (invented)' : ''}`, c.grade].filter(Boolean).join(', '))}</span></div><div class="dim">${e(c.race ?? D.staff.find(s => resolve(s.name) === c.name)?.post ?? '')}</div></a>`;
@@ -221,15 +221,25 @@ ${section('Terms', o.terms.map(t => `<div class="card"><b>${e(t.term)}</b><p>${l
 
 // ---------- modifiers and folding ----------
 const mods = document.body.appendChild(document.createElement('dialog'));
+const detail = document.body.appendChild(document.createElement('dialog'));
 mods.innerHTML = `<form method="dialog"><button>Close</button></form><h2>Grade and rarity modifiers</h2>${modifiers()}`;
 addEventListener('click', event => {
-  if (event.target.closest('[data-mods]')) mods.showModal();
+  const opener = event.target.closest('[data-open]');
+  if (opener) {
+    const source = opener.parentElement.querySelector('template');
+    detail.innerHTML = `<form method="dialog"><button>Close</button></form><h2>${e(source.dataset.title)}</h2>${source.innerHTML}`;
+    detail.showModal();
+    detail.scrollTop = 0;
+  }
+  // A click on the dimmed surround closes the pop-up.
+  else if (event.target.tagName === 'DIALOG') event.target.close();
+  else if (event.target.closest('[data-mods]')) mods.showModal();
   else if (event.target.closest('[data-fold]')) {
     const all = [...main.querySelectorAll('details.fold')], open = all.some(d => !d.open);
     for (const d of all) d.open = open;
   }
   // A link inside the panel leads to another page, so the panel steps aside.
-  else if (mods.open && event.target.closest('a')) mods.close();
+  else if (event.target.closest('dialog a')) for (const d of [mods, detail]) d.close();
 });
 
 // ---------- routing ----------

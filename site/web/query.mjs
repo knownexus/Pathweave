@@ -25,6 +25,17 @@ export function groupPrices(rows) {
   return [...groups.values()];
 }
 
+const sentence = s => s.charAt(0).toUpperCase() + s.slice(1);
+const paragraphs = s => s.split(/\n+|(?<=\.)\s+(?=\[[^\]]+\]:)/).filter(Boolean).map(t => `<p>${escape(sentence(t))}</p>`).join('');
+
+export function skillDetail(s) {
+  const part = (label, text) => text ? `${label ? `<h3>${escape(label)}</h3>` : ''}${paragraphs(text)}` : '';
+  const aspects = s.aspects.map(a => `<h3>${escape(a.name)}</h3>${a.tagline ? `<p class="dim">${escape(sentence(a.tagline))}</p>` : ''}${part('', a.description)}${a.limits ? `<p><b>Limits:</b> ${escape(sentence(a.limits))}</p>` : ''}`);
+  const body = [part('', s.description), part('Limits', s.limits), part('Cost', s.cost), ...s.details.map(d => part(d.label, d.text)), ...aspects].join('');
+  const lead = s.summary === s.description ? '' : part('', s.summary);
+  return lead + body || '<p class="dim">No description written.</p>';
+}
+
 export const filterRows = (rows, filters) => rows.filter(r => Object.entries(filters).every(([k, v]) => !v || r[k] === v));
 
 export const escape = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
