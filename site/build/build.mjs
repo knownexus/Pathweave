@@ -5,10 +5,10 @@ import {fileURLToPath, pathToFileURL} from 'node:url';
 import {Marked} from 'marked';
 import {sections, plain} from './markdown.mjs';
 import {loadSources} from './sources.mjs';
-import {parsePrices} from './prices.mjs';
-import {parsePosts, parseStaff, parseTitles, parseSkills} from './people.mjs';
-import {parseTimetables} from './timetables.mjs';
-import {parseCharacters, parseRelationships, parseMoney, parseOrder} from './records.mjs';
+import {parsePrices, INPUTS as PRICE_INPUTS} from './prices.mjs';
+import {parsePosts, parseStaff, parseTitles, parseSkills, INPUTS as PEOPLE_INPUTS} from './people.mjs';
+import {parseTimetables, INPUTS as TIMETABLE_INPUTS} from './timetables.mjs';
+import {parseCharacters, parseRelationships, parseMoney, parseOrder, INPUTS as RECORD_INPUTS} from './records.mjs';
 
 const WEB = fileURLToPath(new URL('../web/', import.meta.url));
 const escape = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -55,6 +55,10 @@ export function build({repoRoot, outDir, commit, builtAt, manifest}) {
     money: parseMoney(docs),
     order: parseOrder(docs),
   };
+  // A renamed file would otherwise leave its section quietly empty.
+  const missing = [...PRICE_INPUTS, ...PEOPLE_INPUTS, ...TIMETABLE_INPUTS, ...RECORD_INPUTS].filter(f => !docs.has(f));
+  if (missing.length) throw new Error(`publish.json does not list: ${missing.join(', ')}`);
+
   fs.rmSync(outDir, {recursive: true, force: true});
   fs.mkdirSync(path.join(outDir, 'data'), {recursive: true});
   fs.cpSync(WEB, outDir, {recursive: true});

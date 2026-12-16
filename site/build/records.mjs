@@ -7,6 +7,7 @@ const PERSONAS = 'character_sheets/covers/00_ORDER_PERSONAS.md';
 const STANDARDS = 'reference/academy/Order_Academy_Academic_Standards.md';
 const MONEY = [['Personal', 'finances/00_PERSONAL_TREASURY.md'], ['Genesis', 'finances/11_GENESIS_HOLDINGS.md']];
 const ORDER = /Malefic (Viper|Order)|\bthe Order\b/;
+export const INPUTS = [STAT, MAP, GLOSSARY, GODS, PERSONAS, STANDARDS, ...MONEY.map(m => m[1])];
 const ROOT_LOCATION = 'LOC-order-of-the-malefic-viper';
 
 const RENAME = {'Morenaga Manynaga': 'Morenaga', 'Nevermore Eve': 'Eve', 'Goddess Artemis': 'Artemis'};

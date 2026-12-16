@@ -2,6 +2,7 @@ import {tables, plain} from './markdown.mjs';
 
 const FAMILY = 'reference/academy/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md';
 const NESSA = 'reference/academy/Court_of_Shadows_Training_Academy_Nessa_Timetable.md';
+export const INPUTS = [FAMILY, NESSA];
 const COVERS = {Phill: 'Jake', 'Jake Thayne': 'Charlie', Caleb: 'Eli', Umbra: 'Vi', Art: 'Nessa'};
 
 export function parseTimetables(docs) {

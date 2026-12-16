@@ -14,6 +14,7 @@ export function search(index, query) {
   return [...head, ...body];
 }
 
+export const safeDecode = s => { try { return decodeURIComponent(s); } catch { return s; } };
 export const filterRows = (rows, filters) => rows.filter(r => Object.entries(filters).every(([k, v]) => !v || r[k] === v));
 
 export const escape = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
