@@ -1,0 +1,28 @@
+export const normalise = s => String(s ?? '').normalize('NFKD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').toLowerCase();
+
+/** Every word must appear. Items whose heading has them all come first. No regex is built from input. */
+export function search(index, query) {
+  const words = normalise(query).split(/\s+/).filter(Boolean);
+  if (!words.length) return [];
+  const has = text => words.every(w => text.includes(w));
+  const head = [], body = [];
+  for (const item of index) {
+    const heading = normalise(item.heading);
+    if (has(heading)) head.push(item);
+    else if (has(`${heading} ${normalise(item.text)}`)) body.push(item);
+  }
+  return [...head, ...body];
+}
+
+export const filterRows = (rows, filters) => rows.filter(r => Object.entries(filters).every(([k, v]) => !v || r[k] === v));
+
+export const escape = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/** pairs: [text as written, character name]. Returns escaped text with those names linked. */
+export function nameLinker(pairs) {
+  const target = new Map(pairs.map(([text, name]) => [escape(text), name]));
+  const names = [...target.keys()].sort((a, b) => b.length - a.length);
+  if (!names.length) return escape;
+  const re = new RegExp(`(?<![\\p{L}\\p{N}])(${names.map(n => n.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')).join('|')})(?![\\p{L}\\p{N}])`, 'gu');
+  return text => escape(text).replace(re, m => `<a href="#/who/${encodeURIComponent(target.get(m))}">${m}</a>`);
+}
