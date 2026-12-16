@@ -6018,3 +6018,103 @@ Question: How does a reality with deliberately altered fundamental rules (space,
 Result: The Wyrmgod judges that the pocket reality alters the underlying rules rather than imposing local effects on an existing reality, and that the modifications coexist coherently instead of competing for precedence. Eve sees implications for dungeon architecture. The Wyrmgod's question whether consistency is designed or intrinsic is unanswered at the end of the part.
 Tags: #pocket-reality #reality-creation #wyrmgod #eve #nevermore #demonstration
 Source: callback 068 (`TX-ASC-20261216-019`).
+
+## EXP-ASC-0607 — The demonstration reality crystals examined by the Wyrmgod and Eve
+Start: TX-ASC-20261216-020 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-020/shard-001_messages-0001-0028.md line 141 — "sure *I capture the reality in a crystal and toss it to him*"
+End:   TX-ASC-20261216-020 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-020/shard-001_messages-0001-0028.md line 165 — "Thank you, Phill. I suspect this will occupy a considerable amount of my attention."
+Kind: assessment · Status: ongoing · Who: Phill; the Wyrmgod; Eve
+Location: Villy's beach house terrace, Day 114
+Question: Can a pocket reality with altered fundamental laws be preserved in a portable container with its internal laws and temporal architecture intact?
+Result: The Wyrmgod's first examination: the entire reality architecture is preserved, the internal laws remain intact and the temporal architecture is independent of its container. Phill copies the crystal for Eve. Further study by both is outstanding. Continues `EXP-ASC-0606`.
+Tags: #pocket-reality #crystal #wyrmgod #eve #worldmaking
+Source: callback 069 (`TX-ASC-20261216-020`).
+
+## EXP-ASC-0608 — Attribute-scale assessments in Villys, Wyrms and Phills
+Start: TX-ASC-20261216-021 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-021/shard-001_messages-0001-0046.md line 335 — "would you prefer to hear my stats in jks or vlys?"
+End:   TX-ASC-20261216-021 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-021/shard-001_messages-0001-0046.md line 872 — "((Using Phill's total pre-conversion attribute capacity as 1 Ph. Other values use the established reference assessments.))"
+Kind: assessment · Status: complete · Who: Clara; Phill; the Wyrmgod; Caleb; Maja; Jake; Villy
+Location: Villy's beach house terrace, Day 114
+Question: How do Phill, the Wyrmgod, Caleb and Maja compare when their combined attributes are expressed in the Villy (Vy), new Wyrm (Wy), Jake (Jk) and Phill (Ph) units?
+Result: Phill (Level 10,346): 10.392 quadrillion conventional (about 1.19 million Vy; 1.124 million Wy); pre-conversion capacity 1.0392 sextillion (about 119 billion Vy; 112.395 billion Wy). Wyrmgod 9.246 billion attributes (newly established for the scenario) = 8.897 pPh. Caleb (332,900 last recorded) = 0.320 fPh = 36.0 μWy. Maja newly established as D-grade (12,600 attributes) = 1.363 μWy = 12.12 aPh. Figures for the Wyrmgod and Maja are GM-established for the scenario, not previously recorded canon.
+Tags: #attribute-units #wyrm #villy-scale #phill-scale #maja #caleb #wyrmgod
+Source: callback 070 (`TX-ASC-20261216-021`).
+
+## EXP-ASC-0609 — Calculation of the Absolute Regalia's standalone attribute capacity
+Start: TX-ASC-20261216-022 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-022/shard-001_messages-0001-0052.md line 298 — "i managed to remove the inherent limitation where equipment stats are capped at a percentage of your attributes"
+End:   TX-ASC-20261216-022 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-022/shard-001_messages-0001-0052.md line 341 — "no subsequent progression totals have been established."
+Kind: assessment · Status: complete · Who: Phill; Clara; the Wyrmgod; Eve
+Location: Villy's beach house terrace, Day 114
+Question: What is the Regalia of the Infinitely Self-Authoring Sovereign worth as a standalone source of attribute capacity, now that equipment is no longer capped at a percentage of the wearer's attributes?
+Result: From stat-sheet §1.9 the GM computes flat attributes 2,418,357,000,000 and modifier points 40,311,900, giving a standalone effective capacity of 108.323 quadrillion (about 12.42 million Vy or 11.72 million Wy) by total × (1 + modifier points / 900). These are last recorded values already included in the Homecoming assessment; no later totals exist.
+Tags: #regalia #absolute-unique #attribute-capacity #assessment
+Source: callback 071 (`TX-ASC-20261216-022`). Related: `EXP-ASC-0608`.
+
+## EXP-ASC-0610 — Jake's risk-identification exercise for the Nevermore sponsorship pilot
+Start: TX-ASC-20261216-023 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-023/shard-001_messages-0001-0046.md line 348 — "Plan an operation or identify a risk and we'll talk Jake"
+End:   TX-ASC-20261216-023 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-023/shard-001_messages-0001-0046.md line 432 — "I'm still keeping the two credits."
+Kind: assessment · Status: complete · Who: Phill; Jake; Eve; Villy; Caleb
+Location: Villy's beach house terrace, Day 114
+Question: Can Jake, as Operations and Risk Director, identify concrete risks in sponsoring equipment rewards in Nevermore?
+Result: Jake names two risks (counterfeit "genuine Vex" equipment sold outside Nevermore; untested sponsored equipment failing under unexpected dungeon conditions) and proposes seller-independent item authentication and pre-distribution testing. Eve adds both to the pilot proposal; Jake takes ownership of the authentication and equipment-safety workstreams; he is on retainer and owns equity.
+Tags: #jake #vex-inc #nevermore-sponsorship #risk-assessment
+Source: callback 072 (`TX-ASC-20261216-023`).
+
+## EXP-ASC-0611 — Jake's dragon-shaped pancake and its System recognition
+Start: TX-ASC-20261216-024 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-024/shard-001_messages-0001-0054.md line 506 — "Is it system recognised, jake?!"
+End:   TX-ASC-20261216-024 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-024/shard-001_messages-0001-0054.md line 589 — "I can confirm that it possesses no regenerative properties."
+Kind: ability-test · Status: complete · Who: Jake; Clara; Villy; Aven; Phill
+Location: Villy's beach house kitchen, Day 115
+Question: Does a pancake shaped like a dragon (and made with Jake's pancake skill) register with the System as a dragon?
+Result: No. Clara: the System recognises it only as a pancake. Jake's seven-legged, one-winged creation grades as [Pancake (Inferior)]; it was Common before he added the wings, so the extra attempt lowered its quality. Aven's recognisable dragon pancake is the contrast. No regenerative properties.
+Tags: #jake #pancake #system-recognition #clara #day-115
+Source: callback 073 (`TX-ASC-20261216-024`). Related: `EXP-ASC-0597`.
+
+## EXP-ASC-0612 — Phill's scripted naturalist interview of Snoarix (hydra biology)
+Start: TX-ASC-20261216-025 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-025/shard-001_messages-0001-0046.md line 122 — "Firstly, is it true that if one head gets cut off, 2 grow back in its place?"
+End:   TX-ASC-20261216-025 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-025/shard-001_messages-0001-0046.md line 697 — "Did your ancestors believe that we possessed poisonous blood or breath as well?" (the interview ends in `TX-ASC-20261216-026`, line 725)
+Kind: assessment · Status: complete · Who: Phill (as an amateur naturalist); Snoarix; Villy; Jake; Clara; Aven; Umbra; Art
+Location: Villy's beach house terrace, Day 115
+Question: How does Snoarix respond to a sincerely delivered questionnaire of reasonable-then-absurd hydra questions, and does he detect the joke?
+Result: Snoarix answers sincerely and treats Phill's premises as an earnest mythology-based misunderstanding. Findings: regeneration and extra heads are separate and depend on race, skills and Path; he is one consciousness across nine heads; head count comes from racial development and does not measure prowess; he begins to suspect the joke by `TX-ASC-20261216-026` and Villy confirms the pancake identification was the purpose of the invitation; Snoarix says he enjoyed himself. Continued in callback 075.
+Tags: #snoarix #hydra #interview #prank #cover-persona #villy
+Source: callback 074 (`TX-ASC-20261216-025`).
+
+## EXP-ASC-0613 — Snoarix's Identify examination of Jake's [Health Potion (Petty)]
+Start: TX-ASC-20261216-027 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-027/shard-001_messages-0001-0042.md line 568 — "*i take out one of Jakes (petty) potions*"
+End:   TX-ASC-20261216-027 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-027/shard-001_messages-0001-0042.md line 640 — "Although, knowing you, I cannot entirely dismiss the possibility that the rarity is quite literally descriptive of your motivation."
+Kind: assessment · Status: ongoing · Who: Snoarix; Jake; Phill; Villy; Clara; Duskleaf (by report)
+Location: Villy's beach house terrace, Day 115
+Question: What does an ancient hydra god's Identify reveal about a potion carrying the rarity "Petty"?
+Result: Identify returns [Health Potion (Petty)]; Snoarix states Petty is not a recognised rarity yet the System has recognised it. The potion's structure is conventional; the classification comes from something unique to Jake and not from unusual restorative power. Duskleaf is studying the mechanism; Jake is not to reveal it. Mechanism unresolved.
+Tags: #petty-rarity #health-potion #jake #duskleaf #snoarix
+Source: callback 076 (`TX-ASC-20261216-027`).
+
+## EXP-ASC-0614 — Phill reveals his divine Eidolon form to Snoarix
+Start: TX-ASC-20261216-027 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-027/shard-001_messages-0001-0042.md line 707 — "*i stand up and step into a open space and change into my divine form*"
+End:   TX-ASC-20261216-027 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-027/shard-001_messages-0001-0042.md line 743 — "In several exceedingly confusing respects, Master. Yes."
+Kind: demonstration · Status: ongoing · Who: Phill; Snoarix; Villy; Jake; Umbra; Clara
+Location: Villy's beach house terrace, Day 115
+Question: Can an ancient hydra god identify the racial lineage of Phill's divine form?
+Result: Snoarix can identify no conventional racial lineage in the Eidolon morphology (void-black regal humanoid, branching ribbon-like limbs with starfields, luminous nodes, orbital rings, radiant chest nexus, crowned head with antler-like projections) and asks whether the structure is entirely alive and what the appendages are. Unanswered at the end of the part.
+Tags: #eidolon-form #divine-form #phill #snoarix #demonstration
+Source: callback 076 (`TX-ASC-20261216-027`).
+
+## EXP-ASC-0615 — Phill becomes a genuine biological hydra (racial-embodiment test)
+Start: TX-ASC-20261216-028 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-028/shard-001_messages-0001-0034.md line 335 — "*one nexus forms a small cat sized hydra on the table*"
+End:   TX-ASC-20261216-028 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-028/shard-001_messages-0001-0034.md line 665 — "I'm helping!"
+Kind: ability-test · Status: complete · Who: Phill; Snoarix; Aven; Villy; Jake; Clara; Art; Umbra
+Location: Villy's beach house, Day 115
+Question: Can Phill take a form that is genuinely, not merely visually, a hydra, with real hydra biology and instincts, while remaining himself elsewhere?
+Result: Yes. Phill manifests first an Eidolic nine-headed hydra and then a fully biological cat-sized hydra (scales, nine independent heads, hydra instincts). Snoarix judges it a change of the nature of the manifested substance, not conventional shapeshifting. The one stomach and nine heads "fight over the bacon" (hunger instinct overrides coordination until he restrains them). Phill follows Snoarix's head-coordination exercise. Phill can choose to experience all bodies' sensations at once.
+Tags: #hydra-form #racial-embodiment #eidolon #snoarix #cuddle-ball
+Source: callback 077 (`TX-ASC-20261216-028`).
+
+## EXP-ASC-0616 — Phill crafts and gifts a fundamental principle to Snoarix
+Start: TX-ASC-20261216-029 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-029/shard-001_messages-0001-0044.md line 654 — "*i use my skills to create a small orb, the size of a marble, containing a high grade fundamental principle*"
+End:   TX-ASC-20261216-029 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-029/shard-001_messages-0001-0044.md line 764 — "I would very much enjoy returning the favour."
+Kind: demonstration · Status: ongoing · Who: Phill; Snoarix; Villy; Umbra; Aven
+Location: Villy's beach house, Day 115
+Question: Can Phill craft a crystallised fundamental principle tailored to another being's Path, and what does consuming it do?
+Result: [Crystallised Principle of Adaptive Assimilation (Divine)] is created with [Genesis Unbound: Principle + Immaterial Craft + Artifice] and consumed by Snoarix. First effect: it offers a different understanding of assimilation rather than a direct strength increase; several research avenues; the long-term development depends on his comprehension, Records and Path and is not yet measured. The item and principle are newly created in the scene (GM note).
+Tags: #crystallised-principle #snoarix #adaptive-assimilation #gift #genesis-unbound
+Source: callback 078 (`TX-ASC-20261216-029`).

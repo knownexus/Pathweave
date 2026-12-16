@@ -1,0 +1,26 @@
+# Transcript Callback Index — ASCENDANT Chunk 071
+
+**Sources:**
+- `TX-ASC-20261216-022` — the 2026-12-16 "Branch · Roleplay Paused" export, part 022 of 050 (messages #1047–#1098 of 2285).
+
+**Status:** retrieval reference only; not canon authority. Indexed 2026-12-16 from the exact package shard `shard-001_messages-0001-0052.md`. `**You**:` lines are the player voicing Phill; `((…))` lines are GM or player out-of-character notes. All figures are as stated in the scene (many are Clara's GM-generated calculations); none has been independently recomputed here.
+
+## TX-ASC-20261216-022 — Jake-scale jokes; the Regalia's capacity; duplicate boots given to the Wyrmgod; Phill's wealth and income disclosed
+
+**Source:** one shard, 52 messages (#1047–#1098). Scene: the beach house terrace, Day 114, evening.
+
+- Lines 18–204 (**scale jokes**): Jake is 478.3 attoPhill (Clara corrects Phill's extra zero). Scaling Phill linearly (1.8 m) to Jake's power gives **0.861 femtometres** (about half a proton's diameter). Clara: reaching a Planck-length Jake-equivalent would need about **5.33 × 10¹⁹ times** his current power (about 646 times the Phill-versus-Maja multiplier of 8.25 × 10¹⁶; about 55.4 duodecillion combined attributes). Umbra: "not this evening".
+- Lines 206–294 (**armour recalibration**): Phill says his stats should be higher; he refuses to recalibrate his armour again. His armour does auto-recalibrate, but he likes **all nine conventional attributes exactly equal** ("have you any idea how hard it is to make your attributes perfectly match when they have 23 zeros?"; the last recalibration took about an hour).
+- Lines 296–343 (**Regalia assessment**, see `EXP-ASC-0609`): Phill says he removed the inherent limit that caps equipment stats at a percentage of the wearer's attributes. The GM computes from the stat sheet §1.9: **[Regalia of the Infinitely Self-Authoring Sovereign]**, Absolute Unique, eleven-piece set, progression Essence 2,687, Purpose 1,698, Artifice 3,676; flat attributes: Essence 1,450,980,000,000, Purpose 305,640,000,000, Artifice 661,680,000,000, original capacity 57,000,000, total **2,418,357,000,000**; modifier points total **40,311,900**; standalone effective capacity **108.323 quadrillion** (about 12.42 million Vy; about 11.72 million Wy) using total × (1 + modifier points / 900). Last recorded capacities; the Regalia can advance without a ceiling and no later totals are established.
+- Lines 363–423 (**armour as divine artefact**): Phill: **the armour is 2nd Circle** (own progression, independent Records, Absolute developmental architecture, not conscious). The trousers allow Movement across spatial, temporal and causal boundaries; **the boots allow Movement through independently governed realities**; a ring for Realising and converging attainable possibilities. Each of the eleven pieces can research and develop its own functionality. He still wears a Hawaiian shirt over everything.
+- Lines 425–519 (**the boots gift**): Phill makes a **causal duplicate of his boots** and gives it to the Wyrmgod, who may study the passage mechanism. The duplicate **retains the original's autonomous developmental capabilities**; the Wyrmgod intends to wear them and introduce his own spatial discoveries to compare the two trajectories. Phill: the original boots took one non-subjective second to make; "probably the most powerful shoes in the multiverse".
+- Lines 521–660 (**wealth**): the Wyrmgod did not know Phill's wealth. **Phill's current personal liquid wealth: 37,698,330,026,297,982,823,018 MC** (about 37.7 sextillion; Vex Inc is separate); Villy: "He sells realities". Phill sends Jake 1 MC as a joke, then **1 billion credits** as pocket money for alchemy (0.0000000000026526374% of his money). Phill's net worth including all contracts across both multiverses is **approaching 2 nonillion** (Eve: contract value is not liquid; delivery obligations must be considered).
+- Lines 774–860 (**income**): **Phill earns about 2.45 sextillion credits per year as supplier of System rewards to two Systems** (Clara and Lydia both have contracts with him), so he could spend about **6.81 quintillion MC per day** without losing money. Clara's table (360-day year): year 2.45 sextillion; day 6.81 quintillion; hour 283.56 quadrillion; minute 4.73 quadrillion; second 78.77 trillion; the billion for Jake took about 12.7 microseconds to earn. Phill: "a side gig… keeps me afloat while I wait for Vex Inc to get going". Eve: Vex Inc is not primarily about making Phill wealthier.
+
+**Fight index:** none.
+
+**Experiment index:** `EXP-ASC-0609`.
+
+**Retrieval tags:** `#attribute-scale` `#planck-length-joke` `#regalia` `#absolute-unique` `#boots` `#causal-duplicate` `#wyrmgod-gift` `#phill-wealth` `#system-reward-supply` `#vex-inc` `#jake-pocket-money` `#newly-computed`
+
+**Search keys:** `0.861 femtometres`; `53 quintillion times more powerful`; `all nine of his conventional attributes to be exactly equal`; `Regalia of the Infinitely Self-Authoring Sovereign`; `108.323 quadrillion`; `My armour is 2nd circle`; `causal duplicate of my boots`; `37,698,330,026,297,982,823,018 MC`; `approaching 2 nonillion`; `2.45 sextillion credits per year`; `I send Jake 1 billion credits`
