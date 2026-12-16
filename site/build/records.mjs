@@ -32,7 +32,8 @@ function about(text) {
 // The line under a name should not start by saying the name again.
 function withoutName(text, name) {
   const rest = text.replace(new RegExp(`^${name.replace(/[^\w ]/g, '')}(?:\\s*\\([^)]*\\))?,\\s*`), '');
-  return rest.charAt(0).toUpperCase() + rest.slice(1);
+  const said = rest.replace(/^who is /i, '');
+  return said.charAt(0).toUpperCase() + said.slice(1);
 }
 
 const blank = () => ({level: null, grade: null, race: null, class: null, profession: null,
