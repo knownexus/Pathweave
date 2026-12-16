@@ -155,6 +155,12 @@ These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIV
 - **Adjudicated or modelled, kept as such:** the conception outcome (GM adjudication at the owner's instruction, 0288; no canon probability; unconfirmed in character); the 99-in-100 figure and Aeon's survival (owner's simulation results, restated); "semi-attoPhill" (a joke conflicting with 478 attoPhills, `08`).
 - **Not promoted:** the Chosen competition and the Transcendent pancake skill are proposals (`EXP-ASC-0594`, `-0596`).
 
+## ALT-INDEX-20261216-001 — 16 Dec export "Branch · Roleplay Paused" part 001 (`TX-ASC-20261216-001`, msgs #1–#78)
+**Status:** PARTIAL. Indexed (callback 050; `EXP-ASC-0597`; no fight). Owner ruling: the 16 Dec export is ASCENDANT canon; its non-canon labels were removed from the imported copy by owner instruction.
+- **PENDING delta — skill grant (not promoted):** Clara grants Jake **[Basic Pancake Preparation (Inferior)]**, no guaranteed evolution, "Your Records and accomplishments will determine what opportunities become available." Source: `TX-ASC-20261216-001` shard-001 lines 368–380. Targets if promoted: `02_Phill_Stat_Sheet.md` (Jake is not the subject; check his sheet under `character_sheets/` and `skill_sheets/`). Also overlaps the 14 Dec proposal `EXP-ASC-0596`, which stays a proposal.
+- **Overlap (no new facts):** the Day 114 breakfast and the pancake futures appear in `TX-ASC-20261214-001` (callback 485; `EXP-ASC-0595`, `EXP-ASC-0596`). The 16 Dec part adds the skill grant above and Jake's 5/10 reproduction.
+- **Unverified maintenance claim (not canon):** the export reports a Willowmere kitchen registration repair (`LOC-willowmere-kitchen`, `GROUNDING_SHA 7be642fd…`) committed to `main`. The repair was not checked from this branch. Check `main` before treating it as landed.
+
 ## Rotated records (14 Dec, sixth batch), one line per verbatim archive
 These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261214-224.md` (Git blob `126879be47772c1af4c4e98f6e2a26c6a6e96b91`), "same archive" below. Their facts are merged into the authority files; none is a resume point.
 

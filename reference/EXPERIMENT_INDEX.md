@@ -5918,3 +5918,13 @@ Question: How does one transcend the concept of a pancake?
 Result: Clara offers a pancake-making skill; Jake: "only if it's Transcendent". Phill offers to help; Villy and Clara name it jokingly. Jake: "How does one transcend the concept of a pancake?" is the export's last line.
 Tags: #jake #pancakes #transcendence #proposal #post-cp096
 Source: callback 485.
+
+## EXP-ASC-0597 — Jake's pancake reproduction from a plain reference sample
+Start: TX-ASC-20261216-001 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-001/shard-001_messages-0001-0078.md line 446 — "*I create him a plain pancake*"
+End:   TX-ASC-20261216-001 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-001/shard-001_messages-0001-0078.md line 868 — "*Shall we see whether he can reproduce the result?*" / "One successful experiment doesn't establish a reliable recipe."
+Kind: ability-test · Status: completed · Who: Jake; Phill; Villy; Clara; Umbra
+Location: the Willowmere kitchen, Day 114 breakfast
+Question: Can Jake reproduce a pancake from a reference sample by his own method?
+Result: first attempt fails (no eggs; batter disintegrates). After eggs are added the pancake lands intact; Phill tastes it and pretends to die. Jake rates it 5/10 ("slightly dense and a little unevenly seasoned, but otherwise perfectly edible"). Jake calls it one successful experiment, not a reliable recipe. The skill is granted only as Inferior (see the ledger's PENDING delta).
+Tags: #jake #pancakes #ability-test #reproduction #post-cp096
+Source: callback 050 (`TX-ASC-20261216-001`). Overlaps `EXP-ASC-0595` and `EXP-ASC-0596` (14 Dec package, callback 485); this entry adds only the 16 Dec attempt, not the earlier futures test.
