@@ -86,437 +86,437 @@ High-value common-ancestry package:
 | 065 | `TX-ASC-20261020-013` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART2.md | 13 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
 | 066 | `TX-ASC-20261020-014` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART3.md | 4 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
 | 067 | `TX-ASC-20261020-015` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART17.md | 27 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
-| 067 | `TX-ASC-20261022-001` | 2026-10-22 | Startup state update — continuity reconstruction | 1004 retained messages in 10 shard(s); owner-designated canonical transcript (owner-revised export, 2026-10-22) from the Room 214 endpoint on; 0 immediate repeats removed; semantic index done (callback chunks 057–061) |
-| 068 | `TX-ASC-20261022-002` | 2026-10-22 | Live capture CAP-ASC-20261022-000037 | 9 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 069 | `TX-ASC-20261023-001` | 2026-10-23 | Live capture CAP-ASC-20261023-000038 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 070 | `TX-ASC-20261023-002` | 2026-10-23 | Academy Grounds Exploration | 176 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 071 | `TX-ASC-20261023-003` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_02_of_05 | 98 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 072 | `TX-ASC-20261023-004` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_03_of_05 | 167 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 073 | `TX-ASC-20261023-005` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_04_of_05 | 172 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 074 | `TX-ASC-20261023-006` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_05_of_05 | 146 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 075 | `TX-ASC-20261023-007` | 2026-10-23 | Live capture CAP-ASC-20261023-000039 | 28 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 076 | `TX-ASC-20261024-001` | 2026-10-24 | Live capture CAP-ASC-20261024-000040 | 64 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 077 | `TX-ASC-20261024-002` | 2026-10-24 | Live capture CAP-ASC-20261024-000041 | 24 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 078 | `TX-ASC-20261024-003` | 2026-10-24 | Live capture CAP-ASC-20261024-000042 | 24 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 079 | `TX-ASC-20261024-004` | 2026-10-24 | Branch · Bootstrapping | 394 retained messages in 4 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 080 | `TX-ASC-20261024-005` | 2026-10-24 | Branch · Bootstrapping | 247 retained messages in 3 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 081 | `TX-ASC-20261025-001` | 2026-10-25 | Branch · Bootstrapping | 27 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 082 | `TX-ASC-20261025-002` | 2026-10-25 | Branch · Bootstrapping | 331 retained messages in 4 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 083 | `TX-ASC-20261025-003` | 2026-10-25 | Branch · Bootstrapping | 110 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 084 | `TX-ASC-20261025-004` | 2026-10-25 | Branch · Bootstrapping | 82 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 085 | `TX-ASC-20261025-005` | 2026-10-25 | Branch · Bootstrapping | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 086 | `TX-ASC-20261025-006` | 2026-10-25 | Live capture CAP-ASC-20261025-000043 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 087 | `TX-ASC-20261025-007` | 2026-10-25 | Refresh status | 108 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 088 | `TX-ASC-20261025-008` | 2026-10-25 | Refresh status | 118 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 089 | `TX-ASC-20261025-009` | 2026-10-25 | Refresh status | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 090 | `TX-ASC-20261025-010` | 2026-10-25 | Live capture CAP-ASC-20261025-000044 | 9 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 091 | `TX-ASC-20261025-011` | 2026-10-25 | Live capture CAP-ASC-20261025-000045 | 29 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 092 | `TX-ASC-20261027-001` | 2026-10-27 | Startup verification status | 168 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 093 | `TX-ASC-20261027-002` | 2026-10-27 | Startup verification status | 149 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 094 | `TX-ASC-20261027-003` | 2026-10-27 | Startup verification status | 148 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 095 | `TX-ASC-20261027-004` | 2026-10-27 | Startup verification status | 174 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 096 | `TX-ASC-20261027-005` | 2026-10-27 | Startup verification status | 123 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 097 | `TX-ASC-20261027-006` | 2026-10-27 | Startup verification status | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 098 | `TX-ASC-20261027-007` | 2026-10-27 | Refresh canon status | 169 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 099 | `TX-ASC-20261027-008` | 2026-10-27 | Refresh canon status | 160 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 100 | `TX-ASC-20261027-009` | 2026-10-27 | Refresh canon status | 204 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 101 | `TX-ASC-20261027-010` | 2026-10-27 | Refresh canon status | 142 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 102 | `TX-ASC-20261027-011` | 2026-10-27 | Refresh canon status | 59 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 103 | `TX-ASC-20261029-001` | 2026-10-29 | Branch · Pathweave refresh | 182 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 104 | `TX-ASC-20261029-002` | 2026-10-29 | Branch · Pathweave refresh | 157 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 105 | `TX-ASC-20261029-003` | 2026-10-29 | Branch · Pathweave refresh | 131 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 106 | `TX-ASC-20261029-004` | 2026-10-29 | Branch · Pathweave refresh | 130 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 107 | `TX-ASC-20261029-005` | 2026-10-29 | Branch · Pathweave refresh | 7 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 108 | `TX-ASC-20261029-006` | 2026-10-29 | Branch · Pathweave refresh | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 109 | `TX-ASC-20261029-007` | 2026-10-29 | Refresh story position | 103 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 110 | `TX-ASC-20261029-008` | 2026-10-29 | Refresh story position | 113 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 111 | `TX-ASC-20261029-009` | 2026-10-29 | Refresh story position | 99 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 112 | `TX-ASC-20261029-010` | 2026-10-29 | Refresh story position | 110 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 113 | `TX-ASC-20261029-011` | 2026-10-29 | Refresh story position | 147 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 114 | `TX-ASC-20261029-012` | 2026-10-29 | Refresh story position | 34 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 115 | `TX-ASC-20261030-001` | 2026-10-30 | Live capture CAP-ASC-20261030-000046 | 3 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 116 | `TX-ASC-20261030-002` | 2026-10-30 | Enable Autotranscript | 205 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 117 | `TX-ASC-20261030-003` | 2026-10-30 | Enable Autotranscript | 176 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 118 | `TX-ASC-20261030-004` | 2026-10-30 | Enable Autotranscript | 130 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 119 | `TX-ASC-20261030-005` | 2026-10-30 | Enable Autotranscript | 131 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 120 | `TX-ASC-20261030-006` | 2026-10-30 | Live capture CAP-ASC-20261030-000047 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 121 | `TX-ASC-20261031-001` | 2026-10-31 | Pathweave Connected | 216 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 122 | `TX-ASC-20261031-002` | 2026-10-31 | Live capture CAP-ASC-20261031-000048 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 123 | `TX-ASC-20261031-003` | 2026-10-31 | Live capture CAP-ASC-20261031-000049 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 124 | `TX-ASC-20261031-004` | 2026-10-31 | Live capture CAP-ASC-20261031-000050 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 125 | `TX-ASC-20261031-005` | 2026-10-31 | Live capture CAP-ASC-20261031-000051 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 126 | `TX-ASC-20261031-006` | 2026-10-31 | Live capture CAP-ASC-20261031-000052 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 127 | `TX-ASC-20261031-007` | 2026-10-31 | Live capture CAP-ASC-20261031-000053 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 128 | `TX-ASC-20261031-008` | 2026-10-31 | Live capture CAP-ASC-20261031-000054 | 20 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 129 | `TX-ASC-20261031-009` | 2026-10-31 | Live capture CAP-ASC-20261031-000055 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 130 | `TX-ASC-20261031-010` | 2026-10-31 | Live capture CAP-ASC-20261031-000056 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 131 | `TX-ASC-20261101-001` | 2026-11-01 | Pathweave ready | 206 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 132 | `TX-ASC-20261101-002` | 2026-11-01 | Pathweave ready | 94 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 133 | `TX-ASC-20261101-003` | 2026-11-01 | Pathweave Status | 141 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 134 | `TX-ASC-20261101-004` | 2026-11-01 | Pathweave Status | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 135 | `TX-ASC-20261101-005` | 2026-11-01 | Live capture CAP-ASC-20261101-000057 | 3 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 136 | `TX-ASC-20261101-006` | 2026-11-01 | Live capture CAP-ASC-20261101-000058 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 137 | `TX-ASC-20261101-007` | 2026-11-01 | Live capture CAP-ASC-20261101-000059 | 5 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 138 | `TX-ASC-20261101-008` | 2026-11-01 | Live capture CAP-ASC-20261101-000060 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 139 | `TX-ASC-20261102-001` | 2026-11-02 | Live capture CAP-ASC-20261102-000061 | 1 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 140 | `TX-ASC-20261102-002` | 2026-11-02 | Live capture CAP-ASC-20261102-000062 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 141 | `TX-ASC-20261102-003` | 2026-11-02 | Live capture CAP-ASC-20261102-000063 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 142 | `TX-ASC-20261102-004` | 2026-11-02 | Live capture CAP-ASC-20261102-000064 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 143 | `TX-ASC-20261102-005` | 2026-11-02 | Live capture CAP-ASC-20261102-000065 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 144 | `TX-ASC-20261102-006` | 2026-11-02 | Show session card | 141 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 145 | `TX-ASC-20261102-007` | 2026-11-02 | Show session card | 218 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 146 | `TX-ASC-20261102-008` | 2026-11-02 | Show session card | 21 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 147 | `TX-ASC-20261102-009` | 2026-11-02 | Pathweave Status | 141 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 148 | `TX-ASC-20261102-010` | 2026-11-02 | Pathweave Status | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 149 | `TX-ASC-20261102-011` | 2026-11-02 | Pathweave Activation | 58 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 150 | `TX-ASC-20261102-012` | 2026-11-02 | Show session card | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 151 | `TX-ASC-20261102-013` | 2026-11-02 | Live capture CAP-ASC-20261102-000066 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 152 | `TX-ASC-20261102-014` | 2026-11-02 | Live capture CAP-ASC-20261102-000067 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 153 | `TX-ASC-20261102-015` | 2026-11-02 | Live capture CAP-ASC-20261102-000068 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 154 | `TX-ASC-20261102-016` | 2026-11-02 | Live capture CAP-ASC-20261102-000069 | 36 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 155 | `TX-ASC-20261102-017` | 2026-11-02 | Live capture CAP-ASC-20261102-000070 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 156 | `TX-ASC-20261102-018` | 2026-11-02 | Live capture CAP-ASC-20261102-000071 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 157 | `TX-ASC-20261102-019` | 2026-11-02 | Live capture CAP-ASC-20261102-000072 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 158 | `TX-ASC-20261102-020` | 2026-11-02 | Live capture CAP-ASC-20261102-000073 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 159 | `TX-ASC-20261102-021` | 2026-11-02 | Live capture CAP-ASC-20261102-000074 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 160 | `TX-ASC-20261102-022` | 2026-11-02 | Live capture CAP-ASC-20261102-000075 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 161 | `TX-ASC-20261102-023` | 2026-11-02 | Live capture CAP-ASC-20261102-000076 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 162 | `TX-ASC-20261102-024` | 2026-11-02 | Live capture CAP-ASC-20261102-000077 | 31 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 163 | `TX-ASC-20261102-025` | 2026-11-02 | Live capture CAP-ASC-20261102-000078 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 164 | `TX-ASC-20261102-026` | 2026-11-02 | Pathweave Status Update | 219 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 165 | `TX-ASC-20261102-027` | 2026-11-02 | Pathweave Status Update | 47 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 166 | `TX-ASC-20261102-028` | 2026-11-02 | Live capture CAP-ASC-20261102-000079 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 167 | `TX-ASC-20261102-029` | 2026-11-02 | Pathweave Status Update | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 168 | `TX-ASC-20261103-001` | 2026-11-03 | Live capture CAP-ASC-20261103-000080 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 169 | `TX-ASC-20261103-002` | 2026-11-03 | Live capture CAP-ASC-20261103-000081 | 28 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 170 | `TX-ASC-20261103-003` | 2026-11-03 | Live capture CAP-ASC-20261103-000082 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 171 | `TX-ASC-20261103-004` | 2026-11-03 | Live capture CAP-ASC-20261103-000083 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 172 | `TX-ASC-20261103-005` | 2026-11-03 | Live capture CAP-ASC-20261103-000084 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 173 | `TX-ASC-20261103-006` | 2026-11-03 | Live capture CAP-ASC-20261103-000085 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 174 | `TX-ASC-20261103-007` | 2026-11-03 | Live capture CAP-ASC-20261103-000086 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 175 | `TX-ASC-20261103-008` | 2026-11-03 | Live capture CAP-ASC-20261103-000087 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 176 | `TX-ASC-20261103-009` | 2026-11-03 | Live capture CAP-ASC-20261103-000088 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 177 | `TX-ASC-20261103-010` | 2026-11-03 | Live capture CAP-ASC-20261103-000089 | 22 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 178 | `TX-ASC-20261103-011` | 2026-11-03 | Live capture CAP-ASC-20261103-000090 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 179 | `TX-ASC-20261103-012` | 2026-11-03 | Live capture CAP-ASC-20261103-000091 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 180 | `TX-ASC-20261104-001` | 2026-11-04 | Pathweave Status Update | 138 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 181 | `TX-ASC-20261104-002` | 2026-11-04 | Pathweave Status Update | 116 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 182 | `TX-ASC-20261104-003` | 2026-11-04 | Pathweave Status Update | 100 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 183 | `TX-ASC-20261104-004` | 2026-11-04 | Pathweave Status Update | 98 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 184 | `TX-ASC-20261104-005` | 2026-11-04 | Pathweave Status Update | 45 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; final 2 messages removed at owner request (`ALT-SYNC-20261104-091`); semantic index done |
-| 185 | `TX-ASC-20261105-001` | 2026-11-05 | Pathweave Connection Status | 131 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261105-094`) |
-| 186 | `TX-ASC-20261105-002` | 2026-11-05 | Pathweave Connection Status | 76 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261105-094`) |
-| 187 | `TX-ASC-20261105-003` | 2026-11-05 | Pathweave Connection Status | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261105-094`) |
-| 188 | `TX-ASC-20261106-001` | 2026-11-06 | Pathweave connection status | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
-| 189 | `TX-ASC-20261106-002` | 2026-11-06 | Pathweave connection status | 118 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
-| 190 | `TX-ASC-20261106-003` | 2026-11-06 | Pathweave connection status | 65 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
-| 191 | `TX-ASC-20261106-004` | 2026-11-06 | Pathweave connection status | 63 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
-| 192 | `TX-ASC-20261106-005` | 2026-11-06 | Pathweave connection status | 74 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
-| 193 | `TX-ASC-20261106-006` | 2026-11-06 | Pathweave connection status | 1 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
-| 194 | `TX-ASC-20261107-001` | 2026-11-07 | Kitchen Menu Planning | 120 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
-| 195 | `TX-ASC-20261107-002` | 2026-11-07 | Kitchen Menu Planning | 92 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
-| 196 | `TX-ASC-20261107-003` | 2026-11-07 | Kitchen Menu Planning | 106 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
-| 197 | `TX-ASC-20261107-004` | 2026-11-07 | Kitchen Menu Planning | 90 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
-| 198 | `TX-ASC-20261107-005` | 2026-11-07 | Kitchen Menu Planning | 39 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
-| 199 | `TX-ASC-20261108-001` | 2026-11-08 | Pathweave Status Check | 176 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
-| 200 | `TX-ASC-20261108-002` | 2026-11-08 | Pathweave Status Check | 128 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
-| 201 | `TX-ASC-20261108-003` | 2026-11-08 | Pathweave Status Check | 55 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
-| 202 | `TX-ASC-20261108-004` | 2026-11-08 | Pathweave Status Check | 59 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
-| 203 | `TX-ASC-20261108-005` | 2026-11-08 | Pathweave Status Check | 70 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
-| 204 | `TX-ASC-20261108-006` | 2026-11-08 | Pathweave Status Check | 63 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
-| 205 | `TX-ASC-20261108-007` | 2026-11-08 | Live capture CAP-ASC-20261108-000092 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 206 | `TX-ASC-20261108-008` | 2026-11-08 | Live capture CAP-ASC-20261108-000093 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 207 | `TX-ASC-20261108-009` | 2026-11-08 | Live capture CAP-ASC-20261108-000094 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 208 | `TX-ASC-20261108-010` | 2026-11-08 | Live capture CAP-ASC-20261108-000095 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 209 | `TX-ASC-20261108-011` | 2026-11-08 | Live capture CAP-ASC-20261108-000096 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 210 | `TX-ASC-20261108-012` | 2026-11-08 | Live capture CAP-ASC-20261108-000097 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 211 | `TX-ASC-20261108-013` | 2026-11-08 | Live capture CAP-ASC-20261108-000098 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 212 | `TX-ASC-20261108-014` | 2026-11-08 | Live capture CAP-ASC-20261108-000099 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 213 | `TX-ASC-20261108-015` | 2026-11-08 | Live capture CAP-ASC-20261108-000100 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 214 | `TX-ASC-20261108-016` | 2026-11-08 | Live capture CAP-ASC-20261108-000101 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 215 | `TX-ASC-20261108-017` | 2026-11-08 | Live capture CAP-ASC-20261108-000102 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 216 | `TX-ASC-20261108-018` | 2026-11-08 | Live capture CAP-ASC-20261108-000103 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 217 | `TX-ASC-20261108-019` | 2026-11-08 | Live capture CAP-ASC-20261108-000104 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 218 | `TX-ASC-20261108-020` | 2026-11-08 | Live capture CAP-ASC-20261108-000105 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 219 | `TX-ASC-20261108-021` | 2026-11-08 | Live capture CAP-ASC-20261108-000106 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 220 | `TX-ASC-20261108-022` | 2026-11-08 | Live capture CAP-ASC-20261108-000107 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 221 | `TX-ASC-20261108-023` | 2026-11-08 | Live capture CAP-ASC-20261108-000108 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 222 | `TX-ASC-20261108-024` | 2026-11-08 | Live capture CAP-ASC-20261108-000109 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 223 | `TX-ASC-20261109-001` | 2026-11-09 | Pathweave Resume Status | 109 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 224 | `TX-ASC-20261109-002` | 2026-11-09 | Pathweave Resume Status | 67 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 225 | `TX-ASC-20261109-003` | 2026-11-09 | Pathweave Resume Status | 49 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 226 | `TX-ASC-20261109-004` | 2026-11-09 | Pathweave Resume Status | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 227 | `TX-ASC-20261109-005` | 2026-11-09 | Pathweave Resume Status | 69 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 228 | `TX-ASC-20261109-006` | 2026-11-09 | Live capture CAP-ASC-20261109-000110 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 229 | `TX-ASC-20261109-007` | 2026-11-09 | Live capture CAP-ASC-20261109-000111 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 230 | `TX-ASC-20261109-008` | 2026-11-09 | Live capture CAP-ASC-20261109-000112 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 231 | `TX-ASC-20261109-009` | 2026-11-09 | Live capture CAP-ASC-20261109-000113 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 232 | `TX-ASC-20261109-010` | 2026-11-09 | Live capture CAP-ASC-20261109-000114 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 233 | `TX-ASC-20261109-011` | 2026-11-09 | Pathweave Status Update | 142 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 234 | `TX-ASC-20261109-012` | 2026-11-09 | Pathweave Status Update | 96 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 235 | `TX-ASC-20261109-013` | 2026-11-09 | Pathweave Status Update | 60 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 236 | `TX-ASC-20261109-014` | 2026-11-09 | Pathweave Status Update | 58 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 237 | `TX-ASC-20261109-015` | 2026-11-09 | Pathweave Status Update | 81 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 238 | `TX-ASC-20261110-001` | 2026-11-10 | Pathweave Canon Update | 127 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 239 | `TX-ASC-20261110-002` | 2026-11-10 | Pathweave Canon Update | 94 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 240 | `TX-ASC-20261110-003` | 2026-11-10 | Pathweave Canon Update | 98 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 241 | `TX-ASC-20261110-004` | 2026-11-10 | Pathweave Canon Update | 76 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 242 | `TX-ASC-20261110-005` | 2026-11-10 | Pathweave Canon Update | 57 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 243 | `TX-ASC-20261110-006` | 2026-11-10 | Live capture CAP-ASC-20261110-000115 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 244 | `TX-ASC-20261110-007` | 2026-11-10 | Pathweave connected | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 245 | `TX-ASC-20261110-008` | 2026-11-10 | Pathweave connected | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 246 | `TX-ASC-20261110-009` | 2026-11-10 | Pathweave connected | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 247 | `TX-ASC-20261110-010` | 2026-11-10 | Pathweave connected | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 248 | `TX-ASC-20261110-011` | 2026-11-10 | Pathweave connected | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 249 | `TX-ASC-20261111-001` | 2026-11-11 | Live capture CAP-ASC-20261111-000116 | 20 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 250 | `TX-ASC-20261111-002` | 2026-11-11 | The talk | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 251 | `TX-ASC-20261111-003` | 2026-11-11 | The talk | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 252 | `TX-ASC-20261111-004` | 2026-11-11 | The talk | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 253 | `TX-ASC-20261111-005` | 2026-11-11 | Branch · The talk | 45 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 254 | `TX-ASC-20261111-006` | 2026-11-11 | Branch · The talk | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 255 | `TX-ASC-20261111-007` | 2026-11-11 | Branch · The talk | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 256 | `TX-ASC-20261111-008` | 2026-11-11 | Branch · The talk | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 257 | `TX-ASC-20261111-009` | 2026-11-11 | Branch · The talk | 13 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 258 | `TX-ASC-20261111-010` | 2026-11-11 | Branch · The talk | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 259 | `TX-ASC-20261111-011` | 2026-11-11 | Branch · The talk | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 260 | `TX-ASC-20261111-012` | 2026-11-11 | Branch · The talk | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 261 | `TX-ASC-20261111-013` | 2026-11-11 | Branch · The talk | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 262 | `TX-ASC-20261111-014` | 2026-11-11 | Branch · The talk | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 263 | `TX-ASC-20261111-015` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 264 | `TX-ASC-20261111-016` | 2026-11-11 | Branch · The talk | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 265 | `TX-ASC-20261111-017` | 2026-11-11 | Branch · The talk | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 266 | `TX-ASC-20261111-018` | 2026-11-11 | Branch · The talk | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 267 | `TX-ASC-20261111-019` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 268 | `TX-ASC-20261111-020` | 2026-11-11 | Branch · The talk | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 269 | `TX-ASC-20261111-021` | 2026-11-11 | Branch · The talk | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 270 | `TX-ASC-20261111-022` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 271 | `TX-ASC-20261111-023` | 2026-11-11 | Branch · The talk | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 272 | `TX-ASC-20261111-024` | 2026-11-11 | Branch · The talk | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 273 | `TX-ASC-20261111-025` | 2026-11-11 | Branch · The talk | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 274 | `TX-ASC-20261111-026` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 275 | `TX-ASC-20261111-027` | 2026-11-11 | Branch · The talk | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 276 | `TX-ASC-20261111-028` | 2026-11-11 | Branch · The talk | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 277 | `TX-ASC-20261111-029` | 2026-11-11 | Branch · The talk | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 278 | `TX-ASC-20261111-030` | 2026-11-11 | Branch · The talk — owner-appended tail | 2 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 279 | `TX-ASC-20261111-031` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 280 | `TX-ASC-20261112-001` | 2026-11-12 | They're back | 29 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 281 | `TX-ASC-20261112-002` | 2026-11-12 | They're back | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 282 | `TX-ASC-20261112-003` | 2026-11-12 | They're back | 38 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 283 | `TX-ASC-20261112-004` | 2026-11-12 | They're back | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 284 | `TX-ASC-20261112-005` | 2026-11-12 | They're back | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 285 | `TX-ASC-20261112-006` | 2026-11-12 | They're back | 31 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 286 | `TX-ASC-20261112-007` | 2026-11-12 | They're back | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 287 | `TX-ASC-20261112-008` | 2026-11-12 | They're back | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 288 | `TX-ASC-20261112-009` | 2026-11-12 | They're back | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 289 | `TX-ASC-20261112-010` | 2026-11-12 | They're back | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 290 | `TX-ASC-20261112-011` | 2026-11-12 | They're back | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 291 | `TX-ASC-20261112-012` | 2026-11-12 | They're back | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 292 | `TX-ASC-20261112-013` | 2026-11-12 | They're back | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 293 | `TX-ASC-20261112-014` | 2026-11-12 | They're back | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 294 | `TX-ASC-20261112-015` | 2026-11-12 | They're back | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 295 | `TX-ASC-20261112-016` | 2026-11-12 | They're back | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 296 | `TX-ASC-20261112-017` | 2026-11-12 | They're back | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 297 | `TX-ASC-20261112-018` | 2026-11-12 | They're back | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 298 | `TX-ASC-20261112-019` | 2026-11-12 | They're back | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 299 | `TX-ASC-20261112-020` | 2026-11-12 | They're back | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 300 | `TX-ASC-20261112-021` | 2026-11-12 | They're back | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 301 | `TX-ASC-20261112-022` | 2026-11-12 | Live capture CAP-ASC-20261112-000117 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 302 | `TX-ASC-20261112-023` | 2026-11-12 | Resume Pathweave Roleplay | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 303 | `TX-ASC-20261112-024` | 2026-11-12 | Resume Pathweave Roleplay | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 304 | `TX-ASC-20261112-025` | 2026-11-12 | Resume Pathweave Roleplay | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 305 | `TX-ASC-20261112-026` | 2026-11-12 | Resume Pathweave Roleplay | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 306 | `TX-ASC-20261112-027` | 2026-11-12 | Resume Pathweave Roleplay | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 307 | `TX-ASC-20261112-028` | 2026-11-12 | Resume Pathweave Roleplay | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 308 | `TX-ASC-20261112-029` | 2026-11-12 | Resume Pathweave Roleplay | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 309 | `TX-ASC-20261112-030` | 2026-11-12 | Resume Pathweave Roleplay | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 310 | `TX-ASC-20261112-031` | 2026-11-12 | Resume Pathweave Roleplay | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 311 | `TX-ASC-20261112-032` | 2026-11-12 | Resume Pathweave Roleplay | 4 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 312 | `TX-ASC-20261112-033` | 2026-11-12 | Live capture CAP-ASC-20261112-000118 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 313 | `TX-ASC-20261112-034` | 2026-11-12 | Live capture CAP-ASC-20261112-000119 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 314 | `TX-ASC-20261112-035` | 2026-11-12 | Live capture CAP-ASC-20261112-000120 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 315 | `TX-ASC-20261113-001` | 2026-11-13 | Pathweave scene verification | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 316 | `TX-ASC-20261113-002` | 2026-11-13 | Pathweave scene verification | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 317 | `TX-ASC-20261113-003` | 2026-11-13 | Pathweave scene verification | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 318 | `TX-ASC-20261113-004` | 2026-11-13 | Pathweave scene verification | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 319 | `TX-ASC-20261113-005` | 2026-11-13 | Pathweave scene verification | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 320 | `TX-ASC-20261113-006` | 2026-11-13 | Pathweave scene verification | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 321 | `TX-ASC-20261113-007` | 2026-11-13 | Pathweave scene verification | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 322 | `TX-ASC-20261113-008` | 2026-11-13 | Pathweave scene verification | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 323 | `TX-ASC-20261113-009` | 2026-11-13 | Pathweave scene verification | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 324 | `TX-ASC-20261113-010` | 2026-11-13 | Pathweave scene verification | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 325 | `TX-ASC-20261113-011` | 2026-11-13 | Pathweave scene verification | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 326 | `TX-ASC-20261113-012` | 2026-11-13 | Live capture CAP-ASC-20261113-000121 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 327 | `TX-ASC-20261114-001` | 2026-11-14 | Automaton Targets Valdemar | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 328 | `TX-ASC-20261114-002` | 2026-11-14 | Automaton Targets Valdemar | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 329 | `TX-ASC-20261114-003` | 2026-11-14 | Automaton Targets Valdemar | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 330 | `TX-ASC-20261114-004` | 2026-11-14 | Automaton Targets Valdemar | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 331 | `TX-ASC-20261114-005` | 2026-11-14 | Automaton Targets Valdemar | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 332 | `TX-ASC-20261114-006` | 2026-11-14 | Automaton Targets Valdemar | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 333 | `TX-ASC-20261114-007` | 2026-11-14 | Automaton Targets Valdemar | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 334 | `TX-ASC-20261114-008` | 2026-11-14 | Automaton Targets Valdemar | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 335 | `TX-ASC-20261114-009` | 2026-11-14 | Automaton Targets Valdemar | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 336 | `TX-ASC-20261114-010` | 2026-11-14 | Automaton Targets Valdemar | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 337 | `TX-ASC-20261114-011` | 2026-11-14 | Automaton Targets Valdemar | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 338 | `TX-ASC-20261114-012` | 2026-11-14 | Automaton Targets Valdemar | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 339 | `TX-ASC-20261114-013` | 2026-11-14 | Automaton Targets Valdemar | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 340 | `TX-ASC-20261114-014` | 2026-11-14 | Automaton Targets Valdemar | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 341 | `TX-ASC-20261114-015` | 2026-11-14 | Automaton Targets Valdemar | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 342 | `TX-ASC-20261114-016` | 2026-11-14 | Automaton Targets Valdemar | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 343 | `TX-ASC-20261114-017` | 2026-11-14 | Automaton Targets Valdemar | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 344 | `TX-ASC-20261114-018` | 2026-11-14 | Automaton Targets Valdemar | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 345 | `TX-ASC-20261114-019` | 2026-11-14 | Automaton Targets Valdemar | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 346 | `TX-ASC-20261114-020` | 2026-11-14 | Automaton Targets Valdemar | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 347 | `TX-ASC-20261114-021` | 2026-11-14 | Automaton Targets Valdemar | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 348 | `TX-ASC-20261114-022` | 2026-11-14 | Automaton Targets Valdemar | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 349 | `TX-ASC-20261114-023` | 2026-11-14 | Automaton Targets Valdemar | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 350 | `TX-ASC-20261114-024` | 2026-11-14 | Automaton Targets Valdemar | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 351 | `TX-ASC-20261114-025` | 2026-11-14 | Automaton Targets Valdemar | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 352 | `TX-ASC-20261115-001` | 2026-11-15 | Pathweave Status Update | 35 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 353 | `TX-ASC-20261115-002` | 2026-11-15 | Pathweave Status Update | 33 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 354 | `TX-ASC-20261115-003` | 2026-11-15 | Pathweave Status Update | 52 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 355 | `TX-ASC-20261115-004` | 2026-11-15 | Pathweave Status Update | 45 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 356 | `TX-ASC-20261115-005` | 2026-11-15 | Pathweave Status Update | 29 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 357 | `TX-ASC-20261115-006` | 2026-11-15 | Pathweave Status Update | 2 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 358 | `TX-ASC-20261115-007` | 2026-11-15 | Live capture CAP-ASC-20261115-000122 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`)  **Discarded branch: never happened (owner, `ALT-SYNC-20261116-140`).** |
-| 359 | `TX-ASC-20261115-008` | 2026-11-15 | Live capture CAP-ASC-20261115-000123 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`)  **Discarded branch: never happened (owner, `ALT-SYNC-20261116-140`).** |
-| 360 | `TX-ASC-20261115-009` | 2026-11-15 | Live capture CAP-ASC-20261115-000124 | 2 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 361 | `TX-ASC-20261115-010` | 2026-11-15 | Live capture CAP-ASC-20261115-000125 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 362 | `TX-ASC-20261115-011` | 2026-11-15 | Live capture CAP-ASC-20261115-000126 | 25 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 363 | `TX-ASC-20261115-012` | 2026-11-15 | Live capture CAP-ASC-20261115-000127 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 364 | `TX-ASC-20261115-013` | 2026-11-15 | Live capture CAP-ASC-20261115-000128 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 365 | `TX-ASC-20261115-014` | 2026-11-15 | Live capture CAP-ASC-20261115-000129 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 366 | `TX-ASC-20261115-015` | 2026-11-15 | Live capture CAP-ASC-20261115-000130 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 367 | `TX-ASC-20261115-016` | 2026-11-15 | Live capture CAP-ASC-20261115-000131 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 368 | `TX-ASC-20261115-017` | 2026-11-15 | Live capture CAP-ASC-20261115-000132 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 369 | `TX-ASC-20261115-018` | 2026-11-15 | Live capture CAP-ASC-20261115-000133 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 370 | `TX-ASC-20261115-019` | 2026-11-15 | Live capture CAP-ASC-20261115-000134 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 371 | `TX-ASC-20261115-020` | 2026-11-15 | Live capture CAP-ASC-20261115-000135 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 372 | `TX-ASC-20261115-021` | 2026-11-15 | Pathweave status | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 373 | `TX-ASC-20261115-022` | 2026-11-15 | Pathweave status | 19 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 374 | `TX-ASC-20261115-023` | 2026-11-15 | Pathweave status | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 375 | `TX-ASC-20261115-024` | 2026-11-15 | Pathweave status | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 376 | `TX-ASC-20261115-025` | 2026-11-15 | Pathweave status | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 377 | `TX-ASC-20261115-026` | 2026-11-15 | Pathweave status | 32 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 378 | `TX-ASC-20261115-027` | 2026-11-15 | Pathweave status | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 379 | `TX-ASC-20261115-028` | 2026-11-15 | Pathweave status | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 380 | `TX-ASC-20261115-029` | 2026-11-15 | Pathweave status | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 381 | `TX-ASC-20261115-030` | 2026-11-15 | Pathweave status | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 382 | `TX-ASC-20261116-001` | 2026-11-16 | Pathweave Status Update | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 383 | `TX-ASC-20261116-002` | 2026-11-16 | Pathweave Status Update | 41 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 384 | `TX-ASC-20261116-003` | 2026-11-16 | Pathweave status (owner-supplied gap repair) | 1 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 385 | `TX-ASC-20261116-004` | 2026-11-16 | Live capture CAP-ASC-20261116-000136 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 386 | `TX-ASC-20261116-005` | 2026-11-16 | Live capture CAP-ASC-20261116-000137 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 387 | `TX-ASC-20261116-006` | 2026-11-16 | Branch · Pathweave status update | 33 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 388 | `TX-ASC-20261116-007` | 2026-11-16 | Branch · Pathweave status update | 45 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 389 | `TX-ASC-20261116-008` | 2026-11-16 | Branch · Pathweave status update | 52 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 390 | `TX-ASC-20261116-009` | 2026-11-16 | Branch · Pathweave status update | 43 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 391 | `TX-ASC-20261116-010` | 2026-11-16 | Branch · Pathweave status update | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 392 | `TX-ASC-20261116-011` | 2026-11-16 | Branch · Pathweave status update | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 393 | `TX-ASC-20261116-012` | 2026-11-16 | Branch · Pathweave status update | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 394 | `TX-ASC-20261116-013` | 2026-11-16 | Branch · Pathweave status update | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 395 | `TX-ASC-20261116-014` | 2026-11-16 | Branch · Pathweave status update | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 396 | `TX-ASC-20261116-015` | 2026-11-16 | Branch · Pathweave status update | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 397 | `TX-ASC-20261116-016` | 2026-11-16 | Live capture CAP-ASC-20261116-000138 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 398 | `TX-ASC-20261116-017` | 2026-11-16 | Live capture CAP-ASC-20261116-000139 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 399 | `TX-ASC-20261116-018` | 2026-11-16 | Live capture CAP-ASC-20261116-000140 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 400 | `TX-ASC-20261116-019` | 2026-11-16 | Live capture CAP-ASC-20261116-000141 | 20 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 401 | `TX-ASC-20261117-001` | 2026-11-17 | Live capture CAP-ASC-20261117-000142 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 402 | `TX-ASC-20261117-002` | 2026-11-17 | Pathweave Refresh | 38 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 403 | `TX-ASC-20261117-003` | 2026-11-17 | Pathweave Refresh | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 404 | `TX-ASC-20261117-004` | 2026-11-17 | Pathweave Refresh | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 405 | `TX-ASC-20261117-005` | 2026-11-17 | Pathweave Refresh | 32 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 406 | `TX-ASC-20261117-006` | 2026-11-17 | Pathweave Refresh | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 407 | `TX-ASC-20261117-007` | 2026-11-17 | Pathweave Refresh | 4 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 408 | `TX-ASC-20261117-008` | 2026-11-17 | Live capture CAP-ASC-20261117-000143 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 409 | `TX-ASC-20261117-009` | 2026-11-17 | Live capture CAP-ASC-20261117-000144 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 410 | `TX-ASC-20261117-010` | 2026-11-17 | Live capture CAP-ASC-20261117-000145 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 411 | `TX-ASC-20261117-011` | 2026-11-17 | Live capture CAP-ASC-20261117-000146 | 40 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 412 | `TX-ASC-20261117-012` | 2026-11-17 | Live capture CAP-ASC-20261117-000147 | 14 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 413 | `TX-ASC-20261117-013` | 2026-11-17 | Live capture CAP-ASC-20261117-000148 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 414 | `TX-ASC-20261117-014` | 2026-11-17 | Live capture CAP-ASC-20261117-000149 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 415 | `TX-ASC-20261117-015` | 2026-11-17 | Refresh status update | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 416 | `TX-ASC-20261117-016` | 2026-11-17 | Refresh status update | 25 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 417 | `TX-ASC-20261117-017` | 2026-11-17 | Refresh status update | 25 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 418 | `TX-ASC-20261117-018` | 2026-11-17 | Refresh status update | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 419 | `TX-ASC-20261117-019` | 2026-11-17 | Refresh status update | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 420 | `TX-ASC-20261117-020` | 2026-11-17 | Refresh status update | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 421 | `TX-ASC-20261117-021` | 2026-11-17 | Refresh status update | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 422 | `TX-ASC-20261117-022` | 2026-11-17 | Refresh status update | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 423 | `TX-ASC-20261117-023` | 2026-11-17 | Refresh status update | 32 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 424 | `TX-ASC-20261117-024` | 2026-11-17 | Refresh status update | 27 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 425 | `TX-ASC-20261118-001` | 2026-11-18 | Live capture CAP-ASC-20261118-000150 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 426 | `TX-ASC-20261118-002` | 2026-11-18 | Live capture CAP-ASC-20261118-000151 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 427 | `TX-ASC-20261118-003` | 2026-11-18 | Live capture CAP-ASC-20261118-000152 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 428 | `TX-ASC-20261118-004` | 2026-11-18 | Live capture CAP-ASC-20261118-000153 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 429 | `TX-ASC-20261118-005` | 2026-11-18 | Live capture CAP-ASC-20261118-000154 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 430 | `TX-ASC-20261118-006` | 2026-11-18 | Live capture CAP-ASC-20261118-000155 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 431 | `TX-ASC-20261118-007` | 2026-11-18 | Live capture CAP-ASC-20261118-000156 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 432 | `TX-ASC-20261118-008` | 2026-11-18 | Live capture CAP-ASC-20261118-000157 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 433 | `TX-ASC-20261118-009` | 2026-11-18 | Live capture CAP-ASC-20261118-000158 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 434 | `TX-ASC-20261118-010` | 2026-11-18 | Live capture CAP-ASC-20261118-000159 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 435 | `TX-ASC-20261118-011` | 2026-11-18 | Live capture CAP-ASC-20261118-000160 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 436 | `TX-ASC-20261118-012` | 2026-11-18 | Live capture CAP-ASC-20261118-000161 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 437 | `TX-ASC-20261118-013` | 2026-11-18 | Live capture CAP-ASC-20261118-000162 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 438 | `TX-ASC-20261118-014` | 2026-11-18 | Live capture CAP-ASC-20261118-000163 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 439 | `TX-ASC-20261118-015` | 2026-11-18 | Refresh successful | 37 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 440 | `TX-ASC-20261118-016` | 2026-11-18 | Refresh successful | 21 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 441 | `TX-ASC-20261118-017` | 2026-11-18 | Refresh successful | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 442 | `TX-ASC-20261118-018` | 2026-11-18 | Refresh successful | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 443 | `TX-ASC-20261118-019` | 2026-11-18 | Refresh successful | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 444 | `TX-ASC-20261118-020` | 2026-11-18 | Refresh successful | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 445 | `TX-ASC-20261118-021` | 2026-11-18 | Refresh successful | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 446 | `TX-ASC-20261118-022` | 2026-11-18 | Refresh successful | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 447 | `TX-ASC-20261118-023` | 2026-11-18 | Refresh successful | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 448 | `TX-ASC-20261118-024` | 2026-11-18 | Refresh successful | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 449 | `TX-ASC-20261118-025` | 2026-11-18 | Live capture CAP-ASC-20261118-000164 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 450 | `TX-ASC-20261118-026` | 2026-11-18 | Live capture CAP-ASC-20261118-000165 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 451 | `TX-ASC-20261118-027` | 2026-11-18 | Live capture CAP-ASC-20261118-000166 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 452 | `TX-ASC-20261118-028` | 2026-11-18 | Refresh completed | 27 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 453 | `TX-ASC-20261118-029` | 2026-11-18 | Refresh completed | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 454 | `TX-ASC-20261118-030` | 2026-11-18 | Refresh completed | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 455 | `TX-ASC-20261118-031` | 2026-11-18 | Refresh completed | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 456 | `TX-ASC-20261118-032` | 2026-11-18 | Refresh completed | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 457 | `TX-ASC-20261118-033` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 458 | `TX-ASC-20261118-034` | 2026-11-18 | Refresh completed | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 459 | `TX-ASC-20261118-035` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 460 | `TX-ASC-20261118-036` | 2026-11-18 | Refresh completed | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 461 | `TX-ASC-20261118-037` | 2026-11-18 | Refresh completed | 13 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 462 | `TX-ASC-20261118-038` | 2026-11-18 | Refresh completed | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 463 | `TX-ASC-20261118-039` | 2026-11-18 | Refresh completed | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 464 | `TX-ASC-20261118-040` | 2026-11-18 | Refresh completed | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 465 | `TX-ASC-20261118-041` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 466 | `TX-ASC-20261118-042` | 2026-11-18 | Refresh completed | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 467 | `TX-ASC-20261118-043` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 468 | `TX-ASC-20261118-044` | 2026-11-18 | Refresh completed | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 469 | `TX-ASC-20261118-045` | 2026-11-18 | Refresh completed | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 470 | `TX-ASC-20261118-046` | 2026-11-18 | Refresh completed | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 471 | `TX-ASC-20261118-047` | 2026-11-18 | Refresh completed | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 472 | `TX-ASC-20261119-001` | 2026-11-19 | Branch · Refresh completed | 53 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 473 | `TX-ASC-20261120-001` | 2026-11-20 | GitHub refresh summary | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 474 | `TX-ASC-20261120-002` | 2026-11-20 | GitHub refresh summary | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 475 | `TX-ASC-20261120-003` | 2026-11-20 | GitHub refresh summary | 25 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 476 | `TX-ASC-20261120-004` | 2026-11-20 | GitHub refresh summary | 27 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 477 | `TX-ASC-20261120-005` | 2026-11-20 | GitHub refresh summary | 19 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 478 | `TX-ASC-20261120-006` | 2026-11-20 | GitHub refresh summary | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 479 | `TX-ASC-20261120-007` | 2026-11-20 | GitHub refresh summary | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 480 | `TX-ASC-20261120-008` | 2026-11-20 | GitHub refresh summary | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 481 | `TX-ASC-20261120-009` | 2026-11-20 | GitHub refresh summary | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 482 | `TX-ASC-20261120-010` | 2026-11-20 | GitHub refresh summary | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 483 | `TX-ASC-20261120-011` | 2026-11-20 | GitHub refresh summary | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 484 | `TX-ASC-20261120-012` | 2026-11-20 | GitHub refresh summary | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 485 | `TX-ASC-20261120-013` | 2026-11-20 | GitHub refresh summary | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 486 | `TX-ASC-20261120-014` | 2026-11-20 | GitHub refresh summary | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 487 | `TX-ASC-20261120-015` | 2026-11-20 | GitHub refresh summary | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 488 | `TX-ASC-20261120-016` | 2026-11-20 | GitHub refresh summary | 5 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 489 | `TX-ASC-20261120-017` | 2026-11-20 | GitHub refresh summary | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 490 | `TX-ASC-20261120-018` | 2026-11-20 | GitHub refresh summary | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 491 | `TX-ASC-20261120-019` | 2026-11-20 | GitHub refresh summary | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 492 | `TX-ASC-20261120-020` | 2026-11-20 | GitHub refresh summary | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 493 | `TX-ASC-20261120-021` | 2026-11-20 | GitHub refresh summary | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 494 | `TX-ASC-20261120-022` | 2026-11-20 | GitHub refresh summary | 2 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 495 | `TX-ASC-20261120-023` | 2026-11-20 | GitHub refresh summary | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 496 | `TX-ASC-20261120-024` | 2026-11-20 | GitHub refresh summary | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 473 | `TX-ASC-20261119-002` | 2026-11-19 | Live capture CAP-ASC-20261119-000167 | 17 retained messages in 1 shard(s); immutable live capture chunk; indexed by `ALT-SYNC-20261120-149` (overlaps `TX-ASC-20261120-002`/`-003`, callbacks 272–273) |
+| 068 | `TX-ASC-20261022-001` | 2026-10-22 | Startup state update — continuity reconstruction | 1004 retained messages in 10 shard(s); owner-designated canonical transcript (owner-revised export, 2026-10-22) from the Room 214 endpoint on; 0 immediate repeats removed; semantic index done (callback chunks 057–061) |
+| 069 | `TX-ASC-20261022-002` | 2026-10-22 | Live capture CAP-ASC-20261022-000037 | 9 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 070 | `TX-ASC-20261023-001` | 2026-10-23 | Live capture CAP-ASC-20261023-000038 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 071 | `TX-ASC-20261023-002` | 2026-10-23 | Academy Grounds Exploration | 176 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 072 | `TX-ASC-20261023-003` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_02_of_05 | 98 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 073 | `TX-ASC-20261023-004` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_03_of_05 | 167 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 074 | `TX-ASC-20261023-005` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_04_of_05 | 172 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 075 | `TX-ASC-20261023-006` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_05_of_05 | 146 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 076 | `TX-ASC-20261023-007` | 2026-10-23 | Live capture CAP-ASC-20261023-000039 | 28 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 077 | `TX-ASC-20261024-001` | 2026-10-24 | Live capture CAP-ASC-20261024-000040 | 64 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 078 | `TX-ASC-20261024-002` | 2026-10-24 | Live capture CAP-ASC-20261024-000041 | 24 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 079 | `TX-ASC-20261024-003` | 2026-10-24 | Live capture CAP-ASC-20261024-000042 | 24 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 080 | `TX-ASC-20261024-004` | 2026-10-24 | Branch · Bootstrapping | 394 retained messages in 4 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 081 | `TX-ASC-20261024-005` | 2026-10-24 | Branch · Bootstrapping | 247 retained messages in 3 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 082 | `TX-ASC-20261025-001` | 2026-10-25 | Branch · Bootstrapping | 27 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 083 | `TX-ASC-20261025-002` | 2026-10-25 | Branch · Bootstrapping | 331 retained messages in 4 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 084 | `TX-ASC-20261025-003` | 2026-10-25 | Branch · Bootstrapping | 110 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 085 | `TX-ASC-20261025-004` | 2026-10-25 | Branch · Bootstrapping | 82 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 086 | `TX-ASC-20261025-005` | 2026-10-25 | Branch · Bootstrapping | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 087 | `TX-ASC-20261025-006` | 2026-10-25 | Live capture CAP-ASC-20261025-000043 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 088 | `TX-ASC-20261025-007` | 2026-10-25 | Refresh status | 108 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 089 | `TX-ASC-20261025-008` | 2026-10-25 | Refresh status | 118 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 090 | `TX-ASC-20261025-009` | 2026-10-25 | Refresh status | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 091 | `TX-ASC-20261025-010` | 2026-10-25 | Live capture CAP-ASC-20261025-000044 | 9 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 092 | `TX-ASC-20261025-011` | 2026-10-25 | Live capture CAP-ASC-20261025-000045 | 29 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 093 | `TX-ASC-20261027-001` | 2026-10-27 | Startup verification status | 168 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 094 | `TX-ASC-20261027-002` | 2026-10-27 | Startup verification status | 149 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 095 | `TX-ASC-20261027-003` | 2026-10-27 | Startup verification status | 148 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 096 | `TX-ASC-20261027-004` | 2026-10-27 | Startup verification status | 174 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 097 | `TX-ASC-20261027-005` | 2026-10-27 | Startup verification status | 123 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 098 | `TX-ASC-20261027-006` | 2026-10-27 | Startup verification status | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 099 | `TX-ASC-20261027-007` | 2026-10-27 | Refresh canon status | 169 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 100 | `TX-ASC-20261027-008` | 2026-10-27 | Refresh canon status | 160 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 101 | `TX-ASC-20261027-009` | 2026-10-27 | Refresh canon status | 204 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 102 | `TX-ASC-20261027-010` | 2026-10-27 | Refresh canon status | 142 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 103 | `TX-ASC-20261027-011` | 2026-10-27 | Refresh canon status | 59 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 104 | `TX-ASC-20261029-001` | 2026-10-29 | Branch · Pathweave refresh | 182 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 105 | `TX-ASC-20261029-002` | 2026-10-29 | Branch · Pathweave refresh | 157 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 106 | `TX-ASC-20261029-003` | 2026-10-29 | Branch · Pathweave refresh | 131 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 107 | `TX-ASC-20261029-004` | 2026-10-29 | Branch · Pathweave refresh | 130 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 108 | `TX-ASC-20261029-005` | 2026-10-29 | Branch · Pathweave refresh | 7 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 109 | `TX-ASC-20261029-006` | 2026-10-29 | Branch · Pathweave refresh | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 110 | `TX-ASC-20261029-007` | 2026-10-29 | Refresh story position | 103 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 111 | `TX-ASC-20261029-008` | 2026-10-29 | Refresh story position | 113 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 112 | `TX-ASC-20261029-009` | 2026-10-29 | Refresh story position | 99 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 113 | `TX-ASC-20261029-010` | 2026-10-29 | Refresh story position | 110 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 114 | `TX-ASC-20261029-011` | 2026-10-29 | Refresh story position | 147 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 115 | `TX-ASC-20261029-012` | 2026-10-29 | Refresh story position | 34 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 116 | `TX-ASC-20261030-001` | 2026-10-30 | Live capture CAP-ASC-20261030-000046 | 3 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 117 | `TX-ASC-20261030-002` | 2026-10-30 | Enable Autotranscript | 205 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 118 | `TX-ASC-20261030-003` | 2026-10-30 | Enable Autotranscript | 176 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 119 | `TX-ASC-20261030-004` | 2026-10-30 | Enable Autotranscript | 130 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 120 | `TX-ASC-20261030-005` | 2026-10-30 | Enable Autotranscript | 131 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 121 | `TX-ASC-20261030-006` | 2026-10-30 | Live capture CAP-ASC-20261030-000047 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 122 | `TX-ASC-20261031-001` | 2026-10-31 | Pathweave Connected | 216 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 123 | `TX-ASC-20261031-002` | 2026-10-31 | Live capture CAP-ASC-20261031-000048 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 124 | `TX-ASC-20261031-003` | 2026-10-31 | Live capture CAP-ASC-20261031-000049 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 125 | `TX-ASC-20261031-004` | 2026-10-31 | Live capture CAP-ASC-20261031-000050 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 126 | `TX-ASC-20261031-005` | 2026-10-31 | Live capture CAP-ASC-20261031-000051 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 127 | `TX-ASC-20261031-006` | 2026-10-31 | Live capture CAP-ASC-20261031-000052 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 128 | `TX-ASC-20261031-007` | 2026-10-31 | Live capture CAP-ASC-20261031-000053 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 129 | `TX-ASC-20261031-008` | 2026-10-31 | Live capture CAP-ASC-20261031-000054 | 20 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 130 | `TX-ASC-20261031-009` | 2026-10-31 | Live capture CAP-ASC-20261031-000055 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 131 | `TX-ASC-20261031-010` | 2026-10-31 | Live capture CAP-ASC-20261031-000056 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 132 | `TX-ASC-20261101-001` | 2026-11-01 | Pathweave ready | 206 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 133 | `TX-ASC-20261101-002` | 2026-11-01 | Pathweave ready | 94 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 134 | `TX-ASC-20261101-003` | 2026-11-01 | Pathweave Status | 141 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 135 | `TX-ASC-20261101-004` | 2026-11-01 | Pathweave Status | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 136 | `TX-ASC-20261101-005` | 2026-11-01 | Live capture CAP-ASC-20261101-000057 | 3 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 137 | `TX-ASC-20261101-006` | 2026-11-01 | Live capture CAP-ASC-20261101-000058 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 138 | `TX-ASC-20261101-007` | 2026-11-01 | Live capture CAP-ASC-20261101-000059 | 5 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 139 | `TX-ASC-20261101-008` | 2026-11-01 | Live capture CAP-ASC-20261101-000060 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 140 | `TX-ASC-20261102-001` | 2026-11-02 | Live capture CAP-ASC-20261102-000061 | 1 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 141 | `TX-ASC-20261102-002` | 2026-11-02 | Live capture CAP-ASC-20261102-000062 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 142 | `TX-ASC-20261102-003` | 2026-11-02 | Live capture CAP-ASC-20261102-000063 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 143 | `TX-ASC-20261102-004` | 2026-11-02 | Live capture CAP-ASC-20261102-000064 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 144 | `TX-ASC-20261102-005` | 2026-11-02 | Live capture CAP-ASC-20261102-000065 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 145 | `TX-ASC-20261102-006` | 2026-11-02 | Show session card | 141 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 146 | `TX-ASC-20261102-007` | 2026-11-02 | Show session card | 218 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 147 | `TX-ASC-20261102-008` | 2026-11-02 | Show session card | 21 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 148 | `TX-ASC-20261102-009` | 2026-11-02 | Pathweave Status | 141 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 149 | `TX-ASC-20261102-010` | 2026-11-02 | Pathweave Status | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 150 | `TX-ASC-20261102-011` | 2026-11-02 | Pathweave Activation | 58 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 151 | `TX-ASC-20261102-012` | 2026-11-02 | Show session card | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 152 | `TX-ASC-20261102-013` | 2026-11-02 | Live capture CAP-ASC-20261102-000066 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 153 | `TX-ASC-20261102-014` | 2026-11-02 | Live capture CAP-ASC-20261102-000067 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 154 | `TX-ASC-20261102-015` | 2026-11-02 | Live capture CAP-ASC-20261102-000068 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 155 | `TX-ASC-20261102-016` | 2026-11-02 | Live capture CAP-ASC-20261102-000069 | 36 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 156 | `TX-ASC-20261102-017` | 2026-11-02 | Live capture CAP-ASC-20261102-000070 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 157 | `TX-ASC-20261102-018` | 2026-11-02 | Live capture CAP-ASC-20261102-000071 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 158 | `TX-ASC-20261102-019` | 2026-11-02 | Live capture CAP-ASC-20261102-000072 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 159 | `TX-ASC-20261102-020` | 2026-11-02 | Live capture CAP-ASC-20261102-000073 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 160 | `TX-ASC-20261102-021` | 2026-11-02 | Live capture CAP-ASC-20261102-000074 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 161 | `TX-ASC-20261102-022` | 2026-11-02 | Live capture CAP-ASC-20261102-000075 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 162 | `TX-ASC-20261102-023` | 2026-11-02 | Live capture CAP-ASC-20261102-000076 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 163 | `TX-ASC-20261102-024` | 2026-11-02 | Live capture CAP-ASC-20261102-000077 | 31 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 164 | `TX-ASC-20261102-025` | 2026-11-02 | Live capture CAP-ASC-20261102-000078 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 165 | `TX-ASC-20261102-026` | 2026-11-02 | Pathweave Status Update | 219 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 166 | `TX-ASC-20261102-027` | 2026-11-02 | Pathweave Status Update | 47 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 167 | `TX-ASC-20261102-028` | 2026-11-02 | Live capture CAP-ASC-20261102-000079 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 168 | `TX-ASC-20261102-029` | 2026-11-02 | Pathweave Status Update | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 169 | `TX-ASC-20261103-001` | 2026-11-03 | Live capture CAP-ASC-20261103-000080 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 170 | `TX-ASC-20261103-002` | 2026-11-03 | Live capture CAP-ASC-20261103-000081 | 28 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 171 | `TX-ASC-20261103-003` | 2026-11-03 | Live capture CAP-ASC-20261103-000082 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 172 | `TX-ASC-20261103-004` | 2026-11-03 | Live capture CAP-ASC-20261103-000083 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 173 | `TX-ASC-20261103-005` | 2026-11-03 | Live capture CAP-ASC-20261103-000084 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 174 | `TX-ASC-20261103-006` | 2026-11-03 | Live capture CAP-ASC-20261103-000085 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 175 | `TX-ASC-20261103-007` | 2026-11-03 | Live capture CAP-ASC-20261103-000086 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 176 | `TX-ASC-20261103-008` | 2026-11-03 | Live capture CAP-ASC-20261103-000087 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 177 | `TX-ASC-20261103-009` | 2026-11-03 | Live capture CAP-ASC-20261103-000088 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 178 | `TX-ASC-20261103-010` | 2026-11-03 | Live capture CAP-ASC-20261103-000089 | 22 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 179 | `TX-ASC-20261103-011` | 2026-11-03 | Live capture CAP-ASC-20261103-000090 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 180 | `TX-ASC-20261103-012` | 2026-11-03 | Live capture CAP-ASC-20261103-000091 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 181 | `TX-ASC-20261104-001` | 2026-11-04 | Pathweave Status Update | 138 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 182 | `TX-ASC-20261104-002` | 2026-11-04 | Pathweave Status Update | 116 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 183 | `TX-ASC-20261104-003` | 2026-11-04 | Pathweave Status Update | 100 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 184 | `TX-ASC-20261104-004` | 2026-11-04 | Pathweave Status Update | 98 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 185 | `TX-ASC-20261104-005` | 2026-11-04 | Pathweave Status Update | 45 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; final 2 messages removed at owner request (`ALT-SYNC-20261104-091`); semantic index done |
+| 186 | `TX-ASC-20261105-001` | 2026-11-05 | Pathweave Connection Status | 131 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261105-094`) |
+| 187 | `TX-ASC-20261105-002` | 2026-11-05 | Pathweave Connection Status | 76 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261105-094`) |
+| 188 | `TX-ASC-20261105-003` | 2026-11-05 | Pathweave Connection Status | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261105-094`) |
+| 189 | `TX-ASC-20261106-001` | 2026-11-06 | Pathweave connection status | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
+| 190 | `TX-ASC-20261106-002` | 2026-11-06 | Pathweave connection status | 118 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
+| 191 | `TX-ASC-20261106-003` | 2026-11-06 | Pathweave connection status | 65 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
+| 192 | `TX-ASC-20261106-004` | 2026-11-06 | Pathweave connection status | 63 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
+| 193 | `TX-ASC-20261106-005` | 2026-11-06 | Pathweave connection status | 74 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
+| 194 | `TX-ASC-20261106-006` | 2026-11-06 | Pathweave connection status | 1 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261106-096`) |
+| 195 | `TX-ASC-20261107-001` | 2026-11-07 | Kitchen Menu Planning | 120 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
+| 196 | `TX-ASC-20261107-002` | 2026-11-07 | Kitchen Menu Planning | 92 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
+| 197 | `TX-ASC-20261107-003` | 2026-11-07 | Kitchen Menu Planning | 106 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
+| 198 | `TX-ASC-20261107-004` | 2026-11-07 | Kitchen Menu Planning | 90 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
+| 199 | `TX-ASC-20261107-005` | 2026-11-07 | Kitchen Menu Planning | 39 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261107-098`) |
+| 200 | `TX-ASC-20261108-001` | 2026-11-08 | Pathweave Status Check | 176 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
+| 201 | `TX-ASC-20261108-002` | 2026-11-08 | Pathweave Status Check | 128 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
+| 202 | `TX-ASC-20261108-003` | 2026-11-08 | Pathweave Status Check | 55 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
+| 203 | `TX-ASC-20261108-004` | 2026-11-08 | Pathweave Status Check | 59 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
+| 204 | `TX-ASC-20261108-005` | 2026-11-08 | Pathweave Status Check | 70 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
+| 205 | `TX-ASC-20261108-006` | 2026-11-08 | Pathweave Status Check | 63 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (`ALT-SYNC-20261108-099`) |
+| 206 | `TX-ASC-20261108-007` | 2026-11-08 | Live capture CAP-ASC-20261108-000092 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 207 | `TX-ASC-20261108-008` | 2026-11-08 | Live capture CAP-ASC-20261108-000093 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 208 | `TX-ASC-20261108-009` | 2026-11-08 | Live capture CAP-ASC-20261108-000094 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 209 | `TX-ASC-20261108-010` | 2026-11-08 | Live capture CAP-ASC-20261108-000095 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 210 | `TX-ASC-20261108-011` | 2026-11-08 | Live capture CAP-ASC-20261108-000096 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 211 | `TX-ASC-20261108-012` | 2026-11-08 | Live capture CAP-ASC-20261108-000097 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 212 | `TX-ASC-20261108-013` | 2026-11-08 | Live capture CAP-ASC-20261108-000098 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 213 | `TX-ASC-20261108-014` | 2026-11-08 | Live capture CAP-ASC-20261108-000099 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 214 | `TX-ASC-20261108-015` | 2026-11-08 | Live capture CAP-ASC-20261108-000100 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 215 | `TX-ASC-20261108-016` | 2026-11-08 | Live capture CAP-ASC-20261108-000101 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 216 | `TX-ASC-20261108-017` | 2026-11-08 | Live capture CAP-ASC-20261108-000102 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 217 | `TX-ASC-20261108-018` | 2026-11-08 | Live capture CAP-ASC-20261108-000103 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 218 | `TX-ASC-20261108-019` | 2026-11-08 | Live capture CAP-ASC-20261108-000104 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 219 | `TX-ASC-20261108-020` | 2026-11-08 | Live capture CAP-ASC-20261108-000105 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 220 | `TX-ASC-20261108-021` | 2026-11-08 | Live capture CAP-ASC-20261108-000106 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 221 | `TX-ASC-20261108-022` | 2026-11-08 | Live capture CAP-ASC-20261108-000107 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 222 | `TX-ASC-20261108-023` | 2026-11-08 | Live capture CAP-ASC-20261108-000108 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 223 | `TX-ASC-20261108-024` | 2026-11-08 | Live capture CAP-ASC-20261108-000109 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 224 | `TX-ASC-20261109-001` | 2026-11-09 | Pathweave Resume Status | 109 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 225 | `TX-ASC-20261109-002` | 2026-11-09 | Pathweave Resume Status | 67 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 226 | `TX-ASC-20261109-003` | 2026-11-09 | Pathweave Resume Status | 49 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 227 | `TX-ASC-20261109-004` | 2026-11-09 | Pathweave Resume Status | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 228 | `TX-ASC-20261109-005` | 2026-11-09 | Pathweave Resume Status | 69 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 229 | `TX-ASC-20261109-006` | 2026-11-09 | Live capture CAP-ASC-20261109-000110 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 230 | `TX-ASC-20261109-007` | 2026-11-09 | Live capture CAP-ASC-20261109-000111 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 231 | `TX-ASC-20261109-008` | 2026-11-09 | Live capture CAP-ASC-20261109-000112 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 232 | `TX-ASC-20261109-009` | 2026-11-09 | Live capture CAP-ASC-20261109-000113 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 233 | `TX-ASC-20261109-010` | 2026-11-09 | Live capture CAP-ASC-20261109-000114 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 234 | `TX-ASC-20261109-011` | 2026-11-09 | Pathweave Status Update | 142 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 235 | `TX-ASC-20261109-012` | 2026-11-09 | Pathweave Status Update | 96 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 236 | `TX-ASC-20261109-013` | 2026-11-09 | Pathweave Status Update | 60 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 237 | `TX-ASC-20261109-014` | 2026-11-09 | Pathweave Status Update | 58 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 238 | `TX-ASC-20261109-015` | 2026-11-09 | Pathweave Status Update | 81 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 239 | `TX-ASC-20261110-001` | 2026-11-10 | Pathweave Canon Update | 127 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 240 | `TX-ASC-20261110-002` | 2026-11-10 | Pathweave Canon Update | 94 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 241 | `TX-ASC-20261110-003` | 2026-11-10 | Pathweave Canon Update | 98 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 242 | `TX-ASC-20261110-004` | 2026-11-10 | Pathweave Canon Update | 76 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 243 | `TX-ASC-20261110-005` | 2026-11-10 | Pathweave Canon Update | 57 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 244 | `TX-ASC-20261110-006` | 2026-11-10 | Live capture CAP-ASC-20261110-000115 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 245 | `TX-ASC-20261110-007` | 2026-11-10 | Pathweave connected | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 246 | `TX-ASC-20261110-008` | 2026-11-10 | Pathweave connected | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 247 | `TX-ASC-20261110-009` | 2026-11-10 | Pathweave connected | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 248 | `TX-ASC-20261110-010` | 2026-11-10 | Pathweave connected | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 249 | `TX-ASC-20261110-011` | 2026-11-10 | Pathweave connected | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 250 | `TX-ASC-20261111-001` | 2026-11-11 | Live capture CAP-ASC-20261111-000116 | 20 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 251 | `TX-ASC-20261111-002` | 2026-11-11 | The talk | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 252 | `TX-ASC-20261111-003` | 2026-11-11 | The talk | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 253 | `TX-ASC-20261111-004` | 2026-11-11 | The talk | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 254 | `TX-ASC-20261111-005` | 2026-11-11 | Branch · The talk | 45 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 255 | `TX-ASC-20261111-006` | 2026-11-11 | Branch · The talk | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 256 | `TX-ASC-20261111-007` | 2026-11-11 | Branch · The talk | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 257 | `TX-ASC-20261111-008` | 2026-11-11 | Branch · The talk | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 258 | `TX-ASC-20261111-009` | 2026-11-11 | Branch · The talk | 13 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 259 | `TX-ASC-20261111-010` | 2026-11-11 | Branch · The talk | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 260 | `TX-ASC-20261111-011` | 2026-11-11 | Branch · The talk | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 261 | `TX-ASC-20261111-012` | 2026-11-11 | Branch · The talk | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 262 | `TX-ASC-20261111-013` | 2026-11-11 | Branch · The talk | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 263 | `TX-ASC-20261111-014` | 2026-11-11 | Branch · The talk | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 264 | `TX-ASC-20261111-015` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 265 | `TX-ASC-20261111-016` | 2026-11-11 | Branch · The talk | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 266 | `TX-ASC-20261111-017` | 2026-11-11 | Branch · The talk | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 267 | `TX-ASC-20261111-018` | 2026-11-11 | Branch · The talk | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 268 | `TX-ASC-20261111-019` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 269 | `TX-ASC-20261111-020` | 2026-11-11 | Branch · The talk | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 270 | `TX-ASC-20261111-021` | 2026-11-11 | Branch · The talk | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 271 | `TX-ASC-20261111-022` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 272 | `TX-ASC-20261111-023` | 2026-11-11 | Branch · The talk | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 273 | `TX-ASC-20261111-024` | 2026-11-11 | Branch · The talk | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 274 | `TX-ASC-20261111-025` | 2026-11-11 | Branch · The talk | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 275 | `TX-ASC-20261111-026` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 276 | `TX-ASC-20261111-027` | 2026-11-11 | Branch · The talk | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 277 | `TX-ASC-20261111-028` | 2026-11-11 | Branch · The talk | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 278 | `TX-ASC-20261111-029` | 2026-11-11 | Branch · The talk | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 279 | `TX-ASC-20261111-030` | 2026-11-11 | Branch · The talk — owner-appended tail | 2 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 280 | `TX-ASC-20261111-031` | 2026-11-11 | Branch · The talk | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 281 | `TX-ASC-20261112-001` | 2026-11-12 | They're back | 29 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 282 | `TX-ASC-20261112-002` | 2026-11-12 | They're back | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 283 | `TX-ASC-20261112-003` | 2026-11-12 | They're back | 38 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 284 | `TX-ASC-20261112-004` | 2026-11-12 | They're back | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 285 | `TX-ASC-20261112-005` | 2026-11-12 | They're back | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 286 | `TX-ASC-20261112-006` | 2026-11-12 | They're back | 31 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 287 | `TX-ASC-20261112-007` | 2026-11-12 | They're back | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 288 | `TX-ASC-20261112-008` | 2026-11-12 | They're back | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 289 | `TX-ASC-20261112-009` | 2026-11-12 | They're back | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 290 | `TX-ASC-20261112-010` | 2026-11-12 | They're back | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 291 | `TX-ASC-20261112-011` | 2026-11-12 | They're back | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 292 | `TX-ASC-20261112-012` | 2026-11-12 | They're back | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 293 | `TX-ASC-20261112-013` | 2026-11-12 | They're back | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 294 | `TX-ASC-20261112-014` | 2026-11-12 | They're back | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 295 | `TX-ASC-20261112-015` | 2026-11-12 | They're back | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 296 | `TX-ASC-20261112-016` | 2026-11-12 | They're back | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 297 | `TX-ASC-20261112-017` | 2026-11-12 | They're back | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 298 | `TX-ASC-20261112-018` | 2026-11-12 | They're back | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 299 | `TX-ASC-20261112-019` | 2026-11-12 | They're back | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 300 | `TX-ASC-20261112-020` | 2026-11-12 | They're back | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 301 | `TX-ASC-20261112-021` | 2026-11-12 | They're back | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 302 | `TX-ASC-20261112-022` | 2026-11-12 | Live capture CAP-ASC-20261112-000117 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 303 | `TX-ASC-20261112-023` | 2026-11-12 | Resume Pathweave Roleplay | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 304 | `TX-ASC-20261112-024` | 2026-11-12 | Resume Pathweave Roleplay | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 305 | `TX-ASC-20261112-025` | 2026-11-12 | Resume Pathweave Roleplay | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 306 | `TX-ASC-20261112-026` | 2026-11-12 | Resume Pathweave Roleplay | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 307 | `TX-ASC-20261112-027` | 2026-11-12 | Resume Pathweave Roleplay | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 308 | `TX-ASC-20261112-028` | 2026-11-12 | Resume Pathweave Roleplay | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 309 | `TX-ASC-20261112-029` | 2026-11-12 | Resume Pathweave Roleplay | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 310 | `TX-ASC-20261112-030` | 2026-11-12 | Resume Pathweave Roleplay | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 311 | `TX-ASC-20261112-031` | 2026-11-12 | Resume Pathweave Roleplay | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 312 | `TX-ASC-20261112-032` | 2026-11-12 | Resume Pathweave Roleplay | 4 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 313 | `TX-ASC-20261112-033` | 2026-11-12 | Live capture CAP-ASC-20261112-000118 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 314 | `TX-ASC-20261112-034` | 2026-11-12 | Live capture CAP-ASC-20261112-000119 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 315 | `TX-ASC-20261112-035` | 2026-11-12 | Live capture CAP-ASC-20261112-000120 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 316 | `TX-ASC-20261113-001` | 2026-11-13 | Pathweave scene verification | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 317 | `TX-ASC-20261113-002` | 2026-11-13 | Pathweave scene verification | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 318 | `TX-ASC-20261113-003` | 2026-11-13 | Pathweave scene verification | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 319 | `TX-ASC-20261113-004` | 2026-11-13 | Pathweave scene verification | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 320 | `TX-ASC-20261113-005` | 2026-11-13 | Pathweave scene verification | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 321 | `TX-ASC-20261113-006` | 2026-11-13 | Pathweave scene verification | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 322 | `TX-ASC-20261113-007` | 2026-11-13 | Pathweave scene verification | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 323 | `TX-ASC-20261113-008` | 2026-11-13 | Pathweave scene verification | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 324 | `TX-ASC-20261113-009` | 2026-11-13 | Pathweave scene verification | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 325 | `TX-ASC-20261113-010` | 2026-11-13 | Pathweave scene verification | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 326 | `TX-ASC-20261113-011` | 2026-11-13 | Pathweave scene verification | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 327 | `TX-ASC-20261113-012` | 2026-11-13 | Live capture CAP-ASC-20261113-000121 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 328 | `TX-ASC-20261114-001` | 2026-11-14 | Automaton Targets Valdemar | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 329 | `TX-ASC-20261114-002` | 2026-11-14 | Automaton Targets Valdemar | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 330 | `TX-ASC-20261114-003` | 2026-11-14 | Automaton Targets Valdemar | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 331 | `TX-ASC-20261114-004` | 2026-11-14 | Automaton Targets Valdemar | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 332 | `TX-ASC-20261114-005` | 2026-11-14 | Automaton Targets Valdemar | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 333 | `TX-ASC-20261114-006` | 2026-11-14 | Automaton Targets Valdemar | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 334 | `TX-ASC-20261114-007` | 2026-11-14 | Automaton Targets Valdemar | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 335 | `TX-ASC-20261114-008` | 2026-11-14 | Automaton Targets Valdemar | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 336 | `TX-ASC-20261114-009` | 2026-11-14 | Automaton Targets Valdemar | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 337 | `TX-ASC-20261114-010` | 2026-11-14 | Automaton Targets Valdemar | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 338 | `TX-ASC-20261114-011` | 2026-11-14 | Automaton Targets Valdemar | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 339 | `TX-ASC-20261114-012` | 2026-11-14 | Automaton Targets Valdemar | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 340 | `TX-ASC-20261114-013` | 2026-11-14 | Automaton Targets Valdemar | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 341 | `TX-ASC-20261114-014` | 2026-11-14 | Automaton Targets Valdemar | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 342 | `TX-ASC-20261114-015` | 2026-11-14 | Automaton Targets Valdemar | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 343 | `TX-ASC-20261114-016` | 2026-11-14 | Automaton Targets Valdemar | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 344 | `TX-ASC-20261114-017` | 2026-11-14 | Automaton Targets Valdemar | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 345 | `TX-ASC-20261114-018` | 2026-11-14 | Automaton Targets Valdemar | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 346 | `TX-ASC-20261114-019` | 2026-11-14 | Automaton Targets Valdemar | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 347 | `TX-ASC-20261114-020` | 2026-11-14 | Automaton Targets Valdemar | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 348 | `TX-ASC-20261114-021` | 2026-11-14 | Automaton Targets Valdemar | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 349 | `TX-ASC-20261114-022` | 2026-11-14 | Automaton Targets Valdemar | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 350 | `TX-ASC-20261114-023` | 2026-11-14 | Automaton Targets Valdemar | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 351 | `TX-ASC-20261114-024` | 2026-11-14 | Automaton Targets Valdemar | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 352 | `TX-ASC-20261114-025` | 2026-11-14 | Automaton Targets Valdemar | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 353 | `TX-ASC-20261115-001` | 2026-11-15 | Pathweave Status Update | 35 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 354 | `TX-ASC-20261115-002` | 2026-11-15 | Pathweave Status Update | 33 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 355 | `TX-ASC-20261115-003` | 2026-11-15 | Pathweave Status Update | 52 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 356 | `TX-ASC-20261115-004` | 2026-11-15 | Pathweave Status Update | 45 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 357 | `TX-ASC-20261115-005` | 2026-11-15 | Pathweave Status Update | 29 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 358 | `TX-ASC-20261115-006` | 2026-11-15 | Pathweave Status Update | 2 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 359 | `TX-ASC-20261115-007` | 2026-11-15 | Live capture CAP-ASC-20261115-000122 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`)  **Discarded branch: never happened (owner, `ALT-SYNC-20261116-140`).** |
+| 360 | `TX-ASC-20261115-008` | 2026-11-15 | Live capture CAP-ASC-20261115-000123 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`)  **Discarded branch: never happened (owner, `ALT-SYNC-20261116-140`).** |
+| 361 | `TX-ASC-20261115-009` | 2026-11-15 | Live capture CAP-ASC-20261115-000124 | 2 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 362 | `TX-ASC-20261115-010` | 2026-11-15 | Live capture CAP-ASC-20261115-000125 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 363 | `TX-ASC-20261115-011` | 2026-11-15 | Live capture CAP-ASC-20261115-000126 | 25 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 364 | `TX-ASC-20261115-012` | 2026-11-15 | Live capture CAP-ASC-20261115-000127 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 365 | `TX-ASC-20261115-013` | 2026-11-15 | Live capture CAP-ASC-20261115-000128 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 366 | `TX-ASC-20261115-014` | 2026-11-15 | Live capture CAP-ASC-20261115-000129 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 367 | `TX-ASC-20261115-015` | 2026-11-15 | Live capture CAP-ASC-20261115-000130 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 368 | `TX-ASC-20261115-016` | 2026-11-15 | Live capture CAP-ASC-20261115-000131 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 369 | `TX-ASC-20261115-017` | 2026-11-15 | Live capture CAP-ASC-20261115-000132 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 370 | `TX-ASC-20261115-018` | 2026-11-15 | Live capture CAP-ASC-20261115-000133 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 371 | `TX-ASC-20261115-019` | 2026-11-15 | Live capture CAP-ASC-20261115-000134 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 372 | `TX-ASC-20261115-020` | 2026-11-15 | Live capture CAP-ASC-20261115-000135 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 373 | `TX-ASC-20261115-021` | 2026-11-15 | Pathweave status | 28 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 374 | `TX-ASC-20261115-022` | 2026-11-15 | Pathweave status | 19 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 375 | `TX-ASC-20261115-023` | 2026-11-15 | Pathweave status | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 376 | `TX-ASC-20261115-024` | 2026-11-15 | Pathweave status | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 377 | `TX-ASC-20261115-025` | 2026-11-15 | Pathweave status | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 378 | `TX-ASC-20261115-026` | 2026-11-15 | Pathweave status | 32 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 379 | `TX-ASC-20261115-027` | 2026-11-15 | Pathweave status | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 380 | `TX-ASC-20261115-028` | 2026-11-15 | Pathweave status | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 381 | `TX-ASC-20261115-029` | 2026-11-15 | Pathweave status | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 382 | `TX-ASC-20261115-030` | 2026-11-15 | Pathweave status | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 383 | `TX-ASC-20261116-001` | 2026-11-16 | Pathweave Status Update | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 384 | `TX-ASC-20261116-002` | 2026-11-16 | Pathweave Status Update | 41 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 385 | `TX-ASC-20261116-003` | 2026-11-16 | Pathweave status (owner-supplied gap repair) | 1 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 386 | `TX-ASC-20261116-004` | 2026-11-16 | Live capture CAP-ASC-20261116-000136 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 387 | `TX-ASC-20261116-005` | 2026-11-16 | Live capture CAP-ASC-20261116-000137 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 388 | `TX-ASC-20261116-006` | 2026-11-16 | Branch · Pathweave status update | 33 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 389 | `TX-ASC-20261116-007` | 2026-11-16 | Branch · Pathweave status update | 45 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 390 | `TX-ASC-20261116-008` | 2026-11-16 | Branch · Pathweave status update | 52 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 391 | `TX-ASC-20261116-009` | 2026-11-16 | Branch · Pathweave status update | 43 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 392 | `TX-ASC-20261116-010` | 2026-11-16 | Branch · Pathweave status update | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 393 | `TX-ASC-20261116-011` | 2026-11-16 | Branch · Pathweave status update | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 394 | `TX-ASC-20261116-012` | 2026-11-16 | Branch · Pathweave status update | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 395 | `TX-ASC-20261116-013` | 2026-11-16 | Branch · Pathweave status update | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 396 | `TX-ASC-20261116-014` | 2026-11-16 | Branch · Pathweave status update | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 397 | `TX-ASC-20261116-015` | 2026-11-16 | Branch · Pathweave status update | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 398 | `TX-ASC-20261116-016` | 2026-11-16 | Live capture CAP-ASC-20261116-000138 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 399 | `TX-ASC-20261116-017` | 2026-11-16 | Live capture CAP-ASC-20261116-000139 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 400 | `TX-ASC-20261116-018` | 2026-11-16 | Live capture CAP-ASC-20261116-000140 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 401 | `TX-ASC-20261116-019` | 2026-11-16 | Live capture CAP-ASC-20261116-000141 | 20 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 402 | `TX-ASC-20261117-001` | 2026-11-17 | Live capture CAP-ASC-20261117-000142 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 403 | `TX-ASC-20261117-002` | 2026-11-17 | Pathweave Refresh | 38 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 404 | `TX-ASC-20261117-003` | 2026-11-17 | Pathweave Refresh | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 405 | `TX-ASC-20261117-004` | 2026-11-17 | Pathweave Refresh | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 406 | `TX-ASC-20261117-005` | 2026-11-17 | Pathweave Refresh | 32 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 407 | `TX-ASC-20261117-006` | 2026-11-17 | Pathweave Refresh | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 408 | `TX-ASC-20261117-007` | 2026-11-17 | Pathweave Refresh | 4 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 409 | `TX-ASC-20261117-008` | 2026-11-17 | Live capture CAP-ASC-20261117-000143 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 410 | `TX-ASC-20261117-009` | 2026-11-17 | Live capture CAP-ASC-20261117-000144 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 411 | `TX-ASC-20261117-010` | 2026-11-17 | Live capture CAP-ASC-20261117-000145 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 412 | `TX-ASC-20261117-011` | 2026-11-17 | Live capture CAP-ASC-20261117-000146 | 40 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 413 | `TX-ASC-20261117-012` | 2026-11-17 | Live capture CAP-ASC-20261117-000147 | 14 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 414 | `TX-ASC-20261117-013` | 2026-11-17 | Live capture CAP-ASC-20261117-000148 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 415 | `TX-ASC-20261117-014` | 2026-11-17 | Live capture CAP-ASC-20261117-000149 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 416 | `TX-ASC-20261117-015` | 2026-11-17 | Refresh status update | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 417 | `TX-ASC-20261117-016` | 2026-11-17 | Refresh status update | 25 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 418 | `TX-ASC-20261117-017` | 2026-11-17 | Refresh status update | 25 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 419 | `TX-ASC-20261117-018` | 2026-11-17 | Refresh status update | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 420 | `TX-ASC-20261117-019` | 2026-11-17 | Refresh status update | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 421 | `TX-ASC-20261117-020` | 2026-11-17 | Refresh status update | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 422 | `TX-ASC-20261117-021` | 2026-11-17 | Refresh status update | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 423 | `TX-ASC-20261117-022` | 2026-11-17 | Refresh status update | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 424 | `TX-ASC-20261117-023` | 2026-11-17 | Refresh status update | 32 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 425 | `TX-ASC-20261117-024` | 2026-11-17 | Refresh status update | 27 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 426 | `TX-ASC-20261118-001` | 2026-11-18 | Live capture CAP-ASC-20261118-000150 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 427 | `TX-ASC-20261118-002` | 2026-11-18 | Live capture CAP-ASC-20261118-000151 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 428 | `TX-ASC-20261118-003` | 2026-11-18 | Live capture CAP-ASC-20261118-000152 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 429 | `TX-ASC-20261118-004` | 2026-11-18 | Live capture CAP-ASC-20261118-000153 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 430 | `TX-ASC-20261118-005` | 2026-11-18 | Live capture CAP-ASC-20261118-000154 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 431 | `TX-ASC-20261118-006` | 2026-11-18 | Live capture CAP-ASC-20261118-000155 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 432 | `TX-ASC-20261118-007` | 2026-11-18 | Live capture CAP-ASC-20261118-000156 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 433 | `TX-ASC-20261118-008` | 2026-11-18 | Live capture CAP-ASC-20261118-000157 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 434 | `TX-ASC-20261118-009` | 2026-11-18 | Live capture CAP-ASC-20261118-000158 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 435 | `TX-ASC-20261118-010` | 2026-11-18 | Live capture CAP-ASC-20261118-000159 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 436 | `TX-ASC-20261118-011` | 2026-11-18 | Live capture CAP-ASC-20261118-000160 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 437 | `TX-ASC-20261118-012` | 2026-11-18 | Live capture CAP-ASC-20261118-000161 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 438 | `TX-ASC-20261118-013` | 2026-11-18 | Live capture CAP-ASC-20261118-000162 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 439 | `TX-ASC-20261118-014` | 2026-11-18 | Live capture CAP-ASC-20261118-000163 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 440 | `TX-ASC-20261118-015` | 2026-11-18 | Refresh successful | 37 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 441 | `TX-ASC-20261118-016` | 2026-11-18 | Refresh successful | 21 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 442 | `TX-ASC-20261118-017` | 2026-11-18 | Refresh successful | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 443 | `TX-ASC-20261118-018` | 2026-11-18 | Refresh successful | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 444 | `TX-ASC-20261118-019` | 2026-11-18 | Refresh successful | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 445 | `TX-ASC-20261118-020` | 2026-11-18 | Refresh successful | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 446 | `TX-ASC-20261118-021` | 2026-11-18 | Refresh successful | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 447 | `TX-ASC-20261118-022` | 2026-11-18 | Refresh successful | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 448 | `TX-ASC-20261118-023` | 2026-11-18 | Refresh successful | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 449 | `TX-ASC-20261118-024` | 2026-11-18 | Refresh successful | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 450 | `TX-ASC-20261118-025` | 2026-11-18 | Live capture CAP-ASC-20261118-000164 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 451 | `TX-ASC-20261118-026` | 2026-11-18 | Live capture CAP-ASC-20261118-000165 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 452 | `TX-ASC-20261118-027` | 2026-11-18 | Live capture CAP-ASC-20261118-000166 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 453 | `TX-ASC-20261118-028` | 2026-11-18 | Refresh completed | 27 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 454 | `TX-ASC-20261118-029` | 2026-11-18 | Refresh completed | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 455 | `TX-ASC-20261118-030` | 2026-11-18 | Refresh completed | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 456 | `TX-ASC-20261118-031` | 2026-11-18 | Refresh completed | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 457 | `TX-ASC-20261118-032` | 2026-11-18 | Refresh completed | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 458 | `TX-ASC-20261118-033` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 459 | `TX-ASC-20261118-034` | 2026-11-18 | Refresh completed | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 460 | `TX-ASC-20261118-035` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 461 | `TX-ASC-20261118-036` | 2026-11-18 | Refresh completed | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 462 | `TX-ASC-20261118-037` | 2026-11-18 | Refresh completed | 13 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 463 | `TX-ASC-20261118-038` | 2026-11-18 | Refresh completed | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 464 | `TX-ASC-20261118-039` | 2026-11-18 | Refresh completed | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 465 | `TX-ASC-20261118-040` | 2026-11-18 | Refresh completed | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 466 | `TX-ASC-20261118-041` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 467 | `TX-ASC-20261118-042` | 2026-11-18 | Refresh completed | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 468 | `TX-ASC-20261118-043` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 469 | `TX-ASC-20261118-044` | 2026-11-18 | Refresh completed | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 470 | `TX-ASC-20261118-045` | 2026-11-18 | Refresh completed | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 471 | `TX-ASC-20261118-046` | 2026-11-18 | Refresh completed | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 472 | `TX-ASC-20261118-047` | 2026-11-18 | Refresh completed | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 473 | `TX-ASC-20261119-001` | 2026-11-19 | Branch · Refresh completed | 53 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 474 | `TX-ASC-20261120-001` | 2026-11-20 | GitHub refresh summary | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 475 | `TX-ASC-20261120-002` | 2026-11-20 | GitHub refresh summary | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 476 | `TX-ASC-20261120-003` | 2026-11-20 | GitHub refresh summary | 25 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 477 | `TX-ASC-20261120-004` | 2026-11-20 | GitHub refresh summary | 27 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 478 | `TX-ASC-20261120-005` | 2026-11-20 | GitHub refresh summary | 19 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 479 | `TX-ASC-20261120-006` | 2026-11-20 | GitHub refresh summary | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 480 | `TX-ASC-20261120-007` | 2026-11-20 | GitHub refresh summary | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 481 | `TX-ASC-20261120-008` | 2026-11-20 | GitHub refresh summary | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 482 | `TX-ASC-20261120-009` | 2026-11-20 | GitHub refresh summary | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 483 | `TX-ASC-20261120-010` | 2026-11-20 | GitHub refresh summary | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 484 | `TX-ASC-20261120-011` | 2026-11-20 | GitHub refresh summary | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 485 | `TX-ASC-20261120-012` | 2026-11-20 | GitHub refresh summary | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 486 | `TX-ASC-20261120-013` | 2026-11-20 | GitHub refresh summary | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 487 | `TX-ASC-20261120-014` | 2026-11-20 | GitHub refresh summary | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 488 | `TX-ASC-20261120-015` | 2026-11-20 | GitHub refresh summary | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 489 | `TX-ASC-20261120-016` | 2026-11-20 | GitHub refresh summary | 5 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 490 | `TX-ASC-20261120-017` | 2026-11-20 | GitHub refresh summary | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 491 | `TX-ASC-20261120-018` | 2026-11-20 | GitHub refresh summary | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 492 | `TX-ASC-20261120-019` | 2026-11-20 | GitHub refresh summary | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 493 | `TX-ASC-20261120-020` | 2026-11-20 | GitHub refresh summary | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 494 | `TX-ASC-20261120-021` | 2026-11-20 | GitHub refresh summary | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 495 | `TX-ASC-20261120-022` | 2026-11-20 | GitHub refresh summary | 2 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 496 | `TX-ASC-20261120-023` | 2026-11-20 | GitHub refresh summary | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 497 | `TX-ASC-20261120-024` | 2026-11-20 | GitHub refresh summary | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 1093 | `TX-ASC-20261119-002` | 2026-11-19 | Live capture CAP-ASC-20261119-000167 | 17 retained messages in 1 shard(s); immutable live capture chunk; indexed by `ALT-SYNC-20261120-149` (overlaps `TX-ASC-20261120-002`/`-003`, callbacks 272–273) |
 | 498 | `TX-ASC-20261121-001` | 2026-11-21 | Kill a god? | 35 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 499 | `TX-ASC-20261121-002` | 2026-11-21 | Kill a god? | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 500 | `TX-ASC-20261121-003` | 2026-11-21 | Kill a god? | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |

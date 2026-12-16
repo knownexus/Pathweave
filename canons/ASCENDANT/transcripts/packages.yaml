@@ -2439,6 +2439,7 @@ packages:
     date: 2026-11-20
     manifest: transcripts/sessions/2026-11-20/TX-ASC-20261120-024/manifest.yaml
     semantic_index: done
+  - order: 1093
     id: TX-ASC-20261119-002
     date: 2026-11-19
     manifest: transcripts/sessions/2026-11-19/TX-ASC-20261119-002/manifest.yaml
