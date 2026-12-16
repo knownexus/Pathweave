@@ -602,5 +602,37 @@
 | EXP-ASC-0594 | Proposed: a multiversal competition for all Chosen | proposal | proposed | Phill; Umbra; Villy; Jake; Clara (to be consulted) | TX-ASC-20261214-001 #0323 |
 | EXP-ASC-0595 | Pancakes actualised from a future where Jake can cook | ability-test | completed | Phill; Jake; Clara; Villy; Umbra | TX-ASC-20261214-001 #0339 |
 | EXP-ASC-0596 | Proposed: a Transcendent pancake-making skill for Jake | proposal | proposed | Clara; Jake; Phill | TX-ASC-20261214-001 #0347 |
+| EXP-ASC-0597 | Jake's pancake reproduction from a plain reference sample | ability-test | completed | Jake; Phill; Villy; Clara; Umbra | TX-ASC-20261216-001 |
+| EXP-ASC-0598 | Jake tests his Causal Awareness against the Causal Fuckery waterslide | ability-test | ongoing | Jake; Phill; Villy; Clara; Umbra | TX-ASC-20261216-006 |
+| EXP-ASC-0599 | Prototype "Bell of Impending Hostilities" rings across Skyggen from the meeting room | demonstration | completed | Phill; Umbra; Caleb; Jake | TX-ASC-20261216-008 |
+| EXP-ASC-0600 | Phill's unauthorised-delegation test of the Skyggen branch | assessment | completed | Phill; Elin Svarte; Caleb; Jake; Umbra | TX-ASC-20261216-009 |
+| EXP-ASC-0601 | Character reference for Jake from Miyamoto (first contact) | assessment | completed | Phill; Miyamoto; Jake; Umbra; Caleb; Villy | TX-ASC-20261216-010 |
+| EXP-ASC-0602 | Phill's independent assessment of a Court operative on contract (Lyra) | assessment | ongoing | Phill (as Eric); Umbra; Caleb; Villy; Jake; Lyra | TX-ASC-20261216-013 |
+| EXP-ASC-0603 | Phill's everyday-prices quiz of the group | assessment | complete | Phill; Art; Eve; Mira; Caleb | TX-ASC-20261216-014 |
+| EXP-ASC-0604 | Phill's first divine quest, [A Restful Day], issued to the Thayne family and friends | ability-test | ongoing | Phill; Clara; Caleb; Umbra; Villy; Jake; Artemis; Eve; Art; Mira; Maja | TX-ASC-20261216-015 |
+| EXP-ASC-0605 | Audit of the GM's one-in-a-hundred plushie roll mechanic | assessment | complete | Phill (player); GM | TX-ASC-20261216-017 |
+| EXP-ASC-0606 | Phill's pocket-reality demonstration for the Wyrmgod and Eve | demonstration | ongoing | Phill; the Wyrmgod; Eve | TX-ASC-20261216-019 |
+| EXP-ASC-0607 | The demonstration reality crystals examined by the Wyrmgod and Eve | assessment | ongoing | Phill; the Wyrmgod; Eve | TX-ASC-20261216-020 |
+| EXP-ASC-0608 | Attribute-scale assessments in Villys, Wyrms and Phills | assessment | complete | Clara; Phill; the Wyrmgod; Caleb; Maja; Jake; Villy | TX-ASC-20261216-021 |
+| EXP-ASC-0609 | Calculation of the Absolute Regalia's standalone attribute capacity | assessment | complete | Phill; Clara; the Wyrmgod; Eve | TX-ASC-20261216-022 |
+| EXP-ASC-0610 | Jake's risk-identification exercise for the Nevermore sponsorship pilot | assessment | complete | Phill; Jake; Eve; Villy; Caleb | TX-ASC-20261216-023 |
+| EXP-ASC-0611 | Jake's dragon-shaped pancake and its System recognition | ability-test | complete | Jake; Clara; Villy; Aven; Phill | TX-ASC-20261216-024 |
+| EXP-ASC-0612 | Phill's scripted naturalist interview of Snoarix (hydra biology) | assessment | complete | Phill (as an amateur naturalist); Snoarix; Villy; Jake; Clara; Aven; Umbra; Art | TX-ASC-20261216-025 |
+| EXP-ASC-0613 | Snoarix's Identify examination of Jake's [Health Potion (Petty)] | assessment | ongoing | Snoarix; Jake; Phill; Villy; Clara; Duskleaf (by report) | TX-ASC-20261216-027 |
+| EXP-ASC-0614 | Phill reveals his divine Eidolon form to Snoarix | demonstration | ongoing | Phill; Snoarix; Villy; Jake; Umbra; Clara | TX-ASC-20261216-027 |
+| EXP-ASC-0615 | Phill becomes a genuine biological hydra (racial-embodiment test) | ability-test | complete | Phill; Snoarix; Aven; Villy; Jake; Clara; Art; Umbra | TX-ASC-20261216-028 |
+| EXP-ASC-0616 | Phill crafts and gifts a fundamental principle to Snoarix | demonstration | ongoing | Phill; Snoarix; Villy; Umbra; Aven | TX-ASC-20261216-029 |
+| EXP-ASC-0617 | Pebble Records test series: handling, suppression, spatial transport and self-stripping | assessment | complete | Phill; Villy; Adam; Clara; Eve; Umbra; Jake | TX-ASC-20261216-035 |
+| EXP-ASC-0618 | Frame-of-reference shift moves the multiverse, not the pebble | ability-test | complete | Phill; Villy; Clara; Eve; Adam; Maja; Jake; Artemis; Umbra; Wyrmgod; Minaga | TX-ASC-20261216-036 |
+| EXP-ASC-0619 | Moving Villy's divine realm 3 cm relative to reality, excluding a pebble and Minaga | ability-test | complete | Phill; Villy; Minaga; Wyrmgod; Saelira; Jake | TX-ASC-20261216-037 |
+| EXP-ASC-0620 | Reality-shift overlap collisions: wall, steel, Phill and Jake | ability-test | complete | Phill; Minaga; Jake; Villy; Wyrmgod; Eve; Clara; Umbra | TX-ASC-20261216-037 |
+| EXP-ASC-0621 | Phill repositions himself instead of reality; atemporal reality shift against Jake's bloodline | ability-test | complete | Phill; Jake; Clara; Wyrmgod; Villy; Minaga | TX-ASC-20261216-038 |
+| EXP-ASC-0622 | Atemporal approach: Phill boops and lightly cuts Jake outside time | ability-test | complete | Phill; Jake; Clara; Wyrmgod; Villy; Minaga; Umbra | TX-ASC-20261216-038 |
+| EXP-ASC-0623 | Removing time from a temporary reality: volunteers and Aeon as external observer | ability-test | complete | Phill; Aeon Clok; Umbra; Jake; Villy; Wyrmgod; Minaga; Eve; Clara | TX-ASC-20261216-039 |
+| EXP-ASC-0624 | Authority contest over time: Phill versus Aeon with an hourglass | assessment | complete | Phill; Aeon Clok; Clara; Wyrmgod; Villy; Minaga; Jake; Umbra | TX-ASC-20261216-040 |
+| EXP-ASC-0625 | Collective-Authority opposition and "negative specification" crystal tests | assessment | complete | Phill; Wyrmgod; Aeon; Villy; Clara; Jake; Minaga; Umbra | TX-ASC-20261216-041 |
+| EXP-ASC-0626 | The Primordial Egg Challenge and the "Ash" Chosen disguise | demonstration | ongoing | Phill (as "Ash"); Umbra; Aeon; Eversmile; Villy; Wyrmgod; Minaga; Jake; Clara | TX-ASC-20261216-042 |
+| EXP-ASC-0627 | Phill and Stormild exchange shared perception (wind and shadow) | demonstration | complete | Phill (as Ash, in Stormild's shadow); Stormild | TX-ASC-20261216-045 |
+| EXP-ASC-0628 | Phill teaches Rigoria to separate mana release from control (single-intent multi-construct casting) | demonstration | complete | Phill; Rigoria (Villy and Valdemar follow along) | TX-ASC-20261216-049 |
 
-596 entries.
+628 entries.

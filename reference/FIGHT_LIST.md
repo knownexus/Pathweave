@@ -283,5 +283,6 @@
 | FIGHT-ASC-0275 | The Pit of Minagi, round three: Phill vs. 2,333 Minagas (restricted) | battle | Phill vs. 2,333 Minagas (2,316 divine plus 17 mortal) | TX-ASC-20261214-001 #0050 |
 | FIGHT-ASC-0276 | The Pit of Minagi, round four: Umbra vs. 2,333 Minagas | battle | Umbra (unrestricted, concealed) vs. 2,333 Minagas | TX-ASC-20261214-001 #0074 |
 | FIGHT-ASC-0277 | Phill vs. Valdemar at matched conventional attributes, unrestricted | duel | Phill's combat body (1,000,000 threads, qualitative attributes, skills and Authorities unrestricted) vs. Valdemar (matched conventional attributes, divine power, Authority, axe) | TX-ASC-20261214-001 #0105 |
+| FIGHT-ASC-0278 | Eric (Phill's merchant body) vs. Lyra: the shop assassination attempt | ambush | Phill's merchant body "Eric" (disguised late D-grade, defensive bracelet) vs. Lyra (Court of Shadows operative on a contract) |  |
 
-277 fights.
+278 fights.
