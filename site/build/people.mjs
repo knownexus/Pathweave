@@ -20,13 +20,23 @@ const paragraphs = body => body.split(/\n\s*\n|\n(?=\s*- )/).map(p => p.replace(
 function payFor(docs, name) {
   if (!name) return [];
   const re = new RegExp(`^${name.split('/')[0]}\\b`);
-  return sections(docs.get(PAY) ?? '').filter(s => re.test(s.heading)).flatMap(s => bullets(s.body).flatMap(line => {
+  const own = h => re.test(h) || (name === 'Phill' && /Founder Director compensation/i.test(h));
+  return sections(docs.get(PAY) ?? '').filter(s => own(s.heading)).flatMap(s => [...status(s), ...bullets(s.body).flatMap(line => {
     if (!/\*\*.*\d.*\*\*/.test(line)) return [];
     const m = /^([^:*]{3,60}):\s*(.+)$/.exec(line);
     const value = text => plain(text).replace(/\.$/, '');
     if (m) return [{label: plain(m[1]), value: value(m[2])}];
-    return /budget/i.test(line) ? [{label: 'Company budget', value: value(/\*\*(.+?)\*\*/.exec(line)[1])}] : [];
-  }));
+    if (/budget/i.test(line)) return [{label: 'Company budget', value: value(/\*\*(.+?)\*\*/.exec(line)[1])}];
+    return /^(Remaining|Twenty|Contractual|Vesting)/i.test(plain(line)) ? [{label: 'Vesting', value: value(line)}] : [];
+  })]);
+}
+
+// Whether the terms above are signed, as far as the register says.
+function status(s) {
+  const value = /NOT signed/i.test(s.heading) ? 'Not signed'
+    : /pending/i.test(s.heading) ? 'Agreed, documentation pending'
+    : bullets(s.body).some(l => /^Signed( agreement)?\.$/i.test(l.trim())) ? 'Signed' : null;
+  return value ? [{label: 'Status', value}] : [];
 }
 
 function workFor(docs, post, holder) {

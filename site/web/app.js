@@ -45,7 +45,7 @@ ${s.details.map(d => `<p>${d.label ? `<b>${e(d.label)}.</b> ` : ''}${e(d.text)}<
 const titleCard = t => `<div class="card"><b>${e(t.name)}</b><p>${e(t.effect)}</p><div class="dim">${e(t.earned)}</div>${t.detail ? `<details><summary>Full text</summary><p style="white-space:pre-wrap">${e(t.detail.replace(/\*+/g, ''))}</p></details>` : ''}${src(t.source)}</div>`;
 const postCard = p => `<a class="card" href="#/post/${p.id}">${row(p.post, p.holder ? `<b>${e(p.holder)}</b>` : `<b class="warn">${p.offered ? 'Vacant, offer pending' : 'Vacant'}</b>`)}<div class="dim">${e(p.org)}</div></a>`;
 const staffCard = s => `<a class="card" href="${who(resolve(s.name) ?? s.name)}"><div class="row"><b>${e(s.name)}</b><span class="dim">${e(s.org)}${s.provisional ? ', provisional name' : ''}</span></div><div>${e(s.post)}</div></a>`;
-const personCard = c => `<a class="card ${gradeClass(c.grade)}" href="${who(c.name)}"><div class="row"><b>${e(c.name)}</b><span class="dim">${e([c.level && `level ${c.level}`, c.grade].filter(Boolean).join(', '))}</span></div><div class="dim">${e(c.race ?? D.staff.find(s => resolve(s.name) === c.name)?.post ?? '')}</div></a>`;
+const personCard = c => `<a class="card ${gradeClass(c.grade)}" href="${who(c.name)}"><div class="row"><b>${e(c.name)}</b><span class="dim">${e([c.level && `level ${c.level}${c.levelInvented ? ' (invented)' : ''}`, c.grade].filter(Boolean).join(', '))}</span></div><div class="dim">${e(c.race ?? D.staff.find(s => resolve(s.name) === c.name)?.post ?? '')}</div></a>`;
 const slotCard = (w, d, i) => `<a class="card" href="#/timetables?person=${encodeURIComponent(w.person)}&week=${w.week ?? w.block}"><div class="dim">${e(w.person)}, ${w.week ? `week ${w.week}` : 'block I'}, ${e(d.day)} ${e(w.periods[i])}</div>${e(d.cells[i])}</a>`;
 
 // ---------- filtered lists ----------
@@ -94,8 +94,9 @@ ${section('Ongoing and open items', p.work.map(w => `<div class="card">${link(w.
     if (c) {
       const facts = [['Level', c.level], ['Grade', c.grade], ['Race', c.race], ['Class', c.class], ['Profession', c.profession]].filter(f => f[1]);
       if (facts.length) h += `<div class="card ${gradeClass(c.grade)}">${facts.map(([k, v]) => row(k, e(v))).join('')}</div>`;
+      if (c.levelInvented) h += '<p class="warn">The level is an invented placeholder.</p>';
       if (c.statsNote) h += `<p class="dim">${e(c.statsNote)}</p>`;
-      if (c.attributes.length) h += `<h2>Attributes</h2>${c.invented ? '<p class="warn">Invented placeholder values; later play may change them.</p>' : ''}<div class="card">${c.attributes.map(a => row(a.name, `<b>${e(a.value)}</b>`)).join('')}</div>`;
+      if (c.attributes.length) h += `<h2>Attributes</h2>${c.invented ? '<p class="warn">Invented placeholder values, and the resources worked out from them; later play may change them.</p>' : ''}<div class="card">${c.attributes.map(a => row(a.name, `<b>${e(a.value)}</b>`)).join('')}</div>`;
       if (c.resources.length || c.extra?.length) h += `<h2>Resources and other figures</h2><div class="card">${[...c.resources, ...(c.extra ?? [])].map(a => row(a.name, e(a.value))).join('')}</div>`;
       if (!facts.length && !c.statsNote) h += '<p class="dim">No level or attributes recorded.</p>';
     }

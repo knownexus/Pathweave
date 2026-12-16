@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 export const PRIVATE = /private|preferences|intimacy|sexual/i;
-const heading = line => /^(#{1,6})\s+(.*)$/.exec(line);
+const heading = line => /^ {0,3}(#{1,6})\s+(.*)$/.exec(line);
 
 // Keeps or drops whole heading blocks: a block runs until the next heading of the same or higher level.
 function blocks(text, matches, keep) {
@@ -18,7 +18,13 @@ function blocks(text, matches, keep) {
   return out.join('\n');
 }
 
-export const stripPrivate = text => blocks(text.replace(/\r\n?/g, '\n'), h => PRIVATE.test(h), false);
+// Setext headings and bold lines used as headings are rewritten as # headings, so one rule covers them.
+const headings = text => text
+  .replace(/^(?![ \t]*[-|#>*])(.*\S.*)\n(=+|-{3,})[ \t]*$/gm, (m, title, rule) => `${rule[0] === '=' ? '#' : '##'} ${title.trim()}`)
+  .replace(/^\*\*([^*\n]+)\*\*[ \t]*$/gm, (m, title) => (PRIVATE.test(title) ? `###### ${title}` : m));
+
+export const stripPrivate = text => blocks(headings(text.replace(/\r\n?/g, '\n')), h => PRIVATE.test(h), false)
+  .replace(/<details[^>]*>\s*<summary>(?:(?!<\/summary>).)*?(?:private|preferences|intimacy|sexual)[\s\S]*?<\/details>/gi, '');
 
 function unlisted(base, listed) {
   const dir = d => fs.existsSync(path.join(base, d)) ? fs.readdirSync(path.join(base, d)).filter(f => f.endsWith('.md')) : [];
@@ -31,7 +37,8 @@ function unlisted(base, listed) {
   ].filter(f => /(_Character_Sheet|_System_Profile|_cover_of_[^/]*)\.md$/.test(f) && !listed.has(f));
 }
 
-export function loadSources(root, {files, only = {}, cut = []}) {
+export function loadSources(root, {files, only = {}, cut = [], dropLines = []}) {
+  const drop = dropLines.map(p => new RegExp(p, 'i'));
   const base = path.resolve(root, 'canons/ASCENDANT');
   const docs = new Map();
   for (const file of files) {
@@ -46,9 +53,11 @@ export function loadSources(root, {files, only = {}, cut = []}) {
     if (only[file]) {
       for (const name of only[file])
         if (!text.split('\n').some(l => heading(l)?.[2].trim() === name)) throw new Error(`${file}: heading "${name}" not found`);
-      text = blocks(text, h => only[file].includes(h.trim()), true).replace(/\n*$/, '\n');
+      // Only up to the end of the first table: older figures follow it under the same heading.
+      text = blocks(text, h => only[file].includes(h.trim()), true).replace(/(\n\|[^\n]*)\n(?!\|)[\s\S]*$/, '$1').replace(/\n*$/, '\n');
     }
     if (file.endsWith('.md')) text = stripPrivate(text);
+    if (drop.length) text = text.split('\n').filter(line => !drop.some(re => re.test(line))).join('\n');
     if (!text.trim()) throw new Error(`publish.json: nothing left of ${file} after removing private sections`);
     docs.set(file, text);
   }

@@ -129,5 +129,23 @@
    "file": "character_sheets/current/Art_Character_Sheet.md",
    "text": "; a private roleplay dynamic with Phill in which she is deferential and submissive, without changing her overall personality"
   }
+ ],
+ "dropLines": [
+  "ma['’]am\\b",
+  "little[- ]elf",
+  "good girl",
+  "huntress/trainee",
+  "role[- ]revers(ed|al)",
+  "private (nickname/dynamic|affectionate dynamic|dynamic)",
+  "24/7 agreement",
+  "sexual (preference|encounter|interest)",
+  "consensual preference for",
+  "interest in consensual role ?play",
+  "role-?play (premise|scenario|fantasy)",
+  "fantasy premise",
+  "details of this roleplay",
+  "captor/prisoner",
+  "authority role-?play",
+  "further physical step"
  ]
 }

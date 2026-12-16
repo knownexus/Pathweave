@@ -15,9 +15,9 @@ test('post statuses, scope, pay and offers', () => {
     [['People', 'Art', 'held', false], ['Production', null, 'vacant', false], ['Operations', null, 'offer pending', true]]);
   assert.deepEqual(p[0].responsibilities, ['recruitment', 'welfare']);
   assert.equal(p[0].description, 'Art leads rest.');
-  assert.deepEqual(p[0].pay.map(x => [x.label, x.value]), [['Salary', '300,000 Credits/year'], ['Company budget', '200,000 Credits/year People budget']]);
+  assert.deepEqual(p[0].pay.map(x => [x.label, x.value]), [['Status', 'Signed'], ['Salary', '300,000 Credits/year'], ['Company budget', '200,000 Credits/year People budget']]);
   assert.equal(p[1].pay.length, 0);
-  assert.equal(p[2].pay[0].value, '300,000 Credits/year');
+  assert.deepEqual(p[2].pay.map(x => x.value), ['Not signed', '300,000 Credits/year']);
 });
 test('real posts', () => {
   const p = parsePosts(real());

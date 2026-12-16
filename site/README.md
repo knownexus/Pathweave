@@ -14,6 +14,7 @@ Add its path (relative to `canons/ASCENDANT/`) to `files` in `publish.json`. Any
 stays off the site. The build warns about character sheets that are not listed.
 
 - Sections whose heading mentions private, preferences, intimacy or sexual are removed.
+- `dropLines` removes every line, in every file, matching one of its patterns.
 - `cut` removes an exact passage from a file. `only` publishes just the named sections.
 - Private wording in ordinary text is **not** detected.
 

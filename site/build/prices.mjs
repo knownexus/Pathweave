@@ -21,18 +21,20 @@ const IGNORED = ['Grade|Ring Common capacity', 'Rarity|Capacity ×', 'Example|Vo
 const costStatus = c => c == null ? null : /\bTBD\b/i.test(c) ? 'tbd' : /\sV$/.test(c) ? 'verified' : c.startsWith('~') ? 'estimate' : 'unmarked';
 
 function catalogue(docs) {
-  const bySku = new Map();
+  const found = new Map();
   for (const file of CATALOGUES) {
     for (const t of tables(docs.get(file) ?? '')) {
       const sku = t.headers.indexOf('SKU'), fn = t.headers.indexOf('Function');
-      if (sku < 0) continue;
+      const name = t.headers.findIndex(h => NAME.includes(h));
+      if (sku < 0 && name < 0) continue;
       for (const row of t.rows) {
-        const text = (fn >= 0 && plain(row[fn] ?? '')) || t.before;
-        if (text) bySku.set(plain(row[sku]), text);
+        const text = (fn >= 0 && plain(row[fn] ?? '')) || t.before || t.after;
+        if (!text) continue;
+        for (const i of [sku, name]) if (i >= 0 && plain(row[i] ?? '')) found.set(plain(row[i]).toLowerCase(), text);
       }
     }
   }
-  return bySku;
+  return found;
 }
 
 export function parsePrices(docs) {
@@ -60,7 +62,7 @@ export function parsePrices(docs) {
           grade: cell(grade), rarity: cell(rarity), priceLabel: t.headers[price], price: cell(price),
           cost: cell(cost), costStatus: costStatus(cell(cost)),
           // Reference price tables carry section-wide caveats, not item descriptions.
-          description: set === 'reference' ? null : cell(desc) ?? t.after ?? described.get(code) ?? null,
+          description: set === 'reference' ? null : cell(desc) ?? t.after ?? described.get((code ?? title).toLowerCase()) ?? null,
           extra: Object.fromEntries(t.headers.map((h, i) => [h, i]).filter(([h, i]) => !used.has(i) && h !== '#' && cell(i)).map(([h, i]) => [h, cell(i)])),
           source: {file, heading: t.heading},
         });

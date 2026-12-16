@@ -13,6 +13,9 @@ import {parseCharacters, parseRelationships, parseMoney, parseOrder} from './rec
 const WEB = fileURLToPath(new URL('../web/', import.meta.url));
 const escape = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
+// Only bare folds and emphasis survive; a tag with any attribute but `open` is shown as text.
+export const sanitize = html => html.replace(/<(?!(?:\/?(?:summary|b|i|br|sub|sup)|\/details|details(?: open)?)\s*\/?>|!--)/gi, '&lt;');
+
 // Links to published files stay inside the site; anything else becomes plain text.
 function renderer(docs, file) {
   const marked = new Marked();
@@ -25,7 +28,7 @@ function renderer(docs, file) {
     },
     image({text}) { return escape(text ?? ''); },
     // The sheets use <details> folds; keep those, and escape any other raw HTML that could load or link.
-    html({text}) { return text.replace(/<(?!\/?(details|summary|b|i|br|sub|sup)\b|!--)/gi, '&lt;'); },
+    html({text}) { return sanitize(text); },
   }});
   return text => marked.parse(text.replace(/<!--[\s\S]*?-->/g, ''));
 }

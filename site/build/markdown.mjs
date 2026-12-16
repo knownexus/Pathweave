@@ -44,7 +44,15 @@ export function tables(text) {
       const above = [];
       while (k >= 0 && body[k].trim() && !/^(\||\*|<|-{3})/.test(body[k])) above.unshift(body[k--]);
       const headers = splitRow(line), rows = [];
-      for (i += 2; body[i]?.startsWith('|'); i++) rows.push(splitRow(body[i]));
+      const isRule = l => /^\|[\s:|-]+\|\s*$/.test(l ?? '');
+      for (i += 2; i < body.length; i++) {
+        if (body[i].startsWith('|')) { rows.push(splitRow(body[i])); continue; }
+        // A stray blank line does not end a table, unless a new header follows it.
+        let j = i;
+        while (j < body.length && !body[j].trim()) j++;
+        if (j === i || !body[j]?.startsWith('|') || isRule(body[j + 1])) break;
+        i = j - 1;
+      }
       let j = i;
       while (j < body.length && !body[j].trim()) j++;
       const prose = [];

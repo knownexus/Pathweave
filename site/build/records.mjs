@@ -18,7 +18,7 @@ const nameOf = file => {
 };
 
 const blank = () => ({level: null, grade: null, race: null, class: null, profession: null,
-  attributes: [], resources: [], invented: false, statsNote: null});
+  attributes: [], resources: [], invented: false, levelInvented: false, statsNote: null});
 
 function profileStats(text) {
   const out = blank();
@@ -27,7 +27,8 @@ function profileStats(text) {
       for (const [field, value] of t.rows.map(r => r.map(plain))) {
         if (field === 'Race') {
           out.race = value;
-          out.level = /Level\s*([\d,]+)/.exec(value)?.[1] ?? null;
+          out.level = /Level\s*\**\s*([\d,]+)/.exec(value)?.[1] ?? null;
+          out.levelInvented = /\[I[\]\s,]/.test(value) || /Levels.*\[I\]/.test(t.heading);
           out.grade = /\(([A-GS])(?:-grade)?\)/.exec(value)?.[1] ?? null;
         }
         if (field === 'Class') out.class = value;
@@ -128,7 +129,7 @@ export function parseOrder(docs) {
     .flatMap(t => t.rows.map(r => ({persona: plain(r[0]), wornBy: plain(r[1])})));
   if (docs.has(PERSONAS) && !personas.length) throw new Error(`${PERSONAS}: no personas found`);
   const terms = (docs.get(GLOSSARY) ?? '').split('\n').flatMap(line => {
-    const m = /^\*\*(.+?)\*\*\s*—\s*(.+)$/.exec(line);
+    const m = /^(?:[-*] )?\*\*(.+?)\*\*\s*(?:—|:)\s*(.+)$/.exec(line);
     return m && ORDER.test(line) ? [{term: plain(m[1]), text: plain(m[2])}] : [];
   });
   const people = parseCharacters(docs).filter(c => c.kind === 'character' && c.file && ORDER.test(docs.get(c.file)))
