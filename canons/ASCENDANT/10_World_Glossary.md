@@ -849,3 +849,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **[Daddy (Divine)]** — a joke title proposed by Umbra (0302). Not awarded.
 - **kiloJake, milliJake, semi-attoPhill** — joke units from Day 113 (0067–0070); see `08`.
 - **Pancrete** (already canon): Eve's pancake, archived as Specimen 001 (`character_sheets/00_VOICE_BLOCKS.md`).
+
+## 16 Dec export additions (`ALT-SYNC-20261216-226`)
+- **Luke Thayne** — the unborn son of Phill and Umbra, confirmed Day 114; racial identity not yet stabilised; "Light born of shadow". See `01`.
+- **Little Luke** — a family plushie reserved but not yet made (`TX-ASC-20261216-016`).
+- **Professor Moustachio** — Villy's fake-moustache cover at the pool, dropped for Maltheris on Day 114 (he revealed himself as Vilastromoz).

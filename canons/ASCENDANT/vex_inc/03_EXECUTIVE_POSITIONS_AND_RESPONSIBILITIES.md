@@ -20,7 +20,7 @@ The separate **Finance & Audit Director** board seat is vacant and is an oversig
 
 ## Operations
 
-**Current dedicated executive:** vacant.
+**Current dedicated executive:** vacant. **Offer pending (16 Dec, `ALT-SYNC-20261216-226`): Umbra** was offered Head of Operations on Day 114 evening and accepted in principle, subject to contract review; see `08_OPEN_CORPORATE_ITEMS.md` and `04_COMPENSATION_AND_OWNERSHIP.md`. Not signed, so she is not yet the holder.
 
 Established scope:
 - company-wide execution;

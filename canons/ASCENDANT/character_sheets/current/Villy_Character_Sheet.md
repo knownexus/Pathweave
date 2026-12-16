@@ -210,3 +210,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 14 Dec 2026 (`ALT-SYNC-20261214-224`; `TX-ASC-20261214-001`, Day 113 late afternoon to Day 114 morning)
 - Round one (Villy, 1,238) is the Pit's benchmark; he predicted 8 minutes for round three. He saw Simulation Run 02 and the technique's development (drift corrected, `08`). Jake's ceiling pancake; "Eve's Pancrete" and Specimen 001. Villy adds no concealment and no Stride to the one-thread rematch rules.
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-226`; `TX-ASC-20261216-005`)
+- **Revealed himself as Vilastromoz, the Malefic Viper** to Maltheris (and Kaelen and Serana present) by dropping the "Professor Moustachio" moustache and sunglasses. Vex: Strategy & Development Executive (recommended the hybrid Nevermore sponsorship approach, `vex_inc/08`). Told of Luke Thayne.

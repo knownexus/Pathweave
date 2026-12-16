@@ -60,3 +60,7 @@ Clara chose Phill as a brother rather than uncle; Jake welcomed her as his siste
 
 ## 14 Dec 2026 (`ALT-SYNC-20261214-224`; `TX-ASC-20261214-001`, Day 113 late afternoon to Day 114 morning)
 - Timed round three (00:54.87), counted every round, applied the Minaga-mean attribute limits, and displayed Phill's attributes to Minaga with the Project Qualitative Ascendancy exchange on his request. Awards no Records for actualised-future pancakes; offers Jake a pancake skill; to be consulted on a Chosen competition and conception confirmation. In a dressing gown at breakfast.
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-226`; `TX-ASC-20261216-006`, `-007`, `-016`, `-019`)
+- **Confirmed Umbra's pregnancy** (Day 114): a boy; his racial identity is not yet stabilised; she monitors his development and advises Umbra alcohol-free for now.
+- **Disclosed as the System** to Maltheris, Kaelen and Serana and to the Wyrmgod ("I'm the System. Clara is my name"); Lydia is the other multiverse's System, a separate individual. She invited the Wyrmgod to tea, just the two of them.

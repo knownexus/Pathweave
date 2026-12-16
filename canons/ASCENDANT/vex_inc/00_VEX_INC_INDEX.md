@@ -51,7 +51,7 @@ Current senior management:
 - Arnold — Head of Research & Development.
 - Phill — Founder Director; no longer the sole operational Finance holder after Morenaga's appointment.
 
-General Operations and Production & Manufacturing executive leadership are not currently filled in the supplied/current canon.
+General Operations and Production & Manufacturing executive leadership are not currently filled in the supplied/current canon. **Umbra has been offered Head of Operations and accepted in principle, subject to contract (Day 114, `ALT-SYNC-20261216-226`); unsigned.** Jake also owns the product-authentication and equipment-safety workstreams.
 
 ## CP012 finance / R&D currentization
 
