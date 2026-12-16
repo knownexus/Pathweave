@@ -117,7 +117,16 @@
   "character_sheets/system_profiles/Jake_Thayne_System_Profile.md",
   "character_sheets/system_profiles/Mira_System_Profile.md",
   "character_sheets/system_profiles/Miranda_Wells_System_Profile.md",
-  "character_sheets/system_profiles/Morenaga_System_Profile.md"
+  "character_sheets/system_profiles/Morenaga_System_Profile.md",
+  "economy/02_Canon_Economic_Anchors.md",
+  "economy/03_Salaries_Living_Costs_and_Tax.md",
+  "economy/05_High_Grade_Markets.md",
+  "economy/06_Materials_Crafting_and_Repairs.md",
+  "economy/07_Research_and_Facility_Budgets.md",
+  "economy/08_Conventional_Crafting_Times.md",
+  "genesis/11_Reality_Classes_Sizes_Pricing_Durability_and_Upgrades.md",
+  "genesis/12_Facility_Sizes_Proposal.md",
+  "finances/06_PERSONAL_MATERIAL_CATALOG.md"
  ],
  "only": {
   "02_Phill_Stat_Sheet.md": [

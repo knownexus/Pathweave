@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-export const PRIVATE = /private|preferences|intimacy|sexual/i;
+export const PRIVATE = /private(?!-laborator)|preferences|intimacy|sexual/i;
 const heading = line => /^ {0,3}(#{1,6})\s+(.*)$/.exec(line);
 
 // Keeps or drops whole heading blocks: a block runs until the next heading of the same or higher level.
