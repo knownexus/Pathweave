@@ -57,6 +57,27 @@ const staffCard = s => `<a class="card" href="${who(resolve(s.name) ?? s.name)}"
 const personCard = c => `<a class="card ${gradeClass(c.grade)}" href="${who(c.name)}"><div class="row"><b>${e(c.name)}</b><span class="dim">${e([c.level && `level ${c.level}${c.levelInvented ? ' (invented)' : ''}`, c.grade].filter(Boolean).join(', '))}</span></div><div class="dim">${e(c.race ?? D.staff.find(s => resolve(s.name) === c.name)?.post ?? '')}</div></a>`;
 const slotCard = (w, d, i) => `<a class="card" href="#/timetables?person=${encodeURIComponent(w.person)}&week=${w.week ?? w.block}"><div class="dim">${e(w.person)}, ${w.week ? `week ${w.week}` : 'block I'}, ${e(d.day)} ${e(w.periods[i])}</div>${e(d.cells[i])}</a>`;
 
+// ---------- compact lists ----------
+const day = iso => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
+const entryName = r => r.date ? `${day(r.date)}: ${r.title}` : r.title;
+function entry(r, open) {
+  const head = `<span class="what"><b>${e(r.title)}</b>${r.note ? `<span class="dim">${e(r.note)}</span>` : ''}</span>${r.date ? `<span class="cost dim">${day(r.date)}</span>` : ''}`;
+  if (!r.body.trim()) return `<div class="line"><div class="head">${head}</div></div>`;
+  return `<details class="line" ${open === r.heading ? 'open' : ''}><summary>${head}</summary><div class="more sheet">${r.body}${src(r.source)}</div></details>`;
+}
+function personLine(c) {
+  const post = D.staff.find(s => resolve(s.name) === c.name)?.post;
+  const held = D.posts.find(p => p.holder === c.name || c.aliases.includes(p.holder))?.post;
+  const facts = [c.raceShort, c.summary ?? (held ? `${held}, Vex Inc` : post)].filter(Boolean).join('. ');
+  return `<a class="line person ${gradeClass(c.grade)}" href="${who(c.name)}"><span class="what"><b>${e(c.name)}</b><span class="dim">${e(facts)}</span></span><span class="cost"><b>${e(c.level ? `Level ${c.level}` : c.grade === 'God' ? 'God' : '')}</b><span class="dim">${e([c.grade !== 'God' && c.grade && `grade ${c.grade}`, c.levelInvented && 'invented'].filter(Boolean).join(', '))}</span></span></a>`;
+}
+function personList(shown) {
+  const group = (title, list) => list.length ? `<h2>${title}</h2><div>${list.map(personLine).join('')}</div>` : '';
+  const gods = shown.filter(c => c.grade === 'God');
+  return group('With level and stats', shown.filter(c => c.grade !== 'God' && c.attributes.length))
+    + group('Gods', gods) + group('Everyone else', shown.filter(c => c.grade !== 'God' && !c.attributes.length));
+}
+
 // ---------- filtered lists ----------
 function filtered(title, route, query, rows, keys, card, list = shown => cards(shown.map(card))) {
   const chosen = Object.fromEntries(keys.map(([k]) => [k, query.get(k) ?? '']));
@@ -96,7 +117,7 @@ ${section('Open posts', open.map(postCard))}<p class="dim">ASCENDANT canon. Buil
   skills: q => filtered('Skills', 'skills', q, D.skills, [['rarity', 'Rarity'], ['track', 'Track'], ['status', 'Status']], skillCard)
     + section('Titles', D.titles.map(titleCard)),
   people: q => filtered('Vex Inc and staff', 'people', q, [...D.posts.map(p => ({...p, group: p.org, card: postCard(p)})), ...D.staff.map(s => ({...s, group: s.org, card: staffCard(s)}))], [['group', 'Organisation']], x => x.card),
-  characters: q => filtered('Characters', 'characters', q, people.map(c => ({...c, stats: c.attributes.length ? 'Has stats' : 'No stats'})), [['name', 'Name'], ['grade', 'Grade'], ['stats', 'Stats']], personCard),
+  characters: q => filtered('Characters', 'characters', q, people.map(c => ({...c, stats: c.attributes.length ? 'Has stats' : 'No stats'})), [['grade', 'Grade'], ['stats', 'Stats']], personCard, personList),
   post: (q, id) => {
     const p = D.posts.find(x => x.id === id);
     if (!p) return '<h1>Position not found</h1><p><a href="#/people">See all positions</a></p>';
@@ -114,6 +135,7 @@ ${section('Ongoing and open items', p.work.map(w => `<div class="card">${link(w.
     let h = `<h1>${e(name)}</h1>`;
     if (c) {
       const facts = [['Level', c.level], ['Grade', c.grade], ['Race', c.race], ['Class', c.class], ['Profession', c.profession]].filter(f => f[1]);
+      if (c.about) h += `<p>${link(c.about)}</p>`;
       if (facts.length) h += `<div class="card ${gradeClass(c.grade)}">${facts.map(([k, v]) => row(k, e(v))).join('')}</div>`;
       if (c.levelInvented) h += '<p class="warn">The level is an invented placeholder.</p>';
       if (c.statsNote) h += `<p class="dim">${e(c.statsNote)}</p>`;
@@ -130,7 +152,7 @@ ${section('Ongoing and open items', p.work.map(w => `<div class="card">${link(w.
     if (D.timetables.some(w => w.person === tt)) h += section('Timetable', [tile(`#/timetables?person=${encodeURIComponent(tt)}`, 'Open timetable')]);
     const first = name.split(' ')[0];
     h += section('Relationships', D.relationships.filter(r => new RegExp(`(?<!\\p{L})${first.replace(/\W/g, '')}(?!\\p{L})`, 'u').test(r.heading))
-      .map(r => tile(`#/relationships?open=${encodeURIComponent(r.heading)}`, e(r.heading))));
+      .filter(r => r.kind !== 'rules' && r.body.trim()).map(r => tile(`#/relationships?open=${encodeURIComponent(r.heading)}`, e(entryName(r)))));
     if (c) h += section('Sheets', [...new Set([c.file, c.profile].filter(Boolean))].map(f => sheetLink(f, f.includes('system_profiles') ? 'System profile' : 'Character sheet')));
     return h;
   },
@@ -146,7 +168,16 @@ ${section('Ongoing and open items', p.work.map(w => `<div class="card">${link(w.
 ${select('person', 'Person', persons.map(p => [p, p]), person)}${select('week', 'Week', mine.map(w => [key(w), w.week ? `Week ${w.week}` : 'Block I']), key(week))}${select('day', 'Day', week.days.map(d => [d.day, d.day]), day.day)}</div>
 ${day.cells.map((c, i) => `<div class="slot"><span>${e(week.periods[i])}</span><div class="card">${link(c)}</div></div>`).join('')}<p>${src(week.source)}</p>`;
   },
-  relationships: q => `<h1>Relationships</h1>${D.relationships.map(r => `<details class="card" ${r.pinned || q.get('open') === r.heading ? 'open' : ''}><summary><b>${e(r.heading)}</b></summary><div class="sheet">${r.body}</div>${src(r.source)}</details>`).join('')}`,
+  relationships: q => {
+    const person = q.get('person') ?? '', open = q.get('open');
+    const names = [...new Set(D.relationships.filter(r => r.kind === 'bond').flatMap(r => r.title.match(/\p{Lu}\p{L}+/gu) ?? []))].filter(n => resolve(n)).sort();
+    const mine = D.relationships.filter(r => !person || r.kind === 'rules' || new RegExp(`(?<!\\p{L})${person.replace(/\W/g, '')}(?!\\p{L})`, 'u').test(`${r.heading} ${r.body}`));
+    const of = kind => mine.filter(r => r.kind === kind && (r.body.trim() || !r.title.includes('&')));
+    const list = (title, items, hint = '') => items.length ? `<h2>${title}</h2>${hint}<div>${items.map(r => entry(r, open)).join('')}</div>` : '';
+    const updates = of('update').reverse().sort((a, b) => b.date.localeCompare(a.date));
+    return `<h1>Relationships</h1><div class="filters"><select data-route="relationships" data-key="person" aria-label="Person"><option value="">Everyone</option>${names.map(n => `<option value="${e(n)}"${n === person ? ' selected' : ''}>${e(n)}</option>`).join('')}</select></div>
+${list('Bonds', of('bond'), '<p class="dim">Each profile is a snapshot. Anything newer is under History.</p>')}${list('History', updates, '<p class="dim">Newest first.</p>')}${list('Notes', of('rules'))}`;
+  },
   money: () => `<h1>Money</h1>${D.money.map(t => `<h2>${e(t.account)}: ${e(t.heading)}</h2><div class="money">${t.rows.map(r => moneyCard(t.headers, r)).join('')}</div>${src(t.source)}`).join('')}`,
   order: () => {
     const o = D.order, place = id => o.locations.find(l => l.id === id)?.name;
