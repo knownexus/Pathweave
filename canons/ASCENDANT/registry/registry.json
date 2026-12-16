@@ -2,17 +2,27 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261214-097",
-    "location_id": "LOC-willowmere-kitchen",
-    "focus_body": "BODY-umbra",
+    "checkpoint": "ALT-CP-20261216-098",
+    "location_id": "LOC-villys-realm-terrace",
+    "focus_body": "BODY-primordial-manifestation",
     "present": [
       "CHR-phill",
       "CHR-umbra",
-      "CHR-clara",
       "CHR-jake",
-      "CHR-villy"
+      "CHR-villy",
+      "CHR-clara",
+      "CHR-valdemar",
+      "CHR-minaga",
+      "CHR-aeon",
+      "CHR-wyrmgod",
+      "CHR-eversmile",
+      "CHR-rigoria",
+      "CHR-stormild",
+      "CHR-daofather",
+      "CHR-holy-mother",
+      "CHR-starseizing-titan"
     ],
-    "endpoint": "TX-ASC-20261214-001#0348"
+    "endpoint": "TX-ASC-20261216-050#0025"
   },
   "locations": [
     {
@@ -199,6 +209,21 @@
       "status": "established",
       "source": "TX-ASC-20261124-024..026",
       "path": "Villy's Divine Realm"
+    },
+    {
+      "id": "LOC-villys-realm-terrace",
+      "name": "the terrace of Villy's divine realm",
+      "aliases": [
+        "Villy's divine realm terrace",
+        "the terrace by the pool in Villy's realm",
+        "Villy's beach house terrace"
+      ],
+      "parent": "LOC-villys-divine-realm",
+      "kind": "area",
+      "status": "inferred",
+      "source": "TX-ASC-20261216-050",
+      "note": "Where the Primordial Egg Challenge is held on Day 115 (pedestal and tea service); the beach-house terrace and pool are the same family of places. Parent inferred from the export (Villy's divine realm).",
+      "path": "Villy's Divine Realm > the terrace of Villy's divine realm"
     },
     {
       "id": "LOC-minagas-labyrinth",
@@ -1877,6 +1902,51 @@
         "the independent multiverse's System"
       ],
       "sheet": "character_sheets/Independent_Multiverse_Tea_Table.md"
+    },
+    {
+      "id": "CHR-eversmile",
+      "name": "Eversmile",
+      "aliases": [],
+      "sheet": "character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-rigoria",
+      "name": "Rigoria",
+      "aliases": [
+        "Rigoria the Maker"
+      ],
+      "sheet": "character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-stormild",
+      "name": "Stormild",
+      "aliases": [],
+      "sheet": "character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-daofather",
+      "name": "Daofather",
+      "aliases": [
+        "the Daofather"
+      ],
+      "sheet": "character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-holy-mother",
+      "name": "Holy Mother",
+      "aliases": [
+        "the Holy Mother"
+      ],
+      "sheet": "character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-starseizing-titan",
+      "name": "Starseizing Titan",
+      "aliases": [
+        "the Titan",
+        "the Starseizing Titan"
+      ],
+      "sheet": "character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md"
     }
   ],
   "bodies": [
@@ -1993,19 +2063,49 @@
       ]
     },
     {
+      "id": "BODY-primordial-manifestation",
+      "label": "Phill – Primordials",
+      "threads": 1000000,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-villys-realm-terrace",
+      "mode": "focus",
+      "last_message": "TX-ASC-20261216-050 0025",
+      "with": [
+        "CHR-umbra",
+        "CHR-jake",
+        "CHR-villy",
+        "CHR-clara",
+        "CHR-valdemar",
+        "CHR-minaga",
+        "CHR-aeon",
+        "CHR-wyrmgod",
+        "CHR-eversmile",
+        "CHR-rigoria",
+        "CHR-stormild",
+        "CHR-daofather",
+        "CHR-holy-mother",
+        "CHR-starseizing-titan"
+      ]
+    },
+    {
       "id": "BODY-umbra",
       "label": "Phill – Umbra",
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-willowmere-kitchen",
-      "mode": "focus",
-      "last_message": "TX-ASC-20261214-001 0348",
+      "location": "LOC-villys-realm-terrace",
+      "mode": "active",
+      "last_message": "TX-ASC-20261216-050 0025",
       "with": [
         "CHR-umbra",
-        "CHR-clara",
         "CHR-jake",
-        "CHR-villy"
+        "CHR-villy",
+        "CHR-clara",
+        "CHR-valdemar",
+        "CHR-minaga",
+        "CHR-aeon",
+        "CHR-wyrmgod"
       ]
     },
     {

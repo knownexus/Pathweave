@@ -14,7 +14,8 @@
 | `BODY-minaga-impersonator` | Phill – Minaga | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
 | `BODY-caleb` | Phill – Caleb | `LOC-training-hall` | Phill's private facility > the training hall | automated |
 | `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | automated |
-| `BODY-umbra` | Phill – Umbra | `LOC-willowmere-kitchen` | the Order of the Malefic Viper > Willowmere > Willowmere kitchen | focus |
+| `BODY-primordial-manifestation` | Phill – Primordials | `LOC-villys-realm-terrace` | Villy's Divine Realm > the terrace of Villy's divine realm | focus |
+| `BODY-umbra` | Phill – Umbra | `LOC-villys-realm-terrace` | Villy's Divine Realm > the terrace of Villy's divine realm | active |
 | `BODY-make-make` | Phill – Make Make | `LOC-willowmere-estate` | the Order of the Malefic Viper > Willowmere | paused |
 | `BODY-mira-home` | Phill – Mira's home | `LOC-mira-home` | Mira's home | automated |
 | `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | automated |
@@ -62,7 +63,7 @@
 | `LOC-order-tavern` | the Order's tavern | the tavern in the Order; the Order tavern | the Order of the Malefic Viper > the Order's tavern | venue | inferred | — | TX-ASC-20261202-019..020; A tavern within the Order; name not stated; Villy is its landlord (Jake). |
 | `LOC-viridias-office` | Viridia's office | — | the Order of the Malefic Viper > Viridia's office | room | established | — | TX-ASC-20261126-019 |
 | `LOC-willowmere-estate` | Willowmere | the Willowmere estate; Willowmere estate; the Willowmere dining room; the Willowmere lounge | the Order of the Malefic Viper > Willowmere | building | established | Phill – Make Make | TX-ASC-20261202-006..010; The inner-member private estate the party took: six bedrooms, kitchen, gardens, balcony over a lake, workshops and cottages. |
-| `LOC-willowmere-kitchen` | Willowmere kitchen | the Willowmere kitchen | the Order of the Malefic Viper > Willowmere > Willowmere kitchen | room | established | Phill – Umbra | TX-ASC-20261214-001 0348 |
+| `LOC-willowmere-kitchen` | Willowmere kitchen | the Willowmere kitchen | the Order of the Malefic Viper > Willowmere > Willowmere kitchen | room | established | — | TX-ASC-20261214-001 0348 |
 | `LOC-pantheon-of-life` | the Pantheon of Life | Pantheon of Life | the Pantheon of Life | realm | established | — | TX-ASC-20261124-029..030 |
 | `LOC-unbound-horizons` | The Unbound Horizons | Phill's divine realm; the foundational cosmos; the realm of the Unbound; the Realm of The Unbound | The Unbound Horizons | realm | established | — | TX-ASC-20261204-008..010; Phill's own divine realm: a foundational cosmos ('a home for possibility') of seven major regions; the name is provisional. Played in /noncanon and promoted by the owner. See divine_realm/. |
 | `LOC-chosen-horizons` | Chosen Horizons | the Chosen's estates | The Unbound Horizons > Chosen Horizons | realm | established | — | TX-ASC-20261204-009 0008; -010 0002; Individually sovereign personal realities for Phill's Chosen. |
@@ -128,4 +129,5 @@
 | `LOC-labyrinth-start-chamber` | the labyrinth's starting chamber | the circular starting chamber; the starting chamber | Villy's Divine Realm > Minaga's labyrinth > the labyrinth's starting chamber | room | established | — | TX-ASC-20261125-037 |
 | `LOC-mirror-gallery` | the Mirror Gallery | Mirror Gallery; Minaga's labyrinth (Mirror Gallery) | Villy's Divine Realm > Minaga's labyrinth > the Mirror Gallery | room | established | — | TX-ASC-20261125-039..040 |
 | `LOC-labyrinth-seventh-room` | the seventh room | seventh room | Villy's Divine Realm > Minaga's labyrinth > the seventh room | room | established | — | TX-ASC-20261125-038 0003; Phill says he stands in it; Minaga says 'getting warmer', so its status is disputed. |
+| `LOC-villys-realm-terrace` | the terrace of Villy's divine realm | Villy's divine realm terrace; the terrace by the pool in Villy's realm; Villy's beach house terrace | Villy's Divine Realm > the terrace of Villy's divine realm | area | inferred | Phill – Primordials, Phill – Umbra | TX-ASC-20261216-050; Where the Primordial Egg Challenge is held on Day 115 (pedestal and tea service); the beach-house terrace and pool are the same family of places. Parent inferred from the export (Villy's divine realm). |
 | `LOC-villys-family-home` | Villy's family home | Villy and Saelira's home; Villy's home; Saelira and Aven's home; Villy's family home study | Villy's family home | building | established | — | TX-ASC-20261203-098..100; Villy, Saelira and Aven's home, reached by teleport from Willowmere (3 Dec refresh); it has a study and a kitchen. Its parent realm is not stated, so no parent is recorded. |

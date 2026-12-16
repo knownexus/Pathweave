@@ -353,3 +353,27 @@ characters:
     name: Lydia
     aliases: [the local System, the independent multiverse's System]
     sheet: character_sheets/Independent_Multiverse_Tea_Table.md
+  - id: CHR-eversmile
+    name: Eversmile
+    aliases: []
+    sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
+  - id: CHR-rigoria
+    name: Rigoria
+    aliases: [Rigoria the Maker]
+    sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
+  - id: CHR-stormild
+    name: Stormild
+    aliases: []
+    sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
+  - id: CHR-daofather
+    name: Daofather
+    aliases: [the Daofather]
+    sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
+  - id: CHR-holy-mother
+    name: Holy Mother
+    aliases: [the Holy Mother]
+    sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
+  - id: CHR-starseizing-titan
+    name: Starseizing Titan
+    aliases: [the Titan, the Starseizing Titan]
+    sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md

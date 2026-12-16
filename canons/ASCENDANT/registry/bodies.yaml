@@ -105,15 +105,26 @@ bodies:
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-art-dress-shop, note: "Phill – Art in the dress shop; Phill – Mira at home (merged 25 Nov)"}
       - {cp: ALT-CP-20261125-073, location: LOC-mira-home, note: "merged body at Mira's home"}
+  - id: BODY-primordial-manifestation
+    label: Phill – Primordials
+    threads: 1000000
+    count: 1
+    time_rate: "1:1"
+    location: LOC-villys-realm-terrace
+    mode: focus
+    last_message: TX-ASC-20261216-050 0025
+    with: [CHR-umbra, CHR-jake, CHR-villy, CHR-clara, CHR-valdemar, CHR-minaga, CHR-aeon, CHR-wyrmgod, CHR-eversmile, CHR-rigoria, CHR-stormild, CHR-daofather, CHR-holy-mother, CHR-starseizing-titan]
+    history:
+      - {cp: ALT-CP-20261216-098, location: LOC-villys-realm-terrace, note: "a separate manifestation of about a million threads created at home on Day 115 and teleported to Villy's pool; meets the Primordials as himself while Ash is also present"}
   - id: BODY-umbra
     label: Phill – Umbra
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-willowmere-kitchen
-    mode: focus
-    last_message: TX-ASC-20261214-001 0348
-    with: [CHR-umbra, CHR-clara, CHR-jake, CHR-villy]
+    location: LOC-villys-realm-terrace
+    mode: active
+    last_message: TX-ASC-20261216-050 0025
+    with: [CHR-umbra, CHR-jake, CHR-villy, CHR-clara, CHR-valdemar, CHR-minaga, CHR-aeon, CHR-wyrmgod]
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
       - {cp: ALT-CP-20261127-075, location: LOC-hearth-between-worlds, note: "the lounge after the engagement reception was interrupted"}
@@ -134,6 +145,8 @@ bodies:
       - {cp: ALT-CP-20261205-091, location: LOC-willowmere-estate, note: "the morning after the dinner Phill's divine body stayed at the Order residence while his D-grade avatar (Phill – Make Make) went to the soul magic lesson and lunch (5 Dec export); paused, allocation unchanged"}
       - {cp: ALT-CP-20261214-097, location: LOC-willowmere-kitchen, note: "Day 114, 07:00 MST (owner-set checkpoint time): the regular body, with Umbra, in the Willowmere kitchen at breakfast with Jake, Villy and Clara after the Pit of Minagi, Mira's dinner (via the Willowmere body) and the first natural conception attempt (14 Dec export). Becomes the focus; the Make Make avatar is paused."}
       - {cp: ALT-CP-20261214-097, location: LOC-willowmere-kitchen, note: "the combat body (made in the Pit of Minagi) was re-merged into this body (owner, after the checkpoint request)"}
+      - {cp: ALT-CP-20261216-098, location: LOC-villys-realm-terrace, note: "Day 115 afternoon: the regular body as Umbra's Chosen \"Ash\" at the Primordial Egg Challenge; Phill arrived as himself beside it (16 Dec export)"}
+
   - id: BODY-make-make
     label: Phill – Make Make
     threads: 1024
