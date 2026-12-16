@@ -30,6 +30,28 @@
 4. A listed file that was renamed or deleted must fail the build naming that file (Task 2).
 5. A new, unlisted character sheet must stay unpublished and produce a build warning naming it (Task 2).
 
+## Amendments after the mockup (override the tasks below where they differ)
+
+- **Task 2:** `publish.json` gains `"cut": [{"file": string, "text": string}]` and the files added in the
+  spec. Root character sheets with a `current/` mirror are not listed. Each `cut` removes exactly
+  that text; a missing match throws. For Art: `; a private roleplay dynamic with Phill in which she
+  is deferential and submissive, without changing her overall personality`. Test: no output file
+  matches `/private roleplay dynamic|deferential and submissive/i`.
+- **Task 3:** `PriceRecord` gains `description: string|null`, joined from the row's effect or function
+  cell, prose directly under its table or section, then `genesis/04` and `genesis/14` by SKU.
+  Those two files supply no prices. Test: `GS-E03` description includes
+  `Student, traveller and trade storage`; an item with no source text is `null`.
+- **Task 4:** `Post` gains `description:string`, `responsibilities:string[]`, `pay:{label,value}[]`,
+  `offered:boolean`, `work:{text,source}[]` from `vex_inc/03`, `04`, `08`, `10`. Test: the Operations
+  post has `offered === true`.
+- **Task 5:** `Character` gains `level, grade, race, class, profession: string|null`,
+  `attributes:{name,value}[]`, `resources:{name,value}[]`, `invented:boolean`, `statsNote:string|null`.
+  Phill's come only from the table headed "Current stats" in `02_Phill_Stat_Sheet.md`; a missing
+  table throws. First add that table (owner-approved) using the latest figures on the sheet, and
+  run `validate_pathweave.py`. Test: an older attribute table in a fixture is ignored.
+- **Task 6:** answer cards by record type, linked profile pages at `#/who/<name>`, position pages at
+  `#/post/<id>`, item descriptions on every item card. The approved mockup sets the feel.
+
 ## File Structure
 
 | File (under `site/`) | Responsibility |

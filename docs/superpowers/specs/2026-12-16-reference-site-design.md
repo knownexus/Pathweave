@@ -102,6 +102,30 @@ sheets, `vex_inc/02` and the glossary contain some, and those are published.
 
 The timetables reveal out-of-character secrets (who is under which cover identity).
 
+## Changes agreed after the clickable mockup (these override anything above)
+- **Answers, not documents.** Search returns typed answer cards (person, position, item, skill,
+  timetable slot). Sheet text is one tap further in.
+- **Linked profiles.** Each character has one page joining identity, stats, Vex Inc post,
+  timetable, relationships, cover names and sheet. Names are tappable everywhere.
+- **Character pages** show level, grade, race, class, profession, affinities, attributes and
+  resources. Invented placeholder values are labelled. Gods show that no stats are recorded.
+- **Current stats only.** Phill's current figures come from a small "current stats" table to be
+  added to `02_Phill_Stat_Sheet.md` (a canon edit, to be approved with this design). Older
+  tables on that sheet are never read.
+- **Position pages** show description, responsibilities, pay, equity, budget and ongoing work,
+  with offered or unsigned terms marked.
+- **Item descriptions.** Every item shows the description its sources give: effect or function
+  text, shared notes under its table, and catalogue text matched by SKU. Where nothing is
+  written it says so. The build never writes a description.
+- **Added to the publish list:** `character_sheets/system_profiles/` (each file named),
+  `02_Phill_Stat_Sheet.md`, `vex_inc/04_COMPENSATION_AND_OWNERSHIP.md`,
+  `vex_inc/08_OPEN_CORPORATE_ITEMS.md`, `vex_inc/10_PROJECT_VANGUARD.md`,
+  `genesis/04_Catalogue_GH-CAT-001.md` and `genesis/14_Genesis_Civilian_Expansion.md`
+  (the last two for descriptions; prices still come from the quick reference).
+- **Art's private roleplay detail is not published.** A character's older sheet is left out when a
+  current one exists, and the clause is cut from the current Art sheet. The build fails if that
+  clause cannot be found to cut, or if its wording appears anywhere in the output.
+
 ## Testing
 Parser tests against the real files, including counts and known values; a test that nothing
 outside the list reaches the build output; a check of the live site at phone width.
