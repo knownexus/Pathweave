@@ -5372,27 +5372,27 @@ packages:
     id: TX-ASC-20261216-041
     date: 2026-12-16
     manifest: transcripts/sessions/2026-12-16/TX-ASC-20261216-041/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1084
     id: TX-ASC-20261216-042
     date: 2026-12-16
     manifest: transcripts/sessions/2026-12-16/TX-ASC-20261216-042/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1085
     id: TX-ASC-20261216-043
     date: 2026-12-16
     manifest: transcripts/sessions/2026-12-16/TX-ASC-20261216-043/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1086
     id: TX-ASC-20261216-044
     date: 2026-12-16
     manifest: transcripts/sessions/2026-12-16/TX-ASC-20261216-044/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1087
     id: TX-ASC-20261216-045
     date: 2026-12-16
     manifest: transcripts/sessions/2026-12-16/TX-ASC-20261216-045/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1088
     id: TX-ASC-20261216-046
     date: 2026-12-16

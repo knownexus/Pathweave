@@ -1102,11 +1102,11 @@ High-value common-ancestry package:
 | 1000 | `TX-ASC-20261216-038` | 2026-12-16 | Branch · Roleplay Paused | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 087; `EXP-ASC-0621`; `EXP-ASC-0622`) |
 | 1000 | `TX-ASC-20261216-039` | 2026-12-16 | Branch · Roleplay Paused | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 088; `EXP-ASC-0623`) |
 | 1000 | `TX-ASC-20261216-040` | 2026-12-16 | Branch · Roleplay Paused | 38 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 089; `EXP-ASC-0624`) |
-| 1000 | `TX-ASC-20261216-041` | 2026-12-16 | Branch · Roleplay Paused | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1000 | `TX-ASC-20261216-042` | 2026-12-16 | Branch · Roleplay Paused | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1000 | `TX-ASC-20261216-043` | 2026-12-16 | Branch · Roleplay Paused | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1000 | `TX-ASC-20261216-044` | 2026-12-16 | Branch · Roleplay Paused | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1000 | `TX-ASC-20261216-045` | 2026-12-16 | Branch · Roleplay Paused | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 1000 | `TX-ASC-20261216-041` | 2026-12-16 | Branch · Roleplay Paused | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 090; `EXP-ASC-0625`) |
+| 1000 | `TX-ASC-20261216-042` | 2026-12-16 | Branch · Roleplay Paused | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 091; `EXP-ASC-0626`) |
+| 1000 | `TX-ASC-20261216-043` | 2026-12-16 | Branch · Roleplay Paused | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 092) |
+| 1000 | `TX-ASC-20261216-044` | 2026-12-16 | Branch · Roleplay Paused | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 093) |
+| 1000 | `TX-ASC-20261216-045` | 2026-12-16 | Branch · Roleplay Paused | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 094; `EXP-ASC-0627`) |
 | 1000 | `TX-ASC-20261216-046` | 2026-12-16 | Branch · Roleplay Paused | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 1000 | `TX-ASC-20261216-047` | 2026-12-16 | Branch · Roleplay Paused | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 1000 | `TX-ASC-20261216-048` | 2026-12-16 | Branch · Roleplay Paused | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
