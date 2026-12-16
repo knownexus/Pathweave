@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 192
-total_captures: 155
-total_messages: 3340
+next_sequence: 193
+total_captures: 156
+total_messages: 3357
 last_capture:
-  id: CAP-ASC-20261207-000191
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261207-000191.md
-  sha256: 417de64278b8824025f2046b9eb8b577d47c3fe39fd7dc059b2c83d0827c2467
-  message_count: 14
+  id: CAP-ASC-20261216-000192
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261216-000192.md
+  sha256: 0c1ad5f97df8bf12720193f12b41dcb57c285620bf23369cf16e44917c800f02
+  message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Shall we head back? *I smile*"
-  ends: "Shall we head back? *I smile*"
+  starts: "*I watch with interest*"
+  ends: "*I watch with interest*"
