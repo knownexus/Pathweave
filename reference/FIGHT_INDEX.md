@@ -2763,3 +2763,13 @@ Outcome: Gudrun's Risk-o-meter reads "Extreme danger — Having fun: Yes" the mo
 Related: EXP-ASC-0589, EXP-ASC-0590, FIGHT-ASC-0265
 Tags: #valdemar #anti-primordial-technique #risk-o-meter #matched-attributes #post-cp096
 Source: callback 484.
+
+## FIGHT-ASC-0278 — Eric (Phill's merchant body) vs. Lyra: the shop assassination attempt
+Start: TX-ASC-20261216-012 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-012/shard-001_messages-0001-0050.md line 445 — "Then Lyra emerges from concealment inside the shop, holding a dagger."
+End:   TX-ASC-20261216-012 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-012/shard-001_messages-0001-0050.md line 593 — "She withdraws into the shadows, abandoning the assassination attempt."
+Kind: ambush · Status: complete (Lyra withdraws; no kill) · Who: Phill's merchant body "Eric" (disguised late D-grade, defensive bracelet) vs. Lyra (Court of Shadows operative on a contract) · Watching: none (neighbours arrive after)
+Location: Eric's enchantment shop, a mercantile planet's market street
+Outcome: Lyra attacks with a shadow-infused dagger and shadow-mana pulses; Eric's defensive bracelet pulses her back and shields him; the shop alarm and Eric's cries draw neighbours and she withdraws "Not tonight." Umbra's instruction beforehand: keep the cover, defend yourself, spare the operative if possible.
+Related: none
+Tags: #lyra #eric #court-of-shadows #contract #merchant-body #post-cp096
+Source: callback 061.

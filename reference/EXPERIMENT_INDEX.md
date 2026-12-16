@@ -5928,3 +5928,93 @@ Question: Can Jake reproduce a pancake from a reference sample by his own method
 Result: first attempt fails (no eggs; batter disintegrates). After eggs are added the pancake lands intact; Phill tastes it and pretends to die. Jake rates it 5/10 ("slightly dense and a little unevenly seasoned, but otherwise perfectly edible"). Jake calls it one successful experiment, not a reliable recipe. The skill is granted only as Inferior (see the ledger's PENDING delta).
 Tags: #jake #pancakes #ability-test #reproduction #post-cp096
 Source: callback 050 (`TX-ASC-20261216-001`). Overlaps `EXP-ASC-0595` and `EXP-ASC-0596` (14 Dec package, callback 485); this entry adds only the 16 Dec attempt, not the earlier futures test.
+
+## EXP-ASC-0598 — Jake tests his Causal Awareness against the Causal Fuckery waterslide
+Start: TX-ASC-20261216-006 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-006/shard-001_messages-0001-0062.md line 276 — "Hey Jake"
+End:   TX-ASC-20261216-006 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-006/shard-001_messages-0001-0062.md line 377 — "Absolutely. Particularly the swearing."
+Kind: ability-test · Status: ongoing · Who: Jake; Phill; Villy; Clara; Umbra
+Location: Villy's beach house waterpark, Day 114
+Question: Can Jake, with Causal Awareness added to his Bloodline, track the slide's causal route independently of his senses and his Sphere?
+Result: With Causal Fuckery only, Jake can feel the causal transitions ("Now I can feel the causal relationships changing") though he cannot predict them. With all three special modes his senses and Sphere disagree and he has "three different sources of information". He goes again to learn a sensory-priority order; Clara offers to record the results.
+Tags: #jake #bloodline #causal-awareness #waterpark #post-cp096
+Source: callback 055 (`TX-ASC-20261216-006`).
+
+## EXP-ASC-0599 — Prototype "Bell of Impending Hostilities" rings across Skyggen from the meeting room
+Start: TX-ASC-20261216-008 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-008/shard-001_messages-0001-0066.md line 883 — "*I place a small black bell on the table*"
+End:   TX-ASC-20261216-008 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-008/shard-001_messages-0001-0066.md line 970 — "I'm having to explain that the mysterious bell was merely my brother demonstrating a prototype."
+Kind: demonstration · Status: completed · Who: Phill; Umbra; Caleb; Jake
+Location: the meeting room at Villy's beach house, Day 114
+Question: Can a small bell be rung locally to alert the whole of Skyggen remotely?
+Result: Umbra taps the little black bell; it is silent in the room and an enormous bell rings across Skyggen. Caleb receives a Vex message asking why. No bell design, trigger conditions or alert semantics are established; the OOC note says the Court's existing alert mechanism is unverified.
+Tags: #bell-of-impending-hostilities #skyggen #caleb #prototype #post-cp096
+Source: callback 057 (`TX-ASC-20261216-008`).
+
+## EXP-ASC-0600 — Phill's unauthorised-delegation test of the Skyggen branch
+Start: TX-ASC-20261216-009 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-009/shard-001_messages-0001-0064.md line 436 — "-Elin Svarte: Hi Elin, Caleb is going swimming, please direct all correspondence to his brother Jake"
+End:   TX-ASC-20261216-009 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-009/shard-001_messages-0001-0064.md line 931 — "Elin, please cease forwarding correspondence to Jake Thayne"
+Kind: assessment · Status: completed · Who: Phill; Elin Svarte; Caleb; Jake; Umbra
+Location: Villy's beach house (Skyggen Court branch by message), Day 114
+Question: Will a stranger at the Court act on an unverified delegation of authority from Phill?
+Result: Elin Svarte, whom Phill has never met, redirects Caleb's correspondence to Jake on Phill's say-so without verifying authority. Caleb knew and let it run. Umbra: marriage to her gives Phill no administrative authority over the Court; she will address delegated-authority checks with Elin, and tells Elin to stop forwarding. Informal, not a commissioned audit.
+Tags: #court-of-shadows #governance #elin-svarte #delegation #post-cp096
+Source: callback 058 (`TX-ASC-20261216-009`).
+
+## EXP-ASC-0601 — Character reference for Jake from Miyamoto (first contact)
+Start: TX-ASC-20261216-010 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-010/shard-001_messages-0001-0062.md line 608 — "okay, i want to see how this conversation goes..."
+End:   TX-ASC-20261216-010 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-010/shard-001_messages-0001-0062.md line 771 — "I rather enjoy discussing these things with you when we're being serious, darling."
+Kind: assessment · Status: completed · Who: Phill; Miyamoto; Jake; Umbra; Caleb; Villy
+Location: Villy's beach house, Day 114 (Miyamoto by message)
+Question: Would a stranger the player has never met give an honest, usable reference for Jake as an independent field operative for the Court?
+Result: Miyamoto agrees after asking for the position; his reference rates Jake highly on autonomy, initiative and integrity, flags risk tolerance outside immediate danger and disregard for hierarchy, and recommends against organisations needing unquestioning obedience. Umbra and Phill would interview him as a contracted specialist. Informal; no Court hiring happens.
+Tags: #miyamoto #jake #reference #assessment #court-of-shadows #post-cp096
+Source: callback 059 (`TX-ASC-20261216-010`).
+
+## EXP-ASC-0602 — Phill's independent assessment of a Court operative on contract (Lyra)
+Start: TX-ASC-20261216-013 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-013/shard-001_messages-0001-0040.md line 243 — "She asked reasonable questions, more than i'd expect but not enough to make me suspicious."
+End:   TX-ASC-20261216-013 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-013/shard-001_messages-0001-0040.md line 393 — "those responsibilities don't include guaranteeing her success or immunity from consequences."
+Kind: assessment · Status: ongoing · Who: Phill (as Eric); Umbra; Caleb; Villy; Jake; Lyra
+Location: Villy's beach house, Day 114 (the shop by report)
+Question: How does a Court operative, who does not know her target, perform on an ordinary low-priority contract, and how will she report it?
+Result: Phill's debrief lists avoidable errors (premature use of his name, over-observation, disclosing the contract, hesitation when told the target's son was ill, watching the wards). Umbra confirms Lyra is an active Court operative using her real given name; the contract stays live; she will review Lyra's report without disclosing Phill and decide later. Umbra asks Phill to remain proportionate and not to protect Lyra from consequences.
+Tags: #lyra #court-of-shadows #assessment #performance-review #post-cp096
+Source: callback 062 (`TX-ASC-20261216-013`). Related: `FIGHT-ASC-0278`.
+
+## EXP-ASC-0603 — Phill's everyday-prices quiz of the group
+Start: TX-ASC-20261216-014 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-014/shard-001_messages-0001-0054.md line 566 — "Okay art, How much does a loaf of bread cost?"
+End:   TX-ASC-20261216-014 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-014/shard-001_messages-0001-0054.md line 774 — "keep in mind that he sells E and D-grade items, not F like a kettle"
+Kind: assessment · Status: complete · Who: Phill; Art; Eve; Mira; Caleb
+Location: Villy's beach house pool terrace, Day 114
+Question: Do the wealthy members of the group know ordinary Nevermore prices (bread, herbs, kettles) well enough to shop as ordinary customers?
+Result: Art guessed 20–50 MC for a loaf and failed; Eve gave a justified 10–50 MC range for a Common E-grade herb (accepted as close); Mira guessed 20–40 MC for a plain kettle and 100–200 MC enchanted (close). Phill supplied reference prices: street meal 20–45 MC, tavern meal 50–120 MC, Genesis self-heating kettle about 120 MC (F-grade). Budgets for tomorrow's shop visit were agreed in principle.
+Tags: #pricing #eric-shop #art #eve #mira #economy
+Source: callback 063 (`TX-ASC-20261216-014`).
+
+## EXP-ASC-0604 — Phill's first divine quest, [A Restful Day], issued to the Thayne family and friends
+Start: TX-ASC-20261216-015 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-015/shard-001_messages-0001-0054.md line 180 — "Clara, can i give quests to people who arent my blessed?"
+End:   TX-ASC-20261216-015 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-015/shard-001_messages-0001-0054.md line 524 — "Acceptance is voluntary. Caleb Thayne is eligible to participate."
+Kind: ability-test · Status: ongoing · Who: Phill; Clara; Caleb; Umbra; Villy; Jake; Artemis; Eve; Art; Mira; Maja
+Location: Villy's beach house pool terrace, Day 114
+Question: Can the Unbound issue a divine quest to non-blessed recipients, what does it cost in Records, and does contribution-scaled Genesis reward steer behaviour?
+Result: Quest [A Restful Day] validated and issued; 72-hour limit, objective 24 consecutive hours of no work for Caleb, rewards Genesis items up to Mythical by contribution. Provisional cost 65,000 RU (30,000 base, 20,000 contribution assessment, 15,000 reward allocation), reward manufacturing billed to Phill separately; the transcript's OOC note says the pricing is a simulation estimate and not canon. Clara adjudicates contribution live; issuing does not count toward the issuer's contribution. Outcome pending at end of the part (the day is in progress).
+Tags: #divine-quest #records #clara-system #genesis #caleb #contribution
+Source: callback 064 (`TX-ASC-20261216-015`).
+
+## EXP-ASC-0605 — Audit of the GM's one-in-a-hundred plushie roll mechanic
+Start: TX-ASC-20261216-017 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-017/shard-001_messages-0001-0082.md line 202 — "((are you actually checking each time?))"
+End:   TX-ASC-20261216-017 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-017/shard-001_messages-0001-0082.md line 285 — "From now on, I'll use Python for every squeeze, including NPCs squeezing their plushies."
+Kind: assessment · Status: complete · Who: Phill (player); GM
+Location: Villy's beach house pool terrace, Day 114
+Question: Is the secret voice line of a plushie (one in a hundred squeezes) actually being rolled each time, or only narrated?
+Result: It was only narrated. The GM admitted this, rolled the visible earlier Little Moon squeezes retroactively (8 Python rolls: 1, 91, 81, 1, 59, 78, 77, 49; no 100) and committed to a real roll for every squeeze, NPC squeezes included. Squeezes from older sessions remain unaccounted for.
+Tags: #plushies #roll-audit #gm-process #randomness
+Source: callback 066 (`TX-ASC-20261216-017`). Related: `EXP-ASC-0604` (same scene).
+
+## EXP-ASC-0606 — Phill's pocket-reality demonstration for the Wyrmgod and Eve
+Start: TX-ASC-20261216-019 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-019/shard-001_messages-0001-0036.md line 625 — "*I wave and create a complex pocket reality with an entrance next to Wyrmgod, with a variety of changes to the rules of space, time, causality and physics, just as a demo*"
+End:   TX-ASC-20261216-019 canons/ASCENDANT/transcripts/sessions/2026-12-16/TX-ASC-20261216-019/shard-001_messages-0001-0036.md line 654 — "How much of this required conscious design? Did you individually reconcile the interactions between each modified law, or does your ability establish that consistency intrinsically?"
+Kind: demonstration · Status: ongoing · Who: Phill; the Wyrmgod; Eve
+Location: Villy's beach house terrace, Day 114
+Question: How does a reality with deliberately altered fundamental rules (space, time, causality, physics) appear to a Primordial who has studied the System?
+Result: The Wyrmgod judges that the pocket reality alters the underlying rules rather than imposing local effects on an existing reality, and that the modifications coexist coherently instead of competing for precedence. Eve sees implications for dungeon architecture. The Wyrmgod's question whether consistency is designed or intrinsic is unanswered at the end of the part.
+Tags: #pocket-reality #reality-creation #wyrmgod #eve #nevermore #demonstration
+Source: callback 068 (`TX-ASC-20261216-019`).
