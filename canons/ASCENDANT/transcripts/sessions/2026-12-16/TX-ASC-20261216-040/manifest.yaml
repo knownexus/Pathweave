@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261216-040
+canon: ASCENDANT
+date: 2026-12-16
+title: Branch · Roleplay Paused
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Branch_Roleplay_Paused_2026-12-16T01-18-03-436Z_part-040-of-050.md
+source_sha256: 92bcaf8ecd27c4be63fc0cc6354a0a14430ebff9965fe9022a85c07fa1fe4578
+notes: |
+  Imported from upload Branch_Roleplay_Paused_2026-12-16T01-18-03-436Z_part-040-of-050.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-12-16/Branch_Roleplay_Paused_2026-12-16T01-18-03-436Z_part-040-of-050.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0038.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-16/Branch_Roleplay_Paused_2026-12-16T01-18-03-436Z_part-040-of-050.md
+    legacy_byte_start: 0
+    legacy_byte_end: 23131
+    git_blob: deb4779c571973fceea1d461453cd20f5003b2b7
+    bytes: 23131
+    sha256: 92bcaf8ecd27c4be63fc0cc6354a0a14430ebff9965fe9022a85c07fa1fe4578
+    message_count: 38
+    messages_start: 0001
+    messages_end: 0038
+    boundary_reason: source-end
