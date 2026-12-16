@@ -39,13 +39,17 @@ export function tables(text) {
       const bold = /^\*\*([^*]+)\*\*\s*$/.exec(line);
       if (bold) label = plain(bold[1]);
       if (!line.startsWith('|') || !/^\|[\s:|-]+\|\s*$/.test(body[i + 1] ?? '')) continue;
+      let k = i - 1;
+      while (k >= 0 && !body[k].trim()) k--;
+      const above = [];
+      while (k >= 0 && body[k].trim() && !/^(\||\*|<|-{3})/.test(body[k])) above.unshift(body[k--]);
       const headers = splitRow(line), rows = [];
       for (i += 2; body[i]?.startsWith('|'); i++) rows.push(splitRow(body[i]));
       let j = i;
       while (j < body.length && !body[j].trim()) j++;
       const prose = [];
       while (j < body.length && body[j].trim() && !/^(\||\*\*[^*]+\*\*\s*$|<|-{3})/.test(body[j])) prose.push(body[j++]);
-      out.push({heading: s.heading, path: s.path, label, headers, rows, after: prose.length ? plain(prose.join(' ')) : null});
+      out.push({heading: s.heading, path: s.path, label, headers, rows, before: above.length ? plain(above.join(' ')) : null, after: prose.length ? plain(prose.join(' ')) : null});
       i--;
     }
   }
