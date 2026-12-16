@@ -4,7 +4,8 @@ Date: 2026-12-16. Status: awaiting approval.
 
 ## Intent
 One place, usable on a phone, to check reference information without opening several files:
-Vex Inc positions, equipment, skill descriptions, Genesis items and prices, timetables, instructors.
+Vex Inc positions, equipment, skill descriptions, Genesis items and prices, timetables, instructors,
+characters, relationships, holdings and the Order of the Malefic Viper.
 
 ## Goals
 - Search everything published from one box.
@@ -48,6 +49,10 @@ Markdown (only thing edited) -> build script -> JSON data -> static site on GitH
 | Skills and titles | Name, summary, full description | rarity, track, status |
 | People | Vex Inc posts (holder, vacant, offer pending), instructors, Court officials | organisation |
 | Timetables | A day or week for one person | person, block, week |
+| Characters | Character sheets; the current mirror where one exists, otherwise the older sheet | name |
+| Relationships | Relationship map by pairing; its current-interpretation section is shown first | person |
+| Money | Treasury and Genesis holdings | |
+| Order of the Malefic Viper | Academy standards, Order cover names, Order locations, Order people, glossary terms | |
 | Sheet reader | Any published file, rendered | |
 
 ## Rules for accuracy
@@ -74,12 +79,26 @@ Only these. Anything else, including new files, stays out until added to the lis
 - `reference/academy/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md`
 - `reference/academy/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`
 - `10_World_Glossary.md`
+- `character_sheets/` including `current/` and `covers/` (not `system_profiles/`)
+- `03_Relationship_Map.md`
+- `finances/00_PERSONAL_TREASURY.md`
+- `finances/11_GENESIS_HOLDINGS.md`
+- `reference/academy/Order_Academy_Academic_Standards.md`
+- `registry/locations.yaml` (Order of the Malefic Viper entries only)
 
-Left out on purpose: private preferences, journals, character sheets, relationship map,
-treasury and holdings.
+For `character_sheets/` the list names each file, so a new sheet is added deliberately.
 
-Two listed files mention relationships: `vex_inc/02` (one line naming Phill's partners) and
-the glossary (a few entries, including relationship boundaries and an intimacy tally).
+Left out on purpose: private preferences, journals, transcripts, ledgers, archives, the character
+bible (the Order page takes its people from the character sheets) and all of ROOT.
+
+Never published: `reference/Primal_Hunter_Canon/`, which holds the text of the novels.
+
+### Private passages inside published files
+The build removes any section whose heading mentions private, preferences, intimacy or sexual
+(today: "Private preferences" in the Phill and Umbra current sheets). This also applies to the
+sheet reader and search. A test fails the build if such a heading reaches the output.
+It does not catch passing mentions in running text. The relationship map, several character
+sheets, `vex_inc/02` and the glossary contain some, and those are published.
 
 The timetables reveal out-of-character secrets (who is under which cover identity).
 
