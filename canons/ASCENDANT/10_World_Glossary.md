@@ -854,3 +854,5 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Luke Thayne** — the unborn son of Phill and Umbra, confirmed Day 114; racial identity not yet stabilised; "Light born of shadow". See `01`.
 - **Little Luke** — a family plushie reserved but not yet made (`TX-ASC-20261216-016`).
 - **Professor Moustachio** — Villy's fake-moustache cover at the pool, dropped for Maltheris on Day 114 (he revealed himself as Vilastromoz).
+
+- **Elin Svarte** — Caleb's deputy at the Skyggen branch (Day 114). **Bell of Operational Refreshments (BOR)** — the once-a-day cake bell in the Skyggen break room. **Ilyssia** — Goddess of Equitable Agreements (5th Circle), prospective Vex Legal and Governance Executive (unaccepted).

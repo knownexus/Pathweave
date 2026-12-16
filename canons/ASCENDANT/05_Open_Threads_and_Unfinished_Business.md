@@ -1462,3 +1462,8 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Maltheris.** Will try living incognito with a journal and visit his empire without the entourage; cooperation with the Unbound Horizons is to start small (Kaelen and Serana).
 - **Wyrmgod.** Tea with Clara ("just us") accepted; Eve and the Wyrmgod want a joint design session on Eve's independence option; a lair consultation for Aven and Novi completed.
 - **Vex Inc.** See `vex_inc/08_OPEN_CORPORATE_ITEMS.md` (Umbra's contract, the Nevermore sponsorship extension, the rest area).
+
+## From the 16 Dec export, second promotion (`ALT-SYNC-20261216-227`; Court role, Ilyssia, Eve's offer)
+- **Court paperwork:** outstanding; Caleb coordinates once back on duty; compensation (salary, artefact allowance, research access) is to go to senior officials; auditor-versus-Judge settled for now as auditor; optional Judge-shadowing day with Caleb; Umbra to speak to Elin about verifying delegated authority; Caleb to check whether the contract against Phill's merchant body is authorised; Jake's contract work and ruins reconnaissance are only agreed in principle.
+- **Ilyssia:** Phill's offer stands as an offer; she has not accepted; Vex Legal & Governance (Aeon's role) is not changed.
+- **Eve's independence:** a four-way development session (Eve, Phill, the Wyrmgod and a fourth participant not recorded) and an examination of the demonstration environment are to be arranged; nothing is built; Eve and the Wyrmgod also want to visit the other multiverse.

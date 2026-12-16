@@ -162,3 +162,7 @@ Proposals only; no corporate action, contract or payment.
 - **Jake's workstreams:** counterfeit "genuine Vex" equipment (customers need authentication independent of the seller) and testing sponsored equipment against unexpected dungeon conditions before distribution; Jake owns both, and Eve will include them in the pilot proposal.
 - **Pricing stance (Eve):** Vex does not need to maximise profit; it will operate on reasonable margins and not destroy independent artisans. Eve also wants a wholesale pilot supplying existing merchants when the Eric's-shop research ends (`TX-ASC-20261216-014`).
 - **Rest area:** unchanged, design-only; Umbra's offer includes discretionary access once built.
+
+## Ilyssia and Eve's independence (16 Dec export, `ALT-SYNC-20261216-227`, callbacks 053, 068)
+- **Ilyssia (Goddess of Equitable Agreements, 5th Circle):** Phill offered her a job; Villy names her prospective Legal and Governance Executive. **Prospect only:** unaccepted, unsigned, and Aeon remains Legal & Governance Executive until a role is actually agreed. The Concord framework is for ratification.
+- **Eve/Nevermore independence offer:** (a) connect or disconnect her identity from Nevermore at will; (b) incorporate Phill's non-sentient automation processes into Nevermore ("I've done it before"). Eve accepts the choice in principle, wants to remain Nevermore, wants the Wyrmgod's cooperation and a four-way development session, and wants to examine the demonstration environment and pursue existential independence. Nothing is built.
