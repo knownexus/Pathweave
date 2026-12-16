@@ -1,4 +1,4 @@
-import {search, filterRows, escape as e, nameLinker, safeDecode} from './query.mjs';
+import {search, filterRows, escape as e, nameLinker, safeDecode, groupPrices} from './query.mjs';
 
 const main = document.getElementById('m'), input = document.getElementById('q');
 const meta = await load('meta.json', {cache: 'no-store'});
@@ -38,6 +38,15 @@ function priceCard(p) {
 ${Object.entries(p.extra).map(([k, v]) => row(k, e(v))).join('')}${row(p.priceLabel, `<b>${e(p.price)}</b>`)}${cost}
 <div class="dim">${e(p.section)}. ${src(p.source)}</div></div>`;
 }
+// Price lists are scanned and compared, so each item is one line that opens for the rest.
+function priceLine(p) {
+  const facts = [p.grade && `grade ${p.grade}`, p.rarity, ...Object.entries(p.extra).slice(0, 1).map(([k, v]) => `${k.toLowerCase()} ${v}`), p.sku].filter(Boolean).join(', ');
+  const cost = p.cost == null ? '' : row('Direct cost', `${e(p.cost)} <span class="${STATUS[p.costStatus][0]}">(${STATUS[p.costStatus][1]})</span>`);
+  return `<details class="line ${gradeClass(p.grade)}"><summary><span class="what"><b>${e(p.name)}</b><span class="dim">${e(facts)}</span></span><span class="cost"><b>${e(p.price)}</b><span class="dim">${e(p.priceLabel)}</span></span></summary>
+<div class="more"><p>${p.description ? e(p.description) : '<span class="dim">No description written.</span>'}</p>
+${Object.entries(p.extra).map(([k, v]) => row(k, e(v))).join('')}${cost}${src(p.source)}</div></details>`;
+}
+const priceList = rows => groupPrices(rows).map(g => `<h2>${e(g.section)}</h2><div>${g.rows.map(priceLine).join('')}</div>`).join('');
 const skillCard = s => `<div class="card"><div class="row"><b>${e(s.name)}</b><span class="dim">${e([s.rarity, s.track, s.status === 'current' ? '' : s.status].filter(Boolean).join(', '))}</span></div>
 <p>${e(s.summary ?? s.description ?? '')}</p>
 <details><summary>Full description</summary>${[s.description, s.limits && `Limits: ${s.limits}`, s.cost && `Cost: ${s.cost}`].filter(Boolean).map(t => `<p>${e(t)}</p>`).join('')}
@@ -49,14 +58,14 @@ const personCard = c => `<a class="card ${gradeClass(c.grade)}" href="${who(c.na
 const slotCard = (w, d, i) => `<a class="card" href="#/timetables?person=${encodeURIComponent(w.person)}&week=${w.week ?? w.block}"><div class="dim">${e(w.person)}, ${w.week ? `week ${w.week}` : 'block I'}, ${e(d.day)} ${e(w.periods[i])}</div>${e(d.cells[i])}</a>`;
 
 // ---------- filtered lists ----------
-function filtered(title, route, query, rows, keys, card) {
+function filtered(title, route, query, rows, keys, card, list = shown => cards(shown.map(card))) {
   const chosen = Object.fromEntries(keys.map(([k]) => [k, query.get(k) ?? '']));
   const selects = keys.map(([k, label]) => {
     const values = [...new Set(rows.map(r => r[k]).filter(Boolean))];
     return `<select data-route="${route}" data-key="${k}" aria-label="${label}"><option value="">${label}: all</option>${values.map(v => `<option value="${e(v)}"${v === chosen[k] ? ' selected' : ''}>${label}: ${e(v)}</option>`).join('')}</select>`;
   }).join('');
   const shown = filterRows(rows, chosen);
-  return `<h1>${title}</h1><div class="filters">${selects}</div><p class="dim">${shown.length} shown</p>${shown.length ? cards(shown.map(card)) : '<p>Nothing matches. Set a filter back to "all".</p>'}`;
+  return `<h1>${title}</h1><div class="filters">${selects}</div><p class="dim">${shown.length} shown</p>${shown.length ? list(shown) : '<p>Nothing matches. Set a filter back to "all".</p>'}`;
 }
 
 // ---------- pages ----------
@@ -79,10 +88,10 @@ const pages = {
     return `<h1>Pathweave reference</h1><div class="cards tiles">${[['characters', 'Characters'], ['genesis', 'Genesis prices'], ['people', 'Vex Inc and staff'], ['timetables', 'Timetables'], ['skills', 'Skills and titles'], ['equipment', 'Equipment'], ['relationships', 'Relationships'], ['money', 'Money'], ['order', 'Order of the Malefic Viper']].map(([r, t]) => tile(`#/${r}`, t)).join('')}</div>
 ${section('Open posts', open.map(postCard))}<p class="dim">ASCENDANT canon. Built ${e(meta.builtAt)} from commit ${e(meta.commit)}.</p>`;
   },
-  genesis: q => filtered('Genesis prices', 'genesis', q, D.prices.filter(p => p.set === 'genesis'), [['family', 'Family'], ['grade', 'Grade'], ['costStatus', 'Cost status']], priceCard),
+  genesis: q => filtered('Genesis prices', 'genesis', q, D.prices.filter(p => p.set === 'genesis'), [['family', 'Family'], ['grade', 'Grade'], ['costStatus', 'Cost status']], priceCard, priceList),
   equipment: q => {
     const type = {stock: 'Crafted stock', shop: 'D-grade shop', reference: 'Reference prices'};
-    return filtered('Equipment', 'equipment', q, D.prices.filter(p => p.set !== 'genesis').map(p => ({...p, type: type[p.set]})), [['type', 'Type'], ['grade', 'Grade']], priceCard);
+    return filtered('Equipment', 'equipment', q, D.prices.filter(p => p.set !== 'genesis').map(p => ({...p, type: type[p.set]})), [['type', 'Type'], ['grade', 'Grade']], priceCard, priceList);
   },
   skills: q => filtered('Skills', 'skills', q, D.skills, [['rarity', 'Rarity'], ['track', 'Track'], ['status', 'Status']], skillCard)
     + section('Titles', D.titles.map(titleCard)),

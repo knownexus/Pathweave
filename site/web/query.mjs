@@ -15,6 +15,16 @@ export function search(index, query) {
 }
 
 export const safeDecode = s => { try { return decodeURIComponent(s); } catch { return s; } };
+export function groupPrices(rows) {
+  const groups = new Map();
+  for (const r of rows) {
+    const key = `${r.source.file}|${r.section}`;
+    if (!groups.has(key)) groups.set(key, {section: r.section, rows: []});
+    groups.get(key).rows.push(r);
+  }
+  return [...groups.values()];
+}
+
 export const filterRows = (rows, filters) => rows.filter(r => Object.entries(filters).every(([k, v]) => !v || r[k] === v));
 
 export const escape = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
