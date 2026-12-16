@@ -18,6 +18,23 @@ const nameOf = file => {
   return RENAME[n] ?? n;
 };
 
+// Sheets carry source tags ([I], [C 9.72]) and "(owner ...)" notes that mean nothing to a reader.
+const untag = s => s.replace(/\s*\[(?:I|C|S|V|A|B)(?=[\s;,\]-])[^\]]*\]/g, '').replace(/\s*\(owner\b[^)]*\)/g, '').replace(/\s+([).,;])/g, '$1').trim();
+
+function about(text) {
+  const line = text.split('\n').find(l => /^- \*\*Who:\*\*/.test(l));
+  if (!line) return {about: null, summary: null};
+  const full = untag(plain(line.replace(/^- \*\*Who:\*\*/, ''))).replace(/\s*Vex \p{Extended_Pictographic}\S*\.?/u, '');
+  const first = full.split(/;\s|\.(?:\s|$)/)[0].replace(/\s*\((?:she|he|they)\/\w+\)/, '');
+  return {about: full, summary: first.length > 110 ? `${first.slice(0, 107).replace(/\s+\S*$/, '')}…` : first};
+}
+
+// The line under a name should not start by saying the name again.
+function withoutName(text, name) {
+  const rest = text.replace(new RegExp(`^${name.replace(/[^\w ]/g, '')}(?:\\s*\\([^)]*\\))?,\\s*`), '');
+  return rest.charAt(0).toUpperCase() + rest.slice(1);
+}
+
 const blank = () => ({level: null, grade: null, race: null, class: null, profession: null,
   attributes: [], resources: [], invented: false, levelInvented: false, statsNote: null});
 
@@ -84,11 +101,40 @@ export function parseCharacters(docs) {
     c.statsNote = 'No stats or levels recorded: gods get no invented numbers.';
   }
   if (docs.has(STAT) && people.has('Phill')) Object.assign(people.get('Phill'), phillStats(docs.get(STAT)));
+  for (const c of people.values()) {
+    Object.assign(c, about(c.file && c.file !== GODS ? docs.get(c.file) : ''));
+    for (const k of ['race', 'class', 'profession']) c[k] &&= untag(c[k]);
+    if (c.summary) c.summary = withoutName(c.summary, c.name);
+    c.raceShort = c.race?.split(/\s+—\s|:\s|\.\s*Level/)[0] ?? null;
+  }
   for (const f of files) {
     const m = /covers\/(\w+)_cover_of_(\w+)\.md$/.exec(f);
     if (m) covers.push({name: m[1], of: m[2].replace(/_/g, ' '), kind: 'cover', file: f});
   }
   return [...[...people.values()].sort((a, b) => a.name.localeCompare(b.name)), ...covers];
+}
+
+// An untitled log entry is named by the start of its first line.
+function opening(body) {
+  const line = body.split('\n').map(l => plain(l.replace(/^\s*(?:[-*>]|#+|\d+\.)\s+/, '')).trim()).find(l => l && !/^[|<-]/.test(l)) ?? '';
+  return line.length > 90 ? `${line.slice(0, 89).replace(/\s+\S*$/, '')}…` : line;
+}
+
+// The map mixes standing profiles with dated sync logs; the page shows them apart.
+function describe(heading, body) {
+  if (/CURRENT RELATIONSHIP INTERPRETATION/i.test(heading)) return {kind: 'rules', title: 'How to read this map', note: '', date: null};
+  const id = /(?:SYNC|CP|CANON)-(\d{4})(\d\d)(\d\d)-\d+/.exec(heading);
+  if (!id || /^Current Phill/.test(heading)) {
+    const [, name, aside, note] = /^(.*?)(?:\s+\(([^)]*)\)[^—]*)?(?:\s+—\s+(.*))?$/.exec(heading.replace(/^Current /, ''));
+    return {kind: 'bond', title: name, note: id ? '' : note ?? aside ?? '', date: null};
+  }
+  const title = heading
+    .replace(/\((?:[^()]|\([^()]*\))*(?:ALT-|TX-|CAP|callback)(?:[^()]|\([^()]*\))*\)/g, '')
+    .replace(/(?:ALT-)?(?:SYNC|CP)-\d{8}-\d+/g, '')
+    .replace(/^\s*(?:Currentization|(?:ASCENDANT |ALT |Live )?(?:Current )?Relationships?(?: (?:updates?|Continuation|Currentization|Sync|Merge|Architecture))?)\b/i, '')
+    .replace(/^[\s—:,-]+|[\s—:,-]+$/g, '').replace(/^(?:ASCENDANT|ALT)\s+/, '').trim();
+  const named = title && title.charAt(0).toUpperCase() + title.slice(1);
+  return {kind: 'update', title: named || opening(body) || 'Update', note: '', date: `${id[1]}-${id[2]}-${id[3]}`};
 }
 
 export function parseRelationships(docs) {
@@ -101,6 +147,7 @@ export function parseRelationships(docs) {
     else current = null;
   }
   if (!out.length) throw new Error(`${MAP}: no relationship sections found`);
+  for (const r of out) Object.assign(r, describe(r.heading, r.body));
   return out.sort((a, b) => b.pinned - a.pinned);
 }
 

@@ -35,6 +35,9 @@ th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertic
 .line .cost{text-align:right;flex:none;max-width:45%;font-variant-numeric:tabular-nums}
 .line .dim{font-size:.8rem}
 .line .more{padding:2px 12px 10px}
+a.person{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 12px;color:inherit;text-decoration:none}
+.line>.head{display:flex;justify-content:space-between;gap:12px;padding:8px 12px}
+.line .more.sheet{max-width:none}
 /* Money: the figure leads, its derivation folds away. */
 .money{display:grid;gap:9px}
 .money .head{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap}
