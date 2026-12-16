@@ -49,7 +49,7 @@ export function build({repoRoot, outDir, commit, builtAt, manifest}) {
     posts: parsePosts(docs),
     staff: parseStaff(docs),
     skills: parseSkills(docs),
-    titles: parseTitles(docs),
+    titles: parseTitles(docs).map(t => ({...t, detail: t.detail && renderer(docs, t.source.file)(t.detail)})),
     timetables: parseTimetables(docs),
     characters: parseCharacters(docs),
     relationships: parseRelationships(docs).map(r => ({...r, body: renderer(docs, r.source.file)(r.body)})),
