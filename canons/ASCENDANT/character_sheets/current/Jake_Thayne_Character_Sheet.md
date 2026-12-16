@@ -232,3 +232,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 14 Dec 2026 (`ALT-SYNC-20261214-224`; `TX-ASC-20261214-001`, Day 113 late afternoon to Day 114 morning)
 - Predicted 12 minutes for round three; "semi-attoPhill" and "kiloJake" jokes. Wants to train with Valdemar and to fight a B-grade Minaga with poisons. Day 114 breakfast: his pancake stuck to the ceiling; Phill gives him pancakes from a future where he cooks well (87% questionably edible, 12% acceptable, about 1% good); Clara offers a pancake skill ("only if it's Transcendent").
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] reward **[The Alchemist's Unwritten Formula (Legendary)]**, Grade C. 478.3 attoPhill. His bloodline senses atemporal attacks only after the fact (`EXP-ASC-0621`, `-0622`). Chosen by Villy's Snoarix-day pancake: **[Pancake (Inferior)]**. Offered contract work by Phill and a Court reference from Miyamoto.

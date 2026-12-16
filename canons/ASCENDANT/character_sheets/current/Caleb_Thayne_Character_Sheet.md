@@ -148,3 +148,6 @@ Established Vex icon: **⚖️** (`> ⚖️ **Caleb:** text`).
 - Caleb now has the Bloodline [The Sovereign Inheritance] (Unique, Forged by Phill, 26 Nov); keeps the Tenlucis Legacy and Umbra's Blessing; received a Class and a Profession level from Phill; will say outside the family that he always had it; Adam cannot inherit it; Phill has offered a reciprocal Court review. Callbacks 324–325.
 
 **Songs (music folder, 12 Dec 2026):** [`music/03_A_Brother_by_Choice.md`](../../music/03_A_Brother_by_Choice.md); [`music/04_The_God_Who_Wouldnt_Sit_Still.md`](../../music/04_The_God_Who_Wouldnt_Sit_Still.md) (co-writer).
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] complete (24/24); reward **[Mantle of the Unburdened Sovereign (Mythical)]**; scale about 320 attoPhill (last recorded total 332,900).

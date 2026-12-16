@@ -40,3 +40,6 @@ PAY-008: 12,480 MC paid for the six-person tavern bill (6,240 MC) and equal grat
 ## Contract commitments and spending (6 Dec, `ALT-SYNC-20261206-190`)
 
 The independent multiverse's System (Lydia) ratified Genesis Restoration Services and Genesis Planetary Commissioning (`TX-ASC-20261206-002` 0189, 0199; CON-001): **19.839 sextillion MC total commitment** and a **guaranteed 1.225 sextillion MC a year** from Crucible and Artificer, other royalties as in the original agreements, humanitarian exemptions kept. The 19.839 sextillion MC is posted as received (**LIC-006**; owner ruling, 6 Dec 2026 OOC: the stated contract value counts as received); the annual 1.225 sextillion MC guarantee is recurring income posted as years elapse. Spending on the visit: PAY-011 to PAY-013 (162,500 MC); PAY-014 unresolved (dinner, no amount).
+
+## System reward income (16 Dec, `ALT-SYNC-20261216-228`)
+Phill earns about **2.45 sextillion credits per year** as supplier of System rewards to two Systems (Clara's and Lydia's; Lydia's CON-001 guarantee is 1.225 sextillion per year). Clara's table (360-day year): day 6.81 quintillion; hour 283.56 quadrillion; minute 4.73 quadrillion; second 78.77 trillion. [A Restful Day] cost 65,000 RU to issue; its rewards were manufactured by Genesis and billed to Phill. Source `TX-ASC-20261216-015`, `-022`.

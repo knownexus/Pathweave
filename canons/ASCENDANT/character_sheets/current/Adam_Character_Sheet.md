@@ -7,3 +7,6 @@
 ## Settled portrait
 - **Who:** Caleb and Maja's child; his Records already carry a Legacy, so he cannot inherit [The Sovereign Inheritance] (owner, 26 Nov).
 - **Now:** evacuated with his parents from the reception; "a little confused".
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] reward **[The Compass of Uncharted Horizons (Legendary)]**. His pebble ended with the most Records (`EXP-ASC-0617`).

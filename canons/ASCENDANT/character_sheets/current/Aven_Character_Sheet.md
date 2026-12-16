@@ -24,3 +24,6 @@
 
 ## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
 - About ten (Villy, 0999). At the Order sweetshop, bookshop (dragon books) and Butterfly Fortress; chief shaker in the four-jar test; her improved strawberry beat sample 7. Calls Phill "Uncle Phill" and Clara her friend (Clara trying a 13–14 appearance to explore with her).
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] reward **[The Little Dragonkeeper's Menagerie (Legendary)]**. Plans a "little Snappy".

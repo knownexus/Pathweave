@@ -111,3 +111,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 14 Dec 2026 (`ALT-SYNC-20261214-224`; `TX-ASC-20261214-001`, Day 113 late afternoon to Day 114 morning)
 - The dinner date at her house on Day 113 evening: wants to work towards a family now (one child first), keeps her work and adventures, has not decided about marriage. Phill moves back in; they will design the expansion together (greenhouse by the kitchen, study near the living area, window seats, garden). She keeps the bucket of water.
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] reward **[The Warden's Verdant Heart (Legendary)]**, Grade C (the first issue under the surname Thayne was wrong; Mira has her own surname).

@@ -17,3 +17,6 @@
 
 ## 6 December 2026 — `ALT-SYNC-20261206-190` (`TX-ASC-20261206-001`..`-002`; callback 459)
 - Adores Little Moon ("SHE TALKS!"); asked for a tiny Daddy ("Hey, Umbra…") and secretly made Little Novi with Auntie Clara ("Mum! Dad's doing something again!"); set up the sofa ambush for Jake and Villy.
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] reward **[The Lantern of Unexplored Wonders (Legendary)]**. Will be a big sister to Luke.

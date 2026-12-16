@@ -77,3 +77,6 @@ Established Vex icon: **⏳** (`> ⏳ **Aeon:** text`).
 
 ## 3 December (refresh) — ALT-SYNC-20261203-179 (callbacks 426–436)
 - Phill's True Blessing **culminated** (exceptional Records; owner-directed level Race 28,746 / Class 27,182 / Profession 30,310, including +26 / +18 / +34); he **accepted the Covenant of Divine Fellowship** and heard the whole chain (Minaga's Bloodline question to the restoration programme); "an exceptionally rewarding patronage".
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- Contested Phill over an hourglass (`EXP-ASC-0624`: Phill outranks him in rate, control and direction); observed the no-time reality from outside (`EXP-ASC-0623`).

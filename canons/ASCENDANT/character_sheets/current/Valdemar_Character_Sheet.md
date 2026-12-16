@@ -96,3 +96,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 14 Dec 2026 (`ALT-SYNC-20261214-224`; `TX-ASC-20261214-001`, Day 113 late afternoon to Day 114 morning)
 - Won round two (2,333 of 2,333) with the conceptual cut. Then fought Phill's combat body at matched attributes and died in the first exchange, restored with Truesoul damage repaired; delighted ("I didn't even get a second swing"). Wants to learn to defend against the technique and will practise with Aeon; to train Jake. Gudrun's Risk-o-meter read "Extreme danger — Having fun: Yes" at the agreement.
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- Struck the Primordial egg with his axe (platform disintegrated, egg undamaged) and conceded; did not recognise Phill as Ash; practises neutral-mana control with Rigoria.

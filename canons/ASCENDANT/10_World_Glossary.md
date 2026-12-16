@@ -856,3 +856,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Professor Moustachio** — Villy's fake-moustache cover at the pool, dropped for Maltheris on Day 114 (he revealed himself as Vilastromoz).
 
 - **Elin Svarte** — Caleb's deputy at the Skyggen branch (Day 114). **Bell of Operational Refreshments (BOR)** — the once-a-day cake bell in the Skyggen break room. **Ilyssia** — Goddess of Equitable Agreements (5th Circle), prospective Vex Legal and Governance Executive (unaccepted).
+
+## 16 Dec export, remaining additions (`ALT-SYNC-20261216-228`)
+- **Vy / Wy / Ph (units):** Villy, Wyrm (9.246 billion points) and Phill (pre-conversion total) attribute units; **attoPhill, femtoPhill, picoPhill** SI prefixes. **Divine Attribute Assessment** — Clara's report on a god's conventional and qualitative attributes. **Snoarix** (the Boundless Hydra); **"Make make"**; **Eric / Harry / Lyra / Sergeant Rellan / Veyrath Trading Consortium / Marcell Veyran / Garrick / Tomas / Sophia's Sleep Emporium**; **Ash** (Phill's Chosen disguise); **The Primordial Egg Challenge**; **The Right to Restorative Choice** and the **Restoration Trust**; **[A Restful Day]** (divine quest, 65,000 RU); **Phill unit scale** (Jake 478.3 attoPhill). See `reference/continuity/`.

@@ -116,3 +116,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
 - Leader and huntress of **Unreasonable Odds**; "godqueen" by royal decree for an afternoon. Played "Mummy" at the Order and found she can now picture children; she will ask Jake privately on the evening of Day 113 and will not treat a "no" as failure. "Husband" (0720) is drift; they are partners.
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] reward **[The Huntress's Celestial Atlas (Legendary)]**, Divine; calls Phill "my Beren".

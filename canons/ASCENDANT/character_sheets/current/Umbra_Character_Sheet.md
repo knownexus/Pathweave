@@ -327,3 +327,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 ## 16 Dec 2026 (`ALT-SYNC-20261216-226`; `TX-ASC-20261216-006`…`-023`)
 - **Pregnant with Phill's son, Luke Thayne**, confirmed by Clara on Day 114; alcohol-free until Clara verifies the interaction with her divine physiology. Excited; wants to be Phill's fiancée first and a medical case second; "he never has to earn our love". Told Novi, family and closest friends, the Wyrmgod.
 - **Vex:** offered Head of Operations (300,000 credits/year, 0.50% equity over five years), accepted in principle subject to contract; keeps her Court duties and gives Vex no Court resources or intelligence (`vex_inc/04`).
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] reward **[The Shadow of Unwritten Expression (Mythical)]**, Divine.

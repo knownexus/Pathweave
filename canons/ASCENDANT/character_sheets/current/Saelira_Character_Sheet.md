@@ -19,3 +19,6 @@
 
 ## 13 Dec 2026 (`ALT-SYNC-20261213-223`; `TX-ASC-20261213-001`, Day 112 night to Day 113)
 - Villy's wife. Joined the Order outing and the Butterfly Fortress sleepover. Counselled Artemis (certainty is too high a standard) and Umbra (pregnancy, balancing with Vilas's path). She wants to learn the harmonisation exercises from Phill's documentation.
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] reward **[The Everlasting Conservatory (Legendary)]**.

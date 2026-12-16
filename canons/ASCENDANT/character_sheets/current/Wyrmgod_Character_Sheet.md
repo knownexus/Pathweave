@@ -26,3 +26,6 @@ Do not invent Wyrmgod's response to the proposed partnership until the proposal 
 
 ## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
 Established Vex icon: **🐉** (`> 🐉 **Wyrmgod:** text`).
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- Received the demonstration reality crystal and a causal duplicate of Phill's boots; scale 8.897 picoPhill (9.246 billion points, 1 Wy); offered a spatial-knowledge exchange; learned Phill is a god and that Clara is the System.

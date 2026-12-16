@@ -97,3 +97,5 @@ Use POSTED only for supported completed movement; PENDING for authorised but uns
 | Other personal purchases / gifts | Prior events retained in their actual sources | Opening balance subsumes historical outflows; no invented backfill |
 
 For Bill, record financial effects without disclosing true identity to his peers or granting automatic cross-body knowledge. Record private source detail in this private author-level ledger only.
+
+**16 Dec 2026 (`ALT-SYNC-20261216-228`):** Phill's liquid MC is stated as 37,698,330,026,297,982,823,018 after the 1 billion sent to Jake (`TX-ASC-20261216-022`); no per-transaction rows were recorded for the 16 Dec export (the Eric's-shop sales are in `reference/continuity/Day_114_115_Snoarix_Eric_Shop_and_Harry.md`).

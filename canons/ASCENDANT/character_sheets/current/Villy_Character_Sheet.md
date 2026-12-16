@@ -213,3 +213,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 16 Dec 2026 (`ALT-SYNC-20261216-226`; `TX-ASC-20261216-005`)
 - **Revealed himself as Vilastromoz, the Malefic Viper** to Maltheris (and Kaelen and Serana present) by dropping the "Professor Moustachio" moustache and sunglasses. Vex: Strategy & Development Executive (recommended the hybrid Nevermore sponsorship approach, `vex_inc/08`). Told of Luke Thayne.
+
+## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
+- [A Restful Day] reward **[The Crucible of Discordant Essences (Mythical)]**, Divine. About 8.391 picoPhill. Saelira calls him Vilas; Aven, Papa. His Lord Protector Snoarix ("Snappy") visited (`reference/continuity/Day_114_115_Snoarix_Eric_Shop_and_Harry.md`).
