@@ -167,6 +167,10 @@ for canon, data in branches.items():
         error(f"{canon} current-state checkpoint {checkpoint} is not represented in its live ledger")
     if sync and sync not in ledger_text:
         error(f"{canon} current-state sync {sync} is not represented in its live ledger")
+    # The ChatGPT connector reads each status-bearing entry by the single ID its heading starts with.
+    for m in re.finditer(r"^## (.*)\n\*\*Status:\*\*", ledger_text, re.M):
+        if not re.match(r"ALT-[A-Z]+-\d{8}-\d{3}\b(?!…)(?!-)", m.group(1)):
+            error(f"{canon_path}/11_LIVE_SESSION_LEDGER.md entry heading must start with one ALT-…-YYYYMMDD-NNN ID: {m.group(1)[:70]}")
 
     for registered_path in data.get("paths", []):
         require_exists(str(registered_path))
