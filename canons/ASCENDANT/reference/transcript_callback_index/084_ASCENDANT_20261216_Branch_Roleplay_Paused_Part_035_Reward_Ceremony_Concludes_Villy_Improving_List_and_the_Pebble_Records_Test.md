@@ -1,0 +1,31 @@
+# Transcript Callback Index — ASCENDANT Chunk 084
+
+**Sources:**
+- `TX-ASC-20261216-035` — the 2026-12-16 "Branch · Roleplay Paused" export, part 035 of 050 (messages #1609–#1652 of 2285).
+
+**Status:** retrieval reference only; not canon authority. Indexed 2026-12-16 from the exact package shard `shard-001_messages-0001-0044.md`. `**You**:` lines are the player voicing Phill. Every reward and the pebble result are GM-generated in the scene.
+
+## TX-ASC-20261216-035 — [A Restful Day] rewards conclude; Villy's "improving" list; the "most mundane object" idea and a pebble Records test
+
+**Source:** one shard, 44 messages (#1609–#1652). Scene: Villy's beach-house terrace, Day 115 afternoon, continuing part 034.
+
+- Lines 26–72 (**Art**): **High; LEGENDARY: [The Artisan's Garden of Expression (Legendary)], Grade C**: silver-leaf bracelet with emerald, a customisable personal garden and creative workshop for designing clothes, gardens, furniture and decorative enchantments from temporary materials; saves designs as templates for physical production; invited guests may collaborate.
+- Lines 76–196 (**cost and self-reward**): Phill: "one of my more expensive joke quests. But it worked". Eve notes it doubles as a demonstration of Genesis's high-rarity manufacturing. Phill tells Villy "I can make divine grade divine items"; Villy concedes Jake is "a very talented alchemist with an absolutely infuriating approach". Clara: **the cost of issuing a quest does not count toward the issuer's contribution**; Phill still gets a reward for his actual contribution (the player calls the rule "bullshit").
+- Lines 214–269 (**Novi**): **High; LEGENDARY: [The Lantern of Unexplored Wonders (Legendary)]**: small silver lantern with violet stars; reveals subtle magical phenomena, records them, develops new illumination modes through the bearer's discoveries; gives opportunities, not answers. Novi calls Umbra "Mum" and Phill "Dad".
+- Lines 273–369 (**Aven**): **High; LEGENDARY: [The Little Dragonkeeper's Menagerie (Legendary)]**: golden bracelet; creates interactive non-sentient magical dragon constructs (customisable size, affinity, behaviour, multiple heads), with a miniature sanctuary; harmless, no living material. Aven plans "a little Snappy" and asks Villy to help.
+- Lines 387–444 (**Adam**): **High; LEGENDARY: [The Compass of Uncharted Horizons (Legendary)]**: silver compass with blue crystal face; records explored places and phenomena, identifies unexplored regions, personal maps, grows with the bearer without imposing a Path. Adam calls Phill "Uncle Phill".
+- Lines 462–573 (**Saelira**): **High; LEGENDARY: [The Everlasting Conservatory (Legendary)]**: golden brooch holding configurable botanical sanctuaries; seasonal cycles preserved without external time; visitors by permission; expands through cultivation. Phill asks the GM to look up Villy "improving" Saelira's projects; the GM reports finding in live canon **Villy's irrigation-system incident, Aven's sign "FATHER MAY WATER. FATHER MAY NOT IMPROVE." and Saelira's list of Things Vilas Is No Longer Permitted to Improve** (not independently re-verified by this pass). Saelira offers Mira a look at the list over tea; Mira will bring her flowchart. Jake asks whether the System gets a reward notification; Clara: obviously.
+- Lines 587–642 (**Clara**): **Exceptional (quest administration excluded); MYTHICAL: [The Canvas of Boundless Imagination (Mythical)], Grade Divine**: crystalline book whose pages open into customisable creative realities; supports unconventional principles, preserves creations, collaboration with guests; develops through creative expression, "entirely independent of the bearer's professional responsibilities".
+- Lines 647–744 (**Phill Thayne — The Unbound**): **Exceptional; MYTHICAL: [The Repository of Abandoned Possibilities (Mythical)], Grade Divine**: crystalline archive recording speculative principles, unfinished theories and discarded approaches, organising them by conceptual relationship, highlighting productive intersections, preserving reasoning and assumptions; grows with the breadth of the owner's pursuits; guarantees no viability. Clara addresses him as "Phill Thayne, The Unbound, Godking"; Jake and Caleb dispute the "favourite big brother" title. Villy asks to borrow it (he would cross-reference his own discarded hypotheses, but Saelira says tomorrow).
+- Lines 756–851 (**next competition idea**): Clara suggests more shared quests; Umbra wants a competition neither Villy nor Phill can prepare for by "a million years in a pocket reality". Phill proposes **"who can find the most mundane object" (the object with the fewest Records)**; agreed rules suggested: no stripping Records, no manufacturing for the contest; Clara would assess entries anonymously after collection. Phill observes Primordial handling adds significance (a stick Villy picks up has been held by a Primordial), so Adam and Maja gain a structural advantage.
+- Lines 857–891 (**pebble test, `EXP-ASC-0617`**): Phill creates two pebbles stripped of all Records. Adam and Villy hold one each (Villy uses no mana or Authority). Clara: both acquired Records through handling, Villy's substantially more; both remain ordinary pebbles. Clara asks whether to measure accumulation over time. The part ends there.
+
+**Fight index:** none.
+
+**Experiment index:** `EXP-ASC-0617` (pebble Records test, ongoing).
+
+**Open threads (PENDING, not promoted):** the "most mundane object" competition (rules unfixed); continuation of the pebble measurements; Villy's crucible and "divine product catalogue" discussion (Day 116); Saelira's tea with Mira and the Villy improving list; Clara's Canvas and Phill's Repository are unopened.
+
+**Retrieval tags:** `#a-restful-day` `#reward-ceremony` `#genesis-manufactured` `#legendary-reward` `#mythical-reward` `#art` `#novi` `#aven` `#adam` `#saelira` `#clara` `#phill-reward` `#mundane-object-competition` `#pebble-test` `#villy-improving-list`
+
+**Search keys:** `The Artisan's Garden of Expression`; `The Lantern of Unexplored Wonders`; `The Little Dragonkeeper's Menagerie`; `The Compass of Uncharted Horizons`; `The Everlasting Conservatory`; `The Canvas of Boundless Imagination`; `The Repository of Abandoned Possibilities`; `FATHER MAY WATER. FATHER MAY NOT IMPROVE`; `most mundane object`; `Controlled experiment!`

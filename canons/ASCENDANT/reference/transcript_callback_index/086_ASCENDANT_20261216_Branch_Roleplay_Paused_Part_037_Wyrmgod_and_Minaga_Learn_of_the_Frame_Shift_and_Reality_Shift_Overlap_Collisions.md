@@ -1,0 +1,30 @@
+# Transcript Callback Index — ASCENDANT Chunk 086
+
+**Sources:**
+- `TX-ASC-20261216-037` — the 2026-12-16 "Branch · Roleplay Paused" export, part 037 of 050 (messages #1701–#1746 of 2285).
+
+**Status:** retrieval reference only; not canon authority. Indexed 2026-12-16 from the exact package shard `shard-001_messages-0001-0046.md`. `**You**:` lines are the player voicing Phill. All measurements, perceptions and outcomes below are GM-generated in the scene and are not retrieved canon.
+
+## TX-ASC-20261216-037 — the Wyrmgod and Minaga are told about the pebble shift; realm relocation; reality-shift "overlap" collisions against Minaga and Jake
+
+**Source:** one shard, 46 messages (#1701–#1746). Scene: Villy's beach-house terrace, then Phill's pocket reality, Day 115 afternoon, continuing part 036. Experiments: `EXP-ASC-0618` (closed here), `EXP-ASC-0619`, `EXP-ASC-0620`.
+
+- Lines 20–143 (**telling the guests**): Phill explains the pebble competition (a low-grade mortal, a Primordial and a god with authority over causality and reality compete to move pebbles with minimal Records). Minaga: "a competition where being powerful makes you worse". Phill: "I moved everything but the pebble"; Villy: the entire multiverse; Minaga is delighted; the Wyrmgod says that explains why every spatial relationship he examined stayed consistent (all had been affected equally). The Wyrmgod initially treated the pebble as the beneficiary; Phill corrects that the pebble was unaffected and everything else was altered. The Wyrmgod asks whether multiple independent objects could be excluded, each keeping its original existential position; Minaga wants a labyrinth where the challenger stays still and the maze moves; Minaga asks to enter the pebble competition.
+- Lines 207–229 (**scope**): the Wyrmgod and Villy want further tests only in an isolated experimental reality, not the whole multiverse; Umbra wants the multiverse to stay put while she finishes her tea.
+- Lines 233–330 (**relocating Villy's realm, `EXP-ASC-0619`**): with Villy's permission (and Saelira's concern about her tea) Phill shifts Villy's divine realm 3 cm to the left relative to reality, excluding the pebble and Minaga. Minaga sees his chair move relative to him; Villy's Authority and internal connections remain intact and he perceives the change through his connection to the realm; no tea spilled.
+- Lines 336–432 (**wall test, `EXP-ASC-0620`**): Phill opens a pocket reality (about 1,000 m³, a ten-metre cube) with a brick wall. Phill shifts the whole reality five metres toward Minaga, excluding only Minaga: the wall shatters at the overlap, with no pre-collision velocity; Minaga unharmed and delighted. Reality itself is the weapon (Jake).
+- Lines 438–530 (**sensation and steel**): Minaga felt no approaching object, contact or force, only solid brick suddenly inside his body and pressure across the whole intersecting volume at once; no resistance to his movement. Phill replaces the wall with **B-grade steel**; it buckles and splits throughout the overlapping volume; Minaga unharmed, "squeezed from everywhere, including from within".
+- Lines 536–608 (**Phill as the wall**): Phill stands in front of Minaga and repeats the shift. **Minaga is expelled and tumbles** (THOOM) while Phill is unmoved; Clara: Minaga acquired momentum only when the existences overlapped. The Wyrmgod: Phill's existence did not yield, the incompatibility was resolved by Minaga's displacement. Jake: "Phill can literally hit someone by existing where they are". Umbra: "standing still an offensive technique".
+- Lines 614–640 (**force question**): Minaga reports abrupt relocation plus retained momentum and internal pressure, and could not brace because the pressure originated throughout the overlapping volume. Clara can measure momentum and kinetic energy but not a conventional peak force. Villy: the displacement is existential, its consequences physical; something decided the two existences cannot coexist and resolved it in Phill's favour. The Wyrmgod's next research priority is what determines that outcome.
+- Lines 646–744 (**Jake**): Jake declines a test against Phill's real body but agrees if Phill restricts his existential durability to Jake's. Phill reduces his durability to Jake's and repeats the shift, excluding Jake and Minaga (for fun). Jake is expelled and tumbles (THUMP); his Sphere of Perception registered the change but gave no warning (no trajectory to react to); Minaga ends up where the spectator bench was. Villy and the Wyrmgod: physical durability alone is not decisive; existential precedence is separate from existential durability and Phill restricted only the latter. Wagers: Minaga 10 MC and Villy 20 MC that Jake goes flying; Minaga says Villy owes him 20 MC; Villy points out they bet the same way.
+- Lines 748–772: Phill checks on Jake (fine). Jake wants to work out how to respond to an attack with no incoming trajectory; Minaga wants another go. Part ends there.
+
+**Fight index:** none (a controlled experiment with consenting volunteers, not a fight).
+
+**Experiment index:** `EXP-ASC-0618` (closed here), `EXP-ASC-0619` (realm relocation, complete), `EXP-ASC-0620` (overlap collisions, ongoing).
+
+**Open threads (PENDING, not promoted):** the Wyrmgod's proposed two-reference-point exclusion test (isolated reality only); Jake's work on detecting a trajectory-free attack; the unresolved question of what determines whose existence prevails in an overlap; the pebble competition formally unstarted; Minaga's request to be struck again (two walls).
+
+**Retrieval tags:** `#reality-shift` `#existential-overlap` `#existential-precedence` `#frame-of-reference` `#divine-realm-relocation` `#minaga` `#wyrmgod` `#jake-sphere` `#b-grade-steel` `#pocket-reality` `#villy` `#clara`
+
+**Search keys:** `i moved everything but the pebble`; `YOU MOVED THE MULTIVERSE TO WIN AGAINST A CHILD`; `3cm to the left`; `slam a wall into minaga`; `HIT ME WITH THE BUILDING`; `THOOM.`; `punching someone by standing still`; `existential precedence from existential durability`; `reduce my durability to jakes`
