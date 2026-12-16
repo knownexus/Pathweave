@@ -61,6 +61,18 @@ function filtered(title, route, query, rows, keys, card) {
 
 // ---------- pages ----------
 const tile = (href, text) => `<a class="card" href="${href}">${text}</a>`;
+// Balance tables and journals differ in columns; the figure and its label are picked by header.
+function moneyCard(headers, row) {
+  const c = Object.fromEntries(headers.map((h, i) => [h, row[i] ?? '']));
+  const balance = 'Balance' in c;
+  const title = balance ? `<b>${e(c.Account)}</b> <span class="dim">${e(c.Denomination)}</span>` : `<b>${e(c.ID)}</b> <span class="dim">${e(c.Source)}</span>`;
+  const note = balance ? c.Status : c.Description;
+  const after = headers.find(h => / after$/.test(h));
+  return `<div class="card"><div class="head"><span>${title}</span><span class="figure">${e(balance ? c.Balance : c.Amount)}</span></div>${
+    after ? `<div class="dim">${e(after)}: ${e(c[after])}</div>` : ''}${
+    !note ? '' : balance ? `<details><summary>How this balance was reached</summary><p>${e(note)}</p></details>` : `<p>${e(note)}</p>`}</div>`;
+}
+
 const pages = {
   '': () => {
     const open = D.posts.filter(p => !p.holder);
@@ -126,7 +138,7 @@ ${select('person', 'Person', persons.map(p => [p, p]), person)}${select('week', 
 ${day.cells.map((c, i) => `<div class="slot"><span>${e(week.periods[i])}</span><div class="card">${link(c)}</div></div>`).join('')}<p>${src(week.source)}</p>`;
   },
   relationships: q => `<h1>Relationships</h1>${D.relationships.map(r => `<details class="card" ${r.pinned || q.get('open') === r.heading ? 'open' : ''}><summary><b>${e(r.heading)}</b></summary><div class="sheet">${r.body}</div>${src(r.source)}</details>`).join('')}`,
-  money: () => `<h1>Money</h1>${D.money.map(t => `<h2>${e(t.account)}: ${e(t.heading)}</h2><table class="stack"><thead><tr>${t.headers.map(h => `<th>${e(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((c, i) => `<td data-label="${e(t.headers[i])}">${e(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>${src(t.source)}`).join('')}`,
+  money: () => `<h1>Money</h1>${D.money.map(t => `<h2>${e(t.account)}: ${e(t.heading)}</h2><div class="money">${t.rows.map(r => moneyCard(t.headers, r)).join('')}</div>${src(t.source)}`).join('')}`,
   order: () => {
     const o = D.order, place = id => o.locations.find(l => l.id === id)?.name;
     return `<h1>Order of the Malefic Viper</h1>${o.standards ? cards([sheetLink(o.standards, 'Academy standards and coursework')]) : ''}
