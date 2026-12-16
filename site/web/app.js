@@ -46,7 +46,7 @@ function priceLine(p) {
 <div class="more"><p>${p.description ? e(p.description) : '<span class="dim">No description written.</span>'}</p>
 ${Object.entries(p.extra).map(([k, v]) => row(k, e(v))).join('')}${cost}${src(p.source)}</div></details>`;
 }
-const priceList = rows => groupPrices(rows).map(g => `<h2>${e(g.section)}</h2><div>${g.rows.map(priceLine).join('')}</div>`).join('');
+const priceList = rows => groupPrices(rows).map(g => `<h2>${e(g.section)}</h2><div class="lines">${g.rows.map(priceLine).join('')}</div>`).join('');
 const skillCard = s => `<div class="card"><div class="row"><b>${e(s.name)}</b><span class="dim">${e([s.rarity, s.track, s.status === 'current' ? '' : s.status].filter(Boolean).join(', '))}</span></div>
 <p>${e(s.summary ?? s.description ?? '')}</p>
 <details><summary>Full description</summary>${[s.description, s.limits && `Limits: ${s.limits}`, s.cost && `Cost: ${s.cost}`].filter(Boolean).map(t => `<p>${e(t)}</p>`).join('')}
@@ -72,7 +72,7 @@ function personLine(c) {
   return `<a class="line person ${gradeClass(c.grade)}" href="${who(c.name)}"><span class="what"><b>${e(c.name)}</b><span class="dim">${e(facts)}</span></span><span class="cost"><b>${e(c.level ? `Level ${c.level}` : c.grade === 'God' ? 'God' : '')}</b><span class="dim">${e([c.grade !== 'God' && c.grade && `grade ${c.grade}`, c.levelInvented && 'invented'].filter(Boolean).join(', '))}</span></span></a>`;
 }
 function personList(shown) {
-  const group = (title, list) => list.length ? `<h2>${title}</h2><div>${list.map(personLine).join('')}</div>` : '';
+  const group = (title, list) => list.length ? `<h2>${title}</h2><div class="lines">${list.map(personLine).join('')}</div>` : '';
   const gods = shown.filter(c => c.grade === 'God');
   return group('With level and stats', shown.filter(c => c.grade !== 'God' && c.attributes.length))
     + group('Gods', gods) + group('Everyone else', shown.filter(c => c.grade !== 'God' && !c.attributes.length));
@@ -173,7 +173,7 @@ ${day.cells.map((c, i) => `<div class="slot"><span>${e(week.periods[i])}</span><
     const names = [...new Set(D.relationships.filter(r => r.kind === 'bond').flatMap(r => r.title.match(/\p{Lu}\p{L}+/gu) ?? []))].filter(n => resolve(n)).sort();
     const mine = D.relationships.filter(r => !person || r.kind === 'rules' || new RegExp(`(?<!\\p{L})${person.replace(/\W/g, '')}(?!\\p{L})`, 'u').test(`${r.heading} ${r.body}`));
     const of = kind => mine.filter(r => r.kind === kind && (r.body.trim() || !r.title.includes('&')));
-    const list = (title, items, hint = '') => items.length ? `<h2>${title}</h2>${hint}<div>${items.map(r => entry(r, open)).join('')}</div>` : '';
+    const list = (title, items, hint = '') => items.length ? `<h2>${title}</h2>${hint}<div class="lines">${items.map(r => entry(r, open)).join('')}</div>` : '';
     const updates = of('update').reverse().sort((a, b) => b.date.localeCompare(a.date));
     return `<h1>Relationships</h1><div class="filters"><select data-route="relationships" data-key="person" aria-label="Person"><option value="">Everyone</option>${names.map(n => `<option value="${e(n)}"${n === person ? ' selected' : ''}>${e(n)}</option>`).join('')}</select></div>
 ${list('Bonds', of('bond'), '<p class="dim">Each profile is a snapshot. Anything newer is under History.</p>')}${list('History', updates, '<p class="dim">Newest first.</p>')}${list('Notes', of('rules'))}`;
@@ -219,6 +219,8 @@ async function draw() {
   const mine = ++turn, q = new URLSearchParams(query);
   const html = await (pages[page] ?? pages[''])(q, safeDecode(rest.join('/')));
   if (mine !== turn) return;
+  // Lists use the whole screen; pages meant to be read through stay narrow.
+  document.body.classList.toggle('reading', ['sheet', 'post', 'who', 'timetables'].includes(page));
   main.innerHTML = html;
   if (page !== 'search') input.value = '';
   const find = q.get('find');

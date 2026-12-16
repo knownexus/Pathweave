@@ -51,3 +51,6 @@ test('a dated update takes its name from what it says', () => {
   assert.ok(a.title.length <= 90 && a.title.endsWith('…'));
   assert.equal(b.title, 'family and introductions'.replace(/^f/, 'F'));
 });
+test('a summary does not start with "who is" once the name is gone', () => {
+  assert.match(parseCharacters(real()).find(x => x.name === 'Eve').summary, /^Nevermore herself/);
+});

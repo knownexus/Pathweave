@@ -38,6 +38,14 @@ th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertic
 a.person{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 12px;color:inherit;text-decoration:none}
 .line>.head{display:flex;justify-content:space-between;gap:12px;padding:8px 12px}
 .line .more.sheet{max-width:none}
+/* Wide screens: lists and cards spread into columns. */
+@media (min-width:1000px){
+  body:not(.reading) header,body:not(.reading) main{max-width:1240px;padding-left:24px;padding-right:24px}
+  .lines,.money{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lines{display:grid;column-gap:12px}
+  .lines>[open]{grid-column:1/-1}
+  .tiles{grid-template-columns:repeat(3,1fr)}
+}
 /* Money: the figure leads, its derivation folds away. */
 .money{display:grid;gap:9px}
 .money .head{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap}
