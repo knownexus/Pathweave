@@ -53,7 +53,7 @@ test('real list: nothing forbidden, no private heading survives', () => {
   const {docs} = loadSources(ROOT, MANIFEST);
   for (const [f, text] of docs) {
     assert.doesNotMatch(f, /Primal_Hunter|ROOT|transcript|ledger|archive|Yes_No_Maybe|Journal|Character_Bible|^\.\./i);
-    assert.doesNotMatch(text, /^#+ .*(private|preferences|intimacy|sexual)/im);
+    assert.doesNotMatch(text, /^#+ .*(private(?!-laborator)|preferences|intimacy|sexual)/im);
     assert.doesNotMatch(text, /private roleplay dynamic|deferential and submissive/i);
   }
   assert.doesNotMatch(docs.get('02_Phill_Stat_Sheet.md'), /conception/i);

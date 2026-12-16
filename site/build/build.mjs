@@ -5,6 +5,7 @@ import {fileURLToPath, pathToFileURL} from 'node:url';
 import {Marked} from 'marked';
 import {sections, plain} from './markdown.mjs';
 import {loadSources} from './sources.mjs';
+import {parseReferences, INPUTS as REFERENCE_INPUTS} from './references.mjs';
 import {parsePrices, INPUTS as PRICE_INPUTS} from './prices.mjs';
 import {parsePosts, parseStaff, parseTitles, parseSkills, INPUTS as PEOPLE_INPUTS} from './people.mjs';
 import {parseTimetables, INPUTS as TIMETABLE_INPUTS} from './timetables.mjs';
@@ -53,10 +54,14 @@ export function build({repoRoot, outDir, commit, builtAt, manifest}) {
     characters: parseCharacters(docs),
     relationships: parseRelationships(docs).map(r => ({...r, body: renderer(docs, r.source.file)(r.body)})),
     money: parseMoney(docs),
+    references: (({modifiers, references}) => {
+      const html = s => ({...s, body: renderer(docs, s.source.file)(s.body)});
+      return {modifiers: modifiers.map(html), references: references.map(r => ({...r, sections: r.sections.map(s => ({...s, body: renderer(docs, r.source.file)(s.body)}))}))};
+    })(parseReferences(docs)),
     order: parseOrder(docs),
   };
   // A renamed file would otherwise leave its section quietly empty.
-  const missing = [...PRICE_INPUTS, ...PEOPLE_INPUTS, ...TIMETABLE_INPUTS, ...RECORD_INPUTS].filter(f => !docs.has(f));
+  const missing = [...PRICE_INPUTS, ...PEOPLE_INPUTS, ...TIMETABLE_INPUTS, ...RECORD_INPUTS, ...REFERENCE_INPUTS].filter(f => !docs.has(f));
   if (missing.length) throw new Error(`publish.json does not list: ${missing.join(', ')}`);
 
   fs.rmSync(outDir, {recursive: true, force: true});

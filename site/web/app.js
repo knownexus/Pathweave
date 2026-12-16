@@ -8,7 +8,7 @@ async function load(file, options) {
   if (!res.ok) { main.textContent = "Couldn't load the data. Check your connection and reload."; throw new Error(`${file}: ${res.status}`); }
   return res.json();
 }
-const names = ['prices', 'posts', 'staff', 'skills', 'titles', 'timetables', 'characters', 'relationships', 'money', 'order'];
+const names = ['prices', 'posts', 'staff', 'skills', 'titles', 'timetables', 'characters', 'relationships', 'money', 'order', 'references'];
 const D = Object.fromEntries(await Promise.all(names.map(async n => [n, await get(n)])));
 const lazy = {};
 const need = async n => (lazy[n] ??= get(n));
@@ -25,7 +25,12 @@ const TIMETABLE_NAME = {'Caleb Thayne': 'Caleb'};
 const src = s => `<a class="dim" href="#/sheet/${s.file}">Source: ${e(s.heading)}</a>`;
 const sheetLink = (file, text) => `<a class="card" href="#/sheet/${file}">${e(text)}</a>`;
 const cards = list => `<div class="cards">${list.join('')}</div>`;
-const section = (title, list) => list.length ? `<h2>${e(title)}</h2>${cards(list)}` : '';
+const fold = (title, body, open = true) => `<details class="fold"${open ? ' open' : ''}><summary><h2>${e(title)}</h2></summary>${body}</details>`;
+const section = (title, list) => list.length ? fold(title, cards(list)) : '';
+const foldAll = '<button type="button" data-fold>Expand or collapse all</button>';
+const modsButton = '<button type="button" data-mods>Grade and rarity modifiers</button>';
+// The limit comes first: these factors are easy to apply where they do not belong.
+const modifiers = () => '<p class="warn">Rarity and configuration factors apply to standard storage only. There is no universal grade multiplier: each grade has its own base price.</p>' + D.references.modifiers.map(m => `<h3>${e(m.heading)}</h3><div class="sheet">${m.body}</div>${src(m.source)}`).join('');
 const row = (label, value) => `<div class="row"><span class="dim">${e(label)}</span><span>${value}</span></div>`;
 const gradeClass = g => g ? `grade g-${String(g).match(/Divine|^[FEDCBAS]\b/)?.[0] ?? ''}` : '';
 const who = name => `#/who/${encodeURIComponent(name)}`;
@@ -36,7 +41,7 @@ function priceCard(p) {
   return `<div class="card ${gradeClass(p.grade)}"><div class="row"><b>${e(p.name)}</b><span class="dim">${e([p.sku, p.grade && `grade ${p.grade}`, p.rarity].filter(Boolean).join(', '))}</span></div>
 <p>${p.description ? e(p.description) : '<span class="dim">No description written.</span>'}</p>
 ${Object.entries(p.extra).map(([k, v]) => row(k, e(v))).join('')}${row(p.priceLabel, `<b>${e(p.price)}</b>`)}${cost}
-<div class="dim">${e(p.section)}. ${src(p.source)}</div></div>`;
+${modsButton}<div class="dim">${e(p.section)}. ${src(p.source)}</div></div>`;
 }
 // Price lists are scanned and compared, so each item is one line that opens for the rest.
 function priceLine(p) {
@@ -44,9 +49,10 @@ function priceLine(p) {
   const cost = p.cost == null ? '' : row('Direct cost', `${e(p.cost)} <span class="${STATUS[p.costStatus][0]}">(${STATUS[p.costStatus][1]})</span>`);
   return `<details class="line ${gradeClass(p.grade)}"><summary><span class="what"><b>${e(p.name)}</b><span class="dim">${e(facts)}</span></span><span class="cost"><b>${e(p.price)}</b><span class="dim">${e(p.priceLabel)}</span></span></summary>
 <div class="more"><p>${p.description ? e(p.description) : '<span class="dim">No description written.</span>'}</p>
-${Object.entries(p.extra).map(([k, v]) => row(k, e(v))).join('')}${cost}${src(p.source)}</div></details>`;
+${Object.entries(p.extra).map(([k, v]) => row(k, e(v))).join('')}${cost}${modsButton}<br>${src(p.source)}</div></details>`;
 }
-const priceList = rows => groupPrices(rows).map(g => `<h2>${e(g.section)}</h2><div class="lines">${g.rows.map(priceLine).join('')}</div>`).join('');
+// Sections start folded so the page reads as an index; a filter opens what it found.
+const priceList = (rows, narrowed) => `<div class="tools">${modsButton}${foldAll}</div>${groupPrices(rows).map(g => fold(`${g.section} (${g.rows.length})`, `<div class="lines">${g.rows.map(priceLine).join('')}</div>`, narrowed)).join('')}`;
 const skillCard = s => `<div class="card"><div class="row"><b>${e(s.name)}</b><span class="dim">${e([s.rarity, s.track, s.status === 'current' ? '' : s.status].filter(Boolean).join(', '))}</span></div>
 <p>${e(s.summary ?? s.description ?? '')}</p>
 <details><summary>Full description</summary>${[s.description, s.limits && `Limits: ${s.limits}`, s.cost && `Cost: ${s.cost}`].filter(Boolean).map(t => `<p>${e(t)}</p>`).join('')}
@@ -72,7 +78,7 @@ function personLine(c) {
   return `<a class="line person ${gradeClass(c.grade)}" href="${who(c.name)}"><span class="what"><b>${e(c.name)}</b><span class="dim">${e(facts)}</span></span><span class="cost"><b>${e(c.level ? `Level ${c.level}` : c.grade === 'God' ? 'God' : '')}</b><span class="dim">${e([c.grade !== 'God' && c.grade && `grade ${c.grade}`, c.levelInvented && 'invented'].filter(Boolean).join(', '))}</span></span></a>`;
 }
 function personList(shown) {
-  const group = (title, list) => list.length ? `<h2>${title}</h2><div class="lines">${list.map(personLine).join('')}</div>` : '';
+  const group = (title, list) => list.length ? fold(`${title} (${list.length})`, `<div class="lines">${list.map(personLine).join('')}</div>`) : '';
   const gods = shown.filter(c => c.grade === 'God');
   return group('With level and stats', shown.filter(c => c.grade !== 'God' && c.attributes.length))
     + group('Gods', gods) + group('Everyone else', shown.filter(c => c.grade !== 'God' && !c.attributes.length));
@@ -86,7 +92,7 @@ function filtered(title, route, query, rows, keys, card, list = shown => cards(s
     return `<select data-route="${route}" data-key="${k}" aria-label="${label}"><option value="">${label}: all</option>${values.map(v => `<option value="${e(v)}"${v === chosen[k] ? ' selected' : ''}>${label}: ${e(v)}</option>`).join('')}</select>`;
   }).join('');
   const shown = filterRows(rows, chosen);
-  return `<h1>${title}</h1><div class="filters">${selects}</div><p class="dim">${shown.length} shown</p>${shown.length ? list(shown) : '<p>Nothing matches. Set a filter back to "all".</p>'}`;
+  return `<h1>${title}</h1><div class="filters">${selects}</div><p class="dim">${shown.length} shown</p>${shown.length ? list(shown, Object.values(chosen).some(Boolean)) : '<p>Nothing matches. Set a filter back to "all".</p>'}`;
 }
 
 // ---------- pages ----------
@@ -106,7 +112,7 @@ function moneyCard(headers, row) {
 const pages = {
   '': () => {
     const open = D.posts.filter(p => !p.holder);
-    return `<h1>Pathweave reference</h1><div class="cards tiles">${[['characters', 'Characters'], ['genesis', 'Genesis prices'], ['people', 'Vex Inc and staff'], ['timetables', 'Timetables'], ['skills', 'Skills and titles'], ['equipment', 'Equipment'], ['relationships', 'Relationships'], ['money', 'Money'], ['order', 'Order of the Malefic Viper']].map(([r, t]) => tile(`#/${r}`, t)).join('')}</div>
+    return `<h1>Pathweave reference</h1><div class="cards tiles">${[['characters', 'Characters'], ['genesis', 'Genesis prices'], ['people', 'Vex Inc and staff'], ['timetables', 'Timetables'], ['skills', 'Skills and titles'], ['equipment', 'Equipment'], ['relationships', 'Relationships'], ['money', 'Money'], ['order', 'Order of the Malefic Viper'], ['references', 'Price references']].map(([r, t]) => tile(`#/${r}`, t)).join('')}</div>
 ${section('Open posts', open.map(postCard))}<p class="dim">ASCENDANT canon. Built ${e(meta.builtAt)} from commit ${e(meta.commit)}.</p>`;
   },
   genesis: q => filtered('Genesis prices', 'genesis', q, D.prices.filter(p => p.set === 'genesis'), [['family', 'Family'], ['grade', 'Grade'], ['costStatus', 'Cost status']], priceCard, priceList),
@@ -115,7 +121,7 @@ ${section('Open posts', open.map(postCard))}<p class="dim">ASCENDANT canon. Buil
     return filtered('Equipment', 'equipment', q, D.prices.filter(p => p.set !== 'genesis').map(p => ({...p, type: type[p.set]})), [['type', 'Type'], ['grade', 'Grade']], priceCard, priceList);
   },
   skills: q => filtered('Skills', 'skills', q, D.skills, [['rarity', 'Rarity'], ['track', 'Track'], ['status', 'Status']], skillCard)
-    + section('Titles', D.titles.map(titleCard)),
+    + fold(`Titles (${D.titles.length})`, cards(D.titles.map(titleCard))),
   people: q => filtered('Vex Inc and staff', 'people', q, [...D.posts.map(p => ({...p, group: p.org, card: postCard(p)})), ...D.staff.map(s => ({...s, group: s.org, card: staffCard(s)}))], [['group', 'Organisation']], x => x.card),
   characters: q => filtered('Characters', 'characters', q, people.map(c => ({...c, stats: c.attributes.length ? 'Has stats' : 'No stats'})), [['grade', 'Grade'], ['stats', 'Stats']], personCard, personList),
   post: (q, id) => {
@@ -173,12 +179,14 @@ ${day.cells.map((c, i) => `<div class="slot"><span>${e(week.periods[i])}</span><
     const names = [...new Set(D.relationships.filter(r => r.kind === 'bond').flatMap(r => r.title.match(/\p{Lu}\p{L}+/gu) ?? []))].filter(n => resolve(n)).sort();
     const mine = D.relationships.filter(r => !person || r.kind === 'rules' || new RegExp(`(?<!\\p{L})${person.replace(/\W/g, '')}(?!\\p{L})`, 'u').test(`${r.heading} ${r.body}`));
     const of = kind => mine.filter(r => r.kind === kind && (r.body.trim() || !r.title.includes('&')));
-    const list = (title, items, hint = '') => items.length ? `<h2>${title}</h2>${hint}<div class="lines">${items.map(r => entry(r, open)).join('')}</div>` : '';
+    const list = (title, items, hint = '') => items.length ? fold(`${title} (${items.length})`, `${hint}<div class="lines">${items.map(r => entry(r, open)).join('')}</div>`) : '';
     const updates = of('update').reverse().sort((a, b) => b.date.localeCompare(a.date));
     return `<h1>Relationships</h1><div class="filters"><select data-route="relationships" data-key="person" aria-label="Person"><option value="">Everyone</option>${names.map(n => `<option value="${e(n)}"${n === person ? ' selected' : ''}>${e(n)}</option>`).join('')}</select></div>
 ${list('Bonds', of('bond'), '<p class="dim">Each profile is a snapshot. Anything newer is under History.</p>')}${list('History', updates, '<p class="dim">Newest first.</p>')}${list('Notes', of('rules'))}`;
   },
-  money: () => `<h1>Money</h1>${D.money.map(t => `<h2>${e(t.account)}: ${e(t.heading)}</h2><div class="money">${t.rows.map(r => moneyCard(t.headers, r)).join('')}</div>${src(t.source)}`).join('')}`,
+  references: () => `<h1>Price references</h1><div class="tools">${foldAll}</div>${fold('Grade and rarity modifiers', modifiers())}${
+    D.references.references.map(r => `<h2>${e(r.title)}</h2>${r.sections.map(s => fold(s.heading, `<div class="sheet">${s.body}</div>`, false)).join('')}<a class="dim" href="#/sheet/${r.source.file}">Full sheet</a>`).join('')}`,
+  money: () => `<h1>Money</h1>${D.money.map(t => fold(`${t.account}: ${t.heading}`, `<div class="money">${t.rows.map(r => moneyCard(t.headers, r)).join('')}</div>${src(t.source)}`)).join('')}`,
   order: () => {
     const o = D.order, place = id => o.locations.find(l => l.id === id)?.name;
     return `<h1>Order of the Malefic Viper</h1>${o.standards ? cards([sheetLink(o.standards, 'Academy standards and coursework')]) : ''}
@@ -210,6 +218,19 @@ ${section('Terms', o.terms.map(t => `<div class="card"><b>${e(t.term)}</b><p>${l
     return Object.hasOwn(sheets, file) ? `<p class="dim">${e(file)}</p><article class="sheet">${sheets[file]}</article>` : '<h1>That sheet is not published</h1><p><a href="#/">Go home</a></p>';
   },
 };
+
+// ---------- modifiers and folding ----------
+const mods = document.body.appendChild(document.createElement('dialog'));
+mods.innerHTML = `<form method="dialog"><button>Close</button></form><h2>Grade and rarity modifiers</h2>${modifiers()}`;
+addEventListener('click', event => {
+  if (event.target.closest('[data-mods]')) mods.showModal();
+  else if (event.target.closest('[data-fold]')) {
+    const all = [...main.querySelectorAll('details.fold')], open = all.some(d => !d.open);
+    for (const d of all) d.open = open;
+  }
+  // A link inside the panel leads to another page, so the panel steps aside.
+  else if (mods.open && event.target.closest('a')) mods.close();
+});
 
 // ---------- routing ----------
 let turn = 0;
