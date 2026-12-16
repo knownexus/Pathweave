@@ -189,7 +189,7 @@ def register(canon_root: Path, tid: str, date: str, manifest: str) -> None:
 def index_row(root: Path, canon_path: str, tid: str, date: str, title: str, note: str) -> None:
     path = root / canon_path / '12_TRANSCRIPT_INDEX.md'
     lines = path.read_text(encoding='utf-8').split('\n')
-    order = 1 + sum(1 for line in lines if re.match(r'^\| \d{3} \| `TX-', line))
+    order = 1 + max((int(m.group(1)) for m in (re.match(r'^\| (\d+) \| `TX-', line) for line in lines) if m), default=0)
     row = f'| {order:03d} | `{tid}` | {date} | {title} | {note}; semantic index pending (`[[sync]]`) |'
     heading = next((i for i, line in enumerate(lines) if re.match(r'^## Imported .*packages', line)), None)
     if heading is None:

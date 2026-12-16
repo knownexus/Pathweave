@@ -145,6 +145,17 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(len(self.manifests()), 3)
         self.assertEqual(importer.run(self.root, apply=True, today='2026-10-19'), [])
 
+    def test_index_order_continues_past_999(self):
+        idx = self.canon / '12_TRANSCRIPT_INDEX.md'
+        idx.write_text('# Index\n\n## Imported packages\n\n| Order | Package ID | Date | Source | Coverage / note |\n'
+                       '|---:|---|---|---|---|\n| 998 | `TX-ASC-20261001-001` | 2026-10-01 | a | b |\n'
+                       '| 1000 | `TX-ASC-20261002-001` | 2026-10-02 | a | b |\n')
+        importer.index_row(self.root, 'canons/ASCENDANT', 'TX-ASC-20261003-001', '2026-10-03', 't', 'n')
+        importer.index_row(self.root, 'canons/ASCENDANT', 'TX-ASC-20261003-002', '2026-10-03', 't', 'n')
+        text = idx.read_text()
+        self.assertIn('| 1001 | `TX-ASC-20261003-001`', text)
+        self.assertIn('| 1002 | `TX-ASC-20261003-002`', text)
+
     def test_id_skips_unregistered_candidate(self):
         legacy = self.canon / 'transcripts/sessions/20261018-001'
         legacy.mkdir(parents=True)
