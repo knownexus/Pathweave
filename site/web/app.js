@@ -1,4 +1,4 @@
-import {search, filterRows, escape as e, nameLinker} from './query.mjs';
+import {search, filterRows, escape as e, nameLinker, safeDecode} from './query.mjs';
 
 const main = document.getElementById('m'), input = document.getElementById('q');
 const meta = await load('meta.json', {cache: 'no-store'});
@@ -165,7 +165,7 @@ async function draw() {
   const [path, query = ''] = location.hash.replace(/^#\/?/, '').split('?');
   const [page, ...rest] = path.split('/');
   const mine = ++turn, q = new URLSearchParams(query);
-  const html = await (pages[page] ?? pages[''])(q, decodeURIComponent(rest.join('/')));
+  const html = await (pages[page] ?? pages[''])(q, safeDecode(rest.join('/')));
   if (mine !== turn) return;
   main.innerHTML = html;
   if (page !== 'search') input.value = '';

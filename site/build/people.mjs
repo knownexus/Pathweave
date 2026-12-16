@@ -6,6 +6,8 @@ const PAY = 'vex_inc/04_COMPENSATION_AND_OWNERSHIP.md', OPEN = 'vex_inc/08_OPEN_
 const CLASSES = 'court_of_shadows/03_Classes_and_Lecturers.md', OFFICIALS = 'court_of_shadows/04_Senior_Officials_and_Administration.md';
 const TITLES = 'skill_sheets/Phill_Titles_Reference.md', SKILLS = 'skill_sheets/Phill_Skills_Reference.md';
 
+export const INPUTS = [POSTS, BOARD, PAY, OPEN, VANGUARD, CLASSES, OFFICIALS, TITLES, SKILLS];
+
 const bare = s => s.replace(/^\[(.*)\]$/, '$1');
 export const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const need = (list, file) => { if (!list.length) throw new Error(`${file}: nothing found`); return list; };
@@ -39,13 +41,18 @@ function status(s) {
   return value ? [{label: 'Status', value}] : [];
 }
 
-function workFor(docs, post, holder) {
+const word = words => new RegExp(`(?<![\\w])(${words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w])`);
+
+function workFor(docs, post, holder, everyone) {
   const key = Object.keys(WORK).find(k => post === k || post.startsWith(`${k} `));
   const words = [...(WORK[key] ?? []), ...(holder ? [holder.split('/')[0]] : [])];
   if (!words.length) return [];
-  const re = new RegExp(`(?<![\\w])(${words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w])`);
+  const re = word(words);
+  // A paragraph naming most of the company is a company-wide note, not one post's work.
+  const companyWide = p => everyone.filter(n => word([n]).test(p)).length >= 5;
   const out = sections(docs.get(OPEN) ?? '').flatMap(s => paragraphs(s.body)
-    .filter(p => re.test(p) || re.test(s.heading))
+    // A matching heading brings in its opening line; the rest must match on their own.
+    .filter((p, i) => !companyWide(p) && (re.test(p) || (i === 0 && re.test(s.heading))))
     .map(p => ({text: `${s.heading}: ${plain(p)}`, source: {file: OPEN, heading: s.heading}})));
   if (key === 'Production') {
     const status = sections(docs.get(VANGUARD) ?? '').find(s => s.heading === 'Current status');
@@ -56,6 +63,10 @@ function workFor(docs, post, holder) {
 
 export function parsePosts(docs) {
   const out = [];
+  const everyone = [...new Set([
+    ...[...(docs.get(POSTS) ?? '').matchAll(/^\*\*Current (?:holder|dedicated executive):\*\*\s*([A-Z]\w+)/gm)].map(m => m[1]),
+    ...[...(docs.get(BOARD) ?? '').matchAll(/^### .+ — ([A-Z]\w+)/gm)].map(m => m[1]),
+  ])].filter(n => !/^vacant$/i.test(n));
   const add = (org, post, holder, status, note, rest, file, heading) => out.push({
     id: slug(`${org === 'Vex Inc board' ? 'board ' : ''}${post}`), org, post, holder, status, note,
     offered: status === 'offer pending', ...rest, source: {file, heading},
@@ -81,7 +92,7 @@ export function parsePosts(docs) {
       .map(plain).filter(p => !responsibilities.includes(p.replace(/[;.]$/, ''))).join('\n\n');
     const holder = vacant ? null : name;
     add('Vex Inc executive', s.heading, holder, offered ? 'offer pending' : vacant ? 'vacant' : 'held', plain(line),
-      {description, responsibilities, pay: payFor(docs, holder ?? offeree), work: workFor(docs, s.heading, holder ?? offeree)}, POSTS, s.heading);
+      {description, responsibilities, pay: payFor(docs, holder ?? offeree), work: workFor(docs, s.heading, holder ?? offeree, everyone)}, POSTS, s.heading);
   }
   const board = sections(docs.get(BOARD) ?? '').filter(s => s.level === 3 && s.path.includes('Five-seat board design'));
   for (const s of board) {
@@ -122,10 +133,14 @@ export function parseTitles(docs) {
   if (!docs.has(TITLES)) return [];
   const text = docs.get(TITLES), bodies = new Map(sections(text).map(s => [bare(s.heading),
     s.body.replace(/<!--[\s\S]*?-->/g, '').replace(/<summary>[\s\S]*?<\/summary>/g, '').replace(/<\/?details[^>]*>/g, '').trim()]));
-  return need(tables(text).filter(t => t.headers[0] === 'Title' && t.headers[1] === 'Effect').flatMap(t => t.rows.map(r => ({
+  const rows = need(tables(text).filter(t => t.headers[0] === 'Title' && t.headers[1] === 'Effect').flatMap(t => t.rows.map(r => ({
     name: plain(r[0]), effect: plain(r[1]), earned: plain(r[2] ?? ''), detail: bodies.get(bare(plain(r[0]))) || null,
     source: {file: TITLES, heading: t.heading},
   }))), TITLES);
+  // The summary table comes first, so it wins over later repeats. An "Others" row is a pointer, not a title.
+  const seen = new Map();
+  for (const r of rows) if (!/^others?$/i.test(r.name) && !seen.has(r.name)) seen.set(r.name, r);
+  return [...seen.values()];
 }
 
 export function parseSkills(docs) {

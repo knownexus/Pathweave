@@ -9,6 +9,7 @@ const SOURCES = {
 // Catalogues are read for descriptions only, never for prices.
 const CATALOGUES = ['genesis/04_Catalogue_GH-CAT-001.md', 'genesis/14_Genesis_Civilian_Expansion.md'];
 
+export const INPUTS = [...Object.values(SOURCES), ...CATALOGUES];
 const NAME = ['Product', 'Material', 'Ingredient', 'Package', 'Service', 'Construction service', 'Asset type', 'Item / service', 'Item', 'Model'];
 const PRICE = ['Retail MC', 'Unit retail MC', 'Proposed retail/kg', 'MC/kg', 'MC/m²', 'Proposed price', 'Existing tariff',
   'Proposed annual rent', 'MC each', 'UC93 reference'];
