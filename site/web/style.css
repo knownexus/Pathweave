@@ -1,0 +1,36 @@
+:root{--bg:#171420;--card:#221e2e;--line:#383149;--ink:#ede9f5;--dim:#a49cbb;--link:#bba3ff;--ok:#82d8a5;--warn:#f0c36d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main{max-width:760px;margin:0 auto;padding:0 14px}
+header{position:sticky;top:0;background:var(--bg);padding-top:10px;padding-bottom:10px;z-index:2}
+main{padding-bottom:96px}
+input,select{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit}
+h1,h2,h3{font-family:'Iowan Old Style',Palatino,Georgia,serif;line-height:1.2}
+h1{font-size:1.7rem;margin:14px 0 8px}h2{font-size:1.2rem;margin:26px 0 8px}
+a{color:var(--link)}a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.dim{color:var(--dim);font-size:.9rem}.ok{color:var(--ok)}.warn{color:var(--warn)}
+.cards{display:grid;gap:9px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+a.card{display:block;color:inherit;text-decoration:none}
+.card p{margin:6px 0}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.row>:last-child{text-align:right;min-width:0}
+.row>.dim:first-child{flex:none;max-width:45%;overflow-wrap:normal}
+.tiles{grid-template-columns:repeat(2,1fr)}.tiles a{font-family:Palatino,Georgia,serif;font-size:1.15rem;min-height:68px}
+.filters{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-bottom:12px}
+/* Grade colour is the one accent that carries meaning: E through Divine. */
+.grade{--g:var(--line);border-left:4px solid var(--g)}
+.g-F{--g:#8d8a99}.g-E{--g:#9fb4a2}.g-D{--g:#64c38b}.g-C{--g:#58a9e6}.g-B{--g:#a983f2}.g-A{--g:#ef9b4d}.g-S{--g:#ef6472}.g-Divine{--g:#f4dc82}
+.slot{display:grid;grid-template-columns:96px 1fr;gap:10px;margin-bottom:8px}.slot>span{color:var(--dim);font-size:.85rem;padding-top:12px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+.sheet{max-width:72ch}.sheet table{display:block;overflow-x:auto}.sheet pre{overflow-x:auto}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center}
+nav a{flex:1;max-width:140px;text-align:center;padding:13px 2px;font-size:.8rem;text-decoration:none}
+@media (max-width:600px){
+  .stack thead{display:none}
+  .stack tr{display:block;border-bottom:1px solid var(--line);padding:6px 0}
+  .stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}
+  .stack td::before{content:attr(data-label);color:var(--dim);text-align:left;flex:none;overflow-wrap:normal}
+}
