@@ -631,8 +631,17 @@
 | EXP-ASC-0623 | Removing time from a temporary reality: volunteers and Aeon as external observer | ability-test | complete | Phill; Aeon Clok; Umbra; Jake; Villy; Wyrmgod; Minaga; Eve; Clara | TX-ASC-20261216-039 |
 | EXP-ASC-0624 | Authority contest over time: Phill versus Aeon with an hourglass | assessment | complete | Phill; Aeon Clok; Clara; Wyrmgod; Villy; Minaga; Jake; Umbra | TX-ASC-20261216-040 |
 | EXP-ASC-0625 | Collective-Authority opposition and "negative specification" crystal tests | assessment | complete | Phill; Wyrmgod; Aeon; Villy; Clara; Jake; Minaga; Umbra | TX-ASC-20261216-041 |
-| EXP-ASC-0626 | The Primordial Egg Challenge and the "Ash" Chosen disguise | demonstration | ongoing | Phill (as "Ash"); Umbra; Aeon; Eversmile; Villy; Wyrmgod; Minaga; Jake; Clara | TX-ASC-20261216-042 |
+| EXP-ASC-0626 | The Primordial Egg Challenge and the "Ash" Chosen disguise | demonstration | completed | Phill (as "Ash"); Umbra; Aeon; Eversmile; Villy; Wyrmgod; Minaga; Jake; Clara | TX-ASC-20261216-042 |
 | EXP-ASC-0627 | Phill and Stormild exchange shared perception (wind and shadow) | demonstration | complete | Phill (as Ash, in Stormild's shadow); Stormild | TX-ASC-20261216-045 |
 | EXP-ASC-0628 | Phill teaches Rigoria to separate mana release from control (single-intent multi-construct casting) | demonstration | complete | Phill; Rigoria (Villy and Valdemar follow along) | TX-ASC-20261216-049 |
+| EXP-ASC-0629 | Restorative Choice trials: a former Risen restored and a new Risen made from a damaged Truesoul | demonstration | completed | Phill; Clara; Inmortau; two consenting deceased individuals (unnamed) | TX-ASC-20261217-009 #0033 |
+| EXP-ASC-0630 | Phill derives an independent Risen-transformation architecture and stress-tests it | research | completed | Phill; Clara; Inmortau | TX-ASC-20261217-011 #0005 |
+| EXP-ASC-0631 | Independent sanctuary-passage architecture and the Holy Mother's reception pavilion | research | completed | Phill; Clara; the Holy Mother; Inmortau; a resident of her realm | TX-ASC-20261217-012 #0003 |
+| EXP-ASC-0632 | Eversmile tries to reach Phill's wider existence through his Records | experiment | completed | Eversmile; Phill (passive, then deliberately lowering resistance); Clara; Aeon | TX-ASC-20261217-018 #0035 |
+| EXP-ASC-0633 | The Starseizing Titan strikes Phill: the durability test and Clara's attribute comparison | ability-test | completed | The Starseizing Titan; Phill (combat manifestation, no skills); Wyrmgod (isolated space); Clara | TX-ASC-20261217-019 #0013 |
+| EXP-ASC-0634 | Rigoria tests restriction against Phill, and the 99.999% attribute exchange | ability-test | completed | Rigoria; Phill; the Daofather; the Wyrmgod | TX-ASC-20261217-020 #0003 |
+| EXP-ASC-0635 | Bloodline Accords: detection architecture, adversarial testing, System ratification and activation | research | completed | Phill; Clara; the twelve Primordials (Rigoria drafting); the System | TX-ASC-20261217-023 #0017 |
+| EXP-ASC-0636 | The Adaptive Booping Drone: an adaptive Divine artefact and its emergent behaviour | experiment | completed | Phill (creator); Villy (target); Clara; Eversmile; Umbra; Minaga; Jake; Valdemar; Stormild; Aeon | TX-ASC-20261217-024 #0023 |
+| EXP-ASC-0637 | Removing a god's progression: E-grade reversion and the progression marbles | demonstration | completed | Phill; Aeon; Valdemar; Rigoria; Villy; Umbra; Eversmile; Clara | TX-ASC-20261217-028 #0011 |
 
-628 entries.
+637 entries.

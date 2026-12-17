@@ -284,5 +284,8 @@
 | FIGHT-ASC-0276 | The Pit of Minagi, round four: Umbra vs. 2,333 Minagas | battle | Umbra (unrestricted, concealed) vs. 2,333 Minagas | TX-ASC-20261214-001 #0074 |
 | FIGHT-ASC-0277 | Phill vs. Valdemar at matched conventional attributes, unrestricted | duel | Phill's combat body (1,000,000 threads, qualitative attributes, skills and Authorities unrestricted) vs. Valdemar (matched conventional attributes, divine power, Authority, axe) | TX-ASC-20261214-001 #0105 |
 | FIGHT-ASC-0278 | Eric (Phill's merchant body) vs. Lyra: the shop assassination attempt | ambush | Phill's merchant body "Eric" (disguised late D-grade, defensive bracelet) vs. Lyra (Court of Shadows operative on a contract) |  |
+| FIGHT-ASC-0279 | The Starseizing Titan strikes Phill: full strength, then hammer and Authority | consenting combat test | The Starseizing Titan vs. Phill's combat manifestation (skills not used) | TX-ASC-20261217-019 #0013 |
+| FIGHT-ASC-0280 | Phill vs. Stormild at matched attributes, no skills (free-form mana control) | duel | Phill's combat manifestation (divine form, all skills restricted, free-form mana control) vs. Stormild (matched conventional and qualitative attributes, Authority unrestricted) | TX-ASC-20261217-021 #0005 |
+| FIGHT-ASC-0281 | Valdemar vs. the overseeing god of the forced-reproduction facility | ambush | Valdemar (with Aeon preventing temporal escape) vs. the overseeing god of Case 002 | TX-ASC-20261217-027 #0008 |
 
-278 fights.
+281 fights.
