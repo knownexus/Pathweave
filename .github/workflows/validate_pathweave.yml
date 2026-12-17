@@ -118,3 +118,238 @@ jobs:
             fi
             test -f "$archive_dir/$legacy_name"
           done
+
+  continuity-tests:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile continuity runtime
+        run: python -m compileall -q runtime/pathweave_runtime
+      - name: Fetch pinned historical Academy regression corpus
+        run: git fetch --no-tags --depth=1 origin 4ffb8e0efcbd402137146da02bc1d861c9097960
+      - name: Run continuity regression suite
+        env:
+          PYTHONPATH: runtime
+        run: python -m unittest discover -s tests/continuity -p 'test_*.py' -v
+      - name: Smoke-test continuity context CLI
+        env:
+          PYTHONPATH: runtime
+        run: python -m pathweave_runtime --repo . --ref HEAD --context-only >/tmp/pathweave-context.json
+      - name: Report live continuity context composition
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+        run: |
+          python -m pathweave_runtime --repo . --ref HEAD --context-stats >/tmp/pathweave-context-stats.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          stats = json.loads(Path('/tmp/pathweave-context-stats.json').read_text())
+          report = {
+              'serialized_context_chars': stats['serialized_context_chars'],
+              'serialized_generation_context_chars': stats['serialized_generation_context_chars'],
+              'generation_context_saved_chars': stats['generation_context_saved_chars'],
+              'counts': stats['counts'],
+              'family_chars': stats['family_chars'],
+              'largest_contributions': stats['largest_contributions'][:10],
+          }
+          print(json.dumps(report, indent=2))
+          PY
+      - name: Smoke-test private discovery index
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+        run: |
+          python -m pathweave_runtime.discovery build --repo . --ref HEAD --db "$RUNNER_TEMP/pathweave-discovery.sqlite"
+          python -m pathweave_runtime.discovery search --db "$RUNNER_TEMP/pathweave-discovery.sqlite" Shadownet --kind message > "$RUNNER_TEMP/pathweave-search.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-search.json'; assert json.loads(p.read_text())['results'], 'Shadownet transcript not found'"
+          python -m pathweave_runtime.discovery relationships --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --entity-id PHILL --other-id UMBRA > "$RUNNER_TEMP/pathweave-relationship.json"
+          python -m pathweave_runtime.discovery knowledge --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --entity-id PHILL > "$RUNNER_TEMP/pathweave-knowledge.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-relationship.json'; assert json.loads(p.read_text())['results'], 'relationship evidence not found'"
+          python -m pathweave_runtime.discovery chronology --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --left CHAPTER:1 --right CHAPTER:3 --basis chapter > "$RUNNER_TEMP/pathweave-chronology.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-chronology.json'; assert json.loads(p.read_text())['relation']=='BEFORE'"
+          python -m pathweave_runtime.discovery temporal-revisions --db "$RUNNER_TEMP/pathweave-discovery.sqlite" > "$RUNNER_TEMP/pathweave-revisions.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-revisions.json'; assert len(json.loads(p.read_text())['results'])==1"
+          python -m pathweave_runtime.discovery knowledge-history --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --holder UMBRA > "$RUNNER_TEMP/pathweave-knowledge-history.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-knowledge-history.json'; assert json.loads(p.read_text())['authority']=='discovery_only'"
+          python -m pathweave_runtime.discovery branch-history --db "$RUNNER_TEMP/pathweave-discovery.sqlite" > "$RUNNER_TEMP/pathweave-branch-history.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-branch-history.json'; assert json.loads(p.read_text())['lineage'][0]['checkpoint']=='CP-20261002-004'"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pathweave_runtime.discovery import connect
+          from pathweave_runtime.bitemporal_discovery import fact_at, assertion_history
+          with connect(Path(os.environ["RUNNER_TEMP"])/"pathweave-discovery.sqlite", readonly=True) as db:
+              expected = {
+                  "EVT-PHILL-B-ALIGNED-PEAK": {"class":"B","profession":"B","race":"B"},
+                  "EVT-PHILL-A-CLASS": {"class":"A","profession":"B","race":"B"},
+                  "EVT-PHILL-A-PROFESSION": {"class":"A","profession":"A","race":"B"},
+                  "EVT-PHILL-A-RACE": {"class":"A","profession":"A","race":"A"},
+              }
+              for event, states in expected.items():
+                  for predicate, grade in states.items():
+                      result = fact_at(db, "PHILL", predicate, event, canon="ASCENDANT")
+                      assert result["state"] == "SUPPORTED" and result["value"]["grade"] == grade, (event,predicate,result["state"])
+              assert len(assertion_history(db, subject="PHILL", canon="ASCENDANT")["results"]) == 27
+              assert not assertion_history(db, subject="PHILL", canon="ROOT")["results"]
+              expected_harvest = {
+                  "EVT-PHILL-B-RACE":"ANCIENT",
+                  "EVT-PHILL-B-RARITY-AUDIT":"EPIC",
+                  "EVT-PHILL-INHERITANCE-EVOLUTION":"SACRED",
+                  "EVT-PHILL-HEIR-EVOLUTION":"DIVINE",
+              }
+              for event, rarity in expected_harvest.items():
+                  result = fact_at(db, "PHILL", "skill.harvest", event, canon="ASCENDANT")
+                  assert result["state"] == "SUPPORTED" and result["value"]["rarity"] == rarity, (event,result["state"])
+              for event, count in (("EVT-PHILL-TRANSCENDENCE-8",8),("EVT-PHILL-TRANSCENDENCE-9",9),("EVT-PHILL-TRANSCENDENCE-10",10),("EVT-PHILL-A-RACE",10)):
+                  result = fact_at(db,"PHILL","transcendence_count",event,canon="ASCENDANT")
+                  assert result["state"] == "SUPPORTED" and result["value"] == count, (event,result["state"])
+              for skill in ("arrow","fangs","relentless_hunt"):
+                  for event, rarity in (("EVT-PHILL-B-RACE","LEGENDARY"),("EVT-PHILL-B-RARITY-AUDIT","ANCIENT")):
+                      result = fact_at(db,"PHILL","skill."+skill,event,canon="ASCENDANT")
+                      assert result["state"] == "SUPPORTED" and result["value"]["rarity"] == rarity
+              from pathweave_runtime.knowledge_history import knowledge_at, knowledge_history
+              for event, status in (("EVT-PHILL-MARRIAGE-WISH","not_engaged"),("EVT-PHILL-ENGAGEMENT","engaged_not_married"),("EVT-PHILL-SECOND-PROPOSAL","engaged_not_married"),("EVT-PHILL-RECIPROCAL-PROPOSAL","engaged_not_married"),("EVT-PHILL-ELVEN-RETURN","engaged_not_married")):
+                  result = fact_at(db,"PHILL","relationship.umbra.engagement",event,canon="ASCENDANT")
+                  assert result["state"]=="SUPPORTED" and result["value"]==status
+              for holder, event in (("JAKE_THAYNE","EVT-PHILL-ENGAGEMENT"),("CALEB_THAYNE","EVT-PHILL-ENGAGEMENT"),("MIRA","EVT-PHILL-ENGAGEMENT-MIRA"),("NEVERMORE_EVE","EVT-PHILL-ENGAGEMENT-EVE"),("VILLY","EVT-PHILL-ENGAGEMENT-VILLY-VIRIDIA"),("GODDESS_ARTEMIS","EVT-PHILL-ENGAGEMENT-ARTEMIS"),("ART","EVT-PHILL-ENGAGEMENT-ART")):
+                  assert knowledge_at(db,holder,"phill-umbra-engagement",event,canon="ASCENDANT")["state"]=="KNOWN", holder
+              assert knowledge_at(db,"ART","phill-umbra-engagement","EVT-PHILL-ENGAGEMENT-EVE",canon="ASCENDANT")["state"]=="UNRESOLVED"
+              assert knowledge_at(db,"PHILL","phill-actual-a-race","EVT-PHILL-ELVEN-RETURN",canon="ASCENDANT")["state"]=="KNOWN"
+              assert fact_at(db,"PHILL","race","EVT-PHILL-ELVEN-RETURN",canon="ASCENDANT")["value"]["name"]=="Eidolon"
+              for holder in ("JAKE_THAYNE","UMBRA","NEVERMORE_EVE","GODDESS_ARTEMIS","ART","MIRA","DINA"):
+                  result = knowledge_at(db,holder,"phill-actual-a-race","EVT-PHILL-ELVEN-RETURN",canon="ASCENDANT")
+                  assert result["state"]=="BELIEVED" and result["belief"]=="Elf (A)", holder
+              assert knowledge_at(db,"CALEB_THAYNE","phill-actual-a-race","EVT-PHILL-ELVEN-RETURN",canon="ASCENDANT")["state"]=="UNRESOLVED"
+              assert len(knowledge_history(db,canon="ASCENDANT")["results"])==21
+              assert not knowledge_history(db,canon="ROOT")["results"]
+          PY
+          python -m pathweave_runtime.annotation_review scan --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --ref "$(git rev-parse HEAD)" --limit 500 --out "$RUNNER_TEMP/pathweave-review-queue.json"
+          python -m pathweave_runtime.annotation_review review-template --queue "$RUNNER_TEMP/pathweave-review-queue.json" --out "$RUNNER_TEMP/pathweave-review-template.json"
+          python -c "import json,os,pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP']); q=json.loads((p/'pathweave-review-queue.json').read_text()); r=json.loads((p/'pathweave-review-template.json').read_text()); assert q['candidates'] and q['queue_digest']==r['queue_digest'] and all(d['decision']=='pending' for d in r['decisions'])"
+          python -m pathweave_runtime.semantic_review prepare --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --repo . --ref "$(git rev-parse HEAD)" --queue "$RUNNER_TEMP/pathweave-review-queue.json" --limit 4 --out "$RUNNER_TEMP/pathweave-semantic-requests.json"
+          python -c "import json,os,pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP']); r=json.loads((p/'pathweave-semantic-requests.json').read_text()); assert r['kind']=='extraction_requests' and 0<len(r['requests'])<=4"
+          python -m pathweave_runtime.semantic_batch --journal "$RUNNER_TEMP/pathweave-model-journal.sqlite" register --requests "$RUNNER_TEMP/pathweave-semantic-requests.json" --model-label ci-no-provider > "$RUNNER_TEMP/pathweave-job-status.json"
+          python -c "import os,json,pathlib; s=json.loads((pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-job-status.json').read_text()); assert s['completed']==0 and 0<s['remaining']<=4"
+          python -m pathweave_runtime.semantic_eval prepare --extract-out "$RUNNER_TEMP/pathweave-eval-extract.json" --critic-out "$RUNNER_TEMP/pathweave-eval-critic.json"
+          python -m pathweave_runtime.semantic_eval_corpus --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --repo . --ref "$(git rev-parse HEAD)" prepare --extract-out "$RUNNER_TEMP/pathweave-corpus-extract.json" --critic-out "$RUNNER_TEMP/pathweave-corpus-critic.json"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from pathweave_runtime.canon import GitSnapshot
+          from pathweave_runtime.discovery import connect
+          from pathweave_runtime.semantic_eval_corpus import prepare_corpus, score_corpus
+          from pathweave_runtime.semantic_review import dispatch_requests
+          snap=GitSnapshot.from_ref(".")
+          with connect(Path(os.environ["RUNNER_TEMP"])/"pathweave-discovery.sqlite",readonly=True) as db:
+              suite, packets=prepare_corpus(db,snap)
+              cases={"EVAL-"+c["id"]:c for c in suite["cases"]}
+              def replay(purpose,prompt):
+                  p=json.loads(prompt)
+                  assert "gold" not in p and "verdicts" not in p and "review_note" not in p
+                  ident=p["candidate"]["candidate_id"]
+                  c=cases[ident]
+                  if purpose=="extract_history":
+                      return json.dumps({"candidate_id":ident,"disposition":"propose" if c["gold"] else "abstain","confidence":"high","rationale":"CI fixture replay","annotations":c["gold"]})
+                  return json.dumps({"candidate_id":ident,"assessments":[{"index":i,"verdict":v,"rationale":"CI fixture replay"} for i,v in enumerate(c["verdicts"])]})
+              report=score_corpus(db,snap,dispatch_requests(packets["extract"],replay,"ci-fixture-extractor"),dispatch_requests(packets["critic"],replay,"ci-fixture-critic"))
+              assert report["cases"]==11
+              assert report["exact_annotation_precision"]==report["exact_annotation_recall"]==report["correct_abstention_rate"]==report["critic_accuracy"]==1
+              from pathweave_runtime.semantic_eval import score_suite
+              from pathweave_runtime.semantic_review import _packet
+              altered=dispatch_requests(packets["extract"],replay,"ci-fixture-extractor")
+              altered["request_packet_digest"]="mismatch"
+              altered=_packet("responses",{k:v for k,v in altered.items() if k not in ("schema","kind","packet_digest")})
+              try:
+                  score_suite(suite,packets,altered,dispatch_requests(packets["critic"],replay,"ci-fixture-critic"))
+              except ValueError:
+                  pass
+              else:
+                  raise AssertionError("mismatched corpus response accepted")
+          PY
+          python - <<'PY'
+          import os, subprocess
+          from pathlib import Path
+          from pathweave_runtime.discovery_api import query_index
+          db=Path(os.environ["RUNNER_TEMP"])/"pathweave-discovery.sqlite"
+          sha=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+          health=query_index(db,"/v1/health",sha)
+          assert health["indexed_commit"]==sha
+          result=query_index(db,"/v1/search?q=Shadownet&limit=5",sha)
+          assert result["data"]["results"]
+          hit=result["data"]["results"][0]
+          from urllib.parse import urlencode
+          record=query_index(db,"/v1/record?"+urlencode({"path":hit["path"],"locator":hit["locator"]}),sha)
+          assert record["data"]["record"]["blob"]==hit["blob"]
+          result=query_index(db,"/v1/fact-at?subject=PHILL&predicate=race&event=EVT-PHILL-ELVEN-RETURN",sha)
+          assert result["data"]["value"]["name"]=="Eidolon"
+          PY
+          node --check runtime/pathweave_runtime/codex/app.js
+          python - <<'PY'
+          import os, subprocess
+          from pathlib import Path
+          from pathweave_runtime.discovery import connect
+          from pathweave_runtime.vector_discovery import initialize, prepare, embed_batch, import_batch, semantic_search
+          db=Path(os.environ["RUNNER_TEMP"])/"pathweave-discovery.sqlite"
+          sha=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+          report=initialize(db,sha)
+          assert report["chunks"]>1000
+          with connect(db,readonly=True) as conn:
+              packet=prepare(conn,sha,"ci-fixture-only",3,limit=4)
+          assert len(packet["items"])==4
+          import_batch(db,packet,embed_batch(packet,lambda texts:[[1,0,0] for _ in texts]))
+          with connect(db,readonly=True) as conn:
+              result=semantic_search(conn,sha,"ci-fixture-only",[1,0,0],allow_partial=True)
+              assert result["results"] and not result["coverage"]["complete"]
+              assert all(r["canon"]=="ASCENDANT" for r in result["results"])
+          from pathweave_runtime.hybrid_discovery import QueryProvider
+          from pathweave_runtime.discovery_api import query_index
+          provider=QueryProvider("ci-fixture-only",lambda _: [1,0,0])
+          ranked=query_index(db,"/v1/ranked-search?q=Shadownet&allow_partial=true&limit=5",sha,provider)["data"]
+          assert ranked["results"] and not ranked["coverage"]["complete"]
+          assert ranked["ranking"]=="weighted_reciprocal_rank_fusion"
+          assert all(r["canon"]=="ASCENDANT" for r in ranked["results"])
+          from pathweave_runtime.canon import GitSnapshot
+          from pathweave_runtime.retrieval_eval import evaluate
+          with connect(db,readonly=True) as conn:
+              conn.execute("BEGIN")
+              report=evaluate(conn,GitSnapshot.from_ref(".",sha),k=10)
+              assert report["cases"]==11 and set(report["summary"])=={"lexical"}
+              print("Lexical known-anchor development metrics:",report["summary"])
+              fixture=evaluate(conn,GitSnapshot.from_ref(".",sha),provider,k=10,allow_partial=True)
+              assert set(fixture["summary"])=={"lexical","semantic","hybrid"}
+              assert not fixture["summary"]["hybrid"]["complete_vector_coverage"]
+          PY
+      - name: Smoke-test managed discovery workspace
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+        run: |
+          set -euo pipefail
+          SHA="$(git rev-parse HEAD)"
+          WS="$RUNNER_TEMP/pathweave-managed"
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" refresh --vectors
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" doctor --integrity
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" backup --name baseline.sqlite
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" restore --name baseline.sqlite
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" evaluate --out lexical.json
+          rm -rf "$WS"
+      - name: Install browser smoke-test dependency
+        if: matrix.python-version == '3.12'
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Exercise Codex in Chromium
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+        run: python tests/browser/codex_smoke.py
+

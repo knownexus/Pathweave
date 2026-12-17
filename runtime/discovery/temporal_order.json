@@ -1,0 +1,357 @@
+{
+  "schema": 1,
+  "nodes": [
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-B-CLASS",
+      "title": "B-grade Class evolution — CP024 (checkpoint-backed; exact screen unavailable)",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "B-grade Class evolution to [Relentless Hunter of the Living Principle] level 350"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-B-PROFESSION",
+      "title": "B-grade Profession evolution — Crafter of Unbound Worth",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "[Profession Evolution Complete][Crafter of Worthy Prey] → [Crafter of Unbound Worth]Grade: B"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-B-RACE",
+      "title": "Ordinary B-grade racial evolution — Human (B)",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "Congratulations!You have successfully evolved to B-grade.Race evolved: [Human (C)] → [Human (B)]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-B-ALIGNED-PEAK",
+      "title": "All three B-grade progression tracks at level 499; eligibility only",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-018/shard-001_messages-0001-0005.md",
+      "evidence": "Perfect Evolution: All three progression tracks reached their peaks before evolution. The required level alignment is confirmed."
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-A-CLASS",
+      "title": "A-grade Class evolution — Assassin of the Unseen Conclusion",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-021/shard-001_messages-0001-0010.md",
+      "evidence": "[Relentless Hunter of the Living Principle] → [Assassin of the Unseen Conclusion]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-A-PROFESSION",
+      "title": "A-grade Profession evolution — Maker of Independent Foundations",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-022/shard-001_messages-0001-0011.md",
+      "evidence": "[Crafter of Unbound Worth] → [Maker of Independent Foundations]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-A-RACE",
+      "title": "Perfect Evolution completed — Eidolon (A)",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+      "evidence": "Race: [Eidolon (A)] has reached level 500"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-TRANSCENDENCE-8",
+      "title": "Eighth Transcendence — Instincts of the Unwritten Hunt",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**[Instincts of the Unwritten Hunt] — MYTHICAL → TRANSCENDENT**, Phill's eighth confirmed Transcendence."
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-TRANSCENDENCE-9",
+      "title": "Ninth Transcendence — Stride Through Cause and Connection",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "The System evolved Divine `[Stride Along the Paths Between]` into Transcendent `[Stride Through Cause and Connection]`"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-SHADOWED-ASSEMBLY-UPGRADE",
+      "title": "Shadowed Assembly upgrades to Legendary",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "**Upgraded from ANCIENT** on building the Shadownet translator"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-B-RARITY-AUDIT",
+      "title": "B-grade Class and Profession displayed-rarity audit",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "Skill functionality is unchanged by rarity adjustment.Displayed rarity reduced[Arrow of Desolation]Legendary → Ancient"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-INHERITANCE-EVOLUTION",
+      "title": "Perfect Harvest evolves into Inheritance Without Possession",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "Skill evolution requirements fulfilled.[Perfect Harvest of Worthy Prey] (Epic) → [Inheritance Without Possession] (Sacred)"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-TRANSCENDENCE-10",
+      "title": "Tenth Transcendence — The Forged Origin",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-013/shard-001_messages-0001-0011.md",
+      "evidence": "> Skill Gained: [The Forged Origin (Transcendent)]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-HEIR-EVOLUTION",
+      "title": "Profession level-380 selection — The Heir Without a Chain",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-015/shard-001_messages-0001-0006.md",
+      "evidence": "| 380 | [The Heir Without a Chain] | Divine |"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-MARRIAGE-WISH",
+      "title": "Private wish for marriage — not a proposal",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**This is initially a hope, not an engagement**"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT",
+      "title": "First accepted proposal — Phill and Umbra become engaged",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "She said **\"Yes, Phill. I will be your wife\"** and kissed him"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-MIRA",
+      "title": "Mira learns of the engagement",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-015/shard-001_messages-0001-0081.md",
+      "evidence": "Mira: \"You got engaged...\""
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-SECOND-PROPOSAL",
+      "title": "Second proposal in Umbra's Realm — engagement reaffirmed",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "The excessive proposal in Umbra's Realm, then the children talk."
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-EVE",
+      "title": "Eve learns of the engagement",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-002/shard-001_messages-0001-0094.md",
+      "evidence": "Eve: \"You proposed.\""
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-VILLY-VIRIDIA",
+      "title": "Villy and Viridia told of engagement",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "The engagement told to Villy and Viridia."
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-RECIPROCAL-PROPOSAL",
+      "title": "Umbra proposes back; Phill accepts",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**Umbra proposes back and Phill says yes**."
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-ARTEMIS",
+      "title": "Artemis told of engagement",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**Artemis is told of the engagement** in her living room"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-ART",
+      "title": "Art told privately at the duck pond",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "**Phill ↔ Art:** told of the engagement privately at the duck-pond gazebo, last of his partners by design"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ELVEN-RETURN",
+      "title": "Return with elven manifestation; actual Eidolon identity withheld",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+      "evidence": "Not one of them has been told what Phill actually selected."
+    }
+  ],
+  "edges": [
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-CLASS",
+      "later_id": "EVT-PHILL-B-PROFESSION",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "B-grade Class evolution to [Relentless Hunter of the Living Principle] level 350"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-PROFESSION",
+      "later_id": "EVT-PHILL-B-RACE",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "((Yep — that correction is controlling canon for this session. Race level is the average of Class and Profession; with both at 350, Phill’s Race is 350 and the B-grade evolution triggers.))"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-RACE",
+      "later_id": "EVT-PHILL-B-ALIGNED-PEAK",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-018/shard-001_messages-0001-0005.md",
+      "evidence": "Unlike his earlier B-grade evolution, Phill has brought Race, Class and Profession to their respective peaks together."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-ALIGNED-PEAK",
+      "later_id": "EVT-PHILL-A-CLASS",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-018/shard-001_messages-0001-0005.md",
+      "evidence": "Evolution has not begun. No A-grade evolution title, Class, Profession or racial changes have been awarded."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-A-CLASS",
+      "later_id": "EVT-PHILL-A-PROFESSION",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-021/shard-001_messages-0001-0010.md",
+      "evidence": "> Class Evolution: Complete\n>\n> Profession Evolution: Pending\n>\n> Racial Evolution: Pending"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-A-PROFESSION",
+      "later_id": "EVT-PHILL-A-RACE",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-022/shard-001_messages-0001-0011.md",
+      "evidence": ">  Profession — [Maker of Independent Foundations] — Complete\n>\n>  Race — Selection Pending"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-TRANSCENDENCE-8",
+      "later_id": "EVT-PHILL-TRANSCENDENCE-9",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "[Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-TRANSCENDENCE-9",
+      "later_id": "EVT-PHILL-B-CLASS",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "B-grade Class evolution to [Relentless Hunter of the Living Principle] level 350"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-CLASS",
+      "later_id": "EVT-PHILL-SHADOWED-ASSEMBLY-UPGRADE",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "Shadow Realm: Ori and Vey named, Shadowchat created, Phill proposed and then built a resonance-to-text translator"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-SHADOWED-ASSEMBLY-UPGRADE",
+      "later_id": "EVT-PHILL-B-PROFESSION",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "B-grade evolution chosen 1 Nov: [Crafter of Unbound Worth]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-RACE",
+      "later_id": "EVT-PHILL-B-RARITY-AUDIT",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "Skill Rarity Adjustment Initiated.As Phill's Grade has increased"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-RARITY-AUDIT",
+      "later_id": "EVT-PHILL-INHERITANCE-EVOLUTION",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "the B-grade rarity audit we just completed already reduced [Perfect Harvest of Worthy Prey] to Epic"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-INHERITANCE-EVOLUTION",
+      "later_id": "EVT-PHILL-TRANSCENDENCE-10",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "**Rarity:** TRANSCENDENT · established 20 Nov 2026"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-TRANSCENDENCE-10",
+      "later_id": "EVT-PHILL-HEIR-EVOLUTION",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "**Profession selection 1 of 4, 21 Nov.** Replaces Sacred [Inheritance Without Possession]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-HEIR-EVOLUTION",
+      "later_id": "EVT-PHILL-B-ALIGNED-PEAK",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-015/shard-001_messages-0001-0006.md",
+      "evidence": "Current Profession: [Crafter of Unbound Worth], B-grade Level 499. A-grade evolution has not begun."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-INHERITANCE-EVOLUTION",
+      "later_id": "EVT-PHILL-MARRIAGE-WISH",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "## 9 November: quiet future, billiards eulogy, Caleb's link proposal, and engagement — ALT-SYNC-20261109-102"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-MARRIAGE-WISH",
+      "later_id": "EVT-PHILL-ENGAGEMENT",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "They discuss a **hypothetical** proposal and the meaning of an independent marriage respecting partners, daughter, Court business and personal autonomy. Phill then **actually kneels**"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT",
+      "later_id": "EVT-PHILL-ENGAGEMENT-MIRA",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "Phill and Umbra teleport to Mira's and tell her about the engagement."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-MIRA",
+      "later_id": "EVT-PHILL-SECOND-PROPOSAL",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "**Phill ↔ Mira:** she witnessed the proposal and the causal dinner; her future talk with Phill is still open."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-SECOND-PROPOSAL",
+      "later_id": "EVT-PHILL-ENGAGEMENT-EVE",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "The excessive proposal in Umbra's Realm, then the children talk.\n   - The causal dinner and kitchen.\n   - The redirected kiss.\n2. **Nevermore and the library (`-002`).**\n   - Phill tells Eve of the engagement."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-EVE",
+      "later_id": "EVT-PHILL-ENGAGEMENT-VILLY-VIRIDIA",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "## 10 November: facility tour continued; Villy's request — ALT-SYNC-20261110-107 / ALT-CP-20261110-044"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-VILLY-VIRIDIA",
+      "later_id": "EVT-PHILL-RECIPROCAL-PROPOSAL",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "## 11–12 November: Umbra and Artemis told; the Court wager; the Technique Tournament"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-RECIPROCAL-PROPOSAL",
+      "later_id": "EVT-PHILL-ENGAGEMENT-ARTEMIS",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**Umbra proposes back and Phill says yes**.\n- **Artemis is told of the engagement** in her living room"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-ARTEMIS",
+      "later_id": "EVT-PHILL-ENGAGEMENT-ART",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "**Phill ↔ Art:** told of the engagement privately at the duck-pond gazebo, last of his partners by design"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-ART",
+      "later_id": "EVT-PHILL-TRANSCENDENCE-10",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "## 20 November — ALT-SYNC-20261120-149 / ALT-CP-20261120-064"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-A-RACE",
+      "later_id": "EVT-PHILL-ELVEN-RETURN",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+      "evidence": "As his physical manifestation settles into place, Phill deliberately guides its development."
+    }
+  ]
+}
