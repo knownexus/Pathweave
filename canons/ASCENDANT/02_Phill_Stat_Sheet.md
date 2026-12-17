@@ -90,6 +90,35 @@
 
 ### A2. Attributes
 
+#### Current stats
+
+Current figures in one table, copied from the 13 December entry below (§1.40). Update this table whenever they change.
+
+| Stat | Value |
+|---|---|
+| Level | 10,346 |
+| Grade | Divine |
+| Race | [Eidolon of Unbound Becoming] |
+| Class | [Unwritten Guardian of the Inviolable Choice] |
+| Profession | [Genesis Architect of Unbound Horizons] |
+| Strength | about 1.155 quadrillion |
+| Agility | about 1.155 quadrillion |
+| Endurance | about 1.155 quadrillion |
+| Vitality | about 1.155 quadrillion |
+| Toughness | about 1.155 quadrillion |
+| Wisdom | about 1.155 quadrillion |
+| Intelligence | about 1.155 quadrillion |
+| Perception | about 1.155 quadrillion |
+| Willpower | about 1.155 quadrillion |
+| Combined attributes | 10.392 quadrillion |
+| Health | about 103.92 quintillion |
+| Conceptual Weight | 140.932 kVy |
+| Conceptual Precision | 198.620 kVy |
+| Discovery Efficiency | 44.565 kVy |
+| Existential Capacity | 223.000 kVy |
+| Intrinsic Mastery | 89.130 kVy |
+| Convertible reserve | 173.198 quintillion |
+
 **4 Dec table (after Reconciliation 8; §1.2, §1.33; superseded by Reconciliation 9 below):** effective total **373,408,545** (native 373,348,328; equipment +60,217; unspent Free Points 0), shown on page after the +1,191 levels, four Unique titles and the Free Point allocation (`-008` 0008; it reproduces exactly from Reconciliation 7 plus the Divine schedule). **23.28× → 92.65×** the 4,030,286 at the start of 3 Dec.
 
 | Attribute | **Effective** | Multiplier |
