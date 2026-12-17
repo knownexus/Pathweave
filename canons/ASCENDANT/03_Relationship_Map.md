@@ -1440,3 +1440,14 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Umbra ↔ Lyra.** Lyra is an active Court operative with a live contract on Eric; Umbra will not intervene (`07`, owner ruling).
 - **Villy ↔ family.** Aven, Papa; Saelira, Vilas; Saelira's list of Things Vilas Is No Longer Permitted to Improve (not re-verified).
 - **Jake ↔ Phill.** Contract work offered; Phill's mock "probation" jokes; bloodline experiments (`EXP-ASC-0621`, `-0622`).
+
+## Currentization — ALT-SYNC-20261217-229 (17 Dec export; callbacks 486–516)
+- **Phill ↔ Stormild.** Windfriends: a friendship oath of Stormild's (voluntary reach-out and shared feeling; equals; no looking inside each other's heads uninvited). Phill calls her **Stormy**, she calls him **Breezy**; she knows Ash is Phill and that he is an Eidolon. Jake is **Flappy**/Flutter to her; Sylphie is her friend. See `reference/continuity/Day_115_Stormild_Windfriends_Pip_and_the_Egg_Won.md`.
+- **Phill ↔ Inmortau (Pip).** Friendly after the porg afternoon and the trials; Phill introduced himself as the Unbound; he made him a ring of bird forms (name **Pip**; his faction must not be told); Inmortau does not yet know the porgs were Phill and Stormild nor that Ash is Phill; wants to visit more; partner on the Risen option of the Restorative Choice (`reference/continuity/Day_115_Restorative_Choice_Trials_Bloodline_Accords_and_Interventions.md`).
+- **Phill ↔ Yggdrasil.** Pets Vex; knows him as the Unbound; will visit the botanical facility; joint research on extinct species proposed; calls Dina her granddaughter; does not know Ash is Phill.
+- **Phill ↔ the Holy Mother.** Exchanged Vex contacts; cooperates on sanctuary and the Restorative Choice; her Pantheon not yet consulted.
+- **Phill ↔ Valdemar.** "Battlebrother"; Valdemar promised Phill would earn "that second swing"; Phill wants to teach him not to die ("stop getting hit").
+- **Phill ↔ Clara.** She calls him "big brother", he calls her "little sister"; she says she is his little sister "because I want to be". Clara's identity as the System was kept from the Titan, Rigoria, Eversmile, Inmortau and the Holy Mother (introduced as his sister, an expert on progression).
+- **Umbra ↔ Phill.** Publicly engaged and expecting to the gathered Primordials (006); she calls Pip "my pet" and Vex "my darling little fox".
+- **Villy ↔ the drone/Jake.** Villy's drone is the S-grade Divine Adaptive Booping Drone (GM-provisional rating); Jake is its accomplice; Aven's voice was mimicked and Villy objected.
+- **Guarantors.** Phill is the thirteenth guarantor of the amended Bloodline Accords with the twelve Primordials; JSG is the informal chat of those present plus Jake.

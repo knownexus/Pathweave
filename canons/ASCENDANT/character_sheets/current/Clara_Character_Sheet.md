@@ -67,3 +67,6 @@ Clara chose Phill as a brother rather than uncle; Jake welcomed her as his siste
 
 ## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
 - [A Restful Day] reward **[The Canvas of Boundless Imagination (Mythical)]**, Divine. Records of Earth's video game industry.
+
+## 17 Dec 2026 (`ALT-SYNC-20261217-229`; `reference/continuity/Day_115_Restorative_Choice_Trials_Bloodline_Accords_and_Interventions.md`)
+- Introduced to the Primordials as Phill's sister, an expert on progression, records and system mechanics; her identity as the System was not disclosed to most. Co-runs the Restorative Choice consultations and the Accords network; says she is his little sister "because I want to be"; counted the 113 Transcendent skill instances and 227 Absolute capabilities.

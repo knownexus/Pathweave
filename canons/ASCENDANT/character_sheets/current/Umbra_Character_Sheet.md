@@ -330,3 +330,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
 - [A Restful Day] reward **[The Shadow of Unwritten Expression (Mythical)]**, Divine.
+
+## 17 Dec 2026 (`ALT-SYNC-20261217-229`; `reference/continuity/Day_115_Stormild_Windfriends_Pip_and_the_Egg_Won.md`)
+- Publicly announced to the Primordials that she and Phill are partners, engaged and expecting **Luke Thayne**; wedding on Year 18, Day 140 MST. Her slip ("husband-shaped configuration") revealed it. Calls Pip "my pet" and Vex "my darling little fox". The Court stays independent of the Restorative Choice; a Court contract completes on verified death and a resurrection does not void it.

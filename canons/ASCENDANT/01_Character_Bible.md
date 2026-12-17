@@ -1089,7 +1089,7 @@ None of his own beyond being a willow bat; the "abilities" associated with him a
 
 **Demon Lord Gubrothas** — Mid-labyrinth boss on Floor 35 of Minaga's Labyrinth, dispatched in a genuinely hard fight (Ch. 12). Not developed further.
 
-**Stormild** — A Primordial/deity-tier figure who set the underlying formal "Oath" behind Sylphie's friendship-bond with Jake. Mentioned only, never met on-page (Ch. 42).
+**Stormild** — A Primordial/deity-tier figure who set the underlying formal "Oath" behind Sylphie's friendship-bond with Jake. Mentioned only, never met on-page (Ch. 42). **Superseded 17 Dec (`ALT-SYNC-20261217-229`): met on-page; Phill's windfriend.**
 
 **Sword Saint** — A mortal associate of Aeon Clok's, brought to Aeon's attention by Villy; Aeon deliberately never made him a disciple ("he was already leading himself"), citing him as evidence of his own history of offering perspective rather than ownership (Ch. 43). Not met on-page.
 
@@ -2197,3 +2197,16 @@ Detail files: `reference/continuity/Day_114_Evening_Worldmaking_Scales_Wealth_an
 - **The twelve original Primordials** (GM lookup, unverified source marker): Aeon Clok, Eversmile, Rigoria the Maker, Stormild, the Blightfather, the Daofather, the Holy Mother, the Malefic Viper (Villy), the Starseizing Titan, the Wyrmgod, Valdemar, Yggdrasil. Portrayals in scene: **Eversmile** (urbane, philosophical; asked Phill about the practical limits of Freedom); **Rigoria** (precise, open-minded, Authority named in scene [The Sovereignty of Perfected Design]); **Stormild** (bird-like elemental, enthusiastic; knows Sylphie; swapped Vex contacts with "Ash"); **the Daofather** (reclusive teacher); **the Holy Mother** (courteous, restoration-minded, cooperating); **the Starseizing Titan**; **Valdemar** (boisterous axe-wielder).
 - **Egg Challenge and Restorative Choice:** see the Day 115 file. The challenge is unresolved; seven Primordials conceded; the System published "The Right to Restorative Choice" (trust of 1 nonillion MC under a board of fifteen).
 - **Court, Vex, Umbra, Clara, Villy:** see the earlier 16 Dec sections.
+
+## Currentization — ALT-SYNC-20261217-229 (17 Dec export; `TX-ASC-20261217-001`…`-031`; callbacks 486–516)
+Detail files: `reference/continuity/Day_115_Stormild_Windfriends_Pip_and_the_Egg_Won.md`, `reference/continuity/Day_115_Restorative_Choice_Trials_Bloodline_Accords_and_Interventions.md`. Outcomes are canon as stated in the scene.
+- **Stormild** (Primordial, elemental of wind, lightning and fire; avian form): Phill's **windfriend** ("Stormy"/"Breezy"); knows Ash is Phill and that he is an Eidolon; calls Jake Flappy; childlike but perceptive; fought Phill (no skills, matched) and lost; nest-building adviser for Pip.
+- **Inmortau** (the Blightfather; "Pip" in bird form): first Risen, Casper's patron; prefers diplomacy; enjoyed being petted as a porg; partner on the Risen option; does not yet know the porgs were Phill and Stormild.
+- **Yggdrasil** (dryad manifestation; World Tree): knows Phill as the Unbound (in fox form); Dina is her granddaughter; interested in joint extinct-species research; will visit the botanical facility.
+- **The Holy Mother, Starseizing Titan, Eversmile, Rigoria, the Daofather**: see the Primordials sheet; the Titan's Strength is 2.84 billion (scene model); the Holy Mother built a reception pavilion in her realm.
+- **Umbra:** publicly announced the engagement, the pregnancy and the wedding date; Chosen "Ash" persona unchanged; keeps the Court independent of the Restorative Choice.
+- **Clara:** says she is Phill's little sister "because I want to be"; introduced to the Primordials as his sister, an expert on progression; her identity as the System was not disclosed to most of them.
+- **Jake:** Flappy/Flutter to Stormild; Villy's "Jacob"; accomplice of the drone; a member of JSG.
+- **Villy:** targeted by the Adaptive Booping Drone; "Clocky" for Aeon; refuses to ask the drone to stop yet.
+- **Minaga:** approved the Phill–Dina arrangement in principle; "Breezy Airlines" cabin crew.
+- **Valdemar:** wants the second swing; shown the recording of the Pit of Minagi duel to the other Primordials with his consent.

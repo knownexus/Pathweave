@@ -10,4 +10,12 @@ Shared sheet for the Primordials who appear in `reference/continuity/Day_115_Pri
 - **The Daofather:** reclusive, teacher-minded; conceded ("my present understanding is insufficient"); wants the course notes and to visit the Athenaeum.
 - **The Holy Mother:** courteous; tried the principles of life; conceded; agreed to cooperate on restoration and sanctuary; will consult her Pantheon; wants to meet Phill.
 - **The Starseizing Titan:** applied force and conceptual force; conceded.
-- Not yet attempted/arrived: the Blightfather, Yggdrasil.
+
+## 17 Dec update (`ALT-SYNC-20261217-229`; `reference/continuity/Day_115_Stormild_Windfriends_Pip_and_the_Egg_Won.md`, `reference/continuity/Day_115_Restorative_Choice_Trials_Bloodline_Accords_and_Interventions.md`)
+- **Stormild:** Phill's windfriend ("Stormy"/"Breezy"); knows Ash is Phill and that he is an Eidolon; lost the no-skills duel; childlike and perceptive; helps Pip with a nest.
+- **Inmortau (the Blightfather; "Pip"):** blunt, politically astute, first Risen, Casper's patron; conceded the egg (eighth); partner on the Risen option of the Restorative Choice; a ring of bird forms from Phill; faction not told; does not yet know the porgs were Phill and Stormild.
+- **Yggdrasil (the Mother Tree):** dryad manifestation (green, floor-length grass hair, no clothes, deep green eyes; true body the World Tree); conceded (ninth); knows Phill as the Unbound; Dina is her granddaughter; proposes extinct-species research.
+- **The Holy Mother:** exchanged Vex contacts with Phill; built the reception pavilion; Pantheon not yet consulted; agreed to the sanctuary passage.
+- **The Starseizing Titan:** blow and hammer did nothing; Strength 2.84 billion (scene model).
+- **Eversmile, Rigoria, the Daofather:** tested Phill's Records, restriction and attribute exchange; all failed; research interests deferred.
+- **JSG members:** all twelve Primordials, Phill and Jake.

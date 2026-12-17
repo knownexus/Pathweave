@@ -1073,3 +1073,10 @@ See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pr
 - **Mira's house expansion (0198–0204):** a pencil sketch with Mira on Day 113 evening (greenhouse by the kitchen, library-study near the living area with wide doors, window seats in the study and the bedroom, family room, children's rooms, covered terrace, garden). A design sketch only; not built.
 - **Journals (0289–0294):** Phill's first page was written by shadow; both Day 113 first pages are in `reference/continuity/Day_113_Private_Family_Journals.md` (commit `f657caf`).
 - **Small works:** the Day 114 pancakes actualised from a future where Jake cooks well (0335–0340); an evening meal and shadow-baked bread (0231–0258).
+
+## 17 Dec 2026 (`ALT-SYNC-20261217-229`; `TX-ASC-20261217-001`…`-031`, Day 115 afternoon)
+- **Inmortau's ring (014):** a ring of several bird forms including a porg; he named himself **Pip**. Crafted on the spot with his skills.
+- **Adaptive Booping Drone (024):** an adaptive Divine artefact built from Absolute skills to boop Villy; six duplicates (025); learned beeping and voice mimicry (`EXP-ASC-0636`).
+- **Bloodline Accords Causal Enforcement Network (023–026):** independent multiversal infrastructure, ratified and live (`EXP-ASC-0635`).
+- **Independent architectures (011–012):** Risen transformation (preliminary) and sanctuary passage with the Holy Mother's reception pavilion (live) (`EXP-ASC-0630`, `-0631`).
+- **Gifts and small works:** a carving knife set (030), emberheart-wood fox (carved earlier), a T-shirt "I RE-DIED. IT DIDN'T STICK." (031), rainbow bubble tea (002), the cloud rabbit, bird and dragon (003), the pavilion and picnic (004), the progression marbles (028–029).

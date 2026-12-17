@@ -363,7 +363,7 @@ characters:
     sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
   - id: CHR-stormild
     name: Stormild
-    aliases: []
+    aliases: [Stormy]
     sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
   - id: CHR-daofather
     name: Daofather
@@ -376,4 +376,12 @@ characters:
   - id: CHR-starseizing-titan
     name: Starseizing Titan
     aliases: [the Titan, the Starseizing Titan]
+    sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
+  - id: CHR-inmortau
+    name: Inmortau
+    aliases: [the Blightfather, Blightfather, Pip]
+    sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
+  - id: CHR-yggdrasil
+    name: Yggdrasil
+    aliases: [the Mother Tree]
     sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
