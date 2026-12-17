@@ -17,7 +17,7 @@
 
 It is Day 115, afternoon into evening. Phill won the Egg Challenge ("Terry the Egg"), told Stormild he is Ash and an Eidolon, announced the engagement, Luke and the wedding date with Umbra, made Inmortau a ring (Pip), ratified the amended Bloodline Accords as the thirteenth guarantor, and with Clara has restored the first of the dead (four so far). Three gods were reduced to E-grade (their progression is in three marbles in his keeping). He is now cuddling Clara in the consultation space; she has just joked about giggling into her tea. Read `TX-ASC-20261217-031` for the exact beat; the continuity files are `reference/continuity/Day_115_Stormild_Windfriends_Pip_and_the_Egg_Won.md` and `Day_115_Restorative_Choice_Trials_Bloodline_Accords_and_Interventions.md`.
 
-**Time:** **93rd era, Year 18, Day 115** (afternoon into evening; the export gives no clock time, so the owner sets one after the checkpoint). Previous time: Day 115, 15:00 MST (CP098).
+**Time:** **93rd era, Year 18, Day 115, 20:00 MST** (set by the owner after the checkpoint; the export gives no clock time). Previous time: Day 115, 15:00 MST (CP098).
 
 **Privacy:** **Ash** is Umbra's peak-B-grade Chosen to the Primordials; Ash is Phill is shown to be known by Umbra, Jake, Villy, Clara, Aeon and Stormild (not Inmortau, Yggdrasil, Rigoria, Eversmile, the Daofather, the Titan or the Holy Mother). Inmortau does not know the porgs "Breezy and Stormy" were Phill and Stormild. The Primordials present now know Phill and Umbra are engaged, expecting Luke Thayne, with the wedding on Day 140 (`01`); Clara is introduced as his sister, not as the System, except to those who already knew. At the Order, strangers still know only the personas (`00_ORDER_PERSONAS.md`).
 
