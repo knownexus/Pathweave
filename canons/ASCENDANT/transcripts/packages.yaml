@@ -5423,17 +5423,17 @@ packages:
     id: TX-ASC-20261216-051
     date: 2026-12-16
     manifest: transcripts/sessions/2026-12-16/TX-ASC-20261216-051/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1095
     id: TX-ASC-20261216-052
     date: 2026-12-16
     manifest: transcripts/sessions/2026-12-16/TX-ASC-20261216-052/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1096
     id: TX-ASC-20261216-053
     date: 2026-12-16
     manifest: transcripts/sessions/2026-12-16/TX-ASC-20261216-053/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 1097
     id: TX-ASC-20261217-001
     date: 2026-12-17

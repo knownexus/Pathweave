@@ -1487,3 +1487,4 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Drone**: Villy has not asked it to stop; blessing, recruitment and language speculations; the "stripping" option is offered, not required.
 - **Carried**: Eversmile's Records-versus-value discussion; Aeon's discussion of time; guest-lecture exchange; Valdemar's mana lessons; Rigoria's and the Daofather's System inquiries about the attribute exchange; Stormild's and Rigoria's and the Wyrmgod's mana-control lesson.
 - **Export end state:** Phill (human) in Clara's arms in the consultation space after the consultations; unsaved after `ALT-CP-20261216-098`.
+- **Alternate branch (callback 517):** the live captures `TX-ASC-20261216-051`…`-053` record an earlier branch of the Egg Challenge (Villy 8th, Aeon 9th, the Wyrmgod 10th; an invented Identify "[Egg (???)] Creator: Ash"); the 17 Dec export's displayed branch is the continuity.
