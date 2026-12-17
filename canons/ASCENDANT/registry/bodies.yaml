@@ -110,21 +110,22 @@ bodies:
     threads: 1000000
     count: 1
     time_rate: "1:1"
-    location: LOC-villys-realm-terrace
+    location: LOC-restorative-consultation-space
     mode: focus
-    last_message: TX-ASC-20261216-050 0025
-    with: [CHR-umbra, CHR-jake, CHR-villy, CHR-clara, CHR-valdemar, CHR-minaga, CHR-aeon, CHR-wyrmgod, CHR-eversmile, CHR-rigoria, CHR-stormild, CHR-daofather, CHR-holy-mother, CHR-starseizing-titan]
+    last_message: TX-ASC-20261217-031 0060
+    with: [CHR-clara]
     history:
       - {cp: ALT-CP-20261216-098, location: LOC-villys-realm-terrace, note: "a separate manifestation of about a million threads created at home on Day 115 and teleported to Villy's pool; meets the Primordials as himself while Ash is also present"}
+      - {cp: ALT-CP-20261217-099, location: LOC-restorative-consultation-space, note: "after the Accords interventions and the first restorations, cuddling Clara in the consultation space; the focus body is the regular Phill (inferred)"}
   - id: BODY-umbra
     label: Phill – Umbra
     threads: 2048
     count: 1
     time_rate: "1:1"
     location: LOC-villys-realm-terrace
-    mode: active
-    last_message: TX-ASC-20261216-050 0025
-    with: [CHR-umbra, CHR-jake, CHR-villy, CHR-clara, CHR-valdemar, CHR-minaga, CHR-aeon, CHR-wyrmgod]
+    mode: paused
+    last_message: TX-ASC-20261217-017 0018
+    with: []
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
       - {cp: ALT-CP-20261127-075, location: LOC-hearth-between-worlds, note: "the lounge after the engagement reception was interrupted"}
@@ -146,7 +147,7 @@ bodies:
       - {cp: ALT-CP-20261214-097, location: LOC-willowmere-kitchen, note: "Day 114, 07:00 MST (owner-set checkpoint time): the regular body, with Umbra, in the Willowmere kitchen at breakfast with Jake, Villy and Clara after the Pit of Minagi, Mira's dinner (via the Willowmere body) and the first natural conception attempt (14 Dec export). Becomes the focus; the Make Make avatar is paused."}
       - {cp: ALT-CP-20261214-097, location: LOC-willowmere-kitchen, note: "the combat body (made in the Pit of Minagi) was re-merged into this body (owner, after the checkpoint request)"}
       - {cp: ALT-CP-20261216-098, location: LOC-villys-realm-terrace, note: "Day 115 afternoon: the regular body as Umbra's Chosen \"Ash\" at the Primordial Egg Challenge; Phill arrived as himself beside it (16 Dec export)"}
-
+      - {cp: ALT-CP-20261217-099, location: LOC-villys-realm-terrace, note: "Ash conceded the Egg Challenge to Phill and stayed at the terrace; the persona is not shown again (inferred paused)"}
   - id: BODY-make-make
     label: Phill – Make Make
     threads: 1024

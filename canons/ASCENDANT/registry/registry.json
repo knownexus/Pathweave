@@ -2,27 +2,14 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261216-098",
-    "location_id": "LOC-villys-realm-terrace",
+    "checkpoint": "ALT-CP-20261217-099",
+    "location_id": "LOC-restorative-consultation-space",
     "focus_body": "BODY-primordial-manifestation",
     "present": [
       "CHR-phill",
-      "CHR-umbra",
-      "CHR-jake",
-      "CHR-villy",
-      "CHR-clara",
-      "CHR-valdemar",
-      "CHR-minaga",
-      "CHR-aeon",
-      "CHR-wyrmgod",
-      "CHR-eversmile",
-      "CHR-rigoria",
-      "CHR-stormild",
-      "CHR-daofather",
-      "CHR-holy-mother",
-      "CHR-starseizing-titan"
+      "CHR-clara"
     ],
-    "endpoint": "TX-ASC-20261216-050#0025"
+    "endpoint": "TX-ASC-20261217-031#0060"
   },
   "locations": [
     {
@@ -1325,6 +1312,20 @@
       "source": "TX-ASC-20261206-001 0550–0574",
       "note": "Quiet seating area in the independent multiverse. Phill conjured the table. No named building or parent realm established.",
       "path": "Tonken's tea table"
+    },
+    {
+      "id": "LOC-restorative-consultation-space",
+      "name": "the restorative consultation space",
+      "aliases": [
+        "the consultation space",
+        "the protected consultation space",
+        "the consultation environment"
+      ],
+      "kind": "area",
+      "status": "inferred",
+      "source": "TX-ASC-20261217-009 0033..-031 0060",
+      "note": "A private space outside the flow of time prepared by Clara for the Right to Restorative Choice consultations: comfortable seating, quiet, no divine symbols. Its parent realm is not stated; Phill and Clara reach it from Villy's terrace and the intervention sites.",
+      "path": "the restorative consultation space"
     }
   ],
   "characters": [
@@ -2088,24 +2089,11 @@
       "threads": 1000000,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-villys-realm-terrace",
+      "location": "LOC-restorative-consultation-space",
       "mode": "focus",
-      "last_message": "TX-ASC-20261216-050 0025",
+      "last_message": "TX-ASC-20261217-031 0060",
       "with": [
-        "CHR-umbra",
-        "CHR-jake",
-        "CHR-villy",
-        "CHR-clara",
-        "CHR-valdemar",
-        "CHR-minaga",
-        "CHR-aeon",
-        "CHR-wyrmgod",
-        "CHR-eversmile",
-        "CHR-rigoria",
-        "CHR-stormild",
-        "CHR-daofather",
-        "CHR-holy-mother",
-        "CHR-starseizing-titan"
+        "CHR-clara"
       ]
     },
     {
@@ -2115,18 +2103,9 @@
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-villys-realm-terrace",
-      "mode": "active",
-      "last_message": "TX-ASC-20261216-050 0025",
-      "with": [
-        "CHR-umbra",
-        "CHR-jake",
-        "CHR-villy",
-        "CHR-clara",
-        "CHR-valdemar",
-        "CHR-minaga",
-        "CHR-aeon",
-        "CHR-wyrmgod"
-      ]
+      "mode": "paused",
+      "last_message": "TX-ASC-20261217-017 0018",
+      "with": []
     },
     {
       "id": "BODY-make-make",
