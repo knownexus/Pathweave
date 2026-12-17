@@ -2773,3 +2773,33 @@ Outcome: Lyra attacks with a shadow-infused dagger and shadow-mana pulses; Eric'
 Related: none
 Tags: #lyra #eric #court-of-shadows #contract #merchant-body #post-cp096
 Source: callback 061.
+
+## FIGHT-ASC-0279 — The Starseizing Titan strikes Phill: full strength, then hammer and Authority
+Start: TX-ASC-20261217-019 canons/ASCENDANT/transcripts/sessions/2026-12-17/TX-ASC-20261217-019/shard-001_messages-0001-0036.md msg 0013 — "I'm sure we can find a mutual interest to exchange *I turn to the tita"
+End:   TX-ASC-20261217-019 canons/ASCENDANT/transcripts/sessions/2026-12-17/TX-ASC-20261217-019/shard-001_messages-0001-0036.md msg 0024 — "*The Titan considers this, folding his arms.* **Starseizing Titan:** T"
+Kind: consenting combat test · Status: complete (no damage) · Who: The Starseizing Titan vs. Phill's combat manifestation (skills not used) · Watching: Valdemar, Villy, Umbra, Clara, the other Primordials
+Location: A spatial isolation made by the Wyrmgod, Villy's terrace
+Outcome: The Titan's full physical blow and then a hammer blow with his Authority cause no damage; Phill felt the Authority but it made no meaningful difference; the Titan concedes the durability test. Clara compares attributes (Phill Toughness 1.155 quadrillion vs the Titan's Strength 2.84 billion).
+Related: EXP-ASC-0633
+Tags: #starseizing-titan #durability #phill-no-skills
+Source: callback 504.
+
+## FIGHT-ASC-0280 — Phill vs. Stormild at matched attributes, no skills (free-form mana control)
+Start: TX-ASC-20261217-021 canons/ASCENDANT/transcripts/sessions/2026-12-17/TX-ASC-20261217-021/shard-001_messages-0001-0026.md msg 0005 — "Good! -valdemar: get stronger battlebrother, next time I want to feel "
+End:   TX-ASC-20261217-021 canons/ASCENDANT/transcripts/sessions/2026-12-17/TX-ASC-20261217-021/shard-001_messages-0001-0026.md msg 0020 — "*Stormild's feathers regain their pristine appearance as you restore h"
+Kind: duel · Status: complete (Stormild yields; Phill restores her) · Who: Phill's combat manifestation (divine form, all skills restricted, free-form mana control) vs. Stormild (matched conventional and qualitative attributes, Authority unrestricted) · Watching: Umbra (holding Vex and Pip), Valdemar, Villy, Clara, Jake, Minaga and the other Primordials
+Location: A large open arena made by the Wyrmgod above Villy's terrace
+Outcome: Phill contains and disrupts her storm with independent ribbons, spatial vortices and frequency-cancelling mana, cuts space and mana with manually applied Desolation, attunes to her mana and drains it, reflects her charge and wraps her in his ribbons; she surrenders; he restores her health and resources. Valdemar: two Primordials, the second without skills.
+Related: FIGHT-ASC-0277
+Tags: #stormild #duel #no-skills #free-form-mana-control #desolation #attunement
+Source: callbacks 505 and 506.
+
+## FIGHT-ASC-0281 — Valdemar vs. the overseeing god of the forced-reproduction facility
+Start: TX-ASC-20261217-027 canons/ASCENDANT/transcripts/sessions/2026-12-17/TX-ASC-20261217-027/shard-001_messages-0001-0018.md msg 0008 — "*Your three manifestations join the respective intervention teams.* *A"
+End:   TX-ASC-20261217-027 canons/ASCENDANT/transcripts/sessions/2026-12-17/TX-ASC-20261217-027/shard-001_messages-0001-0018.md msg 0010 — "### **Case 001 — Research facility** *The activation loses its connect"
+Kind: ambush · Status: complete (the god is incapacitated) · Who: Valdemar (with Aeon preventing temporal escape) vs. the overseeing god of Case 002 · Watching: Phill's manifestation, Umbra's teams
+Location: Case 002 facility, forced Bloodline reproduction, Bloodline Accords intervention
+Outcome: Valdemar breaches the outer defences; when the god gathers divine energy he is overwhelmed and incapacitated and taken into Aeon's custody (later reduced to E-grade by Phill, see EXP-ASC-0637).
+Related: EXP-ASC-0637, EXP-ASC-0635
+Tags: #bloodline-accords #valdemar #aeon #overseeing-god #forced-reproduction
+Source: callback 512.
