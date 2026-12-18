@@ -1211,10 +1211,10 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Dina ↔ Art:** Art will arrange independent supervision for Dina before anything happens.
 
 ## Currentization — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-024`), callbacks 272–279)
-- **Phill ↔ Dina:** mutual interest stated; **casual**, with his five partners aware and supportive; first kiss not yet depicted; a **conflict-of-interest arrangement** (Art drafting, Minaga overseeing) governs her employment first. She wants an independent route to raise concerns.
+- **Phill ↔ Dina:** mutual interest stated (she: "I like you too… quite a lot"); Dina has **never kissed anyone** and wants her first kiss to be with him, for themselves; **casual**, with his five partners aware and supportive; first kiss not yet depicted; a **conflict-of-interest arrangement** (Art drafting, Minaga overseeing) governs her employment first. She wants an independent route to raise concerns.
 - **Dina ↔ Art:** friendly Vex contact (Dina's formal clarification letter; Art: "we're going to get along beautifully").
-- **Phill ↔ Minaga:** independent director overseeing the review; "Operation Pollination" is his name for it.
-- **Phill ↔ Umbra:** engaged; planning a public announcement just about them.
+- **Phill ↔ Minaga:** independent director overseeing the review; "Operation Pollination" is his name for it. **Dina ↔ Minaga:** she wrote to him herself; he calls her "Dinaldria", likes her honesty and will let her review the final terms. **Art ↔ Villy:** Villy is Dina's uncle by marriage, so he cannot be the independent overseer.
+- **Phill ↔ Umbra:** engaged; planning a public announcement just about them (no Holy Church); Novi is introduced only on her own terms and may write her own words.
 - **Phill ↔ Jake:** brothers; Jake will accompany him to the Holy Church. **Jake ↔ Lodestar Matron:** hostile (she holds Ell'Hakan's soul).
 - **Phill ↔ Bobo:** Phill can follow Bobo's modulations; Bobo calls him honest and cheeky.
 

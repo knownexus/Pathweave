@@ -1994,7 +1994,7 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 4. **The meadow:** recordings, the paper joke, the reconstruction of Dina's communication function.
 5. **The Forged Origin:** the second Bloodline and tenth Transcendence; the price.
 6. **The study meeting:** the price, the Accords, reputation, Jake told; the Lodestar Matron plan.
-7. **Endpoint (`ALT-CP-20261120-064`):** the library with Umbra, drafting the engagement announcement.
+7. **Endpoint (`ALT-CP-20261120-064`):** the library with Umbra, drafting the engagement announcement. The corrected re-export then continues in a `/noncanon` sandbox (`TX-ASC-20261120-054`; invitation wording and the assassin-courier envelopes; **not canon**).
 
 ## 21 November — ALT-SYNC-20261121-151 / ALT-CP-20261121-065 (sources `TX-ASC-20261121-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-023`), callbacks 280–286)
 1. **To the Holy Church:** audience, broadcast, the Matron's binding agreement.

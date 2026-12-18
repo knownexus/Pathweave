@@ -258,7 +258,7 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 - Prefers the assassin Class for Phill; reserves the "you have been warned" wedding wording for Villy and Valdemar.
 
 ## 22 November — ALT-SYNC-20261122-154
-- Plans the engagement announcement with Phill (live, garden reception, Novi beside them); wears a filament dress.
+- Plans the engagement announcement with Phill (live, garden reception, Novi beside them); wears a filament dress. Novi's introduction is optional and subject to her approval; no Holy Church in the announcement; reading time in the library is sacred (20 Nov, corrected transcript `TX-ASC-20261120-052` 0012).
 
 ## 23 November — ALT-SYNC-20261123-157
 - Reconciled with Phill through a body; separate dates; 'I want to marry you too' (`TX-ASC-20261123-012`).
