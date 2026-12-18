@@ -866,3 +866,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Bloodline Accords (amended)** — nine provisions; the Unbound is the thirteenth guarantor; the **Causal Enforcement Network**; **[Accords Active]**. **[The Self-Sown Voice]** — Phill's unique forged Bloodline (plant speech).
 - **Adaptive Booping Drone** (the Malefic Booper) — S-grade Divine (GM-provisional), learned beeping and voice mimicry. **E-grade reversion / progression marble** — Phill's removal of a god's progression, kept in a marble with memory and identity left intact.
 - **MC** — Multiversal Credits. **Clocky** — Villy's name for Aeon. **Starseizing Titan** — Strength 2.84 billion (scene model).
+
+## 18 Dec export additions (`ALT-SYNC-20261218-231`)
+- **Gwyndyr** — a Seventh Era god, leader of the **Crimson Flame** (fire gods), an archer who killed a god as a mortal; first on page 18 Dec. **Gwyndy** — Phill's and Jake's name for him; **Gwyndorable** — Clara's (after the evolution flute).
+- **The Biggerest Bestest Bow for the Bravest Little Hunter in the Whole Multiverse — My Brother Jake** — Phill's Unique Divine growth weapon for Jake. **[Decent Bow for Gwyndy — Divine]** — Phill's gift to Gwyndyr.
+- **WHO BOWS BETTER!?** — the temporary arena reality (ejection and healing at a fatal strike); **observation bubble** — Artemis's separate viewing reality.
+- **Peekaboo** — the running joke about Jake's appearances, One Step and katars; **"Fire. No boyfriend. Boyfriend. No fire."** — Artemis's commentary; **Phillficult**; **pew / pewing** and the archaic-English bits ("can-est thau peweth?"); **Pocket Stormy** — Stormild as a tiny elemental bird; **assassinated in instalments** — Gwyndyr's line for fighting Phill the assassin.
+- **Fifty decimal places** — the contest's measurement; **bow nudge** — Phill's legal adjustment of a partner's bow at release (Artemis's ruling, with consent).

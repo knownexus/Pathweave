@@ -19,3 +19,8 @@ Shared sheet for the Primordials who appear in `reference/continuity/Day_115_Pri
 - **The Starseizing Titan:** blow and hammer did nothing; Strength 2.84 billion (scene model).
 - **Eversmile, Rigoria, the Daofather:** tested Phill's Records, restriction and attribute exchange; all failed; research interests deferred.
 - **JSG members:** all twelve Primordials, Phill and Jake.
+
+## 18 Dec update (`ALT-SYNC-20261218-231`; `reference/continuity/Day_115_Gwyndyr_the_Biggerest_Bestest_Bow_and_the_Archery_Contest.md`)
+- **Stormild:** came to the egg circle as **Pocket Stormy**, a tiny elemental bird in Phill's cupped hands ("Windfriend cuddles"; "I'm keeping my Breezy, though"); wants Gwyndyr ("Gwyndorable") to visit. The GM's lore check: true form (a cosmic storm), cosmic avian, large avian (~10 m), small elemental bird, elemental orb; no humanoid form found.
+- **Villy, Minaga, Valdemar, Umbra, Rigoria, Eversmile, Aeon:** returned to the circle around Terry the Egg and watched the recording of the first Gwyndyr fight; Valdemar wants all three, Umbra the first. Villy's reaction to Artemis's "you did exceptionally well": "Oh, I fucking like Gwyndyr."
+- **Rigoria** holds the three former gods in custody; the other Primordials' whereabouts were unstated until they arrived.

@@ -110,13 +110,14 @@ bodies:
     threads: 1000000
     count: 1
     time_rate: "1:1"
-    location: LOC-restorative-consultation-space
+    location: LOC-terry-the-egg-circle
     mode: focus
-    last_message: TX-ASC-20261217-031 0060
-    with: [CHR-clara]
+    last_message: TX-ASC-20261218-010 0034
+    with: [CHR-clara, CHR-jake, CHR-artemis, CHR-stormild, CHR-villy, CHR-minaga, CHR-valdemar, CHR-umbra, CHR-rigoria, CHR-eversmile, CHR-aeon]
     history:
       - {cp: ALT-CP-20261216-098, location: LOC-villys-realm-terrace, note: "a separate manifestation of about a million threads created at home on Day 115 and teleported to Villy's pool; meets the Primordials as himself while Ash is also present"}
       - {cp: ALT-CP-20261217-099, location: LOC-restorative-consultation-space, note: "after the Accords interventions and the first restorations, cuddling Clara in the consultation space; the focus body is the regular Phill (inferred)"}
+      - {cp: ALT-CP-20261218-100, location: LOC-terry-the-egg-circle, note: "after the Gwyndyr visit, the three spars and the archery contest: back at Villy's realm with Clara, Jake and Artemis, in the circle around Terry the Egg with Stormild (Pocket Stormy) in his hands; the Primordials named in the export are Villy, Minaga, Valdemar, Umbra, Rigoria, Eversmile and Aeon; the focus body is the regular Phill (inferred, as at CP099)"}
   - id: BODY-umbra
     label: Phill – Umbra
     threads: 2048

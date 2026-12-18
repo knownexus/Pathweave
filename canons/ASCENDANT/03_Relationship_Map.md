@@ -1451,3 +1451,13 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Umbra ↔ Phill.** Publicly engaged and expecting to the gathered Primordials (006); she calls Pip "my pet" and Vex "my darling little fox".
 - **Villy ↔ the drone/Jake.** Villy's drone is the S-grade Divine Adaptive Booping Drone (GM-provisional rating); Jake is its accomplice; Aven's voice was mimicked and Villy objected.
 - **Guarantors.** Phill is the thirteenth guarantor of the amended Bloodline Accords with the twelve Primordials; JSG is the informal chat of those present plus Jake.
+
+## Currentization — ALT-SYNC-20261218-231 (18 Dec export; callbacks 518–527)
+- **Phill ↔ Gwyndyr.** A new friendship: three spars (Phill won each), a gift bow, the contest, an archery partnership with a perfect score. Gwyndyr knows Phill as **the Unbound**, has a means of contacting him and said "You have made a friend today." Phill calls him "Gwyndy"; Clara "Gwyndorable". Gwyndyr knows only what he has seen or been told on page (owner correction). See `reference/continuity/Day_115_Gwyndyr_the_Biggerest_Bestest_Bow_and_the_Archery_Contest.md`.
+- **Jake ↔ Gwyndyr.** Jake beat him at equal B-grade; mutual respect; Gwyndyr wants a rematch ("I'm bringing my own commentator"); "Bravest Little Hunter" is Gwyndyr's name for Jake after the bow.
+- **Phill ↔ Jake.** Phill gave him the Biggerest Bestest Bow (inscription: "May there never come a day when your bow is too small for your ambitions"). Jake: "I love you too, you ridiculous bastard" and "Thanks for believing in me, brother." Phill: Jake is "stealing my style of banter".
+- **Artemis ↔ Jake ↔ Phill.** Owner ruling: Artemis dated Jake first, by quite a margin. She commentated and adjudicated for both, kissed Jake after his win, and said "I've chosen to date both of you. Apparently, I have a type." Phill and she hunt each other in play. **"Lu" remains Phill's alone**; Jake and Clara slipped and were corrected (`08`).
+- **Artemis ↔ Gwyndyr.** She invited him; they "parted on excellent terms"; her "you did exceptionally well" is now a joke they both use. No earlier relationship is established.
+- **Clara ↔ Gwyndyr.** She teases him ("Gwyndorable", "Is that why you're single?"); he calls her "little terror"; his status is not established.
+- **Phill ↔ Clara.** Sibling play and "My favourite little system"; she decides the initial Accords interventions are complete.
+- **Phill ↔ Stormild.** "Best birb"; Pocket Stormy in his hands; "I'm keeping my Breezy, though."

@@ -2,7 +2,7 @@
 
 # Voice blocks (ASCENDANT)
 
-**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). Duskleaf (owner-approved original-series research, 26 Nov 2026). Clara (4 Dec 2026); Oras, Vaelis and Elara (5 Dec 2026). **Drift fixes (5 Dec 2026):** Villy, Jake, Caleb and Clara, from the owner's corrections in the "Resume roleplay setup" export. Lines tagged *(review, 5 Dec 2026 export)* record a pattern that drifted in that chat rather than a single owner ruling. For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
+**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). Duskleaf (owner-approved original-series research, 26 Nov 2026). Clara (4 Dec 2026); Oras, Vaelis and Elara (5 Dec 2026). Gwyndyr (provisional, 18 Dec 2026). **Drift fixes (5 Dec 2026):** Villy, Jake, Caleb and Clara, from the owner's corrections in the "Resume roleplay setup" export. Lines tagged *(review, 5 Dec 2026 export)* record a pattern that drifted in that chat rather than a single owner ruling. For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
 
 **Provisional blocks (29 Nov 2026):** Freya, Hakon and Halvard are built from a single chat (`TX-ASC-20261129-001`..`-010`: about 119, 31 and 225 spoken lines). A trait tagged *(on page)* is observed in that chat; a trait tagged *(provisional)* is a proposal where the transcript is sparse, for owner review, not established voice. Do not treat provisional traits as locks, and do not invent exemplars.
 
@@ -942,3 +942,30 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 - **rhythm:** quick exclamations, then a thoughtful question.
 - **never:** never awed into silence; never treats the Blessing as servitude.
 - **ex:** "I KNEW IT!" [src: `TX-ASC-20261205-027` 0016] · "Thank you. I really, really like this." [src: `TX-ASC-20261205-028` 0018]
+
+## VOICE: Gwyndyr
+
+*Provisional. Built from his first on-page scene (`TX-ASC-20261218-002`..`-010`, 18 Dec 2026). The GM adopted this portrayal at the owner's request because the novels give no speech pattern to copy; replace or add `[src: TX msg]` exemplars as he speaks further. Lore: a Seventh Era god, leader of the Crimson Flame, an archer and fire god who killed a god as a mortal (`reference/Primal_Hunter_Canon`, Book 2 ch. 46).*
+
+- **identity:** he/him; **Gwyndyr**; calls Phill "Phill" (and, once learned, the Unbound), Jake "Jake" or "Bravest Little Hunter" (after Jake's bow), Artemis "Artemis", Clara "little terror"; no Vex icon established (never invent one). Phill and Jake call him **Gwyndy**; Clara calls him **Gwyndorable**.
+- **register:** composed, formal-British, precise and dry; treats demonstrated craft with real respect and absurdity with deadpan; amused at himself.
+- **rhythm:** measured, complete sentences; a short repeated word as a reaction ("Four." "Seconds."); a courteous question that turns out to be devastating ("Who crafted it?", "Under what restrictions?").
+- **lexicon+:** "I find myself..." | "Remarkable." | "An excellent..." | "I would rather..." | "Evidently." | "Naturally." | "in fairness".
+- **lexicon-:** grovelling; boasting about his own divinity; bitterness at losing; swearing outside a fight (in a fight: "Oh, for fuck's sake!", "What the fuck?!", "Would you stand still for once?!").
+- **never:**
+  - Never acts as if he already knows Phill's history or powers: he reacts only to what he has seen or been told (owner correction, `TX-ASC-20261218-006` 0015).
+  - Never turns a defeat into resentment; he asks what he can learn and wants a rematch.
+  - Never gives up his dry humour to be impressed; he is impressed *and* amused.
+- **contrast:**
+  - Genuine curiosity about method ("How much of that sequence was planned from the outset?").
+  - Gracious in defeat ("An excellent demonstration. A rather uncomfortable fight.").
+- **shift:** in a fight, fast and wry with the occasional curse; in thought, slower and exact; with a friend ("You have made a friend today."), warmer and plainer.
+- **dynamics:**
+  - **Phill:** respected opponent turned friend after three defeats; knows him as the Unbound; enjoys being taught and teased; does not know Clara is the System.
+  - **Jake:** his rival and conqueror at equal grade; respects his adaptation ("you undersold him").
+  - **Artemis:** her invited fellow deity; she teases him ("you did exceptionally well"); he returns it; he and she parted "on excellent terms".
+  - **Clara:** teased by her ("Gwyndorable", "Is that why you're single?") and answers with courtesy, not a status.
+- **ex:** "I find myself in the rather unusual position of examining a work of extraordinary divine craftsmanship whilst questioning the sanity of its creator." [src: `TX-ASC-20261218-002` 0012]
+- **ex:** "Fighting you felt like being assassinated in instalments." [src: `TX-ASC-20261218-004` 0020]
+- **ex:** "I really must learn to stop giving you permission to do things." [src: `TX-ASC-20261218-007` 0054]
+- **ex:** "There is something refreshing about being allowed to lose, learn, and laugh about it afterwards." [src: `TX-ASC-20261218-009` 0052]

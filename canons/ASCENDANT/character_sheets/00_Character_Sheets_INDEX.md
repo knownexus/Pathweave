@@ -5,7 +5,7 @@
 
 # Character Sheets — Index
 
-**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold; recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve; Dina and Duskleaf, from canon research). Load it for every character present in a scene (`07a` §26).
+**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold; recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve; Dina and Duskleaf, from canon research; Gwyndyr, provisional). Load it for every character present in a scene (`07a` §26).
 
 **Purpose:** fast-reference mirrors for frequent recurring characters. These files are convenience views, not a new canon tier.
 
@@ -57,6 +57,7 @@ The `current/` directory is the **single fast-reference route for present portra
 - **New 5 Dec 2026 (`ALT-SYNC-20261205-186`):** `current/Oras_Character_Sheet.md` (Oras the All-Seeing, a Void God; friend); `current/Vaelis_Character_Sheet.md` (the first other sapient Void Dweller); `current/Elara_Character_Sheet.md` (Nevermore ranger; Phill's Divine Blessing); `current/Liora_Order_Student_Character_Sheet.md` (an Order student, **not** the Nevermore ranger Liora); `current/Viridia_Character_Sheet.md` (Hall Master of the Order).
 - **New 5 Dec 2026, Day 110 (`ALT-SYNC-20261205-189`):** `current/Willow_Character_Sheet.md` (the Order instructor's conscious hanging vine; Covenant of audible communication); `current/System_Native_Candidates_Character_Sheet.md` (the three System-native individuals made independent, Candidates 01, 02, 03).
 - **New 13 Dec 2026 (`ALT-SYNC-20261213-223`):** `current/Carmen_Character_Sheet.md` (Valdemar's Runemaiden, a boxer; Jake's casual partner; [Sovereignty of Mana Interaction]); `current/Tortaros_Character_Sheet.md` (the Divine Heretic, resurrected spatial researcher); `current/Elara_of_Valhal_Character_Sheet.md` (Valhal healer, Phill's Major Blessing; **not** the Nevermore ranger Elara). `current/Arthur_Character_Sheet.md` is now historical (Arthur eradicated, Day 113).
+- **New 18 Dec 2026 (`ALT-SYNC-20261218-231`):** `current/Gwyndyr_Character_Sheet.md` (Gwyndyr, a Seventh Era fire god, leader of the Crimson Flame and a divine archer; first on page on Day 115 evening; a **provisional** voice block in `00_VOICE_BLOCKS.md`).
 - `current/Saelira_Character_Sheet.md` — Saelira (Villy's wife) (27 Nov 2026).
 - `current/Maja_Character_Sheet.md` — Maja (Caleb's wife) (27 Nov 2026).
 - `current/Adam_Character_Sheet.md` — Adam (Caleb and Maja's child) (27 Nov 2026).

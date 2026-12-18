@@ -385,3 +385,7 @@ characters:
     name: Yggdrasil
     aliases: [the Mother Tree]
     sheet: character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md
+  - id: CHR-gwyndyr
+    name: Gwyndyr
+    aliases: [Gwyndy, Gwyndorable]
+    sheet: character_sheets/current/Gwyndyr_Character_Sheet.md

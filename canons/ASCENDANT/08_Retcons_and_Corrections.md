@@ -909,3 +909,16 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Umbra's age.** "Ninety-one eras" (0238) is consistent with canon (Second Universe, 91+ eras).
 - **Phill's bodies.** "Regular body" is the one with Umbra; "combat body" (1,000,000 threads) and "Willowmere body" (1,000 threads) are Phill (not other people).
 - **Day 113 evening overlap (from the 13 Dec note).** Resolved: Mira's dinner (the Willowmere body) and Umbra's evening (the regular body) ran at once through multiple manifestations.
+
+## Corrections and rulings — ALT-SYNC-20261218-231 (sources `TX-ASC-20261218-001`–`-010`, callbacks 518–527)
+- **Artemis dated Jake first, by quite a margin** (owner, `-002` 0007); the GM had played her mainly as Phill's partner and Jake's hunting colleague (`-002` 0006, 0008).
+- **"Only I call Artemis Lu"** (owner, `-009` 0061): already canon (`03`, `00_VOICE_BLOCKS.md`). Jake (`-003` 0060, `-008` 0024) and Clara (`-007` 0048, `-008` 0016, `-009` 0030, 0036) slipped; nobody but Phill uses it.
+- **Gwyndyr knows only what he has seen or been told** (owner, `-006` 0015: "i didn't do any of these things with him"). He learned Phill is the Unbound at `-009` 0043–0044 (owner: "we've never actually said that im the unbound").
+- **In agile shadow armour Phill's strength increase is a mix of speed and strength** (owner, `-005` 0003); the B-grade restriction limits underlying power, not technique (`-005` 0005–0006).
+- **The non-Euclidean range does not affect Phill, who adapts to it naturally** (owner, `-009` 0021).
+- **"That was speech"** (owner, `-004` 0023): Phill's assassination-method line was spoken to Gwyndyr, Jake, Artemis and Clara, not an OOC instruction.
+- **"Then decide"** (owner, `-009` 0057): Clara's decision that the initial intervention crews have finished is accepted.
+- **Discrepancy (kept):** Phill told Gwyndyr he removed the engagement party's leader god with Authority (`-007` 0007); `FIGHT-ASC-0227` and `character_sheets/current/Othar_Character_Sheet.md` have Desolation. Use the record.
+- **"First godqueen":** the record has one kill, the Lodestar Matron (`01`); "first" (`-006` 0011) is wording only.
+- **Drift (not canon):** Jake's Vex lines carried 🦊 (Phill's) instead of 🦋 (`-001` 0038, 0040, 0042); Clara swore once (`-007` 0054).
+- **Transcript fidelity:** the owner's paste at `-010` 0001 repeats `TX-ASC-20261217-023`; the first-fight replay at `-010` 0034 is a GM reconstruction (viewers' reactions only).

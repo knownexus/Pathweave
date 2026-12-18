@@ -235,3 +235,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
 - [A Restful Day] reward **[The Alchemist's Unwritten Formula (Legendary)]**, Grade C. 478.3 attoPhill. His bloodline senses atemporal attacks only after the fact (`EXP-ASC-0621`, `-0622`). Chosen by Villy's Snoarix-day pancake: **[Pancake (Inferior)]**. Offered contract work by Phill and a Court reference from Miyamoto.
+
+## 18 Dec 2026 (`ALT-SYNC-20261218-231`; `TX-ASC-20261218-001`…`-010`, Day 115 evening)
+- Received **The Biggerest Bestest Bow for the Bravest Little Hunter in the Whole Multiverse — My Brother Jake** from Phill (Unique, Divine growth weapon; bonuses unresolved); it grows through his own Records; he stored it and wants the Primordials to Identify it without being told the name. His soulbound [Hubris] is not mentioned.
+- **Beat Gwyndyr at equal B-grade** (`FIGHT-ASC-0282`): peekaboo, katars and One Step, then shorter One Step bursts that fold escape and attack together (the lessons of his spar with Phill). Third in the archery contest (759.946); Phill's note: his corrections concern the transition between tracking a moving target and committing to the shot, with a little residual motion in the release. Swears freely; calls Phill "brother".
+- Drift (not canon): his Vex lines were drawn with 🦊 (his icon is 🦋); he called Artemis "Lu" twice (the name is Phill's alone). Detail: `reference/continuity/Day_115_Gwyndyr_the_Biggerest_Bestest_Bow_and_the_Archery_Contest.md`.

@@ -380,3 +380,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 16 Dec 2026 (`ALT-SYNC-20261216-228`)
 - See `02_Phill_Stat_Sheet.md` §1.42 and `reference/continuity/` (the Day 114–115 files). Reward **[The Repository of Abandoned Possibilities (Mythical)]**, Divine. Taught magical theory at the Order of the Malefic Viper as "Make make" (known only to Snoarix). Posed as Umbra's Chosen "Ash" for the Primordial Egg Challenge. Shop identities: Eric and Harry.
+
+## 18 Dec 2026 (`ALT-SYNC-20261218-231`)
+- See `02_Phill_Stat_Sheet.md` §1.44 and `reference/continuity/Day_115_Gwyndyr_the_Biggerest_Bestest_Bow_and_the_Archery_Contest.md`. Made the Biggerest Bestest Bow for Jake and a Divine bow for Gwyndyr; won three spars against Gwyndyr at B-grade restrictions and the divine archery contest (760); said his assassination method aloud (injure, disorientate, build uncertainty, wait, punish); Gwyndyr learned he is the Unbound.

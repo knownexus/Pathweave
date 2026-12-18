@@ -119,3 +119,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
 - [A Restful Day] reward **[The Huntress's Celestial Atlas (Legendary)]**, Divine; calls Phill "my Beren".
+
+## 18 Dec 2026 (`ALT-SYNC-20261218-231`; `TX-ASC-20261218-001`…`-010`, Day 115 evening)
+- **Owner ruling: she dated Jake first, by quite a margin**, before Phill. Invited Gwyndyr; adjudicated and commentated the three spars and the contest from the observation bubble; second in every round of the archery contest (759.998; Phill noted a slight tendency to tense her hand at release, and she used it); her "you did exceptionally well" to Gwyndyr is a running joke; she asked that nobody mention the sentient chair. "I've chosen to date both of you. Apparently, I have a type." **"Lu" is Phill's alone** (reaffirmed; Jake and Clara slipped and were corrected). Detail: `reference/continuity/Day_115_Gwyndyr_the_Biggerest_Bestest_Bow_and_the_Archery_Contest.md`.

@@ -1488,3 +1488,11 @@ The exact owner-supplied export (`TX-ASC-20261205-054`..`-073`) covers the Clara
 - **Carried**: Eversmile's Records-versus-value discussion; Aeon's discussion of time; guest-lecture exchange; Valdemar's mana lessons; Rigoria's and the Daofather's System inquiries about the attribute exchange; Stormild's and Rigoria's and the Wyrmgod's mana-control lesson.
 - **Export end state:** Phill (human) in Clara's arms in the consultation space after the consultations; unsaved after `ALT-CP-20261216-098`.
 - **Alternate branch (callback 517):** the live captures `TX-ASC-20261216-051`…`-053` record an earlier branch of the Egg Challenge (Villy 8th, Aeon 9th, the Wyrmgod 10th; an invented Identify "[Egg (???)] Creator: Ash"); the 17 Dec export's displayed branch is the continuity.
+
+## From the 18 Dec export (`ALT-SYNC-20261218-231`; callbacks 518–527)
+- **Jake's bow reveal** to Villy and the other Primordials (without telling them its name); the bow's numerical bonuses and Record investment are unresolved.
+- **Gwyndyr:** the other two fight recordings (shadow armour; the divine round); a rematch; whether and where he visits; his link with Artemis; Maria and the Crimson Flame; how he contacts Phill.
+- **Valdemar, Umbra and Stormild** want to see the remaining recordings; Valdemar's second swing (17 Dec) is still open.
+- **Interventions:** the initial intervention phase is **complete** (Clara, 18 Dec, an owner-delegated decision); follow-up assessments, restitution (46.8 trillion MC frozen), the investigations (historical transfers, financial beneficiaries, divine contracts, the authoriser of the third operation) and Rigoria's custody of the three former gods continue; the Primordials are returning for a debrief.
+- **Carried from the 17 Dec list, unchanged:** Inmortau and the porgs; Ash; the Holy Mother's Pantheon consultation; the Risen individual trial; the Matron's choice; the Dina date.
+- **Export end state:** Phill (the regular body) sits in the circle of chairs around Terry the Egg near Villy's beach house with Stormild (Pocket Stormy) in his hands, Clara, Jake, Artemis and the returned Primordials (Villy, Minaga, Valdemar, Umbra, Rigoria, Eversmile and Aeon are named), after the first recording; saved by `ALT-CP-20261218-100`. **No clock time is given:** the Time stays Day 115, 20:00 MST until the owner sets it.

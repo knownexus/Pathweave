@@ -2,14 +2,24 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261217-099",
-    "location_id": "LOC-restorative-consultation-space",
+    "checkpoint": "ALT-CP-20261218-100",
+    "location_id": "LOC-terry-the-egg-circle",
     "focus_body": "BODY-primordial-manifestation",
     "present": [
       "CHR-phill",
-      "CHR-clara"
+      "CHR-clara",
+      "CHR-jake",
+      "CHR-artemis",
+      "CHR-stormild",
+      "CHR-villy",
+      "CHR-minaga",
+      "CHR-valdemar",
+      "CHR-umbra",
+      "CHR-rigoria",
+      "CHR-eversmile",
+      "CHR-aeon"
     ],
-    "endpoint": "TX-ASC-20261217-031#0060"
+    "endpoint": "TX-ASC-20261218-010#0034"
   },
   "locations": [
     {
@@ -1326,6 +1336,22 @@
       "source": "TX-ASC-20261217-009 0033..-031 0060",
       "note": "A private space outside the flow of time prepared by Clara for the Right to Restorative Choice consultations: comfortable seating, quiet, no divine symbols. Its parent realm is not stated; Phill and Clara reach it from Villy's terrace and the intervention sites.",
       "path": "the restorative consultation space"
+    },
+    {
+      "id": "LOC-terry-the-egg-circle",
+      "name": "the circle around Terry the Egg",
+      "aliases": [
+        "the circle of chairs around Terry the Egg",
+        "the egg circle",
+        "the circle around the egg near Villy's beach house",
+        "the circle around the egg"
+      ],
+      "parent": "LOC-villys-divine-realm",
+      "kind": "area",
+      "status": "inferred",
+      "source": "TX-ASC-20261218-009 0067..-010 0034",
+      "note": "The circle of chairs the Primordials formed around Terry the Egg near Villy's beach house (named in the export as 'the circle we formed around the egg near Villy's beach house'); the terrace and the beach house are the same family of places. Parent inferred from the export (Villy's divine realm).",
+      "path": "Villy's Divine Realm > the circle around Terry the Egg"
     }
   ],
   "characters": [
@@ -1968,6 +1994,15 @@
         "the Mother Tree"
       ],
       "sheet": "character_sheets/current/Primordials_Egg_Challenge_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-gwyndyr",
+      "name": "Gwyndyr",
+      "aliases": [
+        "Gwyndy",
+        "Gwyndorable"
+      ],
+      "sheet": "character_sheets/current/Gwyndyr_Character_Sheet.md"
     }
   ],
   "bodies": [
@@ -2089,11 +2124,21 @@
       "threads": 1000000,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-restorative-consultation-space",
+      "location": "LOC-terry-the-egg-circle",
       "mode": "focus",
-      "last_message": "TX-ASC-20261217-031 0060",
+      "last_message": "TX-ASC-20261218-010 0034",
       "with": [
-        "CHR-clara"
+        "CHR-clara",
+        "CHR-jake",
+        "CHR-artemis",
+        "CHR-stormild",
+        "CHR-villy",
+        "CHR-minaga",
+        "CHR-valdemar",
+        "CHR-umbra",
+        "CHR-rigoria",
+        "CHR-eversmile",
+        "CHR-aeon"
       ]
     },
     {
