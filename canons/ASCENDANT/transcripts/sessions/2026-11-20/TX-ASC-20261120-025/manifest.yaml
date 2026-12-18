@@ -13,6 +13,7 @@ notes: |
   Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-20/GitHub_refresh_summary_2026-12-18T00-26-13-586Z_part-001-of-030.md.
   Corrected re-export (exported 2026-12-18) of the same "GitHub refresh summary" chat first exported 2026-11-20T01-34-42Z.
   Supersedes TX-ASC-20261120-001 .. TX-ASC-20261120-024, whose user/assistant role labels and message order were scrambled by the original export.
+  NOTE: this re-export begins at the first roleplay turn. The six opening messages of the chat ([[refresh]], the refresh result, "??", "So can i start?", "Fix it" and the loader-fault reply) are not in it; they survive only in the superseded TX-ASC-20261120-001 msgs 0001-0006 (text intact, role labels unreliable).
 sharding:
   target_messages: 100
   preferred_min_messages: 75

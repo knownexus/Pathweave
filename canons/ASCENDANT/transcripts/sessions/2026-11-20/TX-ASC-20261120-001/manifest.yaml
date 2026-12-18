@@ -15,6 +15,7 @@ notes: |
   KNOWN DEFECT (recorded 2026-12-18): the original export of this chat scrambled user/assistant role labels and message order,
   and dropped messages (356 of the real 416). SUPERSEDED by the corrected re-export TX-ASC-20261120-025 .. TX-ASC-20261120-054.
   The raw export and shards are kept unmodified as forensic evidence of the original export; do not replay or quote from them.
+  KEEP: msgs 0001-0006 here are the only copy of the chat's opening ([[refresh]] and the loader-fault exchange); the 2026-12-18 re-export lacks them.
 sharding:
   target_messages: 100
   preferred_min_messages: 75
