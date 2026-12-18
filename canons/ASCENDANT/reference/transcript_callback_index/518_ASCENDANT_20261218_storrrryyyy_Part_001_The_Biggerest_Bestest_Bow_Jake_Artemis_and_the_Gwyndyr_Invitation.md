@@ -1,7 +1,7 @@
 # Transcript Callback Index — ASCENDANT Chunk 518
 
 **Sources:**
-- `TX-ASC-20261218-001` — the 2026-12-18 "storrrryyyy" export (resumes from `ALT-CP-20261217-099`), part 001 of 010 (messages #1–#88 of 550).
+- `TX-ASC-20261218-001` — the 2026-12-18 "storrrryyyy" export (resumes from `ALT-CP-20261217-099`), part 001 of 010 (messages #1–#88 of 548).
 
 **Status:** retrieval reference only; not canon authority. Indexed 2026-12-18 from the exact package shard `shard-001_messages-0001-0088.md`. `**You**:` lines are the player voicing Phill (and, where marked, other characters by Vex message or in-scene). Everything else is GM-generated in the scene, including all dialogue by Jake, Artemis, Clara, Gwyndyr and the Primordials, the contest scores and the replays. Locators are message ordinals within this package; `((…))` text is GM or owner out-of-character commentary.
 

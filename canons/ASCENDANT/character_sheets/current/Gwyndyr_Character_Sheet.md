@@ -24,4 +24,4 @@
 - **Single?** Clara asked ("Is that why you're single, Gwyndy?"); he answered only "I came here to examine a bow." His relationship status is **not** established.
 
 ## Open
-Rematch and the other two fight recordings; whether he visits Phill's realm or the Primordials' circle; his link with Artemis beyond the invitation; Maria and any visit to Jake's party; his own Blessing or legacy for Jake (series lore, not on page).
+Rematch and the fight recordings (none has been shown to the Primordials); whether he visits Phill's realm or the Primordials' circle; his link with Artemis beyond the invitation; Maria and any visit to Jake's party; his own Blessing or legacy for Jake (series lore, not on page).

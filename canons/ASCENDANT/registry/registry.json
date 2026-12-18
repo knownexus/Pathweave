@@ -19,7 +19,7 @@
       "CHR-eversmile",
       "CHR-aeon"
     ],
-    "endpoint": "TX-ASC-20261218-010#0034"
+    "endpoint": "TX-ASC-20261218-010#0032"
   },
   "locations": [
     {
@@ -1349,7 +1349,7 @@
       "parent": "LOC-villys-divine-realm",
       "kind": "area",
       "status": "inferred",
-      "source": "TX-ASC-20261218-009 0067..-010 0034",
+      "source": "TX-ASC-20261218-009 0067..-010 0032",
       "note": "The circle of chairs the Primordials formed around Terry the Egg near Villy's beach house (named in the export as 'the circle we formed around the egg near Villy's beach house'); the terrace and the beach house are the same family of places. Parent inferred from the export (Villy's divine realm).",
       "path": "Villy's Divine Realm > the circle around Terry the Egg"
     }
@@ -2126,7 +2126,7 @@
       "time_rate": "1:1",
       "location": "LOC-terry-the-egg-circle",
       "mode": "focus",
-      "last_message": "TX-ASC-20261218-010 0034",
+      "last_message": "TX-ASC-20261218-010 0032",
       "with": [
         "CHR-clara",
         "CHR-jake",

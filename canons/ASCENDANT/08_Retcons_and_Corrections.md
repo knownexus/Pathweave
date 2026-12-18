@@ -922,4 +922,4 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Time (owner, 18 Dec 2026):** Day 115, 21:00 MST after CP100.
 - **"First godqueen":** the record has one kill, the Lodestar Matron (`01`); "first" (`-006` 0011) is wording only.
 - **Drift (not canon):** Jake's Vex lines carried 🦊 (Phill's) instead of 🦋 (`-001` 0038, 0040, 0042); Clara swore once (`-007` 0054).
-- **Transcript fidelity:** the owner's paste at `-010` 0001 repeats `TX-ASC-20261217-023`; the first-fight replay at `-010` 0034 is a GM reconstruction (viewers' reactions only).
+- **Transcript fidelity:** the owner's paste at `-010` 0001 repeats `TX-ASC-20261217-023`; the owner removed the last two messages of the export (#549 the request to replay the first fight, #550 the GM's replay) as a mistake (18 Dec 2026): `TX-ASC-20261218-010` was rebuilt to 32 messages (548 in all), and nothing from the replay is canon (no recording was shown to the Primordials).

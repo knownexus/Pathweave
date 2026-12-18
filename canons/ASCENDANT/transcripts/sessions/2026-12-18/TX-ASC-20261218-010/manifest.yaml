@@ -7,7 +7,7 @@ classification: exact
 status: immutable
 canon_effect: evidence_only
 source_original_name: storrrryyyy_2026-12-18T03-05-43-876Z_part-010-of-010.md
-source_sha256: dcc26f86f678f407360316927e8ca851f72abe2e0a6e0ef5d2fe09d35cb423b2
+source_sha256: 5e5836fb460d8faf77967020596f14b9c7a8718e2afbbab2c816284cecefd8e6
 notes: |
   Imported from upload storrrryyyy_2026-12-18T03-05-43-876Z_part-010-of-010.md; 0 immediately repeated byte-identical message blocks removed.
   Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-12-18/storrrryyyy_2026-12-18T03-05-43-876Z_part-010-of-010.md.
@@ -20,14 +20,14 @@ sharding:
   range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: shard-001_messages-0001-0034.md
+    file: shard-001_messages-0001-0032.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-12-18/storrrryyyy_2026-12-18T03-05-43-876Z_part-010-of-010.md
     legacy_byte_start: 0
-    legacy_byte_end: 28525
-    git_blob: 1a45a7227fd1e3bc829106ed7a13439141ab793f
-    bytes: 28525
-    sha256: dcc26f86f678f407360316927e8ca851f72abe2e0a6e0ef5d2fe09d35cb423b2
-    message_count: 34
+    legacy_byte_end: 17799
+    git_blob: 26859ab3b0df307b9e7d650928e2e9d91d5f6370
+    bytes: 17799
+    sha256: 5e5836fb460d8faf77967020596f14b9c7a8718e2afbbab2c816284cecefd8e6
+    message_count: 32
     messages_start: 0001
-    messages_end: 0034
+    messages_end: 0032
     boundary_reason: source-end

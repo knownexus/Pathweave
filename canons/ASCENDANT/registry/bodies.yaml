@@ -112,7 +112,7 @@ bodies:
     time_rate: "1:1"
     location: LOC-terry-the-egg-circle
     mode: focus
-    last_message: TX-ASC-20261218-010 0034
+    last_message: TX-ASC-20261218-010 0032
     with: [CHR-clara, CHR-jake, CHR-artemis, CHR-stormild, CHR-villy, CHR-minaga, CHR-valdemar, CHR-umbra, CHR-rigoria, CHR-eversmile, CHR-aeon]
     history:
       - {cp: ALT-CP-20261216-098, location: LOC-villys-realm-terrace, note: "a separate manifestation of about a million threads created at home on Day 115 and teleported to Villy's pool; meets the Primordials as himself while Ash is also present"}
