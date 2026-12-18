@@ -287,5 +287,9 @@
 | FIGHT-ASC-0279 | The Starseizing Titan strikes Phill: full strength, then hammer and Authority | consenting combat test | The Starseizing Titan vs. Phill's combat manifestation (skills not used) | TX-ASC-20261217-019 #0013 |
 | FIGHT-ASC-0280 | Phill vs. Stormild at matched attributes, no skills (free-form mana control) | duel | Phill's combat manifestation (divine form, all skills restricted, free-form mana control) vs. Stormild (matched conventional and qualitative attributes, Authority unrestricted) | TX-ASC-20261217-021 #0005 |
 | FIGHT-ASC-0281 | Valdemar vs. the overseeing god of the forced-reproduction facility | ambush | Valdemar (with Aeon preventing temporal escape) vs. the overseeing god of Case 002 | TX-ASC-20261217-027 #0008 |
+| FIGHT-ASC-0282 | Jake vs. Gwyndyr at equal B-grade ("WHO BOWS BETTER!?") | duel | Jake Thayne vs. Gwyndyr (matching Legendary B-grade bows, no divine functions) | TX-ASC-20261218-002 #0036 |
+| FIGHT-ASC-0283 | Phill (assassin) vs. Gwyndyr at B-grade, round 1 | spar | Phill (B-grade restrictions, Regalia off, bow, two short swords, two knives) vs. Gwyndyr (B-grade restrictions) | TX-ASC-20261218-003 #0062 |
+| FIGHT-ASC-0284 | Phill (agile shadow armour) vs. Gwyndyr at B-grade, round 2 | spar | Phill (agile shadow armour, two shadow short swords, physical enhancement within B-grade limits) vs. Gwyndyr (B-grade restrictions) | TX-ASC-20261218-004 #0031 |
+| FIGHT-ASC-0285 | Phill (B-grade) vs. the unrestricted divine Gwyndyr | spar | Phill (B-grade restrictions: full melee armour, shadow domain [Dominion of the Horizonless Hunt], shadow clones at 1,000 threads each) vs. Gwyndyr (unrestricted divine capabilities and his own equipment) | TX-ASC-20261218-005 #0018 |
 
-281 fights.
+285 fights.

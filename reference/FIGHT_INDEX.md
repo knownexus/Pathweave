@@ -2803,3 +2803,43 @@ Outcome: Valdemar breaches the outer defences; when the god gathers divine energ
 Related: EXP-ASC-0637, EXP-ASC-0635
 Tags: #bloodline-accords #valdemar #aeon #overseeing-god #forced-reproduction
 Source: callback 512.
+
+## FIGHT-ASC-0282 — Jake vs. Gwyndyr at equal B-grade ("WHO BOWS BETTER!?")
+Start: TX-ASC-20261218-002 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-002/shard-001_messages-0001-0060.md msg 0036 — "*The observation bubble rises above the arena, entirely removed from i"
+End:   TX-ASC-20261218-003 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-003/shard-001_messages-0001-0066.md msg 0038 — "*Jake begins layering his attacks more deliberately. Instead of simply"
+Kind: duel · Status: complete (Gwyndyr ejected and healed by the arena) · Who: Jake Thayne vs. Gwyndyr (matching Legendary B-grade bows, no divine functions) · Watching: Phill, Clara, Artemis (adjudicating from the observation bubble)
+Location: The temporary reality "WHO BOWS BETTER!?" (woodland, broken elevations, open ground), Day 115 evening
+Outcome: Jake out-hunts the Crimson Flame god: peekaboo with One Step and katars, burns on both sides, then shorter One Step bursts that fold escape and attack together (lessons from his spar with Phill); his counterattack lands an otherwise fatal strike and the arena ejects Gwyndyr.
+Related: EXP-ASC-0639
+Tags: #jake #gwyndyr #hunter-vs-archer #one-step #katars #peekaboo #equal-grade #artemis-commentary
+Source: callbacks 519 and 520.
+
+## FIGHT-ASC-0283 — Phill (assassin) vs. Gwyndyr at B-grade, round 1
+Start: TX-ASC-20261218-003 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-003/shard-001_messages-0001-0066.md msg 0062 — "*Artemis accepts control of the observation bubble, settling inside wi"
+End:   TX-ASC-20261218-004 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-004/shard-001_messages-0001-0032.md msg 0014 — "*Gwyndyr catches the faint movement of leaves and responds with a dire"
+Kind: spar · Status: complete (Gwyndyr concedes) · Who: Phill (B-grade restrictions, Regalia off, bow, two short swords, two knives) vs. Gwyndyr (B-grade restrictions) · Watching: Jake, Artemis, Clara (observation bubble)
+Location: The arena (woodland, rocky outcrops, a clearing), Day 115 evening
+Outcome: Phill suppresses every branch and leaf reaction, leaves shadow anchors, shoots into shadow portals while standing still, steps out of an arrow's shadow and out of Gwyndyr's own shadow, then waits; when Gwyndyr's flame throws new shadows he rises behind him with a dagger at his throat ("dead."). Gwyndyr concedes; the later replay and Phill's stated method (injure, disorientate, build uncertainty, wait, punish) are in callback 521.
+Related: FIGHT-ASC-0282
+Tags: #phill #gwyndyr #assassin #shadow-portals #stealth #arrow-shadow-step #shadow-of-the-opponent #waiting #b-grade-restricted
+Source: callbacks 520 and 521.
+
+## FIGHT-ASC-0284 — Phill (agile shadow armour) vs. Gwyndyr at B-grade, round 2
+Start: TX-ASC-20261218-004 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-004/shard-001_messages-0001-0032.md msg 0031 — "*I wrap myself in shadow armour in the agile form, manifest 2 short sw"
+End:   TX-ASC-20261218-005 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-005/shard-001_messages-0001-0028.md msg 0006 — "((You're right to challenge that. I've been treating the B-grade restr"
+Kind: spar · Status: complete (Gwyndyr yields) · Who: Phill (agile shadow armour, two shadow short swords, physical enhancement within B-grade limits) vs. Gwyndyr (B-grade restrictions) · Watching: Jake, Artemis, Clara
+Location: The same arena, a single clearing in plain sight, Day 115 evening
+Outcome: A hyper-aggressive, mobile fight after the owner's correction (the restriction limits underlying power, not technique): a kick, shadow lashes, reinforced strikes, blunt forearm extensions and a palm that launches Gwyndyr; Phill ends over him with one sword at his throat and one on his bow arm. "I yield." The owner ruled the strength increase is a mix of speed and strength.
+Related: FIGHT-ASC-0283, FIGHT-ASC-0285
+Tags: #phill #gwyndyr #shadow-armour #agile-form #hyper-aggressive #owner-ruling
+Source: callback 521 and 522.
+
+## FIGHT-ASC-0285 — Phill (B-grade) vs. the unrestricted divine Gwyndyr
+Start: TX-ASC-20261218-005 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-005/shard-001_messages-0001-0028.md msg 0018 — "*Artemis lowers her hand.* **Artemis:** Begin! *Gwyndyr draws.* *There"
+End:   TX-ASC-20261218-006 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-006/shard-001_messages-0001-0036.md msg 0006 — "*Gwyndyr's grip closes around your wrist.* *The armour erupts into bar"
+Kind: spar · Status: complete (Gwyndyr ejected and healed by the arena; victory by protective ejection) · Who: Phill (B-grade restrictions: full melee armour, shadow domain [Dominion of the Horizonless Hunt], shadow clones at 1,000 threads each) vs. Gwyndyr (unrestricted divine capabilities and his own equipment) · Watching: Jake, Artemis, Clara
+Location: The same arena, Day 115 evening
+Outcome: Phill teleports behind Gwyndyr, forms his domain and a Desolation-coated greatsword, adds an agile clone and a second heavy clone ("THREE PHILLIES!"), slopes the domain to redirect a divine eruption, switches places with the agile clone to turn Gwyndyr's committed shot into a thrust, and when Gwyndyr catches his wrist turns it into barbed Desolation spikes and throws him into both greatswords; the arena ejects Gwyndyr. Not a victory over his raw divine attributes.
+Related: FIGHT-ASC-0284
+Tags: #phill #gwyndyr #divine-vs-b-grade #shadow-domain #clones #desolation #grappling-hook #ejection #dominion-of-the-horizonless-hunt
+Source: callbacks 522 and 523.

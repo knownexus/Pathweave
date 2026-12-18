@@ -643,5 +643,11 @@
 | EXP-ASC-0635 | Bloodline Accords: detection architecture, adversarial testing, System ratification and activation | research | completed | Phill; Clara; the twelve Primordials (Rigoria drafting); the System | TX-ASC-20261217-023 #0017 |
 | EXP-ASC-0636 | The Adaptive Booping Drone: an adaptive Divine artefact and its emergent behaviour | experiment | completed | Phill (creator); Villy (target); Clara; Eversmile; Umbra; Minaga; Jake; Valdemar; Stormild; Aeon | TX-ASC-20261217-024 #0023 |
 | EXP-ASC-0637 | Removing a god's progression: E-grade reversion and the progression marbles | demonstration | completed | Phill; Aeon; Valdemar; Rigoria; Villy; Umbra; Eversmile; Clara | TX-ASC-20261217-028 #0011 |
+| EXP-ASC-0638 | The Biggerest Bestest Bow: a growth weapon for Jake and its Identify reveals | demonstration | partial | Phill (creator); Jake (recipient); Clara; Artemis; Gwyndyr (reveals) | TX-ASC-20261218-001 #0043 |
+| EXP-ASC-0639 | [Decent Bow for Gwyndy — Divine]: a Divine gift made on the spot | demonstration | partial | Phill (creator); Gwyndyr (recipient); Jake; Artemis; Clara | TX-ASC-20261218-002 #0019 |
+| EXP-ASC-0640 | Archery contest, Round 1: Gwyndyr's moving targets and mana currents (fifty decimal places) | assessment | completed | Gwyndyr (designer); Jake; Artemis; Phill; Clara (commentary) | TX-ASC-20261218-007 #0028 |
+| EXP-ASC-0641 | Archery contest, Round 2: Jake's hunting challenge with ten concealed targets | assessment | completed | Jake (designer); Gwyndyr; Artemis; Phill; Clara | TX-ASC-20261218-007 #0062 |
+| EXP-ASC-0642 | Archery contest, Round 3: Artemis's cooperative paired-target challenge | assessment | completed | Artemis (designer); Gwyndyr; Jake; Phill; Clara | TX-ASC-20261218-008 #0026 |
+| EXP-ASC-0643 | Archery contest, Round 4: Phill's non-Euclidean range and the final standings | assessment | completed | Phill (designer); Gwyndyr; Jake; Artemis; Clara | TX-ASC-20261218-009 #0021 |
 
-637 entries.
+643 entries.

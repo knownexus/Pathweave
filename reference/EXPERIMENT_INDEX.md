@@ -6338,3 +6338,69 @@ Result (GM-generated) Phill strips levels, skills, abilities, racial evolutions,
 Related: EXP-ASC-0635
 Tags: #e-grade #progression-stripping #marble #bloodline-accords #restitution #divine-perpetrators
 Source: callbacks 513 to 514 (`TX-ASC-20261217-028`, `-029`).
+
+## EXP-ASC-0638 — The Biggerest Bestest Bow: a growth weapon for Jake and its Identify reveals
+Start: TX-ASC-20261218-001 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-001/shard-001_messages-0001-0088.md msg 0043 — "*i focus all of my skills and authority into a single act of creation."
+End:   TX-ASC-20261218-002 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-002/shard-001_messages-0001-0060.md msg 0018 — "*Gwyndyr stares at you.* **Gwyndyr:** Four. *He looks down at the bow."
+Kind: demonstration · Status: partial · Who: Phill (creator); Jake (recipient); Clara; Artemis; Gwyndyr (reveals)
+Location: The restorative consultation space, then the terrace of Villy's divine realm, Day 115 evening
+Question: Can Phill put everything he has into a bow that supports Jake's own development instead of replacing it?
+Result: (GM-generated) A Unique Divine growth weapon, "The Biggerest Bestest Bow for the Bravest Little Hunter in the Whole Multiverse — My Brother Jake", made in about four seconds with all of Phill's skills and Authority (owner: "quite possibly the best bow in existence"). Seven properties (Unbounded Draw, Perfect Expression, Sovereignty of the Hunt, Beyond Distance, Inheritance of Mastery, Beyond Its Maker, Unbound Integrity); affinity Perception, Agility, Strength, Willpower; voluntary attunement; inscription "For my brother. May there never come a day when your bow is too small for your ambitions." Jake, Artemis and Gwyndyr each Identify it (the name is withheld until they do). **Unresolved:** numerical bonuses and Record investment.
+Related: EXP-ASC-0640
+Tags: #crafting #divine-weapon #growth-weapon #jake #identify #gift #unique
+Source: callbacks 518 and 519.
+
+## EXP-ASC-0639 — [Decent Bow for Gwyndy — Divine]: a Divine gift made on the spot
+Start: TX-ASC-20261218-002 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-002/shard-001_messages-0001-0060.md msg 0019 — "*I hold out my hand and create a divine grade bow called "decent bow f"
+End:   TX-ASC-20261218-002 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-002/shard-001_messages-0001-0060.md msg 0022 — "*Gwyndyr's expression shifts from amusement to genuine surprise.* **Gw"
+Kind: demonstration · Status: partial · Who: Phill (creator); Gwyndyr (recipient); Jake; Artemis; Clara
+Location: Villy's terrace, Day 115 evening
+Question: What does Phill make when asked for a "decent" bow?
+Result: (GM-generated) A Divine-grade bow created in his hand and given to Gwyndyr ("take it, its yours"); Identify shows only its name; the GM left its properties undefined and recorded no ownership transfer until the gift.
+Related: FIGHT-ASC-0282
+Tags: #crafting #divine-weapon #gwyndyr #gift #decent-bow
+Source: callback 519.
+
+## EXP-ASC-0640 — Archery contest, Round 1: Gwyndyr's moving targets and mana currents (fifty decimal places)
+Start: TX-ASC-20261218-007 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-007/shard-001_messages-0001-0062.md msg 0028 — "*Gwyndyr smiles, rising from his chair.* **Gwyndyr:** Excellent. My ch"
+End:   TX-ASC-20261218-007 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-007/shard-001_messages-0001-0062.md msg 0054 — "*Troublebug's string sings three times in rapid succession.* *Each arr"
+Kind: assessment · Status: completed · Who: Gwyndyr (designer); Jake; Artemis; Phill; Clara (commentary)
+Location: Gwyndyr's range in Phill's reality, Day 115 evening
+Question: Who places arrows best through shifting mana currents, and how finely must precision be measured at divine grade?
+Result: (GM-modelled scores) Three arrows, ten points each, core scored by proximity, any archery skill or Authority on the arrow allowed but not on targets or currents. Gwyndyr 9.84 / 9.97 / 10.00 (29.81), rescored at fifty decimal places to 29.814911641540748619…; Jake 29.986415777829; Artemis 29.999974183472…; Phill, with Authority and intent on his arrows, 30 / 30 with zero deviation.
+Related: EXP-ASC-0483
+Tags: #archery-contest #gwyndyr #jake #artemis #authority-on-arrows #fifty-decimal-places #troublebug
+Source: callback 524.
+
+## EXP-ASC-0641 — Archery contest, Round 2: Jake's hunting challenge with ten concealed targets
+Start: TX-ASC-20261218-007 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-007/shard-001_messages-0001-0062.md msg 0062 — "*Jake wipes his own eyes and steps forward.* **Jake:** Right. Hunting "
+End:   TX-ASC-20261218-008 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-008/shard-001_messages-0001-0076.md msg 0022 — "*Ten arrows leave Troublebug in rapid succession.* *You sit back down "
+Kind: assessment · Status: completed · Who: Jake (designer); Gwyndyr; Artemis; Phill; Clara
+Location: Jake's forest in Phill's reality, Day 115 evening
+Question: Who hunts ten evasive targets in sixty seconds with ten arrows?
+Result: (GM-modelled scores) Authority allowed on yourself, bow or arrows but not on prey or environment. All four hit 10/10: Gwyndyr 99.8736…, Jake 99.998731…, Artemis 99.999999847…, Phill 100.000000… (he looses all ten arrows at once and sits down; each waits for its target).
+Related: EXP-ASC-0640
+Tags: #archery-contest #hunting #arrows-wait #pew
+Source: callbacks 524 and 525.
+
+## EXP-ASC-0642 — Archery contest, Round 3: Artemis's cooperative paired-target challenge
+Start: TX-ASC-20261218-008 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-008/shard-001_messages-0001-0076.md msg 0026 — "*Artemis narrows her eyes at you, smiling.* **Artemis:** Very well, th"
+End:   TX-ASC-20261218-009 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-009/shard-001_messages-0001-0068.md msg 0018 — "*You match Jake's releases, making tiny adjustments to his bow wheneve"
+Kind: assessment · Status: completed · Who: Artemis (designer); Gwyndyr; Jake; Phill; Clara
+Location: Artemis's range in Phill's reality, Day 115 evening
+Question: How well can two archers put simultaneous arrows into opposing vital points of the same target when neither may influence the other's arrows?
+Result: (GM-modelled scores) Ten targets per partnership, 200 points each, three partnerships per contestant. Jake & Gwyndyr 199.987416…; Artemis & Gwyndyr 199.999781…; Jake & Artemis 199.999998716…; Phill with each partner 200. Ruling: nudging a partner's bow at release (not the arrow) is allowed if both consent. Totals: Phill 600, Artemis 599.999779716…, Jake 599.987414716…, Gwyndyr 599.987197…
+Related: EXP-ASC-0641
+Tags: #archery-contest #cooperation #bow-nudge #rules-lawyering #sentient-chair
+Source: callbacks 525 and 526.
+
+## EXP-ASC-0643 — Archery contest, Round 4: Phill's non-Euclidean range and the final standings
+Start: TX-ASC-20261218-009 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-009/shard-001_messages-0001-0068.md msg 0021 — "*I create a perfectly straight target range, but long enough to make a"
+End:   TX-ASC-20261218-009 canons/ASCENDANT/transcripts/sessions/2026-12-18/TX-ASC-20261218-009/shard-001_messages-0001-0068.md msg 0032 — "*You raise Troublebug and release three arrows in quick succession.* *"
+Kind: assessment · Status: completed · Who: Phill (designer); Gwyndyr; Jake; Artemis; Clara
+Location: Phill's range in his reality, Day 115 evening
+Question: Who can hit a target across a long range whose geometry is fully warped, with one practice shot?
+Result: (GM-modelled scores) Gwyndyr 28.695345…, Jake 29.973661731…, Artemis 29.998730846998…, Phill 30.000000… (he adapts to the geometry naturally, owner ruling). Overall: Phill 760, Artemis 759.998, Jake 759.946, Gwyndyr 758.371; Phill first and Gwyndyr last in every round.
+Related: EXP-ASC-0642
+Tags: #archery-contest #non-euclidean #final-standings
+Source: callback 526.
