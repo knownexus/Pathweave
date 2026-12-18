@@ -8,9 +8,13 @@ status: immutable
 canon_effect: evidence_only
 source_original_name: GitHub_refresh_summary_2026-11-20T01-34-42-014Z_part-010-of-024.md
 source_sha256: f778a920f2289d6b7a4f89b69d1fc584d2d55e9b5b18356ee48b0a5528c657fa
+superseded_by: TX-ASC-20261120-025..054
 notes: |
   Imported from upload GitHub_refresh_summary_2026-11-20T01-34-42-014Z_part-010-of-024.md; 0 immediately repeated byte-identical message blocks removed.
   Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-20/GitHub_refresh_summary_2026-11-20T01-34-42-014Z_part-010-of-024.md.
+  KNOWN DEFECT (recorded 2026-12-18): the original export of this chat scrambled user/assistant role labels and message order,
+  and dropped messages (356 of the real 416). SUPERSEDED by the corrected re-export TX-ASC-20261120-025 .. TX-ASC-20261120-054.
+  The raw export and shards are kept unmodified as forensic evidence of the original export; do not replay or quote from them.
 sharding:
   target_messages: 100
   preferred_min_messages: 75

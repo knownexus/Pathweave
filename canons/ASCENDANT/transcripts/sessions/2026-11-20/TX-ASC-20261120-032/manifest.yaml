@@ -1,0 +1,35 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261120-032
+canon: ASCENDANT
+date: 2026-11-20
+title: GitHub refresh summary
+classification: exact_normalized
+status: immutable
+canon_effect: evidence_only
+source_original_name: GitHub_refresh_summary_2026-12-18T00-26-13-586Z_part-008-of-030.md
+source_sha256: c0765a7973b9c52e41e3ba0d13c7f2481a4caafe14317fc3127f133717ec1c38
+notes: |
+  Imported from upload GitHub_refresh_summary_2026-12-18T00-26-13-586Z_part-008-of-030.md; 1 exporter-repeated context message (exact copy of the previous part last message, with its Context/New-in-this-part headings) removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-20/GitHub_refresh_summary_2026-12-18T00-26-13-586Z_part-008-of-030.md.
+  Corrected re-export (exported 2026-12-18) of the same "GitHub refresh summary" chat first exported 2026-11-20T01-34-42Z.
+  Supersedes TX-ASC-20261120-001 .. TX-ASC-20261120-024, whose user/assistant role labels and message order were scrambled by the original export.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0018.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-20/GitHub_refresh_summary_2026-12-18T00-26-13-586Z_part-008-of-030_deduplicated.md
+    legacy_byte_start: 0
+    legacy_byte_end: 20531
+    git_blob: 24cef01a6d0b9de39ecfd50ca4575587f1380d74
+    bytes: 20531
+    sha256: e66c05f703e33937b84e1a545b41251deb4dd898ad04f23f4915001a1f31ccc9
+    message_count: 18
+    messages_start: 0001
+    messages_end: 0018
+    boundary_reason: source-end

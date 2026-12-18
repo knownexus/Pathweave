@@ -233,10 +233,10 @@
 | EXP-ASC-0225 | Cutting off an arm and restoring it from a causal backup | demonstration | completed | Phill | TX-ASC-20261118-038 #0004 |
 | EXP-ASC-0226 | The timeout-box wager: Phill vs Villy (ongoing), with Umbra's free attempt | wager (ongoing) | Villy's design not yet delivered; Umbra's free attempt failed | Phill, Villy; Umbra (one attempt) | TX-ASC-20261118-038 #0006 |
 | EXP-ASC-0227 | The Botanist Bet: Phill vs his five partners (open) | wager | won by Phill (owner, 20 Nov); prize not yet claimed | Phill; Eve, Art, Artemis, Mira, Umbra | TX-ASC-20261119-001 #0025 |
-| EXP-ASC-0228 | The Bobo lexicon: a Nature-aspected mana sphere as a voice | test (ongoing) | partial; Bobo answers, a short lexicon forming | Phill; Bobo, Dina watching | TX-ASC-20261120-003 #0013 |
-| EXP-ASC-0229 | Building Dina a controllable interface to her own bloodline, by covenant | craft | completed | Phill, Dina | TX-ASC-20261120-005 #0012 |
-| EXP-ASC-0230 | Reconstructing the function: [The Forged Origin] and [The Self-Sown Voice] | craft / transcendence | completed; price paid | Phill | TX-ASC-20261120-010 #0001 |
-| EXP-ASC-0231 | Dragging a god's true body from her realm (claimed, untested) | claim (untested) | claimed, never done | Phill | TX-ASC-20261120-021 #0001 |
+| EXP-ASC-0228 | The Bobo lexicon: a Nature-aspected mana sphere as a voice | test (ongoing) | partial; Bobo answers, a short lexicon forming | Phill; Bobo, Dina watching | TX-ASC-20261120-028 #0029 |
+| EXP-ASC-0229 | Building Dina a controllable interface to her own bloodline, by covenant | craft | completed | Phill, Dina | TX-ASC-20261120-032 #0003 |
+| EXP-ASC-0230 | Reconstructing the function: [The Forged Origin] and [The Self-Sown Voice] | craft / transcendence | completed; price paid | Phill | TX-ASC-20261120-037 #0001 |
+| EXP-ASC-0231 | Dragging a god's true body from her realm (claimed, untested) | claim (untested) | claimed, never done | Phill | TX-ASC-20261120-049 #0003 |
 | EXP-ASC-0232 | Causally cloning the fragment of Yip's Records | craft | completed | Phill | TX-ASC-20261121-032 #0013 |
 | EXP-ASC-0233 | Forging a Quietus Field Longsword in five seconds, then reducing one to D-grade | craft demonstration | completed | Phill | TX-ASC-20261122-018 #0019 |
 | EXP-ASC-0234 | Re-architecting cognition to 491,520 threads | claim | stated on page by the owner; not independently tested | Phill | TX-ASC-20261122-010 #0008 |
