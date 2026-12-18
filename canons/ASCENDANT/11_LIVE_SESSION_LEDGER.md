@@ -4,25 +4,7 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest, 17 Dec, at SYNC229):** exact active ledger at `ALT-SYNC-20261216-228` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261216-228.md` (Git blob `c83cfe0e5f0a8b2e809665e07a7d9582f1f8fe97`); the 16 Dec sync and checkpoint entries below are condensed pointers to it. The **chain of earlier rotation notes** (14 Dec back to before 7 Dec, each with its Git blob) is in that archive's header line 7; the full archive list is under "Durable prior boundary" and in that archive. The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
-
-## Rotated records (3 – 6 Dec, second batch), one line per verbatim archive
-These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-191.md` (Git blob `0fd30390d3e464150dc0dc6a548c633eda0236dc`). Their facts are merged into the authority files; none is a resume point.
-
-- ALT-SYNC-20261203-179 — Export "Refresh complete" (3 Dec) (historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-191.md`
-- ALT-SYNC-20261204-184 — Export "Refresh complete" (4 Dec, `/noncanon`, promoted by the owner) (historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-191.md`
-- ALT-SYNC-20261205-186 — Export "Refresh Blocked" (5 Dec, canon play) (historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-191.md`
-- ALT-SYNC-20261205-188 — Family developments supported by exact live captures (5 Dec) (historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-191.md`
-- ALT-CP-20261205-092 — Lunch continues: Caleb is told (5 Dec, Day 110) (historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-191.md`
-- ALT-SYNC-20261205-189 — The Day 110 export "Resume roleplay setup": progression, independent individuals, the Order lesson, wedding plans and Caleb (5 Dec) (historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-191.md`
-- ALT-CP-20261206-093 — Tonken's tea table (historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-191.md`
-
-- ALT-CP-20261206-094 — Home after the independent multiverse: the plushie reveal (6 Dec) (MERGED; historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261207-058.md`
-- ALT-SYNC-20261206-190 — The independent multiverse: Lydia, DPA-000003, Fourth Circle, Little Moon, Gudrun and the local Umbra (6 Dec) (MERGED; historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261207-058.md`
-- ALT-SYNC-20261207-191 — Restoration class, Villi and Pockets, Make Make's first lecture, hexagons, Duskleaf, Team Team (7 Dec) (MERGED; historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-192.md`
-- ALT-INDEX-20261207-058 — `TX-ASC-20261206-001` messages 0001–0574 (7 Dec; COMPLETE; promoted at SYNC192) (MERGED; historical, not a resume point) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261207-192.md`
-(Git blob of that archive: `39456ddcb1fa83e2a6a72ada792b5df7b1f90c00`.)
-(Git blob of that archive: `e9b77f565e21e33c2dc878e5712c6429d83ce2db`.)
+**Ledger rotation note (latest, 18 Dec, after SYNC230):** exact active ledger at `ALT-SYNC-20261218-230` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261218-230.md` (Git blob `d238d0b9a0b73c6b31d389cc99f8b9e908f09f54`). That archive holds the whole previous live file, including the one-line rotated-record pointers for every earlier batch (3 Nov – 14 Dec) and the **chain of earlier rotation notes** (17 Dec back to before 7 Dec, each with its Git blob) in its header line 7. The live file retains current metadata, unresolved coverage, every PENDING/PARTIAL entry and the latest checkpoint and sync entries.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
@@ -36,6 +18,7 @@ These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIV
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`. (`ALT-COVERAGE-REPAIR-20261205-017` was resolved by `ALT-SYNC-20261205-189`.)
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261218-230:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261218-230.md` (Git blob `d238d0b9a0b73c6b31d389cc99f8b9e908f09f54`); it holds every rotated-record pointer batch removed from the live file (3 Nov – 14 Dec).
 - **Verbatim state through ALT-CP-20261206-094:** `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261206-094.md` (Git blob `419eaf8416cbc68cb4eac818797114356b2de58e`), rotated after `ALT-SYNC-20261206-190` for the startup budget.
 - **Verbatim ledger through ALT-SYNC-20261205-189:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261205-189.md` (Git blob `944a13a12b91b41ce3e7e96b6864633063bff3c0`).
 - **Verbatim ledger through ALT-SYNC-20261203-178:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261203-178.md` (Git blob `ce62e735cb0677f3ab2d56d2d2515c3bbbb08d29`); it holds the full `ALT-INDEX-20261202-052` .. `ALT-SYNC-20261203-178` entries.
@@ -88,64 +71,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ---
 
-## Rotated records (3 Nov – 2 Dec), one line per verbatim archive
-All sections below were moved verbatim to `ledger_archive/`; checkpoint entries marked historical are not resume points.
-
-- `ALT-CP-20261031-031` (dare-game checkpoint; HISTORICAL, not a resume point; provenance still UNKNOWN, open), `ALT-SYNC-20261102-081` and `-082` (PARTIAL; no story advancement) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`; stub headings rotated to `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261212-202.md`
-- (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261112-119`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`)
-- (`ALT-INDEX-20261113-021` through `ALT-SYNC-20261114-130`) (kept in the full ledger archives; superseded)
-- ALT-CP-20261114-053 — Chess siege about to begin (historical, not a resume point) (kept in the full ledger archives; superseded)
-- (`ALT-SYNC-20261114-131` through `ALT-CANON-20261115-139`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-CANON-20261115-139.md` (Git blob `18ec67113d348f3aa22d14c437926bdd6a7fbbd6`)
-- (`ALT-INDEX-20261115-025` through `ALT-SYNC-20261116-141`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261116-141.md` (Git blob `89990d7a0efae1d0a64dd760c365be50df3e2c6a`)
-- (`ALT-INDEX-20261117-027` through `ALT-SYNC-20261118-146`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261118-146.md` (Git blob `a1ee0be0036ae15f1c199db75703f9cb2afd98a7`)
-- (`ALT-INDEX-20261118-030` through `ALT-SYNC-20261120-149`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261120-149.md` (Git blob `8ab1844c6fe180b644efec130c3704ad97b51c23`)
-- (`ALT-INDEX-20261121-033` through `ALT-SYNC-20261122-154`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261122-154.md` (Git blob `9203857a60630f9cdd99a65028de2e814d620375`)
-- (`ALT-INDEX-20261123-037` through `ALT-INDEX-20261124-039`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261124-039.md` (Git blob `c811fef854cc973c2983e8e498e21bc09269eb64`)
-- (`ALT-CP-20261124-071` through `ALT-SYNC-20261125-164`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261125-164.md` (Git blob `5a862e998be22d4e522e77a729f8602048425922`)
-- (`ALT-INDEX-20261126-042` through `ALT-SYNC-20261127-167`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261127-167.md` (Git blob `360f61b5c241997e489277bb3527cac56bfc8a6d`)
-- (`ALT-INDEX-20261128-045` through `ALT-SYNC-20261128-168`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `1c7ffe040764f09032cf60b53ca4e74a885a78a5`)
-- (`ALT-INDEX-20261129-046` through `ALT-SYNC-20261129-169`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261129-169.md` (Git blob `06a859656dfa1744585ed36f9b944202df618d94`)
-- (`ALT-INDEX-20261130-047` through `ALT-SYNC-20261130-170`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-170.md` (Git blob `4859abb51b2e4936eeaa6f6a8e92ada956619543`)
-- (`ALT-INDEX-20261130-048` through `ALT-SYNC-20261130-171`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-171.md` (Git blob `918649eeec465037a2e24e369e2f8c44b9470023`)
-- ALT-CP-20261201-081 — A Valhal restaurant; the family lunch (historical, not a resume point) (kept in the full ledger archives; superseded)
-- ALT-SYNC-20261201-172 — Export "Test connection" (1 Dec) (historical) (kept in the full ledger archives; superseded)
-- (`ALT-INDEX-20261128-045` and `ALT-INDEX-20261201-049`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `3f7f23528e2e719224d074a4203a4b400d35b7e9`)
-- (`ALT-INDEX-20261201-050` through `ALT-SYNC-20261201-173`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261201-173.md` (Git blob `b51a75642a3d0cf82acd575ad768f4cac84f4501`)
-- (`ALT-INDEX-20261202-051` through `ALT-SYNC-20261202-175`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261202-175.md` (Git blob `6e3144ff0faa7029bd83c19778e40949dac70ebc`)
-- (`ALT-INDEX-20261202-052` through `ALT-SYNC-20261203-178`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261203-178.md` (Git blob `ce62e735cb0677f3ab2d56d2d2515c3bbbb08d29`); `ALT-CP-20261203-085`, `-086` and `-087` are historical, not resume points
-
-## Rotated records (3 – 5 Dec), one line per verbatim archive
-These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261205-189.md` (Git blob `944a13a12b91b41ce3e7e96b6864633063bff3c0`), the archive meant by "same archive" on each line.
-
-- ALT-INDEX-20261203-055 — "Refresh complete": the reunion, the System licence, S-grade and divinity, Aven's Blessing (exact source) (MERGED; historical) → same archive
-- ALT-CP-20261203-088 — Villy's family home, after Aven's Blessing (MERGED; historical) → same archive
-- ALT-SYNC-20261204-180 — Owner screenshots: assessments 09–10, S-grade culmination, seven titles (4 Dec) (MERGED; historical) → same archive
-- ALT-SYNC-20261204-181 — Titles reference and skill sheet refresh (4 Dec) (MERGED; historical) → same archive
-- ALT-SYNC-20261204-182 — Mira's stat sheet moved (4 Dec) (MERGED; historical) → same archive
-- ALT-INDEX-20261204-056 — "Refresh complete" (4 Dec): Elian, Clara, the second Chosen and The Unbound Horizons (exact source, played in `/noncanon`) (MERGED; historical) → same archive
-- ALT-CP-20261204-089 — the Gentle Vast café, The Unbound Horizons (MERGED; historical) → same archive
-- ALT-SYNC-20261204-185 — Skills consolidated from A-grade to divinity (4 Dec) (MERGED; historical) → same archive
-- ALT-INDEX-20261205-057 — "Refresh Blocked" (5 Dec): the Void, Oras, 120 octillion threads, Elara's Blessing and dinner (exact source, canon play) (MERGED; historical) → same archive
-- ALT-CP-20261205-090 — Umbra's private dining room, the exclusive restaurant (MERGED; historical) → same archive
-- ALT-SYNC-20261205-187 — Owner ruling: ASCENDANT starts at the end of Book 15 (5 Dec) (MERGED; historical) → same archive
-- ALT-CP-20261205-091 — Lunch after the Order soul-magic lesson (MERGED; historical) → same archive
-
-## Rotated records (7 Dec, third batch), one line per verbatim archive
-These MERGED entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261209-194.md` (Git blob `cb896dcb5bd63c4acff8b90b505266914bb49038`). Their facts are merged into the authority files; none is a resume point.
-
-- ALT-SYNC-20261207-192 — `TX-ASC-20261206-001` indexed deltas promoted (7 Dec) (PARTIAL record; every fact MERGED) → same archive
-- ALT-SYNC-20261207-193 — backlog indexing deltas promoted: ears and the Eidolon reveal (7 Dec) (PARTIAL record; every fact MERGED) → same archive
-- ALT-INDEX-20261207-059 through ALT-INDEX-20261207-067 — callbacks 462–470, `TX-ASC-20261121-024`, `-20261123-001` and `TX-ASC-20261205-051`..`-076` (MERGED / MERGED-EQUIVALENT; historical) → same archive
-
-## Rotated records (12 Dec, fourth batch), one line per verbatim archive
-These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261212-068.md` (Git blob `d3956618750caa16bf8650f9496dba2ab5cb08d4`). Their facts are merged into the authority files; none is a resume point.
-
-- ALT-CP-20261207-095 — Fundamentals of Party Combat: the duel request (7 Dec, Day 111) (MERGED; historical, not a resume point) → same archive
-- ALT-INDEX-20261212-068 — `TX-ASC-20261207-002`, `-003` and `TX-ASC-20261209-001` messages 0001–0049 (callback 471; `FIGHT-ASC-0251`, `-0252`; `EXP-ASC-0535`; MERGED-EQUIVALENT; `indexed_through: 49`) → same archive
-- ALT-INDEX-20261212-069 — `TX-ASC-20261209-001` 0050–2098 and `TX-ASC-20261212-001` (callbacks 472–473; `FIGHT-ASC-0253`..`-0259`; `EXP-ASC-0536`..`-0555`; both `done`; MERGED-EQUIVALENT) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261212-069.md` (Git blob `41c3bde8bf2708b68ef66bf61c17dc549851bdfd`)
-- ALT-CP-20261212-096 — Willowmere, the end of the 12 Dec export (Day 112, 22:00 MST; MERGED; its resume block is in `00_CURRENT_STATE.md`) → same archive
-- ALT-SYNC-20261212-201..-221 and ALT-HOMECOMING-20261212-197 — the 12 Dec Project Homecoming follow-ups (seven Absolutes, audit, naming, slots, totals, reconciliation, names, dismissals, second Authority, Bloodline, Regalia, then the 12 Dec finance, the music folder, the Vex Inc anthem title, two new songs and Art's details; all MERGED). One verbatim archive each, `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_<ID>.md`; Git blobs: -201 `62a7e36d42242bf3e196e96962c14a772854756d`; -202 `975f0090597162c4046ae6bced5530a6f2697cd4`; -203 `d024d51380f4ae2f33ace6a6762b6ff80c85aabe`; -204 `a9a68570d7b8c7cf58600f6e9d594f9900267a2b`; -197 `826b8ec8c543b596e8f85fe317067f31d23dde72`; -205 `f335a1e391d71e0e7a63e03c4ef67eaf7646fd7f`; -206 `5d571e80415533b530b33a4da67297fe07c990d8`; -207 `75b840755925e81e4b1dc255ed6e5d56f7a9815a`; -208 `91174988274043d984af5ad6229d9d6188038155`; -209 `03a751f6261f68394e351a097bb008eb93401717`; -210 `8c86e59535e2bbded8407e51dcaf7b20fdd356ec`; -211 `6625e2168628d4c8a4fbc57f424eeb542b775435`; -212 `ccb128d7f0cc9a29051c4ea5a7a562e18ae2ac1f`; -213 `da9a1bbf2c739b95d019b7aee1eea60024a21961`; -214 `641ab5cac2d6e3dc42a070628ddf52841a2cb58a`; -215 `5858d347851041f92a96782e9beacd5f69376402`; -216 `63e4f902f68546b9bb6a6efa2812367da97ebbae`; -217 `f5a9bef995fbdb09eface06a8c326fe51b20f03d`; -218 `bfe2dc8deacd362d598564ade499780ecfa8279c`; -219 `23b4ec4a1e22e65e55b5a01fd21c0ae15ee33794`; -220 `e7f337759ea610f570254d4b8e834d423b229dde`; -221 `0e9b36f5fb261738fe4f27c716de7659224d405d`.
-
 ## ALT-CP-20261214-097 — Willowmere kitchen, Day 114, 07:00 MST (`TX-ASC-20261214-001` msg 0348)
 **Status:** PENDING (scene-save at Day 114, 07:00 MST; every fact MERGED by `ALT-SYNC-20261214-224` and `ALT-SYNC-20261213-223`; no new facts). Full text in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261216-228.md`. Registry: focus body `BODY-umbra`, `BODY-mira-home`, `LOC-pit-of-minagi`.
 
@@ -163,18 +88,3 @@ These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIV
 
 ## ALT-SYNC-20261218-230 — corrected re-exports of 20 and 21 Nov (`TX-ASC-20261120-025`…`-054`, `TX-ASC-20261121-025`…`-054`; `ALT-INDEX-20261218-001`, `-002`)
 **Status:** PARTIAL (no live scene change; last checkpoint `ALT-CP-20261217-099`). Owner: "Do a full [[sync]] to promote the corrected transcript facts." The re-exports replace the scrambled `TX-ASC-20261120-001`…`-024` and `TX-ASC-20261121-001`…`-023` (kept, superseded); 60 packages `done`, callbacks 272–286 and canon citations re-pointed. **MERGED** into `01`, `03`, `04`, `05`, `08` and the Dina/Umbra mirrors: Dina has never kissed anyone and wants her first kiss with Phill (`TX-ASC-20261120-027` 0020, 0022); Art excludes Villy as overseer (Dina's uncle by marriage; `-026` 0016); Dina wrote to Minaga (`-040` 0004); Novi's introduction is optional (`-052` 0012); the Matron's last words are "You really… …meant it." (`TX-ASC-20261121-027` 0008); the 20 Nov export ends in a **not-canon** `/noncanon` sandbox (`-054`). Mechanics already matched.
-
-## Rotated records (14 Dec, sixth batch), one line per verbatim archive
-These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261214-224.md` (Git blob `126879be47772c1af4c4e98f6e2a26c6a6e96b91`), "same archive" below. Their facts are merged into the authority files; none is a resume point.
-
-- ALT-SYNC-20261214-224 — 14 Dec branch export `TX-ASC-20261214-001` (PARTIAL: every delta MERGED; no checkpoint at the time, now `ALT-CP-20261214-097`; open items carried by `ALT-SYNC-20261216-225`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261216-003.md` (Git blob `50f27ac69fdc84919454f6da6a442f8f64894ee0`)
-- ALT-SYNC-20261213-223 — 13 Dec export "Scene grounding error report" (`TX-ASC-20261213-001`) (PARTIAL record; every delta MERGED; its endpoint is continued by `ALT-SYNC-20261214-224`; historical) → same archive
-- ALT-INDEX-20261214-071 — `TX-ASC-20261214-001` 0001–0348 (callbacks 483–485; `FIGHT-ASC-0274`..`-0277`, `FIGHT-ASC-0273` completed; `EXP-ASC-0588`..`-0596`; `done`; MERGED-EQUIVALENT by `ALT-SYNC-20261214-224`) → same archive
-
-## Rotated records (13 Dec, fifth batch), one line per verbatim archive
-These entries were moved verbatim; the exact bytes are in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261213-070.md` (Git blob `fed03bb214e3295330494f687e75ee8e8af8b9aa`), "same archive" below. Their facts are merged into the authority files; none is a resume point.
-
-- ALT-SYNC-20261212-222 — Eve details canon (owner ruling, 12 Dec) (MERGED; historical) → same archive
-- ALT-INDEX-20261213-070 — `TX-ASC-20261213-001` 0001–1992 (callbacks 474–482; `FIGHT-ASC-0260`..`-0273`; `EXP-ASC-0556`..`-0587`; `done`; MERGED-EQUIVALENT by `ALT-SYNC-20261213-223`) → `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261213-223.md` (Git blob `4a673192cf4edb055fd9c96cde3941ea08428cd4`)
-- ALT-SYNC-20261212-195 — 12 Dec export "Inspect Story Transcript" (`TX-ASC-20261212-001`) (PARTIAL record; its facts MERGED, Homecoming reconciled by `-201`..`-213`, indexed by `ALT-INDEX-20261212-069`; historical) → same archive
-- ALT-SYNC-20261209-194 — 9 Dec export "Pathweave options" (`TX-ASC-20261209-001`) (PARTIAL record; facts MERGED; still open from it: the provisional 9 Dec finance entries, 17,000,000 and 850,000 Credits and 67,070 AC, are not posted; historical) → same archive
