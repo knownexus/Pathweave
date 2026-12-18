@@ -918,7 +918,8 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **The non-Euclidean range does not affect Phill, who adapts to it naturally** (owner, `-009` 0021).
 - **"That was speech"** (owner, `-004` 0023): Phill's assassination-method line was spoken to Gwyndyr, Jake, Artemis and Clara, not an OOC instruction.
 - **"Then decide"** (owner, `-009` 0057): Clara's decision that the initial intervention crews have finished is accepted.
-- **Discrepancy (kept):** Phill told Gwyndyr he removed the engagement party's leader god with Authority (`-007` 0007); `FIGHT-ASC-0227` and `character_sheets/current/Othar_Character_Sheet.md` have Desolation. Use the record.
+- **Othar's removal (owner, 18 Dec 2026): a combination of Authority and Desolation.** Phill's account to Gwyndyr (`-007` 0007, "my authority") and `FIGHT-ASC-0227` / `Othar_Character_Sheet.md` (Desolation) are both right; neither is a discrepancy.
+- **Time (owner, 18 Dec 2026):** Day 115, 21:00 MST after CP100.
 - **"First godqueen":** the record has one kill, the Lodestar Matron (`01`); "first" (`-006` 0011) is wording only.
 - **Drift (not canon):** Jake's Vex lines carried 🦊 (Phill's) instead of 🦋 (`-001` 0038, 0040, 0042); Clara swore once (`-007` 0054).
 - **Transcript fidelity:** the owner's paste at `-010` 0001 repeats `TX-ASC-20261217-023`; the first-fight replay at `-010` 0034 is a GM reconstruction (viewers' reactions only).
