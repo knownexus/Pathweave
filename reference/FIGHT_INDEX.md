@@ -2172,14 +2172,14 @@ Tags: #valdemar #shadows #severance #training #models #ongoing
 Source: callbacks 239–240.
 
 ## FIGHT-ASC-0217 — Phill vs. the Lodestar Matron on a barren world (god-kill)
-Start: TX-ASC-20261121-002 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-002/shard-001_messages-0001-0017.md msg 0016 — "and with desolation I sever the connections around her"
-End:   TX-ASC-20261121-003 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-003/shard-001_messages-0001-0015.md msg 0003 — "Then let's end this"
+Start: TX-ASC-20261121-027 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-027/shard-001_messages-0001-0014.md msg 0003 — "*i raise my hand, and with desolation I sever the connections around her"
+End:   TX-ASC-20261121-027 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-027/shard-001_messages-0001-0014.md msg 0008 — "But somewhere in the multiverse, the consequences of a goddess's death were only beginning."
 Kind: duel to the death · Status: completed; the Matron is dead · Who: Phill (Jake observing) vs. the Lodestar Matron (Fourteenth of the Holy Light, true body) · Watching: Jake
 Location: a barren stone plain outside the Matron's realm, by a binding agreement
-Outcome: Terms: outside her realm; if Phill kills her, Ell'Hakan's whole Truesoul goes to Jake to release to the System. Her six golden spears do nothing (severed ability to harm him); Phill severs the mana's ability to answer her and her Authority resolving outside her body, freezes her causal location, severs contact from leverage, delays her vision, closes the distance with [Stride Through Cause and Connection] and kills her; the whole broadcast gap is under a minute. Her last words: "you actually meant it." Phill: "disappointing fight"; he would have spared her if she had returned the soul. Rewards: Class 350 to 499, Race 350 to 425, [Godslayer].
+Outcome: Terms (agreed in TX-ASC-20261121-026 msgs 0010-0012, Phill teleports them there at 0015-0016): outside her realm; if Phill kills her, Ell'Hakan's whole Truesoul goes to Jake to release to the System. Her six golden spears do nothing (severed ability to harm him); Phill severs the mana's ability to answer her and her Authority resolving outside her body, sets [Dominion of the Horizonless Hunt] on her, freezes her causal location, severs contact from leverage, delays her vision, closes the distance with [Stride Through Cause and Connection] and kills her with [Fangs of Desolation] and [Wounds the Soul Remembers]; the whole broadcast gap is under a minute. Her last words: "You really… …meant it." Jake takes Ell'Hakan's Truesoul and releases it (no resurrection). Phill (msg 0009): "Disappointing fight"; he would have spared her if she had returned the soul. Rewards (TX-ASC-20261121-030 and -035): Class 350 to 499 (+149, peak B), Race 350 to 425, [Godslayer]. The A-grade evolution follows in -036 onwards.
 Related: EXP-ASC-0232
 Tags: #matron #holychurch #godslayer #ellhakan #jake #desolation
-Source: callbacks 280–282.
+Source: callbacks 280–282. Re-pointed 2026-12-18 to the corrected re-export (TX-ASC-20261121-025..054) after the original TX-ASC-20261121-001..023 was found to have scrambled roles and message order.
 
 ## FIGHT-ASC-0218 — Phill (The Unending Procession) vs. the Wyrmgod (proper dragon)
 Start: TX-ASC-20261123-002 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-002/shard-001_messages-0001-0018.md msg 0005 — "I teleport away a couple hundred meters and form The Unending Procession"

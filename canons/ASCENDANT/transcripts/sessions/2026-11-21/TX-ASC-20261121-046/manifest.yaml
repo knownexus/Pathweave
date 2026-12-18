@@ -1,0 +1,35 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261121-046
+canon: ASCENDANT
+date: 2026-11-21
+title: Kill a god?
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Kill_a_god__2026-12-18T00-15-14-843Z_part-022-of-030.md
+source_sha256: 624e5164c8596ecb3b67da029a1ee4216a9da10225d661067292a88e6e3d67a2
+notes: |
+  Imported from upload Kill_a_god__2026-12-18T00-15-14-843Z_part-022-of-030.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-21/Kill_a_god__2026-12-18T00-15-14-843Z_part-022-of-030.md.
+  Corrected re-export (exported 2026-12-18) of the same "Kill a god?" chat first exported 2026-11-21T18-57-30Z.
+  Supersedes TX-ASC-20261121-001 .. TX-ASC-20261121-023, whose user/assistant role labels and message order were scrambled by the original export.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0006.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-21/Kill_a_god__2026-12-18T00-15-14-843Z_part-022-of-030.md
+    legacy_byte_start: 0
+    legacy_byte_end: 26909
+    git_blob: 252b3e33182dfe26f5e9acd4dd74d7716dbebf97
+    bytes: 26909
+    sha256: 624e5164c8596ecb3b67da029a1ee4216a9da10225d661067292a88e6e3d67a2
+    message_count: 6
+    messages_start: 0001
+    messages_end: 0006
+    boundary_reason: source-end

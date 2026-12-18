@@ -8,9 +8,13 @@ status: immutable
 canon_effect: evidence_only
 source_original_name: Kill_a_god__2026-11-21T18-57-30-739Z_part-013-of-023.md
 source_sha256: 857e2486fde3e662daffa4472ff77e98721d462ff798d101c2f380f55464f82d
+superseded_by: TX-ASC-20261121-025..054
 notes: |
   Imported from upload Kill_a_god__2026-11-21T18-57-30-739Z_part-013-of-023.md; 0 immediately repeated byte-identical message blocks removed.
   Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-21/Kill_a_god__2026-11-21T18-57-30-739Z_part-013-of-023.md.
+  KNOWN DEFECT (recorded 2026-12-18): the original export of this chat scrambled user/assistant role labels and message order,
+  and dropped messages (271 of the real 305). SUPERSEDED by the corrected re-export TX-ASC-20261121-025 .. TX-ASC-20261121-054.
+  The raw export and shards are kept unmodified as forensic evidence of the original export; do not replay or quote from them.
 sharding:
   target_messages: 100
   preferred_min_messages: 75

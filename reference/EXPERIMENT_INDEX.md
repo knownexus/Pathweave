@@ -2180,8 +2180,8 @@ Result: Phill says he is pretty sure he could: causal and relational, not spatia
 Tags: #claim #gods #avatar #desolation #phill
 
 ## EXP-ASC-0232 — Causally cloning the fragment of Yip's Records
-Start: TX-ASC-20261121-007 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-007/shard-001_messages-0001-0016.md msg 0011 — "I want to try to causally clone it"
-End:   TX-ASC-20261121-008 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-008/shard-001_messages-0001-0017.md msg 0007 — "restored the records to that state"
+Start: TX-ASC-20261121-032 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-032/shard-001_messages-0001-0014.md msg 0013 — "I want to try to causally clone it"
+End:   TX-ASC-20261121-034 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-034/shard-001_messages-0001-0012.md msg 0003 — "restored the records to that state"
 Kind: craft · Status: completed · Who: Phill · Watching: Villy, Jake, Aeon, the Wyrmgod, Umbra, Art
 Location: Phill's study
 Question: Can Phill duplicate a fragment of a dead god's preserved Records, and restore the copy to its pre-refinement state?
