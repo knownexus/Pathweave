@@ -339,13 +339,13 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Does Phill's "casual" survive contact with Dina?
 - What will Umbra and Phill decide in their private conversation?
 
-## Open questions — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+## Open questions — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-024`), callbacks 272–279)
 - When does Phill claim the won Botanist Bet (five negotiated favours)?
 - What possibilities in [Sovereign of the Hunt] were forfeited, and can Phill truly intercept the price?
 - Where and when does Phill confront the Lodestar Matron; does she release the soul?
 - Will Dina agree to Art's arrangement; when do Umbra and Phill have their private talk?
 
-## Open questions — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
+## Open questions — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-023`), callbacks 280–286)
 - ~~Phill's attribute total~~ reconciled at `ALT-SYNC-20261121-152` (native 3,131,268; effective 3,191,485).
 - Will Phill tell anyone he is an Eidolon?
 - How do the gods respond, and who challenges him?

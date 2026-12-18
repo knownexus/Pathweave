@@ -664,7 +664,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **S.A.E.L.I.R.A.** — Saelira's job title, an acronym. (export 0099, 0270)
 
 ## Additions — ALT-SYNC-20261120-149
-- **[The Forged Origin]** — Phill's tenth Transcendence; creates genuine new Bloodlines at a price. (`TX-ASC-20261120-013`)
+- **[The Forged Origin]** — Phill's tenth Transcendence; creates genuine new Bloodlines at a price. (`TX-ASC-20261120-041`)
 - **[The Self-Sown Voice]** — Phill's second, Unique Forged Bloodline (plant communication). (`-013` 0005)
 - **Operation Pollination** — Minaga's name for Phill and Dina's conflict-of-interest review. (`-002` 0001)
 - **Bloodline Accords** — treaty protecting Bloodline holders; Primordials enforce it. (`-014` 0008)
@@ -673,7 +673,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — ALT-SYNC-20261121-151
 - **Lodestar Matron** — now dead; killed by Phill (`FIGHT-ASC-0217`).
-- **[Godslayer]** — Phill's title for killing a god at B-grade. (`TX-ASC-20261121-008` 0016)
+- **[Godslayer]** — Phill's title for killing a god at B-grade. (`TX-ASC-20261121-035` 0002)
 - **[Usurper of Legends]** — Yip of Yore's Transcendence (steal another's Records). (`-007` 0008)
 - **Eidolon (A)** — Phill's A-grade race; an unspecialised existential foundation. (`-023` 0009)
 - **Mortality Chair / Swapsies Chairs** — Phill's proposed crafted furniture. (`-005`, `-006`)

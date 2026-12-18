@@ -1210,7 +1210,7 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Art:** conflict-of-interest paperwork and a "paperwork date".
 - **Dina ↔ Art:** Art will arrange independent supervision for Dina before anything happens.
 
-## Currentization — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+## Currentization — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-024`), callbacks 272–279)
 - **Phill ↔ Dina:** mutual interest stated; **casual**, with his five partners aware and supportive; first kiss not yet depicted; a **conflict-of-interest arrangement** (Art drafting, Minaga overseeing) governs her employment first. She wants an independent route to raise concerns.
 - **Dina ↔ Art:** friendly Vex contact (Dina's formal clarification letter; Art: "we're going to get along beautifully").
 - **Phill ↔ Minaga:** independent director overseeing the review; "Operation Pollination" is his name for it.
@@ -1218,7 +1218,7 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Jake:** brothers; Jake will accompany him to the Holy Church. **Jake ↔ Lodestar Matron:** hostile (she holds Ell'Hakan's soul).
 - **Phill ↔ Bobo:** Phill can follow Bobo's modulations; Bobo calls him honest and cheeky.
 
-## Currentization — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
+## Currentization — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-023`), callbacks 280–286)
 - **Phill ↔ Jake:** brothers in the Matron's death; Jake holds Ell'Hakan's Truesoul only to release it.
 - **Phill ↔ the Holy Church:** hostile to the Matron; polite to the presiding hierarch, who lost his patron; Phill offered a way back to talk.
 - **Phill ↔ Umbra:** engaged; announcement pending; Phill's avatar kisses her.

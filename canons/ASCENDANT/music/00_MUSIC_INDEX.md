@@ -58,7 +58,7 @@ These are real songs, so no lyrics are kept here.
 | Canon in D | Pachelbel | Taught during the 9 Dec music lesson (Villy, Clara, Umbra, Gudrun) | `TX-ASC-20261209-001` 1346–1460 |
 | Thunderstruck | AC/DC | Same lesson | same |
 | Breaking Benjamin; Chelsea Grin | Bands | Same lesson; Phill sang death metal ("I was in a band as a teenager") | same |
-| The Butterfly; Kesh Jig; Drowsy Maggie; Swallowtail Jig; The Blarney Pilgrim; The South Wind | Traditional Irish | Bill's and Anxious Melody's session tunes at Valhal, and Phill's earlier playing | `TX-ASC-20261130-025`..`-050`; Kesh Jig also `TX-ASC-20261012-001`, `TX-ASC-20261018-002`, `TX-ASC-20261120-007`, `TX-ASC-20261209-001` |
+| The Butterfly; Kesh Jig; Drowsy Maggie; Swallowtail Jig; The Blarney Pilgrim; The South Wind | Traditional Irish | Bill's and Anxious Melody's session tunes at Valhal, and Phill's earlier playing | `TX-ASC-20261130-025`..`-050`; Kesh Jig also `TX-ASC-20261012-001`, `TX-ASC-20261018-002`, `TX-ASC-20261120-034`, `TX-ASC-20261209-001` |
 
 ## Instruments and places
 

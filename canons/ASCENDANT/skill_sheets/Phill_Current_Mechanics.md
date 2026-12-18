@@ -97,7 +97,7 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - **[The Abyss That Remembers You]:** Phill gets a clean compartmentalised capture; it is two-stage (first Identify plants, second retrieves). Villy test: `EXP-ASC-0158`.
 
 ## Update — 21 Nov (21 Nov)
-- **Avatars:** [Avatars of the Unbroken Self] supports one additional physical avatar sharing his continuing self; first manifested with 512 cognitive threads (`TX-ASC-20261121-011`). Shared attributes, Records and the consequences of an avatar's death are untested.
+- **Avatars:** [Avatars of the Unbroken Self] supports one additional physical avatar sharing his continuing self; first manifested with 512 cognitive threads (`TX-ASC-20261121-037` 0009). Shared attributes, Records and the consequences of an avatar's death are untested.
 - **Killing Ground:** [The Killing Ground Without Horizon] lets any valid position his Shadow reaches originate compatible attacks; with [The Hunt Has No Prescribed Form] the attacks are not limited to Shadow blades.
 - **Concealment:** [The Silence Before the Knife] also hides hostile intent and developing attacks from danger senses.
 - **Race:** Eidolon (A) with an elven body; Human (B) racial skills carry over.

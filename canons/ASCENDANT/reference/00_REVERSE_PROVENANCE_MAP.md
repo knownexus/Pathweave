@@ -146,10 +146,10 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Phill tells his partners about Dina; the Botanist Bet | `00`; `01`; `03`; `05`; `08`; `09`; `vex_inc/08`; the Dina, Umbra, Mira, Art and Eve sheets | `271 20261119` | `TX-ASC-20261119-001` | A private Vex group: Phill, Eve, Art, Artemis, Mira, Umbra. |
 
 
-| Dina, Minaga's review, [The Forged Origin], the study meeting, the Matron plan, the engagement announcement | `00`; `01`; `02`; `03`; `04`; `05`; `07b`; `08`; `09`; `10`; `vex_inc/08`; the Phill, Dina, Umbra, Jake, Villy, Minaga and Art sheets | `272`–`279` `20261120` | `TX-ASC-20261120-001`–`-024` | Mostly private; the study meeting and its confidentiality. |
+| Dina, Minaga's review, [The Forged Origin], the study meeting, the Matron plan, the engagement announcement | `00`; `01`; `02`; `03`; `04`; `05`; `07b`; `08`; `09`; `10`; `vex_inc/08`; the Phill, Dina, Umbra, Jake, Villy, Minaga and Art sheets | `272`–`279` `20261120` | `TX-ASC-20261120-025`–`-054` | Mostly private; the study meeting and its confidentiality. |
 
 
-| The Matron's death, [Godslayer], Yip's Records, the A-grade evolution | `00`; `01`; `02`; `03`; `04`; `05`; `06`; `07b`; `08`; `09`; `10`; the Phill, Jake, Villy, Umbra and Art sheets | `280`–`286` `20261121` | `TX-ASC-20261121-001`–`-023` | The broadcast was public; the study saw the rest. |
+| The Matron's death, [Godslayer], Yip's Records, the A-grade evolution | `00`; `01`; `02`; `03`; `04`; `05`; `06`; `07b`; `08`; `09`; `10`; the Phill, Jake, Villy, Umbra and Art sheets | `280`–`286` `20261121` | `TX-ASC-20261121-025`–`-054` | The broadcast was public; the study saw the rest. |
 
 
 | The Eidolon forms revealed, the announcement plan, Eve and Nevermore, Elara Venn's party | `00`; `01`; `02`; `03`; `04`; `05`; `08`; `09`; `10`; `vex_inc/08`; the Phill, Eve, Umbra, Art, Jake, Villy and Aeon sheets | `287`–`294` `20261122` | `TX-ASC-20261122-001`–`-020` | Private; Elara's party saw only Phill's Eidolic Aspect. |

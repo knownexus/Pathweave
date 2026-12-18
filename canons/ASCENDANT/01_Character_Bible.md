@@ -1972,7 +1972,7 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Mira:** supportive; her own conversation with Phill about their future is pending. **Art:** supportive as a girlfriend; as Head of People insists on independent supervision for Dina first. **Artemis:** supportive; honesty with Dina; flirting is not consent. **Eve:** supportive; Dina is not a committee matter.
 - **Dina:** doesn't know her flirtation was shared or about the bet.
 
-## 20 November — Dina, [The Forged Origin] and the Matron plan — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+## 20 November — Dina, [The Forged Origin] and the Matron plan — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-024`), callbacks 272–279)
 - **Phill:** told Dina plainly he likes her, that he has a fiancée and four girlfriends who know, and that he wants something casual (`-001` 0016–0025). Playful, flirtatious and increasingly sincere; asks Art for disclosure paperwork rather than hiding it. He built a communication system and, in doing so, a second Bloodline and a tenth Transcendence; he is shaken by the price but calm and plans before acting. He intends to confront the Lodestar Matron over Ell'Hakan's soul and publicly announce his engagement to Umbra, deliberately keeping the two apart.
 - **Dina:** wants him ("I'm being professional because I very much do"); wants to review Art's arrangement and raise concerns without going through him; has met Art on Vex; shows no shyness about teasing. Her empowered form (larger branching antlers, longer hair with more flowers, a little taller, Bobo as a runed dress) is strong but leaves her weakened for days. Bobo is **her sentient living armour**, not a separate companion; she understands him perfectly.
 - **Umbra:** agrees the engagement announcement is only about them; helps draft it; loves the assassin-courier idea with conditions.
@@ -1981,7 +1981,7 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Villy:** advises soon, not in her divine realm, not on Earth; "you don't need an appointment to threaten someone".
 - **Art:** supportive and exasperated; drafted the interim arrangement; Dina and she are on friendly terms.
 
-## 21 November — the Matron's death and the A-grade evolution — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
+## 21 November — the Matron's death and the A-grade evolution — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-023`), callbacks 280–286)
 - **Phill:** killed the Lodestar Matron to free Ell'Hakan's soul and to establish a reputation; courteous at the temple, then lethal and economical; felt "dirty" about beating a frightened opponent a grade below and would have spared her; jokes immediately ("disappointing fight"). Now an A-grade Eidolon with elven ears who calls himself the first of the "Thayne Elf lineage". Wants to craft godslayer, Mortality and Swapsies chairs; thinks about writing his own system.
 - **Jake:** accompanies Phill as moral support and brother; receives Ell'Hakan's Truesoul by the agreement to release it; plays the sad-faced prank.
 - **Villy:** gleefully advisory; drools over Yip's Records; works out that the point was reputation.

@@ -687,7 +687,7 @@
 
 <!--skill-fold--><details><summary>Transcendent · Transcendence (own) (click to expand)</summary>
 
-**Rarity:** Transcendent · established 20 Nov 2026 (`TX-ASC-20261120-013`)
+**Rarity:** Transcendent · established 20 Nov 2026 (`TX-ASC-20261120-041`)
 
 - **Does:** establishes a genuine, independently originated Bloodline through deliberate reconstruction of its underlying principles. An artificially developed capability, made by understanding and manual reproduction, becomes an innate expression of a **compatible Truesoul**, with its own identity, Records and potential. The bearer's own Records, not the source's, are its foundation.
 - **Limits:** does not transfer another's Bloodline, identity or Records. **Current price (22 Nov owner ruling):** actually earned knowledge is both prerequisite and price; inherent Records in that knowledge serve as a nonconsumed forging foundation. The old prospective Bloodline-potential sacrifice was severed/redirected; the first [The Self-Sown Voice] payment remains historically paid, not refunded. [The Thousandfold Soul] was the second forged Unique Bloodline. Compatibility, consent and the recipient's independent identity are real constraints. Not public; no Vex Inc programme.

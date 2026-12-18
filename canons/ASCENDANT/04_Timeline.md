@@ -1987,7 +1987,7 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 5. **Contracts:** Dina's (and Saelira's) appointments; the Umbral Lotus; Filo shown.
 6. **Endpoint (`ALT-CP-20261118-062`):** workplace fraternisation; Dina's first Vex messages.
 
-## 20 November — ALT-SYNC-20261120-149 / ALT-CP-20261120-064 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+## 20 November — ALT-SYNC-20261120-149 / ALT-CP-20261120-064 (sources `TX-ASC-20261120-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-024`), callbacks 272–279)
 1. **The airlock:** Phill tells Dina he likes her, about his partners, and that it would be casual.
 2. **Disclosure:** Art and Minaga arrange independent supervision; "Operation Pollination".
 3. **The verdant vista:** Phill's first guest there; the plant covenants.
@@ -1996,7 +1996,7 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 6. **The study meeting:** the price, the Accords, reputation, Jake told; the Lodestar Matron plan.
 7. **Endpoint (`ALT-CP-20261120-064`):** the library with Umbra, drafting the engagement announcement.
 
-## 21 November — ALT-SYNC-20261121-151 / ALT-CP-20261121-065 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
+## 21 November — ALT-SYNC-20261121-151 / ALT-CP-20261121-065 (sources `TX-ASC-20261121-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-023`), callbacks 280–286)
 1. **To the Holy Church:** audience, broadcast, the Matron's binding agreement.
 2. **The barren world:** `FIGHT-ASC-0217`, the Matron's death; "a path is not permission".
 3. **The prank and the debrief:** reputation under a minute; [Godslayer]; Class 499, Race 425.

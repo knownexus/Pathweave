@@ -1168,7 +1168,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **The Botanist Bet** (prizes: five affectionate favours or a humiliating apron).
 - **The paperwork date with Art.**
 
-## Open and closed matters — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+## Open and closed matters — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-024`), callbacks 272–279)
 **Closed:** Phill tells Dina plainly he is interested and what he wants (**the Botanist Bet is won, owner ruling 20 Nov, but not yet claimed**; the five favours remain to be negotiated).
 **Open:**
 - **Dina's agreement to Art's interim arrangement**; Minaga's review; the first kiss; the paperwork date with Art.
@@ -1180,7 +1180,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Dina's empowered form:** whether Desolation could safely sever her drawback.
 - **Vex paper:** Phill plans to publish the waste-based process.
 
-## Open and closed matters — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
+## Open and closed matters — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-025`–`-054` (re-pointed 18 Dec 2026 from the superseded `-001`–`-023`), callbacks 280–286)
 **Closed:** the Lodestar Matron and Ell'Hakan's soul; the Primordial meeting's plan for the Church.
 **Open:**
 - **Reputation fallout:** how the gods and the Holy Church react; whether the broadcast triggers challengers.

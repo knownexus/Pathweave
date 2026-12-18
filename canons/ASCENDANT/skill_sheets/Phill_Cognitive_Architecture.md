@@ -158,7 +158,7 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 - The first thread is Arthur (a former personality). Containment: soul-space prison, preset warnings, a decoy (256-thread maximum). He briefly took 50 threads. 512 threads each on three people for tells. See `Arthur_Character_Sheet.md`.
 
 ## Update — 21 Nov (21 Nov)
-- **Avatar allocation:** he can assign cognitive threads to an avatar (512 on the first manifestation; `TX-ASC-20261121-011` 0005) without severing them; the avatar thinks independently and memories can be shared live or reintegrated later. His own comfortable capacity (2,048 threads) is the reference.
+- **Avatar allocation:** he can assign cognitive threads to an avatar (512 on the first manifestation; `TX-ASC-20261121-037` 0009) without severing them; the avatar thinks independently and memories can be shared live or reintegrated later. His own comfortable capacity (2,048 threads) is the reference.
 
 ## Update — 22 Nov (22 Nov, evening)
 - **Coordination layer replaced** with Eve (`EXP-ASC-0236`): independent, dependency-aware, predictively scheduled; overseer thread and Eve's rollback interface remain. 491,520 threads. Rolling back restores the old coordination and its background noise.
