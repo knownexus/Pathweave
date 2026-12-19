@@ -66,6 +66,7 @@ jobs:
           python control/tools/test_live_transcript_capture.py
           python control/tools/test_mst_date.py
           python control/tools/test_transcript_voice_lint.py
+          python control/tools/test_sync_status.py
       - name: Voice lint for inbox exports (warnings only)
         if: ${{ !cancelled() }}
         shell: bash
