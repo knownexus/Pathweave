@@ -923,3 +923,21 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **"First godqueen":** the record has one kill, the Lodestar Matron (`01`); "first" (`-006` 0011) is wording only.
 - **Drift (not canon):** Jake's Vex lines carried 🦊 (Phill's) instead of 🦋 (`-001` 0038, 0040, 0042); Clara swore once (`-007` 0054).
 - **Transcript fidelity:** the owner's paste at `-010` 0001 repeats `TX-ASC-20261217-023`; the owner removed the last two messages of the export (#549 the request to replay the first fight, #550 the GM's replay) as a mistake (18 Dec 2026): `TX-ASC-20261218-010` was rebuilt to 32 messages (548 in all), and nothing from the replay is canon (no recording was shown to the Primordials).
+
+## Corrections and rulings — ALT-SYNC-20261219-232 (sources `TX-ASC-20261219-001`–`-050`, callbacks 528–542)
+- **Clara's identity is not casual knowledge** (owner, `-003` 0071, `-004` 0017–0018, `-009` 0019; repeated three times): who knows she is the System is limited to Umbra, Villy, Valdemar, Minaga, Jake, Artemis and the Wyrmgod (the GM first omitted the Wyrmgod, then corrected); the other Primordials know her as Phill's sister and expert on Records and System mechanics. Stormild knows Phill is an Eidolon but not Clara's identity. The owner also required the GM to check who knew about the plushies, the auditor role, the Eidolon race, Phill's ascension story, Nevermore (the Wyrmgod's history), Oras, Filo and the facility; see `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`.
+- **Jake is a mortal** and has no reason to know "Record units" (owner, `-004` 0031); the GM corrected the earlier assumption.
+- **Phill's Eidolon identity** was known only to personal friends (owner, `-008` 0039); he disclosed it to all twelve Primordials at `-008` 0041–0053.
+- **The Twelve are the twelve Primordials, Stormild included; Minaga is not one** (owner, `-012` 0035; the GM's table at 0036). Villy is "Vilas"/"Vilastromoz" (owner, `-020` 0019); not a separate character.
+- **The clones are constructs, not manifestations** (owner, `-015` 0001): soul and Record attacks fail. The GM had flattened the Primordials' personalities and mishandled Yggdrasil (owner, `-013` 0011); corrected from `-013` 0012.
+- **Genesis dilation** (owner, `-031` 0003): the GM's 300:1 was outdated; the established simulation benchmark is up to 10²¹:1, adopted at `-031` 0004. **10²⁴:1** is a new facility ratio (`-033`), not Phill's own.
+- **Reproductive diagnostics are definitive** (owner, `-048` 0005: "there is no additional confirmation level"); the GM had labelled results unverified.
+- **Yggdrasil is female** (owner, `-037`: "check yggdrasils gender"); the GM's masculine pronouns are errors. Likewise Rigoria is she (owner, `-022`, "her"); the GM mixed "his" and "her" in the rematch.
+- **Mira is a wood elf, not a fox** (owner, `-045` 0001); the fox ears and tail in the reconstructed topiary recording (`-044`) are errors.
+- **Dina did not know Phill had ascended** (owner, `-041` 0029); she learns it at `-041` 0030.
+- **Yggdrasil speaks to plants inherently** (owner ruling, `-050`: "yes, establish that").
+- **Reconstructions (not source text):** the sealed bets (owner: "yes, do so", `-020` 0003); the topiary warden recording (owner request, `-044` 0001); "The last herd" (owner-authored new backstory, `-045`). The first-fight replays (`-001`, `-002`) add only the viewers' reactions to the recorded fights.
+- **Owner flow rulings:** "not every decision has to be mine" (`-010` 0017); "why are you stopping the story" (`-015` 0005, `-039`): the GM should not pause for a re-grounding it can do silently.
+- **GM-adjudicated and provisional:** the marble valuations and recovery percentages, the Case 003 findings, every plushie phrase roll, the research timings, Axiomorph, the Perfect Health Potion's numbers, the elemental languages, the dryad and elemental reproduction lore, the midwifery profession's ladder and the new flora (marked in `10`).
+- **Wording (not changed):** Mira's "I married your sense of humour" (`-047` 0001) is a figure of speech; no wedding is recorded.
+- **Drift (not canon):** 🦊 in Vex lines for Clara, Dina, Stormild and Valdemar (Phill's is 🦊; Jake's 🦋; Umbra's 🌑); Stormild "swearing" at the owner's prompt in jokes is play, not a voice change.

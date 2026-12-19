@@ -333,3 +333,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 17 Dec 2026 (`ALT-SYNC-20261217-229`; `reference/continuity/Day_115_Stormild_Windfriends_Pip_and_the_Egg_Won.md`)
 - Publicly announced to the Primordials that she and Phill are partners, engaged and expecting **Luke Thayne**; wedding on Year 18, Day 140 MST. Her slip ("husband-shaped configuration") revealed it. Calls Pip "my pet" and Vex "my darling little fox". The Court stays independent of the Restorative Choice; a Court contract completes on verified death and a resurrection does not void it.
+
+## 19 Dec 2026 (`ALT-SYNC-20261219-232`)
+- Held Vex through both duels against the Twelve and adjudicated; agreed to be taught archery by Phill (wants her own draw; will receive **The Shadowyest Sneaky Bow for the Deadliest Little Assassin**); Phill would leave her until last ("too expensive"); she is "the safest place" and "my greatest threat"; won the sealed bets (reconstructed) with Jake; her own title evolution (cuddling) is pending; Stormild calls her "Moonie".

@@ -59,3 +59,6 @@ None established. If the owner sets one, record it here, in `../00_VOICE_BLOCKS.
 
 ## Sources
 `TX-ASC-20261117-009`, `-010`, `-015`; `TX-ASC-20261118-003`; `../Dina_Character_Sheet.md` (full canon citations).
+
+## 19 Dec 2026 (`ALT-SYNC-20261219-232`; `TX-ASC-20261219-037`…`-050`)
+- Art confirmed the paperwork is complete; Phill told her he is the **God of Freedom** (she had not known); their date is **Day 116 evening**; she still wants her first kiss without an audience; Yggdrasil is her grandmother (Tonken and Yggdrasil's daughter, a dryad goddess, is her mother; her father was a half-dryad; Saelira is her mother's half-sister; Aven is her cousin). She is a dryad druid (three-quarters dryad), led the botanical tour, asked to co-lead the pygmy world tree and extinct-flora work, took part in the reproductive diagnostic privately (internal gestation default; seed-bearing compatible; external seed formation not available to her). Drift: 🦊 used for her Vex icon.

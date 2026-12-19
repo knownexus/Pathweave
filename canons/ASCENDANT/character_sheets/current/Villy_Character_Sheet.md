@@ -216,3 +216,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 16 Dec 2026 (`ALT-SYNC-20261216-228`; `reference/continuity/Day_114_115_A_Restful_Day_Rewards_and_Records_Experiments.md`)
 - [A Restful Day] reward **[The Crucible of Discordant Essences (Mythical)]**, Divine. About 8.391 picoPhill. Saelira calls him Vilas; Aven, Papa. His Lord Protector Snoarix ("Snappy") visited (`reference/continuity/Day_114_115_Snoarix_Eric_Shop_and_Harry.md`).
+
+## 19 Dec 2026 (`ALT-SYNC-20261219-232`)
+- Commanded the Twelve against Phill and was last to concede both times; did not use his Wings of the Malefic Viper (its escape corrodes the concepts blocking him; Phill had expected it); his research distracted him ("experiment Villy"); owns an Adaptive Alchemical Apparatus and the Perfect Health Potion prototype (he will invent each ingredient himself); wants a persistent self-targeting poison with Phill and Eversmile; volunteered as a diagnostic reference (internal egg-bearing); called "Vilastromoz" by his peers.

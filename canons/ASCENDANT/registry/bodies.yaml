@@ -110,14 +110,15 @@ bodies:
     threads: 1000000
     count: 1
     time_rate: "1:1"
-    location: LOC-terry-the-egg-circle
+    location: LOC-phill-personal-botanical-laboratory
     mode: focus
-    last_message: TX-ASC-20261218-010 0032
-    with: [CHR-clara, CHR-jake, CHR-artemis, CHR-stormild, CHR-villy, CHR-minaga, CHR-valdemar, CHR-umbra, CHR-rigoria, CHR-eversmile, CHR-aeon]
+    last_message: TX-ASC-20261219-050 0062
+    with: [CHR-umbra, CHR-mira, CHR-dina, CHR-yggdrasil, CHR-stormild, CHR-jake, CHR-villy, CHR-minaga, CHR-wyrmgod, CHR-aeon, CHR-starseizing-titan, CHR-eversmile]
     history:
       - {cp: ALT-CP-20261216-098, location: LOC-villys-realm-terrace, note: "a separate manifestation of about a million threads created at home on Day 115 and teleported to Villy's pool; meets the Primordials as himself while Ash is also present"}
       - {cp: ALT-CP-20261217-099, location: LOC-restorative-consultation-space, note: "after the Accords interventions and the first restorations, cuddling Clara in the consultation space; the focus body is the regular Phill (inferred)"}
       - {cp: ALT-CP-20261218-100, location: LOC-terry-the-egg-circle, note: "after the Gwyndyr visit, the three spars and the archery contest: back at Villy's realm with Clara, Jake and Artemis, in the circle around Terry the Egg with Stormild (Pocket Stormy) in his hands; the Primordials named in the export are Villy, Minaga, Valdemar, Umbra, Rigoria, Eversmile and Aeon; the focus body is the regular Phill (inferred, as at CP099)"}
+      - {cp: ALT-CP-20261219-101, location: LOC-phill-personal-botanical-laboratory, note: "after the Accords restitution, the Eidolon disclosure, the duel and rematch against the Twelve Primordials and the Genesis research, Phill took the Primordials to his facility and botanical laboratory (restored extinct plants, midwifery and reproductive diagnostics); Mira has just discovered that Bambi is a real bush; the focus body is the regular Phill (inferred, as at CP099 and CP100)"}
   - id: BODY-umbra
     label: Phill – Umbra
     threads: 2048

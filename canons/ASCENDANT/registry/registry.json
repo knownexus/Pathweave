@@ -2,24 +2,25 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261218-100",
-    "location_id": "LOC-terry-the-egg-circle",
+    "checkpoint": "ALT-CP-20261219-101",
+    "location_id": "LOC-phill-personal-botanical-laboratory",
     "focus_body": "BODY-primordial-manifestation",
     "present": [
       "CHR-phill",
-      "CHR-clara",
-      "CHR-jake",
-      "CHR-artemis",
+      "CHR-umbra",
+      "CHR-mira",
+      "CHR-dina",
+      "CHR-yggdrasil",
       "CHR-stormild",
+      "CHR-jake",
       "CHR-villy",
       "CHR-minaga",
-      "CHR-valdemar",
-      "CHR-umbra",
-      "CHR-rigoria",
-      "CHR-eversmile",
-      "CHR-aeon"
+      "CHR-wyrmgod",
+      "CHR-aeon",
+      "CHR-starseizing-titan",
+      "CHR-eversmile"
     ],
-    "endpoint": "TX-ASC-20261218-010#0032"
+    "endpoint": "TX-ASC-20261219-050#0062"
   },
   "locations": [
     {
@@ -182,6 +183,22 @@
       "status": "established",
       "source": "reference/phill/Phill_Private_Library_and_Research_Facility.md",
       "path": "Phill's private facility > the botanical garden"
+    },
+    {
+      "id": "LOC-phill-personal-botanical-laboratory",
+      "name": "Phill's personal botanical laboratory",
+      "aliases": [
+        "the personal laboratory",
+        "Phill's personal laboratory of plants",
+        "the larger botanical laboratory",
+        "the personal botanical garden"
+      ],
+      "parent": "LOC-phill-facility",
+      "kind": "room",
+      "status": "inferred",
+      "source": "TX-ASC-20261219-037..-050",
+      "note": "The second, much larger botanical laboratory at Phill's facility, for plants he finds pretty, interesting or amusing (the White Rainbells, restored extinct species, the sealed Eclipseheart Asphodel nursery, Many-Souled Willow and moss habitats); reached through the research corridor from the production hydroponics laboratory. Inferred from the 19 Dec export.",
+      "path": "Phill's private facility > Phill's personal botanical laboratory"
     },
     {
       "id": "LOC-visitors-wing",
@@ -2124,21 +2141,22 @@
       "threads": 1000000,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-terry-the-egg-circle",
+      "location": "LOC-phill-personal-botanical-laboratory",
       "mode": "focus",
-      "last_message": "TX-ASC-20261218-010 0032",
+      "last_message": "TX-ASC-20261219-050 0062",
       "with": [
-        "CHR-clara",
-        "CHR-jake",
-        "CHR-artemis",
+        "CHR-umbra",
+        "CHR-mira",
+        "CHR-dina",
+        "CHR-yggdrasil",
         "CHR-stormild",
+        "CHR-jake",
         "CHR-villy",
         "CHR-minaga",
-        "CHR-valdemar",
-        "CHR-umbra",
-        "CHR-rigoria",
-        "CHR-eversmile",
-        "CHR-aeon"
+        "CHR-wyrmgod",
+        "CHR-aeon",
+        "CHR-starseizing-titan",
+        "CHR-eversmile"
       ]
     },
     {

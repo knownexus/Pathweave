@@ -1461,3 +1461,15 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Clara ↔ Gwyndyr.** She teases him ("Gwyndorable", "Is that why you're single?"); he calls her "little terror"; his status is not established.
 - **Phill ↔ Clara.** Sibling play and "My favourite little system"; she decides the initial Accords interventions are complete.
 - **Phill ↔ Stormild.** "Best birb"; Pocket Stormy in his hands; "I'm keeping my Breezy, though."
+
+## Currentization — ALT-SYNC-20261219-232 (19 Dec export; callbacks 528–542)
+- **Phill ↔ the Twelve Primordials.** Each now has a research bond with him and a standing wager's worth of respect: a duel and a rematch, both won (Valdemar first both times; Villy last in the first; Rigoria last in the rematch); they proposed "next time we're putting Valdemar in a chair" and wish to prepare a third. Phill is one of thirteen guarantors; he now openly shares that he is an Eidolon and the System's auditor with all twelve.
+- **Phill ↔ Clara (the System).** She is "my adorable little sys-ter"; he asks her private assistance throughout; permission to lock him down if he turns tyrant; "I love you" exchanged in tears; the profession [Healer of Emerging Life] made together.
+- **Phill ↔ Umbra.** Cuddles through the duels; teaching her archery and making her a bow; "how wonderful that I'm marrying my greatest threat" / "I rather prefer being your safest place"; she would be the opponent he leaves until last.
+- **Phill ↔ Stormild.** He kisses her head, speaks wind with her, promised cuddles after "eating" the trap made for her; she wants to meet Novi, Vaelis and to host an elemental tea party; plushies Little Breezy and Little Stormy.
+- **Phill ↔ Villy.** Rival and friend; "experiment Villy instead of combat Villy"; joint projects on the poison and the potion; Villy's Adaptive Alchemical Apparatus.
+- **Phill ↔ Valdemar.** Valdemar delights in being the resource pool; Phill calls him "Vald"; rematch expected.
+- **Phill ↔ Yggdrasil.** A new friendship and collaboration (extinct flora restored from her memory; pygmy world tree; midwifery exchange); a hug; she would regard any seed they made as their child.
+- **Phill ↔ Dina.** Mutual attraction acknowledged; paperwork complete (Art); first date **Day 116 evening**; she knows he is a god; Yggdrasil approves. **Phill ↔ Mira.** Warden and assistant again; "My lovely, diplomatic little sweetheart"; the backstory "The last herd" (owner-authorised). **Phill ↔ Art:** conflict-of-interest paperwork complete.
+- **Phill ↔ Inmortau.** Research partners on Risen reproduction; Inmortau keeps authority over any change. **Phill ↔ Holy Mother:** joint clinical work and patient referral. **Phill ↔ the Titan:** soulshape-cutting research and a discarded-project collaboration. **Phill ↔ Aeon and the Wyrmgod:** the temporal and spatial research architecture.
+- **Jake ↔ Villy** ("Jacob"), **Jake ↔ Valdemar** (hug) unchanged; **Jake ↔ Phill:** "Could. Not fucking will." as the inverse diagnostic's father.
