@@ -171,6 +171,12 @@ for canon, data in branches.items():
     for m in re.finditer(r"^## (.*)\n\*\*Status:\*\*", ledger_text, re.M):
         if not re.match(r"ALT-[A-Z]+-\d{8}-\d{3}\b(?!…)(?!-)", m.group(1)):
             error(f"{canon_path}/11_LIVE_SESSION_LEDGER.md entry heading must start with one ALT-…-YYYYMMDD-NNN ID: {m.group(1)[:70]}")
+    # 00b §12 step 9: rotate_ledger.py archives an entry only when its status starts with MERGED (or
+    # another closed label), so a fully merged entry still labelled PENDING/PARTIAL stays in the startup set.
+    for m in re.finditer(r"^## (\S+).*\n\*\*Status:\*\*[ `*]*(PENDING|PARTIAL)\b(.*)$", ledger_text, re.M):
+        if re.search(r"every fact (?:is )?(?:already )?MERGED", m.group(3)):
+            warn(f"{canon} ledger entry {m.group(1)} says every fact is merged but is labelled {m.group(2)}; "
+                 "label it MERGED (00b §12 step 9) so ledger rotation can archive it")
 
     for registered_path in data.get("paths", []):
         require_exists(str(registered_path))
@@ -211,10 +217,12 @@ for path, text in {
 
 # Automation safety ----------------------------------------------------------
 active_workflows = sorted(p.name for p in (ROOT / ".github/workflows").glob("*.yml"))
-# The permanent, tested transcript importer and the reference-site deployment (owner-approved
-# 16 Dec 2026; reads canon, never writes it) are the only allowed automation beside the validator.
-if active_workflows != ["import_transcripts.yml", "site.yml", "validate_pathweave.yml"]:
-    error(f"active workflow surface must be validator + transcript importer + site deployment only; found {active_workflows}")
+# The permanent, tested transcript importer, the reference-site deployment (owner-approved
+# 16 Dec 2026; reads canon, never writes it) and the ledger rotation (owner-approved 18 Dec 2026;
+# moves closed ledger entries to verbatim archives, never changes a fact) are the only allowed
+# automation beside the validator.
+if active_workflows != ["import_transcripts.yml", "rotate_ledger.yml", "site.yml", "validate_pathweave.yml"]:
+    error(f"active workflow surface must be validator + transcript importer + ledger rotation + site deployment only; found {active_workflows}")
 
 active_scripts = sorted(p.name for p in (ROOT / ".github/scripts").glob("*.py"))
 if active_scripts != ["validate_pathweave.py"]:
@@ -462,7 +470,8 @@ for canon, data in branches.items():
     if size > STARTUP_BUDGET_BYTES:
         error(
             f"{canon} startup core set is {size:,} bytes, over the {STARTUP_BUDGET_BYTES:,}-byte budget; "
-            "rotate merged ledger entries / old current-state sections per 00b §12"
+            "the rotate_ledger.yml workflow should have rotated it (00b §12); run "
+            "control/tools/rotate_ledger.py and label merged entries MERGED"
         )
 
 # Active spool routing -------------------------------------------------------
