@@ -67,6 +67,7 @@ jobs:
           python control/tools/test_mst_date.py
           python control/tools/test_transcript_voice_lint.py
           python control/tools/test_rotate_ledger.py
+          python control/tools/test_build_search_index.py
       - name: Voice lint for inbox exports (warnings only)
         if: ${{ !cancelled() }}
         shell: bash
