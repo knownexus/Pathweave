@@ -221,8 +221,9 @@ active_workflows = sorted(p.name for p in (ROOT / ".github/workflows").glob("*.y
 # 16 Dec 2026; reads canon, never writes it) and the ledger rotation (owner-approved 18 Dec 2026;
 # moves closed ledger entries to verbatim archives, never changes a fact) are the only allowed
 # automation beside the validator.
-if active_workflows != ["import_transcripts.yml", "rotate_ledger.yml", "site.yml", "validate_pathweave.yml"]:
-    error(f"active workflow surface must be validator + transcript importer + ledger rotation + site deployment only; found {active_workflows}")
+# The search index (owner-approved 19 Dec 2026) writes only the orphan search-index branch, never main.
+if active_workflows != ["import_transcripts.yml", "rotate_ledger.yml", "search_index.yml", "site.yml", "validate_pathweave.yml"]:
+    error(f"active workflow surface must be validator + transcript importer + ledger rotation + search index + site deployment only; found {active_workflows}")
 
 active_scripts = sorted(p.name for p in (ROOT / ".github/scripts").glob("*.py"))
 if active_scripts != ["validate_pathweave.py"]:
