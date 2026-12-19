@@ -1,0 +1,151 @@
+{
+  "schema": "pathweave-retrieval-eval/v1",
+  "suite": "ascendant-known-anchor-development-v1",
+  "source_review_commit": "43891efbd878c587e43acc92c405956541cf3ae4",
+  "review_status": "source_reviewed_known_anchor_development_not_exhaustive",
+  "cases": [
+    {
+      "id": "eligibility-not-completion",
+      "category": "progression",
+      "canon": "ASCENDANT",
+      "query": "Had the next grade advancement actually happened yet",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-018/shard-001_messages-0001-0005.md",
+          "source_blob": "fe24646ac2ee138ed12d30d77cf841366f8e4aa3",
+          "quote": "Evolution has not begun. No A-grade evolution title, Class, Profession or racial changes have been awarded."
+        }
+      ]
+    },
+    {
+      "id": "ordinary-evolution-title",
+      "category": "correction",
+      "canon": "ASCENDANT",
+      "query": "Why did Phill miss out on perfect B grade evolution",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+          "source_blob": "f28f2d04d25d776bff0b6bcd059f356b9c82beed",
+          "quote": "| [Evolution (B)] | +1,800 all stats (flat; no percentage). Granted by the ordinary B-grade evolution on 1 Nov; **Perfect Evolution (B) was not granted** (Race, Class and Profession were not all held at the C-grade peak together). |"
+        }
+      ]
+    },
+    {
+      "id": "harvest-evolution",
+      "category": "skill",
+      "canon": "ASCENDANT",
+      "query": "What did Perfect Harvest of Worthy Prey become",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+          "source_blob": "1e299c05608c5f60c0795cf1a1d095798c3e725f",
+          "quote": "Skill evolution requirements fulfilled.[Perfect Harvest of Worthy Prey] (Epic) → [Inheritance Without Possession] (Sacred)"
+        }
+      ]
+    },
+    {
+      "id": "rarity-not-function",
+      "category": "skill",
+      "canon": "ASCENDANT",
+      "query": "Did changing skill rarity alter what the skills did",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+          "source_blob": "1e299c05608c5f60c0795cf1a1d095798c3e725f",
+          "quote": "Skill functionality is unchanged by rarity adjustment."
+        }
+      ]
+    },
+    {
+      "id": "wish-not-engagement",
+      "category": "relationship",
+      "canon": "ASCENDANT",
+      "query": "When was the idea of marrying Umbra still only a hope",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/04_Timeline.md",
+          "source_blob": "9798973516f3e60705e745eede776953c718864b",
+          "quote": "**This is initially a hope, not an engagement**"
+        }
+      ]
+    },
+    {
+      "id": "accepted-proposal",
+      "category": "relationship",
+      "canon": "ASCENDANT",
+      "query": "How did Umbra respond when Phill asked her to marry him",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob": "5a0042b7fef545b1a0b011a6c08452623d882310",
+          "quote": "- **Actual proposal:** Phill knelt, took her hands, stopped whispering, mouthed \"umbra\", requested **Charlie/Jake Thayne and Eli/Caleb** as witnesses, and explicitly asked her to marry him. She said **\"Yes, Phill. I will be your wife\"** and kissed him; he answered \"Me too\" and kissed her. **No wedding, date, ring, legal status or new bond** is shown (`-009` msgs 0017–0019). This engagement does not alter the independent status or consent of Phill's other partners."
+        }
+      ]
+    },
+    {
+      "id": "witnesses-explicit-knowledge",
+      "category": "disclosure",
+      "canon": "ASCENDANT",
+      "query": "Did both brothers know about the engagement firsthand",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob": "5a0042b7fef545b1a0b011a6c08452623d882310",
+          "quote": "The brothers *witnessed the proposal* and know the engagement."
+        }
+      ]
+    },
+    {
+      "id": "bystander-uncertainty",
+      "category": "knowledge_boundary",
+      "canon": "ASCENDANT",
+      "query": "Did anyone at the bar discover the real identity from hearing his name",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob": "5a0042b7fef545b1a0b011a6c08452623d882310",
+          "quote": "Umbra's spoken use of \"Phill\" at the bar poses a possible cover issue, but there is no evidence staff or bystanders heard, identified or reported them; preserve that uncertainty."
+        }
+      ]
+    },
+    {
+      "id": "actual-race-not-manifestation",
+      "category": "progression",
+      "canon": "ASCENDANT",
+      "query": "What is Phill's real A grade race rather than his appearance",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+          "source_blob": "d53166db017163762bcf8da269ba4e9063dff738",
+          "quote": "Race\n\n[Eidolon (A)] — Level 500\n\nClass\n\n[Assassin of the Unseen Conclusion] — Level 500\n\nProfession\n\n[Maker of Independent Foundations] — Level 500\n\nPhysical manifestation\n\nElven"
+        }
+      ]
+    },
+    {
+      "id": "explicit-mistaken-belief",
+      "category": "knowledge_boundary",
+      "canon": "ASCENDANT",
+      "query": "Why did the people in the study think Phill was an elf",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+          "source_blob": "d8aa43fd2cf4ab3671bb000766b7748aed020b1b",
+          "quote": "Phill has just returned from the System's void as an A-grade **Eidolon** with elven ears (everyone present thinks he chose Elf). In the study: Umbra, Jake, Villy, Aeon, the Wyrmgod, Valdemar, Eve, Art, Artemis, Mira, Dina (with Bobo) and Tonken."
+        }
+      ]
+    },
+    {
+      "id": "nondisclosure",
+      "category": "knowledge_boundary",
+      "canon": "ASCENDANT",
+      "query": "Were the others informed of Phill's actual racial selection",
+      "anchors": [
+        {
+          "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+          "source_blob": "d53166db017163762bcf8da269ba4e9063dff738",
+          "quote": "Not one of them has been told what Phill actually selected."
+        }
+      ]
+    }
+  ]
+}

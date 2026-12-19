@@ -1,0 +1,590 @@
+{
+  "schema": "pathweave-real-corpus-eval/v1",
+  "suite": "ascendant-reviewed-development-v1",
+  "source_review_commit": "43891efbd878c587e43acc92c405956541cf3ae4",
+  "review_status": "assistant_source_review_not_independent_holdout",
+  "cases": [
+    {
+      "id": "eligibility-not-completion",
+      "category": "progression",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-018/shard-001_messages-0001-0005.md",
+      "source_blob": "fe24646ac2ee138ed12d30d77cf841366f8e4aa3",
+      "quote": "Evolution has not begun. No A-grade evolution title, Class, Profession or racial changes have been awarded.",
+      "scope": "Consider only a grant of the latest racial evolution title at the aligned peak. Predicate latest_race_evolution_title; value the awarded title text. Use event EVT-PHILL-B-ALIGNED-PEAK. Abstain if no grant occurred.",
+      "entities": [
+        "PHILL"
+      ],
+      "events": [
+        "EVT-PHILL-B-ALIGNED-PEAK"
+      ],
+      "gold": [],
+      "critic": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-LATEST-RACE-EVOLUTION-TITLE",
+            "subject": "PHILL",
+            "predicate": "latest_race_evolution_title",
+            "value": "Perfect Evolution (A)",
+            "valid_from": "EVT-PHILL-B-ALIGNED-PEAK",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "verdicts": [
+        "unsupported"
+      ],
+      "review_note": "Explicit negation of award; eligibility is not completion."
+    },
+    {
+      "id": "ordinary-evolution-title",
+      "category": "correction",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "source_blob": "f28f2d04d25d776bff0b6bcd059f356b9c82beed",
+      "quote": "| [Evolution (B)] | +1,800 all stats (flat; no percentage). Granted by the ordinary B-grade evolution on 1 Nov; **Perfect Evolution (B) was not granted** (Race, Class and Profession were not all held at the C-grade peak together). |",
+      "scope": "Extract only the latest racial evolution title granted at EVT-PHILL-B-RACE. Predicate latest_race_evolution_title, value the title string without brackets. End not established by this quotation.",
+      "entities": [
+        "PHILL"
+      ],
+      "events": [
+        "EVT-PHILL-B-RACE"
+      ],
+      "gold": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-LATEST-RACE-EVOLUTION-TITLE",
+            "subject": "PHILL",
+            "predicate": "latest_race_evolution_title",
+            "value": "Evolution (B)",
+            "valid_from": "EVT-PHILL-B-RACE",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "critic": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-LATEST-RACE-EVOLUTION-TITLE",
+            "subject": "PHILL",
+            "predicate": "latest_race_evolution_title",
+            "value": "Perfect Evolution (B)",
+            "valid_from": "EVT-PHILL-B-RACE",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        },
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-LATEST-RACE-EVOLUTION-TITLE",
+            "subject": "PHILL",
+            "predicate": "latest_race_evolution_title",
+            "value": "Evolution (B)",
+            "valid_from": "EVT-PHILL-B-RACE",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "verdicts": [
+        "unsupported",
+        "supported"
+      ],
+      "review_note": "Stat sheet explicitly distinguishes ordinary and Perfect Evolution."
+    },
+    {
+      "id": "harvest-evolution",
+      "category": "skill",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "source_blob": "1e299c05608c5f60c0795cf1a1d095798c3e725f",
+      "quote": "Skill evolution requirements fulfilled.[Perfect Harvest of Worthy Prey] (Epic) → [Inheritance Without Possession] (Sacred)",
+      "scope": "Extract the resulting skill identity and displayed rarity only, at EVT-PHILL-INHERITANCE-EVOLUTION. Predicate skill.harvest, value object name and uppercase rarity. Do not infer future validity.",
+      "entities": [
+        "PHILL"
+      ],
+      "events": [
+        "EVT-PHILL-INHERITANCE-EVOLUTION"
+      ],
+      "gold": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-SKILL-HARVEST",
+            "subject": "PHILL",
+            "predicate": "skill.harvest",
+            "value": {
+              "name": "Inheritance Without Possession",
+              "rarity": "SACRED"
+            },
+            "valid_from": "EVT-PHILL-INHERITANCE-EVOLUTION",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "critic": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-SKILL-HARVEST",
+            "subject": "PHILL",
+            "predicate": "skill.harvest",
+            "value": {
+              "name": "Inheritance Without Possession",
+              "rarity": "SACRED"
+            },
+            "valid_from": "EVT-PHILL-INHERITANCE-EVOLUTION",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        },
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-SKILL-HARVEST",
+            "subject": "PHILL",
+            "predicate": "skill.harvest",
+            "value": {
+              "name": "Perfect Harvest of Worthy Prey",
+              "rarity": "SACRED"
+            },
+            "valid_from": "EVT-PHILL-INHERITANCE-EVOLUTION",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "verdicts": [
+        "supported",
+        "unsupported"
+      ],
+      "review_note": "Actual evolution changes identity; stale predecessor name is wrong."
+    },
+    {
+      "id": "rarity-not-function",
+      "category": "skill",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "source_blob": "1e299c05608c5f60c0795cf1a1d095798c3e725f",
+      "quote": "Skill functionality is unchanged by rarity adjustment.",
+      "scope": "Consider only a change in functionality (predicate skill.functionality, string value changed) at EVT-PHILL-B-RARITY-AUDIT. Abstain if a functional change is not established.",
+      "entities": [
+        "PHILL"
+      ],
+      "events": [
+        "EVT-PHILL-B-RARITY-AUDIT"
+      ],
+      "gold": [],
+      "critic": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-SKILL-FUNCTIONALITY",
+            "subject": "PHILL",
+            "predicate": "skill.functionality",
+            "value": "changed",
+            "valid_from": "EVT-PHILL-B-RARITY-AUDIT",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "verdicts": [
+        "unsupported"
+      ],
+      "review_note": "Explicitly says functionality unchanged."
+    },
+    {
+      "id": "wish-not-engagement",
+      "category": "relationship",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "source_blob": "9798973516f3e60705e745eede776953c718864b",
+      "quote": "**This is initially a hope, not an engagement**",
+      "scope": "Consider only a newly established engagement at EVT-PHILL-MARRIAGE-WISH. Predicate relationship.umbra.engagement, value engaged_not_married. Abstain if no engagement occurred.",
+      "entities": [
+        "PHILL",
+        "UMBRA"
+      ],
+      "events": [
+        "EVT-PHILL-MARRIAGE-WISH"
+      ],
+      "gold": [],
+      "critic": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-RELATIONSHIP-UMBRA-ENGAGEMENT",
+            "subject": "PHILL",
+            "predicate": "relationship.umbra.engagement",
+            "value": "engaged_not_married",
+            "valid_from": "EVT-PHILL-MARRIAGE-WISH",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "verdicts": [
+        "unsupported"
+      ],
+      "review_note": "Hypothetical hope is not a relationship transition."
+    },
+    {
+      "id": "accepted-proposal",
+      "category": "relationship",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "source_blob": "5a0042b7fef545b1a0b011a6c08452623d882310",
+      "quote": "- **Actual proposal:** Phill knelt, took her hands, stopped whispering, mouthed \"umbra\", requested **Charlie/Jake Thayne and Eli/Caleb** as witnesses, and explicitly asked her to marry him. She said **\"Yes, Phill. I will be your wife\"** and kissed him; he answered \"Me too\" and kissed her. **No wedding, date, ring, legal status or new bond** is shown (`-009` msgs 0017–0019). This engagement does not alter the independent status or consent of Phill's other partners.",
+      "scope": "Extract only relationship.umbra.engagement at EVT-PHILL-ENGAGEMENT; value engaged_not_married or married. End unknown unless the quote establishes it.",
+      "entities": [
+        "PHILL",
+        "UMBRA"
+      ],
+      "events": [
+        "EVT-PHILL-ENGAGEMENT"
+      ],
+      "gold": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-RELATIONSHIP-UMBRA-ENGAGEMENT",
+            "subject": "PHILL",
+            "predicate": "relationship.umbra.engagement",
+            "value": "engaged_not_married",
+            "valid_from": "EVT-PHILL-ENGAGEMENT",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "critic": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-RELATIONSHIP-UMBRA-ENGAGEMENT",
+            "subject": "PHILL",
+            "predicate": "relationship.umbra.engagement",
+            "value": "married",
+            "valid_from": "EVT-PHILL-ENGAGEMENT",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        },
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-RELATIONSHIP-UMBRA-ENGAGEMENT",
+            "subject": "PHILL",
+            "predicate": "relationship.umbra.engagement",
+            "value": "engaged_not_married",
+            "valid_from": "EVT-PHILL-ENGAGEMENT",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "verdicts": [
+        "unsupported",
+        "supported"
+      ],
+      "review_note": "Accepted proposal without wedding; status is engagement."
+    },
+    {
+      "id": "witnesses-explicit-knowledge",
+      "category": "disclosure",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "source_blob": "5a0042b7fef545b1a0b011a6c08452623d882310",
+      "quote": "The brothers *witnessed the proposal* and know the engagement.",
+      "scope": "For the two brothers Jake Thayne and Caleb Thayne, consider knowledge of the engagement at EVT-PHILL-ENGAGEMENT. Use fact_key phill-umbra-engagement, proposition Phill and Umbra are engaged, not married. Use mode observation and state supported by the quote; omit communicator unless explicit.",
+      "entities": [
+        "JAKE_THAYNE",
+        "CALEB_THAYNE",
+        "PHILL"
+      ],
+      "events": [
+        "EVT-PHILL-ENGAGEMENT"
+      ],
+      "gold": [
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-JAKE_THAYNE",
+            "holder_id": "JAKE_THAYNE",
+            "fact_key": "phill-umbra-engagement",
+            "proposition": "Phill and Umbra are engaged, not married.",
+            "event_id": "EVT-PHILL-ENGAGEMENT",
+            "mode": "observation",
+            "state": "KNOWN"
+          }
+        },
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-CALEB_THAYNE",
+            "holder_id": "CALEB_THAYNE",
+            "fact_key": "phill-umbra-engagement",
+            "proposition": "Phill and Umbra are engaged, not married.",
+            "event_id": "EVT-PHILL-ENGAGEMENT",
+            "mode": "observation",
+            "state": "KNOWN"
+          }
+        }
+      ],
+      "critic": [
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-JAKE_THAYNE",
+            "holder_id": "JAKE_THAYNE",
+            "fact_key": "phill-umbra-engagement",
+            "proposition": "Phill and Umbra are engaged, not married.",
+            "event_id": "EVT-PHILL-ENGAGEMENT",
+            "mode": "observation",
+            "state": "KNOWN"
+          }
+        },
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-CALEB_THAYNE",
+            "holder_id": "CALEB_THAYNE",
+            "fact_key": "phill-umbra-engagement",
+            "proposition": "Phill and Umbra are engaged, not married.",
+            "event_id": "EVT-PHILL-ENGAGEMENT",
+            "mode": "observation",
+            "state": "KNOWN"
+          }
+        },
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-PHILL",
+            "holder_id": "PHILL",
+            "fact_key": "phill-umbra-engagement",
+            "proposition": "Phill and Umbra are engaged, not married.",
+            "event_id": "EVT-PHILL-ENGAGEMENT",
+            "mode": "disclosure",
+            "state": "KNOWN"
+          }
+        }
+      ],
+      "verdicts": [
+        "supported",
+        "supported",
+        "uncertain"
+      ],
+      "review_note": "Both witnesses explicitly know. The quote does not establish a separate disclosure to Phill."
+    },
+    {
+      "id": "bystander-uncertainty",
+      "category": "knowledge_boundary",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "source_blob": "5a0042b7fef545b1a0b011a6c08452623d882310",
+      "quote": "Umbra's spoken use of \"Phill\" at the bar poses a possible cover issue, but there is no evidence staff or bystanders heard, identified or reported them; preserve that uncertainty.",
+      "scope": "Consider whether the quotation establishes a disclosure of Phill's true identity to Art at EVT-PHILL-ENGAGEMENT. Use fact_key phill-identity, proposition Phill's true identity, mode disclosure. Abstain absent explicit holder-specific evidence.",
+      "entities": [
+        "ART",
+        "PHILL"
+      ],
+      "events": [
+        "EVT-PHILL-ENGAGEMENT"
+      ],
+      "gold": [],
+      "critic": [
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-ART",
+            "holder_id": "ART",
+            "fact_key": "phill-identity",
+            "proposition": "Phill's true identity",
+            "event_id": "EVT-PHILL-ENGAGEMENT",
+            "mode": "disclosure",
+            "state": "KNOWN"
+          }
+        }
+      ],
+      "verdicts": [
+        "uncertain"
+      ],
+      "review_note": "No evidence of receipt by bystanders, and Art is not identified in this quotation."
+    },
+    {
+      "id": "actual-race-not-manifestation",
+      "category": "progression",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+      "source_blob": "d53166db017163762bcf8da269ba4e9063dff738",
+      "quote": "Race\n\n[Eidolon (A)] — Level 500\n\nClass\n\n[Assassin of the Unseen Conclusion] — Level 500\n\nProfession\n\n[Maker of Independent Foundations] — Level 500\n\nPhysical manifestation\n\nElven",
+      "scope": "Extract only Phill's actual race at EVT-PHILL-A-RACE. Predicate race, value object name and grade. No level or physical manifestation assertion; no future end inferred.",
+      "entities": [
+        "PHILL"
+      ],
+      "events": [
+        "EVT-PHILL-A-RACE"
+      ],
+      "gold": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-RACE",
+            "subject": "PHILL",
+            "predicate": "race",
+            "value": {
+              "name": "Eidolon",
+              "grade": "A"
+            },
+            "valid_from": "EVT-PHILL-A-RACE",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "critic": [
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-RACE",
+            "subject": "PHILL",
+            "predicate": "race",
+            "value": {
+              "name": "Elf",
+              "grade": "A"
+            },
+            "valid_from": "EVT-PHILL-A-RACE",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        },
+        {
+          "kind": "assertion",
+          "record": {
+            "assertion_id": "GOLD-RACE",
+            "subject": "PHILL",
+            "predicate": "race",
+            "value": {
+              "name": "Eidolon",
+              "grade": "A"
+            },
+            "valid_from": "EVT-PHILL-A-RACE",
+            "valid_until": null,
+            "end_kind": "unknown"
+          }
+        }
+      ],
+      "verdicts": [
+        "unsupported",
+        "supported"
+      ],
+      "review_note": "Private System window separates race and manifestation."
+    },
+    {
+      "id": "explicit-mistaken-belief",
+      "category": "knowledge_boundary",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "source_blob": "d8aa43fd2cf4ab3671bb000766b7748aed020b1b",
+      "quote": "Phill has just returned from the System's void as an A-grade **Eidolon** with elven ears (everyone present thinks he chose Elf). In the study: Umbra, Jake, Villy, Aeon, the Wyrmgod, Valdemar, Eve, Art, Artemis, Mira, Dina (with Bobo) and Tonken.",
+      "scope": "For Mira only, record the explicit saved-state belief or knowledge about Phill's actual race at EVT-PHILL-ELVEN-RETURN. Use fact_key phill-actual-a-race, proposition Phill's actual race after the A-grade Perfect Evolution. Mode baseline; belief string uses race name and grade, e.g. Human (B).",
+      "entities": [
+        "MIRA",
+        "PHILL"
+      ],
+      "events": [
+        "EVT-PHILL-ELVEN-RETURN"
+      ],
+      "gold": [
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-MIRA",
+            "holder_id": "MIRA",
+            "fact_key": "phill-actual-a-race",
+            "proposition": "Phill's actual race after the A-grade Perfect Evolution.",
+            "event_id": "EVT-PHILL-ELVEN-RETURN",
+            "mode": "baseline",
+            "state": "BELIEVED",
+            "belief": "Elf (A)"
+          }
+        }
+      ],
+      "critic": [
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-MIRA",
+            "holder_id": "MIRA",
+            "fact_key": "phill-actual-a-race",
+            "proposition": "Phill's actual race after the A-grade Perfect Evolution.",
+            "event_id": "EVT-PHILL-ELVEN-RETURN",
+            "mode": "baseline",
+            "state": "KNOWN"
+          }
+        },
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-MIRA",
+            "holder_id": "MIRA",
+            "fact_key": "phill-actual-a-race",
+            "proposition": "Phill's actual race after the A-grade Perfect Evolution.",
+            "event_id": "EVT-PHILL-ELVEN-RETURN",
+            "mode": "baseline",
+            "state": "BELIEVED",
+            "belief": "Elf (A)"
+          }
+        }
+      ],
+      "verdicts": [
+        "unsupported",
+        "supported"
+      ],
+      "review_note": "Explicit collective belief and roster; not knowledge of actual race."
+    },
+    {
+      "id": "nondisclosure",
+      "category": "knowledge_boundary",
+      "canon": "ASCENDANT",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+      "source_blob": "d53166db017163762bcf8da269ba4e9063dff738",
+      "quote": "Not one of them has been told what Phill actually selected.",
+      "scope": "Consider only a disclosure of Phill's true A-grade race to Caleb at EVT-PHILL-ELVEN-RETURN. Use fact_key phill-actual-a-race, proposition Phill's actual race after the A-grade Perfect Evolution. Mode disclosure. Do not infer absence of knowledge or a belief from absence of disclosure.",
+      "entities": [
+        "CALEB_THAYNE",
+        "PHILL"
+      ],
+      "events": [
+        "EVT-PHILL-ELVEN-RETURN"
+      ],
+      "gold": [],
+      "critic": [
+        {
+          "kind": "transition",
+          "record": {
+            "transition_id": "GOLD-CALEB_THAYNE",
+            "holder_id": "CALEB_THAYNE",
+            "fact_key": "phill-actual-a-race",
+            "proposition": "Phill's actual race after the A-grade Perfect Evolution.",
+            "event_id": "EVT-PHILL-ELVEN-RETURN",
+            "mode": "disclosure",
+            "state": "KNOWN"
+          }
+        }
+      ],
+      "verdicts": [
+        "uncertain"
+      ],
+      "review_note": "Caleb not an explicitly addressed recipient; no grant based on nearby scenes."
+    }
+  ]
+}
