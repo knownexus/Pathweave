@@ -649,5 +649,26 @@
 | EXP-ASC-0641 | Archery contest, Round 2: Jake's hunting challenge with ten concealed targets | assessment | completed | Jake (designer); Gwyndyr; Artemis; Phill; Clara | TX-ASC-20261218-007 #0062 |
 | EXP-ASC-0642 | Archery contest, Round 3: Artemis's cooperative paired-target challenge | assessment | completed | Artemis (designer); Gwyndyr; Jake; Phill; Clara | TX-ASC-20261218-008 #0026 |
 | EXP-ASC-0643 | Archery contest, Round 4: Phill's non-Euclidean range and the final standings | assessment | completed | Phill (designer); Gwyndyr; Jake; Artemis; Clara | TX-ASC-20261218-009 #0021 |
+| EXP-ASC-0644 | The confiscated marbles: converting progression into Record Units without assimilation | assessment | completed (no conversion performed) | Phill (auditor); Clara (the System); the guarantors | TX-ASC-20261219-004 #0005 |
+| EXP-ASC-0645 | Case 003: investigation at 10^9:1 and the guarantors' apprehension plan | research | completed | Phill; Aeon; Rigoria; the guarantors | TX-ASC-20261219-005 #0005 |
+| EXP-ASC-0646 | Case 003: the principal authoriser's arrest, confession and reduction to E-grade | demonstration | completed | Phill; Stormild; the authoriser; the eleven remote guarantors | TX-ASC-20261219-005 #0015 |
+| EXP-ASC-0647 | The Unending Procession: an arrest by intimidation, the fox hearing and the 500 kg weight | demonstration | completed | Phill (the Unending Procession, then as Vex the fox); Aeon; the Titan; Stormild; the former god | TX-ASC-20261219-007 #0001 |
+| EXP-ASC-0648 | Phill's existence against the System: what depends on it | assessment | completed | Phill; Clara (the System); the Primordials (read the result) | TX-ASC-20261219-009 #0003 |
+| EXP-ASC-0649 | Restitution: marbles 004 to 008, 1,694.01 trillion RU and the Individual Restitution Framework | assessment | completed | Phill; Clara; the guarantors | TX-ASC-20261219-010 #0003 |
+| EXP-ASC-0650 | Eversmile's spatial-recognition test of Phill's adaptation | ability-test | completed | Phill (a capped manifestation); Eversmile; Aeon (measuring) | TX-ASC-20261219-011 #0019 |
+| EXP-ASC-0651 | Aeon and Eversmile's order-dependent technique and Phill's save state | ability-test | completed | Phill (a capped manifestation); Aeon; Eversmile | TX-ASC-20261219-011 #0027 |
+| EXP-ASC-0652 | Duel techniques: mana-absorption reversal, commitment exploitation and the planted mana flaw | ability-test | completed | Phill; the twelve Primordials | TX-ASC-20261219-014 #0003 |
+| EXP-ASC-0653 | Post-duel debrief: methods, awareness and the reconstructed bets | assessment | completed | Phill; the twelve Primordials; Jake; Umbra; Clara; Minaga | TX-ASC-20261219-018 #0007 |
+| EXP-ASC-0654 | The Multiversal Games: the System's development update and new proposals | proposal | partial (registration still pending) | Phill; Clara (the System); the Primordials; Minaga | TX-ASC-20261219-028 #0043 |
+| EXP-ASC-0655 | Genesis research: natural reproduction for the Risen at 10^21:1 | research | partial (proxy validation only; no live trial) | Phill (a Genesis manifestation); Inmortau; the Holy Mother | TX-ASC-20261219-031 #0001 |
+| EXP-ASC-0656 | A Universal Adaptive Serpentine Hat and the research audit | research | completed | Phill; Villy; Stormild; Aeon; the Wyrmgod; the Titan | TX-ASC-20261219-032 #0019 |
+| EXP-ASC-0657 | The research queue and the 10^24:1 benchmark | research | completed | Phill; Aeon; the Wyrmgod; the Titan; Umbra; Stormild | TX-ASC-20261219-033 #0001 |
+| EXP-ASC-0658 | The Adaptive Alchemical Apparatus, Axiomorph and the Perfect Health Potion prototype | demonstration | completed | Phill; Villy; the Titan; Holy Mother (evaluator) | TX-ASC-20261219-033 #0044 |
+| EXP-ASC-0659 | Perfect Health Potion: formulation and independent synthesis | research | partial (not reproduced alchemically) | Phill; Villy; Umbra; Holy Mother | TX-ASC-20261219-035 #0003 |
+| EXP-ASC-0660 | Elemental languages and Void-language teaching | research | partial (rare dialects ongoing) | Phill; Stormild; the Genesis facility | TX-ASC-20261219-036 #0001 |
+| EXP-ASC-0661 | Restoring extinct plants from a Primordial's memory | demonstration | completed | Phill; Yggdrasil; Dina; Stormild | TX-ASC-20261219-040 #0009 |
+| EXP-ASC-0662 | The pygmy world tree and extinct-species worlds | proposal | proposed | Phill; Yggdrasil; Dina | TX-ASC-20261219-041 #0028 |
+| EXP-ASC-0663 | Reproductive compatibility diagnostics: Yggdrasil, Dina, Jake, the Wyrmgod and Villy | assessment | completed (diagnostic only; nothing initiated) | Phill; the volunteers; Yggdrasil; Dina | TX-ASC-20261219-048 #0005 |
+| EXP-ASC-0664 | Reproductive diagnostics: Stormild, the Moonfall Lotus and Yggdrasil's World Tree | assessment | completed (diagnostic only; nothing initiated) | Phill; Stormild; Yggdrasil; Dina | TX-ASC-20261219-049 #0001 |
 
-643 entries.
+664 entries.

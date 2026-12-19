@@ -291,5 +291,7 @@
 | FIGHT-ASC-0283 | Phill (assassin) vs. Gwyndyr at B-grade, round 1 | spar | Phill (B-grade restrictions, Regalia off, bow, two short swords, two knives) vs. Gwyndyr (B-grade restrictions) | TX-ASC-20261218-003 #0062 |
 | FIGHT-ASC-0284 | Phill (agile shadow armour) vs. Gwyndyr at B-grade, round 2 | spar | Phill (agile shadow armour, two shadow short swords, physical enhancement within B-grade limits) vs. Gwyndyr (B-grade restrictions) | TX-ASC-20261218-004 #0031 |
 | FIGHT-ASC-0285 | Phill (B-grade) vs. the unrestricted divine Gwyndyr | spar | Phill (B-grade restrictions: full melee armour, shadow domain [Dominion of the Horizonless Hunt], shadow clones at 1,000 threads each) vs. Gwyndyr (unrestricted divine capabilities and his own equipment) | TX-ASC-20261218-005 #0018 |
+| FIGHT-ASC-0286 | Phill (the Unbound) vs. the Twelve Primordials, round 1: the atomised arenas | battle | Phill (human manifestation, no equipment; attributes capped at the highest of each among the twelve; no skills, free-form only; Authority as conceptual weight only; adaptation allowed) vs. Valdemar, Villy, Aeon, Eversmile, Rigoria, Stormild, Inmortau, the Daofather, the Holy Mother, the Starseizing Titan, the Wyrmgod, Yggdrasil | TX-ASC-20261219-012 #0058 |
+| FIGHT-ASC-0287 | Phill vs. the Twelve Primordials, rematch without spatial severance | battle | Phill (human manifestation; same restrictions as round 1 except he may not isolate opponents by spatial severance; mana now finite) vs. the Twelve Primordials (preparing in a 1:1000 hour as a formation) | TX-ASC-20261219-021 #0002 |
 
-285 fights.
+287 fights.

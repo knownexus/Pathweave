@@ -2843,3 +2843,23 @@ Outcome: Phill teleports behind Gwyndyr, forms his domain and a Desolation-coate
 Related: FIGHT-ASC-0284
 Tags: #phill #gwyndyr #divine-vs-b-grade #shadow-domain #clones #desolation #grappling-hook #ejection #dominion-of-the-horizonless-hunt
 Source: callbacks 522 and 523.
+
+## FIGHT-ASC-0286 — Phill (the Unbound) vs. the Twelve Primordials, round 1: the atomised arenas
+Start: TX-ASC-20261219-012 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-012/shard-001_messages-0001-0058.md msg 0058 — "*Villy's grin widens, his expression briefly carrying genuine affectio"
+End:   TX-ASC-20261219-017 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-017/shard-001_messages-0001-0010.md msg 0008 — "*You store Derek and remove the spatial isolation surrounding Villy's "
+Kind: battle · Status: complete (Phill wins; all twelve surrender) · Who: Phill (human manifestation, no equipment; attributes capped at the highest of each among the twelve; no skills, free-form only; Authority as conceptual weight only; adaptation allowed) vs. Valdemar, Villy, Aeon, Eversmile, Rigoria, Stormild, Inmortau, the Daofather, the Holy Mother, the Starseizing Titan, the Wyrmgod, Yggdrasil · Watching: Umbra, Jake, Clara, Minaga (and the eliminated Primordials)
+Location: Minaga's isolated arena (mountains, oceans, a plain), Day 115 evening
+Outcome: Phill severs expenditure from depletion, spreads inert-then-hostile Desolation, makes each clone an independent construct of 1,000,000,000 threads, and gives every Primordial a spatially severed arena; mana absorption is reversed, committed strikes are harvested (mostly Valdemar's), and a planted mana flaw with a causal trigger turns recovered mana into Desolation. Order of surrender: Valdemar, the Holy Mother, the Daofather, Aeon (atemporal dome), Rigoria, the Titan, Yggdrasil, Inmortau, the Wyrmgod, Eversmile, Stormild, Villy.
+Related: FIGHT-ASC-0287, EXP-ASC-0652, EXP-ASC-0653
+Tags: #phill #twelve-primordials #valdemar #villy #aeon #stormild #desolation #spatial-severance #mana-reversal #commitment-exploitation #causal-trigger #atemporal #constructs #derek
+Source: callbacks 532 and 533 (debrief 534).
+
+## FIGHT-ASC-0287 — Phill vs. the Twelve Primordials, rematch without spatial severance
+Start: TX-ASC-20261219-021 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-021/shard-001_messages-0001-0042.md msg 0002 — "**Minaga:** BEGIN! *Valdemar surges forward, weapon drawn, whilst the "
+End:   TX-ASC-20261219-023 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-023/shard-001_messages-0001-0048.md msg 0038 — "*Rigoria surveys the battlefield, then looks at her remaining defensiv"
+Kind: battle · Status: complete (Phill wins; all twelve concede) · Who: Phill (human manifestation; same restrictions as round 1 except he may not isolate opponents by spatial severance; mana now finite) vs. the Twelve Primordials (preparing in a 1:1000 hour as a formation) · Watching: Umbra (with Vex), Clara, Jake (moustache), Minaga
+Location: The same arena, Day 115 evening
+Outcome: The twelve fight as a team; Phill removes the healers first by causal relocation (the Holy Mother, Yggdrasil), then Stormild (a concussive blast tuned to her mana flow), the Wyrmgod, Eversmile and Valdemar (his own committed conceptual attacks redirected), the Daofather, Aeon, Inmortau, Villy and the Titan, and Rigoria concedes last. He spent about 40% of his capped mana, just under 10% on Stormild.
+Related: FIGHT-ASC-0286, EXP-ASC-0653
+Tags: #phill #twelve-primordials #rematch #causal-relocation #healers-first #non-euclidean #villy-poison #valdemar
+Source: callback 535.

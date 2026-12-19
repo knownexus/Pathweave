@@ -1216,56 +1216,56 @@ High-value common-ancestry package:
 | 1195 | `TX-ASC-20261218-008` | 2026-12-18 | storrrryyyy | 76 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 525) |
 | 1196 | `TX-ASC-20261218-009` | 2026-12-18 | storrrryyyy | 68 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 526) |
 | 1197 | `TX-ASC-20261218-010` | 2026-12-18 | storrrryyyy | 32 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 527) |
-| 1198 | `TX-ASC-20261219-001` | 2026-12-19 | Pathweave connection | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1199 | `TX-ASC-20261219-002` | 2026-12-19 | Pathweave connection | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1200 | `TX-ASC-20261219-003` | 2026-12-19 | Pathweave connection | 72 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1201 | `TX-ASC-20261219-004` | 2026-12-19 | Pathweave connection | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1202 | `TX-ASC-20261219-005` | 2026-12-19 | Pathweave connection | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1203 | `TX-ASC-20261219-006` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1204 | `TX-ASC-20261219-007` | 2026-12-19 | Pathweave connection | 62 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1205 | `TX-ASC-20261219-008` | 2026-12-19 | Pathweave connection | 54 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1206 | `TX-ASC-20261219-009` | 2026-12-19 | Pathweave connection | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1207 | `TX-ASC-20261219-010` | 2026-12-19 | Pathweave connection | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1208 | `TX-ASC-20261219-011` | 2026-12-19 | Pathweave connection | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1209 | `TX-ASC-20261219-012` | 2026-12-19 | Pathweave connection | 58 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1210 | `TX-ASC-20261219-013` | 2026-12-19 | Pathweave connection | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1211 | `TX-ASC-20261219-014` | 2026-12-19 | Pathweave connection | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1212 | `TX-ASC-20261219-015` | 2026-12-19 | Pathweave connection | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1213 | `TX-ASC-20261219-016` | 2026-12-19 | Pathweave connection | 4 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1214 | `TX-ASC-20261219-017` | 2026-12-19 | Pathweave connection | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1215 | `TX-ASC-20261219-018` | 2026-12-19 | Pathweave connection | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1216 | `TX-ASC-20261219-019` | 2026-12-19 | Pathweave connection | 32 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1217 | `TX-ASC-20261219-020` | 2026-12-19 | Pathweave connection | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1218 | `TX-ASC-20261219-021` | 2026-12-19 | Pathweave connection | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1219 | `TX-ASC-20261219-022` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1220 | `TX-ASC-20261219-023` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1221 | `TX-ASC-20261219-024` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1222 | `TX-ASC-20261219-025` | 2026-12-19 | Pathweave connection | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1223 | `TX-ASC-20261219-026` | 2026-12-19 | Pathweave connection | 52 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1224 | `TX-ASC-20261219-027` | 2026-12-19 | Pathweave connection | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1225 | `TX-ASC-20261219-028` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1226 | `TX-ASC-20261219-029` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1227 | `TX-ASC-20261219-030` | 2026-12-19 | Pathweave connection | 64 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1228 | `TX-ASC-20261219-031` | 2026-12-19 | Pathweave connection | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1229 | `TX-ASC-20261219-032` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1230 | `TX-ASC-20261219-033` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1231 | `TX-ASC-20261219-034` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1232 | `TX-ASC-20261219-035` | 2026-12-19 | Pathweave connection | 60 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1233 | `TX-ASC-20261219-036` | 2026-12-19 | Pathweave connection | 62 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1234 | `TX-ASC-20261219-037` | 2026-12-19 | Pathweave connection | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1235 | `TX-ASC-20261219-038` | 2026-12-19 | Pathweave connection | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1236 | `TX-ASC-20261219-039` | 2026-12-19 | Pathweave connection | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1237 | `TX-ASC-20261219-040` | 2026-12-19 | Pathweave connection | 34 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1238 | `TX-ASC-20261219-041` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1239 | `TX-ASC-20261219-042` | 2026-12-19 | Pathweave connection | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1240 | `TX-ASC-20261219-043` | 2026-12-19 | Pathweave connection | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1241 | `TX-ASC-20261219-044` | 2026-12-19 | Pathweave connection | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1242 | `TX-ASC-20261219-045` | 2026-12-19 | Pathweave connection | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1243 | `TX-ASC-20261219-046` | 2026-12-19 | Pathweave connection | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1244 | `TX-ASC-20261219-047` | 2026-12-19 | Pathweave connection | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1245 | `TX-ASC-20261219-048` | 2026-12-19 | Pathweave connection | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1246 | `TX-ASC-20261219-049` | 2026-12-19 | Pathweave connection | 34 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 1247 | `TX-ASC-20261219-050` | 2026-12-19 | Pathweave connection | 62 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 1198 | `TX-ASC-20261219-001` | 2026-12-19 | Pathweave connection | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 528) |
+| 1199 | `TX-ASC-20261219-002` | 2026-12-19 | Pathweave connection | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 528) |
+| 1200 | `TX-ASC-20261219-003` | 2026-12-19 | Pathweave connection | 72 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 528) |
+| 1201 | `TX-ASC-20261219-004` | 2026-12-19 | Pathweave connection | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 529) |
+| 1202 | `TX-ASC-20261219-005` | 2026-12-19 | Pathweave connection | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 529) |
+| 1203 | `TX-ASC-20261219-006` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 530) |
+| 1204 | `TX-ASC-20261219-007` | 2026-12-19 | Pathweave connection | 62 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 530) |
+| 1205 | `TX-ASC-20261219-008` | 2026-12-19 | Pathweave connection | 54 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 531) |
+| 1206 | `TX-ASC-20261219-009` | 2026-12-19 | Pathweave connection | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 531) |
+| 1207 | `TX-ASC-20261219-010` | 2026-12-19 | Pathweave connection | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 532) |
+| 1208 | `TX-ASC-20261219-011` | 2026-12-19 | Pathweave connection | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 532) |
+| 1209 | `TX-ASC-20261219-012` | 2026-12-19 | Pathweave connection | 58 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 532) |
+| 1210 | `TX-ASC-20261219-013` | 2026-12-19 | Pathweave connection | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 533) |
+| 1211 | `TX-ASC-20261219-014` | 2026-12-19 | Pathweave connection | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 533) |
+| 1212 | `TX-ASC-20261219-015` | 2026-12-19 | Pathweave connection | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 533) |
+| 1213 | `TX-ASC-20261219-016` | 2026-12-19 | Pathweave connection | 4 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 533) |
+| 1214 | `TX-ASC-20261219-017` | 2026-12-19 | Pathweave connection | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 533) |
+| 1215 | `TX-ASC-20261219-018` | 2026-12-19 | Pathweave connection | 30 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 534) |
+| 1216 | `TX-ASC-20261219-019` | 2026-12-19 | Pathweave connection | 32 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 534) |
+| 1217 | `TX-ASC-20261219-020` | 2026-12-19 | Pathweave connection | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 535) |
+| 1218 | `TX-ASC-20261219-021` | 2026-12-19 | Pathweave connection | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 535) |
+| 1219 | `TX-ASC-20261219-022` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 535) |
+| 1220 | `TX-ASC-20261219-023` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 535) |
+| 1221 | `TX-ASC-20261219-024` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 536) |
+| 1222 | `TX-ASC-20261219-025` | 2026-12-19 | Pathweave connection | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 536) |
+| 1223 | `TX-ASC-20261219-026` | 2026-12-19 | Pathweave connection | 52 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 536) |
+| 1224 | `TX-ASC-20261219-027` | 2026-12-19 | Pathweave connection | 42 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 536) |
+| 1225 | `TX-ASC-20261219-028` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 537) |
+| 1226 | `TX-ASC-20261219-029` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 537) |
+| 1227 | `TX-ASC-20261219-030` | 2026-12-19 | Pathweave connection | 64 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 537) |
+| 1228 | `TX-ASC-20261219-031` | 2026-12-19 | Pathweave connection | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 538) |
+| 1229 | `TX-ASC-20261219-032` | 2026-12-19 | Pathweave connection | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 538) |
+| 1230 | `TX-ASC-20261219-033` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 538) |
+| 1231 | `TX-ASC-20261219-034` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 538) |
+| 1232 | `TX-ASC-20261219-035` | 2026-12-19 | Pathweave connection | 60 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 539) |
+| 1233 | `TX-ASC-20261219-036` | 2026-12-19 | Pathweave connection | 62 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 539) |
+| 1234 | `TX-ASC-20261219-037` | 2026-12-19 | Pathweave connection | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 539) |
+| 1235 | `TX-ASC-20261219-038` | 2026-12-19 | Pathweave connection | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 539) |
+| 1236 | `TX-ASC-20261219-039` | 2026-12-19 | Pathweave connection | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 540) |
+| 1237 | `TX-ASC-20261219-040` | 2026-12-19 | Pathweave connection | 34 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 540) |
+| 1238 | `TX-ASC-20261219-041` | 2026-12-19 | Pathweave connection | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 540) |
+| 1239 | `TX-ASC-20261219-042` | 2026-12-19 | Pathweave connection | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 540) |
+| 1240 | `TX-ASC-20261219-043` | 2026-12-19 | Pathweave connection | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 540) |
+| 1241 | `TX-ASC-20261219-044` | 2026-12-19 | Pathweave connection | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 541) |
+| 1242 | `TX-ASC-20261219-045` | 2026-12-19 | Pathweave connection | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 541) |
+| 1243 | `TX-ASC-20261219-046` | 2026-12-19 | Pathweave connection | 50 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 541) |
+| 1244 | `TX-ASC-20261219-047` | 2026-12-19 | Pathweave connection | 22 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 542) |
+| 1245 | `TX-ASC-20261219-048` | 2026-12-19 | Pathweave connection | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 542) |
+| 1246 | `TX-ASC-20261219-049` | 2026-12-19 | Pathweave connection | 34 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 542) |
+| 1247 | `TX-ASC-20261219-050` | 2026-12-19 | Pathweave connection | 62 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index done (callback chunk 542) |
 
 Latest exact source (indexed by `ALT-SYNC-20261102-076`): the owner export "Show session card" (2026-11-02T13:39:21Z, three parts, 380 messages) is packaged as `TX-ASC-20261102-006` (export msgs 0001–0141), `-007` (0142–0359) and `-008` (0360–0380); the raw parts are kept in `transcript_archive/source_imports/2026-11-02/`. It runs continuously from `[[start]]` after `ALT-CP-20261101-032` to the `ALT-CP-20261102-033` endpoint. It contains the text of live captures CAP-000062–000065 (`TX-ASC-20261102-002`–`-005`), but not CAP-000061's single message, and is the only exact source for export msgs 0001–0286, 0310 and 0362–0380. Callback chunks `135`–`137`; the capture-to-export mapping table is in chunk `137`.
 

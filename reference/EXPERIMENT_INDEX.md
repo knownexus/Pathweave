@@ -6404,3 +6404,234 @@ Result: (GM-modelled scores) Gwyndyr 28.695345…, Jake 29.973661731…, Artemis
 Related: EXP-ASC-0642
 Tags: #archery-contest #non-euclidean #final-standings
 Source: callback 526.
+
+## EXP-ASC-0644 — The confiscated marbles: converting progression into Record Units without assimilation
+Start: TX-ASC-20261219-004 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-004/shard-001_messages-0001-0036.md msg 0005 — ""hi! Can the progression contained within my marbles can be converted "
+End:   TX-ASC-20261219-004 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-004/shard-001_messages-0001-0036.md msg 0016 — "Independent System Auditor — Private consultation **System:** I do! I "
+Kind: assessment · Status: completed (no conversion performed) · Who: Phill (auditor); Clara (the System); the guarantors
+Location: The egg circle, Day 115 evening
+Question: Can the progression in the three confiscated marbles become unrestricted Record Units without being assimilated by an individual?
+Result: (GM-adjudicated) Yes: decomposition, separation of identity and Path, provenance kept; analogue tests 78.4% (conventional), 96.7% (Authority-assisted), 100% (Absolute reconstruction); valuations 184.72, 327.46 and 96.83 trillion RU (609.01 trillion RU); nothing converted.
+Related: EXP-ASC-0645, EXP-ASC-0649
+Tags: #accords #marbles #record-units #system-query #restitution
+Source: callback 529.
+
+## EXP-ASC-0645 — Case 003: investigation at 10^9:1 and the guarantors' apprehension plan
+Start: TX-ASC-20261219-005 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-005/shard-001_messages-0001-0042.md msg 0005 — "*I use my absolute skills to create several interconnected research sy"
+End:   TX-ASC-20261219-005 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-005/shard-001_messages-0001-0042.md msg 0014 — "*Stormild nods, her playful enthusiasm giving way to a more serious ex"
+Kind: research · Status: completed · Who: Phill; Aeon; Rigoria; the guarantors
+Location: The egg circle, Day 115 evening
+Question: Who authorised the confinement in the third case and where did the money go?
+Result: (GM-adjudicated) Non-sapient research systems at 1 billion:1 find one additional divine authoriser, four knowing divine beneficiaries, seventeen knowing mortal intermediaries and 63 unknowing recipients; 46.8 trillion MC frozen plus 128.4 trillion MC traceable.
+Related: EXP-ASC-0646
+Tags: #accords #case-003 #temporal-dilation #investigation
+Source: callback 529.
+
+## EXP-ASC-0646 — Case 003: the principal authoriser's arrest, confession and reduction to E-grade
+Start: TX-ASC-20261219-005 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-005/shard-001_messages-0001-0042.md msg 0015 — "*I teleport me and stormy to the private estate, in the office with th"
+End:   TX-ASC-20261219-006 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-006/shard-001_messages-0001-0048.md msg 0004 — "**Former God:** Thank you, Unbound. *You transport him to the secure h"
+Kind: demonstration · Status: completed · Who: Phill; Stormild; the authoriser; the eleven remote guarantors
+Location: The authoriser's estate and a time-free meeting room, Day 115 evening
+Question: Can the principal authoriser be taken without a fight, and what is the proportionate sentence?
+Result: (GM) He surrenders, confesses, admits he would resume if undetected; all eleven guarantors recommend E-grade, supervision and restitution; Phill removes his progression more carefully than before (the fourth marble) and informs his household.
+Related: EXP-ASC-0645
+Tags: #accords #case-003 #e-grade #confession #household
+Source: callbacks 529 and 530.
+
+## EXP-ASC-0647 — The Unending Procession: an arrest by intimidation, the fox hearing and the 500 kg weight
+Start: TX-ASC-20261219-007 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-007/shard-001_messages-0001-0062.md msg 0001 — "*I grin* Stormy watch from here, it'll be more fun *I gently put her d"
+End:   TX-ASC-20261219-007 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-007/shard-001_messages-0001-0062.md msg 0040 — "*Aeon nods, closing the evidentiary records.* **Aeon:** Indeed. We'll "
+Kind: demonstration · Status: completed · Who: Phill (the Unending Procession, then as Vex the fox); Aeon; the Titan; Stormild; the former god
+Location: The Titan's and Aeon's target estate and the hearing chamber, Day 115 evening
+Question: Can a fortified god be made to surrender without a word?
+Result: (GM) Phill, many kilometres long, shatters every defence with a look; the god surrenders; at the hearing the fox with Stormild on his head removes the god's progression (the fifth marble) and pushes a 500 kg weight with a paw to show his new state.
+Related: FIGHT-ASC-0218
+Tags: #unending-procession #intimidation #fox-form #e-grade
+Source: callback 530.
+
+## EXP-ASC-0648 — Phill's existence against the System: what depends on it
+Start: TX-ASC-20261219-009 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-009/shard-001_messages-0001-0050.md msg 0003 — "Hey there system, hope you're having a nice day. Quick question, how m"
+End:   TX-ASC-20261219-009 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-009/shard-001_messages-0001-0050.md msg 0004 — "*A private System interface opens before you, invisible to the others."
+Kind: assessment · Status: completed · Who: Phill; Clara (the System); the Primordials (read the result)
+Location: The egg circle, Day 115 evening
+Question: How much of Phill's existence relies on the System rather than being described by it?
+Result: (GM-adjudicated) Identity, Eidolic architecture, manifestations, self-directed evolution, Absolute skills and intrinsic Authority are independent; attributes are descriptive; classes, levels, quests and Record reserves are System services. Not tested by disconnection.
+Related: EXP-ASC-0644
+Tags: #system #independence #eidolon #auditor
+Source: callback 531.
+
+## EXP-ASC-0649 — Restitution: marbles 004 to 008, 1,694.01 trillion RU and the Individual Restitution Framework
+Start: TX-ASC-20261219-010 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-010/shard-001_messages-0001-0036.md msg 0003 — "Yes, good idea *I smile and gently squeeze clara*"
+End:   TX-ASC-20261219-010 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-010/shard-001_messages-0001-0036.md msg 0016 — "**Rigoria:** Excellent. Then I suggest we refrain from converting anyt"
+Kind: assessment · Status: completed · Who: Phill; Clara; the guarantors
+Location: The egg circle, Day 115 evening
+Question: What are the five newer marbles worth, and how should compensation be framed?
+Result: (GM-adjudicated) 412.68, 138.24, 172.91, 204.37 and 156.80 trillion RU (1,085 T); all eight 1,694.01 trillion RU; no conversion; a framework of individual entitlement, interchangeable options, informed agreement, equal consideration for the deceased.
+Related: EXP-ASC-0644
+Tags: #accords #restitution #valuation
+Source: callback 532.
+
+## EXP-ASC-0650 — Eversmile's spatial-recognition test of Phill's adaptation
+Start: TX-ASC-20261219-011 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-011/shard-001_messages-0001-0036.md msg 0019 — "Sure *I create a manifestation with an approximate attribute cap based"
+End:   TX-ASC-20261219-011 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-011/shard-001_messages-0001-0036.md msg 0024 — "*Rather than attempting to reconcile the two spatial references, you a"
+Kind: ability-test · Status: completed · Who: Phill (a capped manifestation); Eversmile; Aeon (measuring)
+Location: Beside the egg circle, Day 115 evening
+Question: How quickly can Phill adapt to an unfamiliar existential effect under the duel's restrictions?
+Result: Eversmile's Authority-reinforced second spatial reference leaves the technique working but harmless: Phill adapts so the contradiction is irrelevant, faster than Aeon's measurement.
+Related: EXP-ASC-0651, FIGHT-ASC-0286
+Tags: #duel-rules #adaptation #eversmile #aeon
+Source: callback 532.
+
+## EXP-ASC-0651 — Aeon and Eversmile's order-dependent technique and Phill's save state
+Start: TX-ASC-20261219-011 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-011/shard-001_messages-0001-0036.md msg 0027 — "Ready"
+End:   TX-ASC-20261219-011 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-011/shard-001_messages-0001-0036.md msg 0034 — "*Aeon chuckles and lowers his hand.* **Aeon:** A fair observation. We "
+Kind: ability-test · Status: completed · Who: Phill (a capped manifestation); Aeon; Eversmile
+Location: Beside the egg circle, Day 115 evening
+Question: Can an adaptive temporal-Record technique pin Phill?
+Result: Phill loads a save state of himself from before contact, then deliberately changes himself so the technique adapts to an incompatible state and reloads; the technique had solved the wrong opponent. "It's turning into a pre-fight."
+Related: EXP-ASC-0650, FIGHT-ASC-0286
+Tags: #duel-rules #save-state #adaptation
+Source: callback 532.
+
+## EXP-ASC-0652 — Duel techniques: mana-absorption reversal, commitment exploitation and the planted mana flaw
+Start: TX-ASC-20261219-014 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-014/shard-001_messages-0001-0010.md msg 0003 — "*one of the clones attacking villy engages him in genuine academic dis"
+End:   TX-ASC-20261219-017 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-017/shard-001_messages-0001-0010.md msg 0006 — "### **Stormild** **Phill's construct:** I'm sorry, Stormy. I promise I"
+Kind: ability-test · Status: completed · Who: Phill; the twelve Primordials
+Location: The arena, Day 115 evening
+Question: Can recovered mana and an opponent's committed strikes be turned against a coordinated team?
+Result: Absorption reversed in every arena; committed strikes harvested and shared between constructs (mostly Valdemar's); a flaw invites expert mana recovery and a causal trigger converts it to Desolation; the trap is retailored for Stormild.
+Related: FIGHT-ASC-0286
+Tags: #mana-reversal #commitment-exploitation #causal-trigger #bait
+Source: callbacks 533 and 534.
+
+## EXP-ASC-0653 — Post-duel debrief: methods, awareness and the reconstructed bets
+Start: TX-ASC-20261219-018 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-018/shard-001_messages-0001-0030.md msg 0007 — "so, some of you had questions?"
+End:   TX-ASC-20261219-020 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-020/shard-001_messages-0001-0050.md msg 0012 — "**Jake:** So you went in with a party-based threat assessment, and the"
+Kind: assessment · Status: completed · Who: Phill; the twelve Primordials; Jake; Umbra; Clara; Minaga
+Location: The spectator area, Day 115 evening
+Question: How did one person beat twelve, and what did each side learn?
+Result: Phill's answers: the atemporal dome, severed space, causal-space force transfer, severed expenditure ("infinite mana"), awareness 0.00000000000000000009% per Primordial, 12,000,000,000 threads per engagement. The sealed bets were reconstructed by the GM (owner: "yes, do so"): Jake and Umbra win. Phill's intended order: healers, commander, frontline.
+Related: FIGHT-ASC-0286, FIGHT-ASC-0287
+Tags: #debrief #infinite-mana #awareness #betting-pool
+Source: callbacks 534 and 535.
+
+## EXP-ASC-0654 — The Multiversal Games: the System's development update and new proposals
+Start: TX-ASC-20261219-028 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-028/shard-001_messages-0001-0048.md msg 0043 — "one moment, let me ask my cuddly little omniscient friend Hey system, "
+End:   TX-ASC-20261219-028 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-028/shard-001_messages-0001-0048.md msg 0048 — "*A private notification appears.* > [Additional proposals received.] >"
+Kind: proposal · Status: partial (registration still pending) · Who: Phill; Clara (the System); the Primordials; Minaga
+Location: The egg circle, Day 115 evening
+Question: What is the status of the god-and-Chosen Olympics and which events should be added?
+Result: (GM) Framework from `TX-ASC-20261128-015` (`EXP-ASC-0276`); the System reports qualification and adjudication in development; the proposals (a cooperative labyrinth, objective-based combat, restorative contests, identical-materials crafting, alchemy with unfamiliar ingredients, races, a paired god-and-Chosen discipline) were all accepted for assessment.
+Related: EXP-ASC-0276
+Tags: #multiversal-games #proposals #system
+Source: callback 537.
+
+## EXP-ASC-0655 — Genesis research: natural reproduction for the Risen at 10^21:1
+Start: TX-ASC-20261219-031 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-031/shard-001_messages-0001-0016.md msg 0001 — "*I create a manifestation at the genesis facilities* Phill - Genesis: "
+End:   TX-ASC-20261219-032 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-032/shard-001_messages-0001-0048.md msg 0014 — "*Inmortau inclines his head appreciatively.* **Inmortau:** I shall do "
+Kind: research · Status: partial (proxy validation only; no live trial) · Who: Phill (a Genesis manifestation); Inmortau; the Holy Mother
+Location: The Genesis facilities and the egg circle, Day 115 evening
+Question: Can reproduction and maturation become an intrinsic function of Risen existence?
+Result: (GM-adjudicated) Dilation 10^21:1 (32.15 trillion years per second); three external seconds find an intrinsic architecture with a developmental soulshape, validated on non-sentient proxies; unverified: Truesoul formation and live safety; six handover archives given to Inmortau.
+Related: EXP-ASC-0656
+Tags: #genesis #risen #reproduction #proxy-validation
+Source: callbacks 537 and 538.
+
+## EXP-ASC-0656 — A Universal Adaptive Serpentine Hat and the research audit
+Start: TX-ASC-20261219-032 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-032/shard-001_messages-0001-0048.md msg 0019 — "Sorry Aeon, did you ask something,?"
+End:   TX-ASC-20261219-032 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-032/shard-001_messages-0001-0048.md msg 0048 — "*You query the research block's historical development logs, separatin"
+Kind: research · Status: completed · Who: Phill; Villy; Stormild; Aeon; the Wyrmgod; the Titan
+Location: The egg circle, Day 115 evening
+Question: How long does an unsupervised research block need for a serpentine hat?
+Result: (GM) The first complete design took 112 days; the exported iteration 192.9 trillion years (about six external seconds); a second hat for Stormild follows her forms.
+Related: EXP-ASC-0655
+Tags: #genesis #hat #research-audit
+Source: callback 538.
+
+## EXP-ASC-0657 — The research queue and the 10^24:1 benchmark
+Start: TX-ASC-20261219-033 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-033/shard-001_messages-0001-0044.md msg 0001 — "*i relay this*"
+End:   TX-ASC-20261219-033 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-033/shard-001_messages-0001-0044.md msg 0026 — "*You query the latest consolidated findings from both research groups."
+Kind: research · Status: completed · Who: Phill; Aeon; the Wyrmgod; the Titan; Umbra; Stormild
+Location: The egg circle, Day 115 evening
+Question: Can the facility sustain a higher dilation, and can others reproduce it?
+Result: (GM-adjudicated) Ten counted seconds equal 321.5 trillion years; the facility reaches 10^24:1 sustained (about 32 quadrillion years per second); spatial partitioning and coordination reproduce without Absolute skills, the full temporal architecture only partly.
+Related: EXP-ASC-0655
+Tags: #genesis #dilation #temporal-architecture
+Source: callback 538.
+
+## EXP-ASC-0658 — The Adaptive Alchemical Apparatus, Axiomorph and the Perfect Health Potion prototype
+Start: TX-ASC-20261219-033 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-033/shard-001_messages-0001-0044.md msg 0044 — "*You add Villy's requirements to the research queue, establishing manu"
+End:   TX-ASC-20261219-034 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-034/shard-001_messages-0001-0044.md msg 0044 — "*Villy takes the vial and uses Identify.* *His expression changes.* *H"
+Kind: demonstration · Status: completed · Who: Phill; Villy; the Titan; Holy Mother (evaluator)
+Location: The egg circle, Day 115 evening
+Question: What can a facility run at 10^24:1 produce for an alchemist and a healer?
+Result: (GM-adjudicated) A hat-bearing apparatus with manual override built of Axiomorph, a configurable material; a frame researched for a quadrillion years; [Perfect Health Potion (Divine)] (restores 100% over five seconds, +500% healing, cannot resurrect or guarantee Truesoul restoration).
+Related: EXP-ASC-0659
+Tags: #axiomorph #potion #alchemy #villy
+Source: callbacks 538 and 539.
+
+## EXP-ASC-0659 — Perfect Health Potion: formulation and independent synthesis
+Start: TX-ASC-20261219-035 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-035/shard-001_messages-0001-0060.md msg 0003 — "*i look at the ingredients list*"
+End:   TX-ASC-20261219-035 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-035/shard-001_messages-0001-0060.md msg 0034 — "*Villy stares at you.* **Villy:** Every. Fucking. Ingredient. *Umbra d"
+Kind: research · Status: partial (not reproduced alchemically) · Who: Phill; Villy; Umbra; Holy Mother
+Location: The egg circle, Day 115 evening
+Question: What goes into the potion and can it be made without Absolute skills?
+Result: (GM) Five artificial Divine ingredients (Primordial Vitality Condensate 20 ml, Adaptive Soulshape Essence 8, Conceptual Restoration Distillate 5, Existential Stabilisation Extract 2, Purified Universal Mana Solvent 15); the condensate is synthetic; a theoretical pathway needs a donor; Villy will invent each ingredient himself.
+Related: EXP-ASC-0658
+Tags: #potion #ingredients #alchemy-challenge
+Source: callback 539.
+
+## EXP-ASC-0660 — Elemental languages and Void-language teaching
+Start: TX-ASC-20261219-036 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-036/shard-001_messages-0001-0062.md msg 0001 — "They accept me as different, void and not void They just call me the u"
+End:   TX-ASC-20261219-036 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-036/shard-001_messages-0001-0062.md msg 0034 — "*Stormild listens attentively to your expression in fire-elemental lan"
+Kind: research · Status: partial (rare dialects ongoing) · Who: Phill; Stormild; the Genesis facility
+Location: The egg circle, Day 115 evening
+Question: Can Phill learn all elemental languages from Stormild and the facility?
+Result: (GM-adjudicated) Wind, fire, water, earth and lightning validated; composite and conceptual partial; Phill speaks them fluently via his manifestations; Stormild learns Void greetings for Vaelis.
+Related: EXP-ASC-0655
+Tags: #elementals #languages #void-dwellers #vaelis
+Source: callback 539.
+
+## EXP-ASC-0661 — Restoring extinct plants from a Primordial's memory
+Start: TX-ASC-20261219-040 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-040/shard-001_messages-0001-0034.md msg 0009 — "*i watch the connections as she speaks, watching one particular connec"
+End:   TX-ASC-20261219-040 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-040/shard-001_messages-0001-0034.md msg 0020 — "*Yggdrasil joins you beside the moss-covered trunks.* **Yggdrasil:** T"
+Kind: demonstration · Status: completed · Who: Phill; Yggdrasil; Dina; Stormild
+Location: Phill's botanical laboratory, Day 115 evening
+Question: Can a single memory be enough to restore a species and its habitat?
+Result: The Many-Souled Willow, the Hearthbell, the Silken Tide and a star-flowered moss are actualised from Yggdrasil's recollection with their habitats; Yggdrasil will compile a catalogue of extinct flora.
+Related: EXP-ASC-0662
+Tags: #extinct-flora #restoration #yggdrasil
+Source: callback 540.
+
+## EXP-ASC-0662 — The pygmy world tree and extinct-species worlds
+Start: TX-ASC-20261219-041 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-041/shard-001_messages-0001-0044.md msg 0028 — "**Yggdrasil:** A little world tree? *She smiles, looking around at the"
+End:   TX-ASC-20261219-041 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-041/shard-001_messages-0001-0044.md msg 0036 — "*Yggdrasil's expression softens considerably.* **Yggdrasil:** Oh, I ra"
+Kind: proposal · Status: proposed · Who: Phill; Yggdrasil; Dina
+Location: Phill's botanical laboratory, Day 115 evening
+Question: Can a naturally small, mature world tree be cultivated from an independent specimen?
+Result: Yggdrasil will help obtain an independent specimen (not her own cutting); Dina is co-lead; extinct species would go first to the Unbound Horizons, then to worlds of their own.
+Related: EXP-ASC-0661
+Tags: #world-tree #pygmy #extinct-flora
+Source: callback 540.
+
+## EXP-ASC-0663 — Reproductive compatibility diagnostics: Yggdrasil, Dina, Jake, the Wyrmgod and Villy
+Start: TX-ASC-20261219-048 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-048/shard-001_messages-0001-0036.md msg 0005 — "*I nod and activate the skill* ((why would they remain unconfirmed?? t"
+End:   TX-ASC-20261219-048 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-048/shard-001_messages-0001-0036.md msg 0030 — "*You conduct the two assessments independently, allowing each voluntee"
+Kind: assessment · Status: completed (diagnostic only; nothing initiated) · Who: Phill; the volunteers; Yggdrasil; Dina
+Location: Phill's botanical laboratory, Day 115 evening
+Question: How does Phill's adaptable reproductive biology respond to a named partner?
+Result: (GM; owner: results are definitive) Compatible with all; defaults to the partner's natural mechanism; the inverse with Jake: no fixed reproductive sex, masculine presentation retained; the Wyrmgod and Villy: internal egg-bearing gestation.
+Related: EXP-ASC-0664
+Tags: #reproduction #eidolon #diagnostic
+Source: callback 542.
+
+## EXP-ASC-0664 — Reproductive diagnostics: Stormild, the Moonfall Lotus and Yggdrasil's World Tree
+Start: TX-ASC-20261219-049 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-049/shard-001_messages-0001-0034.md msg 0001 — "*i run it again with stormild as the target, keeping the information p"
+End:   TX-ASC-20261219-049 canons/ASCENDANT/transcripts/sessions/2026-12-19/TX-ASC-20261219-049/shard-001_messages-0001-0034.md msg 0032 — "*Yggdrasil's smile softens considerably.* **Yggdrasil:** I'm glad we u"
+Kind: assessment · Status: completed (diagnostic only; nothing initiated) · Who: Phill; Stormild; Yggdrasil; Dina
+Location: Phill's botanical laboratory, Day 115 evening
+Question: Does the adaptation extend to elementals and plants?
+Result: (GM) Stormild: elemental coalescence; the Moonfall Lotus: pollen and shared hereditary Records possible; Yggdrasil's botanical body: species-equivalent or adaptive pollination (a possible Eidolic World Tree lineage); no material produced.
+Related: EXP-ASC-0663
+Tags: #reproduction #elementals #botany #world-tree
+Source: callback 542.
